@@ -1,0 +1,64 @@
+name: Research game weather (NWS) v1
+
+# Fetches National Weather Service hourly forecasts for outdoor games at their real
+# kickoff time. Research only; not part of Full Slate. Exists because the production
+# weather step reads date-only kickoff_utc values (midnight UTC) and comes back blank on
+# game day. Runs when a games file is pushed, and commits the forecast next to it so the
+# numbers live in git (AGENTS.md 5a), not only in a 90-day artifact.
+
+on:
+  push:
+    paths:
+      - "data/research/weather/*_games.csv"
+  workflow_dispatch:
+    inputs:
+      games:
+        description: "Path to a games CSV (game, stadium, lat, lon, kickoff_utc)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch forecasts for each games file
+        env:
+          GAMES_INPUT: ${{ github.event.inputs.games }}
+        run: |
+          set -e
+          if [ -n "${GAMES_INPUT}" ]; then files="${GAMES_INPUT}"; else
+            files=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'data/research/weather/*_games.csv' || true)
+            [ -n "$files" ] || files=$(ls data/research/weather/*_games.csv)
+          fi
+          status=0
+          for f in $files; do
+            out="${f%_games.csv}_nws.csv"
+            echo "=== $f -> $out"
+            python scripts/research/fetch_game_weather_nws_v1.py --games "$f" --out "$out" || status=1
+          done
+          echo "FETCH_STATUS=$status" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: game-weather-nws-${{ github.run_id }}
+          path: data/research/weather/*_nws.csv
+          retention-days: 90
+      - name: Commit the forecasts to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/research/weather/*_nws.csv
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "NWS game-day forecasts (run ${{ github.run_id }})"
+          for i in 1 2 3; do git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; git pull --no-rebase --no-edit origin "${GITHUB_REF_NAME}"; done
+          exit 1
+      - name: Fail if any game could not be fetched
+        run: test "${FETCH_STATUS}" = "0"
