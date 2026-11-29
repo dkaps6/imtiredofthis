@@ -1,5 +1,5 @@
 {
-  "complete": false,
+  "complete": true,
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
@@ -12,6 +12,12 @@
       "bytes_gz": 340,
       "bytes_raw": 585,
       "sha256_raw": "00c685c661c612c256a09b2e6b57d519407d9862ae12c003abb6aa0ed3455e68"
+    },
+    "data/metrics_ready.csv": {
+      "archived_as": "metrics_ready.csv.gz",
+      "bytes_gz": 74149,
+      "bytes_raw": 2358205,
+      "sha256_raw": "22c8bf7c182f07291817574cf676087f637fd80354c181b7f631f7c1f4aabab8"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -30,6 +36,12 @@
       "bytes_gz": 26744,
       "bytes_raw": 111370,
       "sha256_raw": "b0f422483423943b2e1c7ec7630cfe71c0245b0842dbc544421287d94778ebab"
+    },
+    "data/model_rule_simulation_inputs.csv": {
+      "archived_as": "model_rule_simulation_inputs.csv.gz",
+      "bytes_gz": 123390,
+      "bytes_raw": 2971289,
+      "sha256_raw": "b73f4f763d5e03a60f262a13c58ac6c2303d92b605898766368ad1c39c0a6df3"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
@@ -55,6 +67,12 @@
       "bytes_raw": 2925,
       "sha256_raw": "d4abeb22851daa574a44011eef6a26bb5516700e88b7cf45c653270f8fb492a2"
     },
+    "data/rb_rush_synthesis_context.csv": {
+      "archived_as": "rb_rush_synthesis_context.csv.gz",
+      "bytes_gz": 143,
+      "bytes_raw": 157,
+      "sha256_raw": "4a07c70be06434c6cb44e7e77416e7881519c95ce64a448f19e0def102b3785d"
+    },
     "data/team_week_map.csv": {
       "archived_as": "team_week_map.csv.gz",
       "bytes_gz": 5913,
@@ -69,12 +87,9 @@
     }
   },
   "required_column_stripped": {},
-  "required_missing": [
-    "data/metrics_ready.csv",
-    "data/model_rule_simulation_inputs.csv"
-  ],
-  "source_git_sha": "cd9ab5d32dceb2489a633a63115aebc90cf10643",
-  "source_run_id": "46266217924",
+  "required_missing": [],
+  "source_git_sha": "5f38719590f13be3e92ce787ffcf97507f860f20",
+  "source_run_id": "46266674189",
   "stem": "2026_wk12",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",

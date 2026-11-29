@@ -1,0 +1,199 @@
+event_id,commence_time,home_team,away_team,book,book_title,market,name,price_american,point
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,draftkings,DraftKings,h2h,Atlanta Falcons,248,
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,draftkings,DraftKings,h2h,Minnesota Vikings,-305,
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,draftkings,DraftKings,spreads,Atlanta Falcons,-101,6.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,draftkings,DraftKings,spreads,Minnesota Vikings,-119,-6.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,draftkings,DraftKings,totals,Over,-104,41.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,draftkings,DraftKings,totals,Under,-115,41.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,fanduel,FanDuel,h2h,Atlanta Falcons,265,
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,fanduel,FanDuel,h2h,Minnesota Vikings,-330,
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,fanduel,FanDuel,spreads,Atlanta Falcons,-116,7.0
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,fanduel,FanDuel,spreads,Minnesota Vikings,-104,-7.0
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,fanduel,FanDuel,totals,Over,-110,41.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,fanduel,FanDuel,totals,Under,-110,41.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,betmgm,BetMGM,h2h,Atlanta Falcons,250,
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,betmgm,BetMGM,h2h,Minnesota Vikings,-300,
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,betmgm,BetMGM,spreads,Atlanta Falcons,-105,6.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,betmgm,BetMGM,spreads,Minnesota Vikings,-115,-6.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,betmgm,BetMGM,totals,Over,-105,41.5
+6a05021bdb6bab24b9bb381ffff10f0c,2026-11-29T18:00:00Z,MIN,ATL,betmgm,BetMGM,totals,Under,-112,41.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,draftkings,DraftKings,h2h,Baltimore Ravens,253,
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,draftkings,DraftKings,h2h,Houston Texans,-311,
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,draftkings,DraftKings,spreads,Baltimore Ravens,-103,6.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,draftkings,DraftKings,spreads,Houston Texans,-116,-6.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,draftkings,DraftKings,totals,Over,-108,47.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,draftkings,DraftKings,totals,Under,-111,47.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,fanduel,FanDuel,h2h,Baltimore Ravens,245,
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,fanduel,FanDuel,h2h,Houston Texans,-300,
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,fanduel,FanDuel,spreads,Baltimore Ravens,-110,6.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,fanduel,FanDuel,spreads,Houston Texans,-110,-6.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,fanduel,FanDuel,totals,Over,-105,47.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,fanduel,FanDuel,totals,Under,-115,47.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,betmgm,BetMGM,h2h,Baltimore Ravens,240,
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,betmgm,BetMGM,h2h,Houston Texans,-300,
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,betmgm,BetMGM,spreads,Baltimore Ravens,-108,6.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,betmgm,BetMGM,spreads,Houston Texans,-110,-6.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,betmgm,BetMGM,totals,Over,-108,47.5
+60d0c074801985c1062795362a24200e,2026-11-29T18:00:00Z,HOU,BAL,betmgm,BetMGM,totals,Under,-110,47.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,draftkings,DraftKings,h2h,Cincinnati Bengals,-539,
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,draftkings,DraftKings,h2h,New Orleans Saints,408,
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,draftkings,DraftKings,spreads,Cincinnati Bengals,-113,-9.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,draftkings,DraftKings,spreads,New Orleans Saints,-106,9.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,draftkings,DraftKings,totals,Over,-113,47.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,draftkings,DraftKings,totals,Under,-106,47.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,fanduel,FanDuel,h2h,Cincinnati Bengals,-590,
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,fanduel,FanDuel,h2h,New Orleans Saints,440,
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,fanduel,FanDuel,spreads,Cincinnati Bengals,-115,-9.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,fanduel,FanDuel,spreads,New Orleans Saints,-105,9.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,fanduel,FanDuel,totals,Over,-105,48.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,fanduel,FanDuel,totals,Under,-115,48.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,betmgm,BetMGM,h2h,Cincinnati Bengals,-550,
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,betmgm,BetMGM,h2h,New Orleans Saints,425,
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,betmgm,BetMGM,spreads,Cincinnati Bengals,-112,-9.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,betmgm,BetMGM,spreads,New Orleans Saints,-105,9.5
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,betmgm,BetMGM,totals,Over,-105,48.0
+f7d3ae7a8fe2438cef7d7d7bc67e31db,2026-11-29T18:00:00Z,CIN,NO,betmgm,BetMGM,totals,Under,-112,48.0
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,draftkings,DraftKings,h2h,Indianapolis Colts,206,
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,draftkings,DraftKings,h2h,New York Giants,-250,
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,draftkings,DraftKings,spreads,Indianapolis Colts,-104,4.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,draftkings,DraftKings,spreads,New York Giants,-115,-4.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,draftkings,DraftKings,totals,Over,-112,41.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,draftkings,DraftKings,totals,Under,-107,41.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,fanduel,FanDuel,h2h,Indianapolis Colts,205,
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,fanduel,FanDuel,h2h,New York Giants,-250,
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,fanduel,FanDuel,spreads,Indianapolis Colts,-114,5.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,fanduel,FanDuel,spreads,New York Giants,-106,-5.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,fanduel,FanDuel,totals,Over,100,42.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,fanduel,FanDuel,totals,Under,-120,42.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,betmgm,BetMGM,h2h,Indianapolis Colts,200,
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,betmgm,BetMGM,h2h,New York Giants,-235,
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,betmgm,BetMGM,spreads,Indianapolis Colts,-110,5.0
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,betmgm,BetMGM,spreads,New York Giants,-108,-5.0
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,betmgm,BetMGM,totals,Over,-110,41.5
+e9da808e36e1b7475698a57465ad4519,2026-11-29T18:00:00Z,IND,NYG,betmgm,BetMGM,totals,Under,-108,41.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,draftkings,DraftKings,h2h,Jacksonville Jaguars,-890,
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,draftkings,DraftKings,h2h,Tennessee Titans,600,
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,draftkings,DraftKings,spreads,Jacksonville Jaguars,-114,-13.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,draftkings,DraftKings,spreads,Tennessee Titans,-105,13.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,draftkings,DraftKings,totals,Over,-107,48.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,draftkings,DraftKings,totals,Under,-112,48.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,fanduel,FanDuel,h2h,Jacksonville Jaguars,-1100,
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,fanduel,FanDuel,h2h,Tennessee Titans,700,
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,fanduel,FanDuel,spreads,Jacksonville Jaguars,100,-14.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,fanduel,FanDuel,spreads,Tennessee Titans,-120,14.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,fanduel,FanDuel,totals,Over,-105,48.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,fanduel,FanDuel,totals,Under,-115,48.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,betmgm,BetMGM,h2h,Jacksonville Jaguars,-1000,
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,betmgm,BetMGM,h2h,Tennessee Titans,700,
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,betmgm,BetMGM,spreads,Jacksonville Jaguars,-105,-14.0
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,betmgm,BetMGM,spreads,Tennessee Titans,-115,14.0
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,betmgm,BetMGM,totals,Over,-105,48.5
+81a8fee5b649a3ad5ad59e9528f2f376,2026-11-29T18:00:00Z,JAX,TEN,betmgm,BetMGM,totals,Under,-112,48.5
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,draftkings,DraftKings,h2h,Miami Dolphins,228,
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,draftkings,DraftKings,h2h,New York Jets,-280,
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,draftkings,DraftKings,spreads,Miami Dolphins,-111,6.0
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,draftkings,DraftKings,spreads,New York Jets,-108,-6.0
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,draftkings,DraftKings,totals,Over,-116,39.5
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,draftkings,DraftKings,totals,Under,-104,39.5
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,fanduel,FanDuel,h2h,Miami Dolphins,220,
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,fanduel,FanDuel,h2h,New York Jets,-270,
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,fanduel,FanDuel,spreads,Miami Dolphins,-104,5.5
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,fanduel,FanDuel,spreads,New York Jets,-116,-5.5
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,fanduel,FanDuel,totals,Over,100,40.5
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,fanduel,FanDuel,totals,Under,-120,40.5
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,betmgm,BetMGM,h2h,Miami Dolphins,225,
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,betmgm,BetMGM,h2h,New York Jets,-275,
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,betmgm,BetMGM,spreads,Miami Dolphins,-110,6.0
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,betmgm,BetMGM,spreads,New York Jets,-110,-6.0
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,betmgm,BetMGM,totals,Over,-112,39.5
+5ea0e3ea5944b0ad5169f21c0787b331,2026-11-29T18:00:00Z,MIA,NYJ,betmgm,BetMGM,totals,Under,-105,39.5
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,draftkings,DraftKings,h2h,Los Angeles Chargers,143,
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,draftkings,DraftKings,h2h,New England Patriots,-170,
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,draftkings,DraftKings,spreads,Los Angeles Chargers,-102,3.0
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,draftkings,DraftKings,spreads,New England Patriots,-118,-3.0
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,draftkings,DraftKings,totals,Over,-106,35.5
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,draftkings,DraftKings,totals,Under,-113,35.5
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,fanduel,FanDuel,h2h,Los Angeles Chargers,144,
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,fanduel,FanDuel,h2h,New England Patriots,-172,
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,fanduel,FanDuel,spreads,Los Angeles Chargers,-104,3.0
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,fanduel,FanDuel,spreads,New England Patriots,-116,-3.0
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,fanduel,FanDuel,totals,Over,-110,35.5
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,fanduel,FanDuel,totals,Under,-110,35.5
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,betmgm,BetMGM,h2h,Los Angeles Chargers,150,
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,betmgm,BetMGM,h2h,New England Patriots,-185,
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,betmgm,BetMGM,spreads,Los Angeles Chargers,-102,3.0
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,betmgm,BetMGM,spreads,New England Patriots,-118,-3.0
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,betmgm,BetMGM,totals,Over,-108,35.5
+c64ceba13ede564e8658693e3171e7f9,2026-11-29T21:05:00Z,LAC,NE,betmgm,BetMGM,totals,Under,-110,35.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,draftkings,DraftKings,h2h,Arizona Cardinals,267,
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,draftkings,DraftKings,h2h,Washington Commanders,-332,
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,draftkings,DraftKings,spreads,Arizona Cardinals,-103,6.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,draftkings,DraftKings,spreads,Washington Commanders,-116,-6.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,draftkings,DraftKings,totals,Over,-111,41.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,draftkings,DraftKings,totals,Under,-108,41.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,fanduel,FanDuel,h2h,Arizona Cardinals,260,
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,fanduel,FanDuel,h2h,Washington Commanders,-320,
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,fanduel,FanDuel,spreads,Arizona Cardinals,-106,6.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,fanduel,FanDuel,spreads,Washington Commanders,-114,-6.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,fanduel,FanDuel,totals,Over,-115,41.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,fanduel,FanDuel,totals,Under,-105,41.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,betmgm,BetMGM,h2h,Arizona Cardinals,260,
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,betmgm,BetMGM,h2h,Washington Commanders,-325,
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,betmgm,BetMGM,spreads,Arizona Cardinals,-108,6.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,betmgm,BetMGM,spreads,Washington Commanders,-110,-6.5
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,betmgm,BetMGM,totals,Over,-108,42.0
+69a1dbe9de3d3212c3a7a55be5d204ab,2026-11-29T21:25:00Z,ARI,WAS,betmgm,BetMGM,totals,Under,-110,42.0
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,draftkings,DraftKings,h2h,San Francisco 49ers,106,
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,draftkings,DraftKings,h2h,Seattle Seahawks,-125,
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,draftkings,DraftKings,spreads,San Francisco 49ers,-107,1.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,draftkings,DraftKings,spreads,Seattle Seahawks,-112,-1.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,draftkings,DraftKings,totals,Over,-103,41.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,draftkings,DraftKings,totals,Under,-116,41.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,fanduel,FanDuel,h2h,San Francisco 49ers,100,
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,fanduel,FanDuel,h2h,Seattle Seahawks,-118,
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,fanduel,FanDuel,spreads,San Francisco 49ers,-115,1.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,fanduel,FanDuel,spreads,Seattle Seahawks,-105,-1.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,fanduel,FanDuel,totals,Over,-106,41.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,fanduel,FanDuel,totals,Under,-114,41.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,betmgm,BetMGM,h2h,San Francisco 49ers,100,
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,betmgm,BetMGM,h2h,Seattle Seahawks,-120,
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,betmgm,BetMGM,spreads,San Francisco 49ers,-110,1.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,betmgm,BetMGM,spreads,Seattle Seahawks,-110,-1.5
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,betmgm,BetMGM,totals,Over,-108,41.0
+d68dced0b26726890b9c79bd19a5ffe5,2026-11-29T21:25:00Z,SF,SEA,betmgm,BetMGM,totals,Under,-110,41.0
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,draftkings,DraftKings,h2h,Cleveland Browns,-264,
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,draftkings,DraftKings,h2h,Las Vegas Raiders,218,
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,draftkings,DraftKings,spreads,Cleveland Browns,-110,-6.0
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,draftkings,DraftKings,spreads,Las Vegas Raiders,-109,6.0
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,draftkings,DraftKings,totals,Over,-109,38.5
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,draftkings,DraftKings,totals,Under,-110,38.5
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,fanduel,FanDuel,h2h,Cleveland Browns,-255,
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,fanduel,FanDuel,h2h,Las Vegas Raiders,210,
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,fanduel,FanDuel,spreads,Cleveland Browns,-115,-5.5
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,fanduel,FanDuel,spreads,Las Vegas Raiders,-105,5.5
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,fanduel,FanDuel,totals,Over,-114,38.5
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,fanduel,FanDuel,totals,Under,-106,38.5
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,betmgm,BetMGM,h2h,Cleveland Browns,-250,
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,betmgm,BetMGM,h2h,Las Vegas Raiders,210,
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,betmgm,BetMGM,spreads,Cleveland Browns,-108,-6.0
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,betmgm,BetMGM,spreads,Las Vegas Raiders,-110,6.0
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,betmgm,BetMGM,totals,Over,-110,38.5
+eaa993c3d62d6b5aeb6142cdd7862fd5,2026-11-30T01:20:00Z,CLE,LV,betmgm,BetMGM,totals,Under,-108,38.5
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,draftkings,DraftKings,h2h,Carolina Panthers,139,
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,draftkings,DraftKings,h2h,Tampa Bay Buccaneers,-165,
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,draftkings,DraftKings,spreads,Carolina Panthers,-107,3.0
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,draftkings,DraftKings,spreads,Tampa Bay Buccaneers,-112,-3.0
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,draftkings,DraftKings,totals,Over,-110,43.5
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,draftkings,DraftKings,totals,Under,-109,43.5
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,fanduel,FanDuel,h2h,Carolina Panthers,146,
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,fanduel,FanDuel,h2h,Tampa Bay Buccaneers,-174,
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,fanduel,FanDuel,spreads,Carolina Panthers,-110,3.0
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,fanduel,FanDuel,spreads,Tampa Bay Buccaneers,-110,-3.0
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,fanduel,FanDuel,totals,Over,-115,43.5
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,fanduel,FanDuel,totals,Under,-105,43.5
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,betmgm,BetMGM,h2h,Carolina Panthers,140,
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,betmgm,BetMGM,h2h,Tampa Bay Buccaneers,-165,
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,betmgm,BetMGM,spreads,Carolina Panthers,-110,3.0
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,betmgm,BetMGM,spreads,Tampa Bay Buccaneers,-108,-3.0
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,betmgm,BetMGM,totals,Over,-112,43.5
+2cdaecba7c0bff9b58a48a82e6ee17a7,2026-12-01T01:15:00Z,TB,CAR,betmgm,BetMGM,totals,Under,-105,43.5
