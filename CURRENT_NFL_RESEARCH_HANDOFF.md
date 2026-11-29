@@ -130,6 +130,23 @@
     - **Caveat:** at capture, 22 of 32 teams showed "No injuries reported" on NFL.com, mostly
       Sunday teams that had not filed Wednesday reports yet. Sunday games need a Sunday-morning
       re-pull before any Sunday card.
+    - **Sunday re-pull (2026-11-29, operator's go):** paid run 46266217924 (10 events, alt
+      ladders) failed at the identity gate on Ameer Abdullah (JAX RB4, ACT); verified roster row
+      added, re-gated free as 46266674189. Archived: 5f38719 (capture), 0086467 (board). Exact
+      credits used are not in the run log; estimate ~100-125.
+      - Card: `data/research/cards/wk12_2026_sun_card_v3.csv` + Broadcast PDF; full sweep of
+        111 eligible player-markets, 36 pass every gate, reasons per leg.
+    - **OPEN PRODUCTION DEFECT (weather):** `team_week_map.kickoff_utc` holds the game DATE only
+      (midnight UTC). `build_weather_week_v2.py` asks NWS for that hour, which is already past on
+      game day, so every Sunday outdoor game came back blank (only Monday's had weather). Wednesday
+      runs looked fine only because the games were still in the future.
+      - Workaround: `scripts/research/fetch_game_weather_nws_v1.py` + workflow
+        `research-game-weather-nws-v1.yml`, keyed on sportsbook commence_time; output
+        `data/research/weather/wk12_2026_sun_nws.csv`.
+      - Fix: real kickoff time in the team-week map (nflverse gameday + gametime) or in the
+        weather step; test that a game-day run gets non-null forecasts.
+      - api.weather.gov is blocked in the Default cloud environment; a personal environment
+        `imtiredofthis` allowing it was created 2026-11-29 for future sessions.
     - **Wed GB @ LA:** the card was logged pre-kickoff (`data/research/cards/wk12_2026_wed_gb_lar_*`).
       The operator skipped the game. The session had built the card gates-first, against
       rule 24; the football-first redo pointed at the Rams' quick game (TE and RB catches).

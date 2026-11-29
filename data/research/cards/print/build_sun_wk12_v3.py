@@ -29,16 +29,16 @@ LAST5 = {  # (player, market) -> last five values, oldest first (nflverse weekly
     ('Bijan Robinson', 'rush_yards'): '61 · 63 · 76 · 100 · 71', ('Breece Hall', 'receptions'): '5 · 3 · 3 · 4 · 3',
     ('Christian McCaffrey', 'receptions'): '9 · 6 · 2 · 4 · 2'}
 BUGS = [  # away, home, fav line, total, kickoff, venue, read
-    ('NO', 'CIN', 'CIN −9.5', '48.5', '1:00 PM ET', 'PAYCOR', "Cincinnati should lead: Chase Brown runs out the clock and Shough scrambles against the defense that gives up the most QB rushing yards."),
+    ('NO', 'CIN', 'CIN −9.5', '48.5', '1:00 PM ET', 'RAIN · 51°F', "Rain all game (83-94%), gusts to 26 mph. Cincinnati should lead and run Chase Brown; Shough scrambles against the defense that gives up the most QB rushing yards."),
     ('ATL', 'MIN', 'MIN −7', '41.5', '1:00 PM ET', 'DOME', "Bijan is Atlanta's offense. Jordan Addison is out for Minnesota, which sends more throws to Hockenson."),
-    ('NYJ', 'MIA', 'NYJ −5.5', '40.5', '1:00 PM ET', 'HARD ROCK', "Breece Hall's role keeps growing. Miami's Ollie Gordon runs at the defense that allows the 2nd-most rushing yards to backs."),
+    ('NYJ', 'MIA', 'NYJ −5.5', '40.5', '1:00 PM ET', '80°F · DRY', "Breece Hall's role keeps growing. Miami's Ollie Gordon runs at the defense that allows the 2nd-most rushing yards to backs."),
     ('BAL', 'HOU', 'HOU −6.5', '47.5', '1:00 PM ET', 'DOME', "Baltimore is on Jacoby Brissett as a 6.5-point dog: short throws to Justice Hill."),
     ('NYG', 'IND', 'NYG −5.5', '42.5', '1:00 PM ET', 'DOME', "Indianapolis cut Daniel Jones; Anthony Richardson starts. McCarthy runs against the 8th-most generous defense to QB runs."),
-    ('TEN', 'JAX', 'JAX −14.5', '48.5', '1:00 PM ET', 'EVERBANK', "No legs: a 14.5-point spread against the league's best run defense."),
+    ('TEN', 'JAX', 'JAX −14.5', '48.5', '1:00 PM ET', '70°F', "No legs: a 14.5-point spread against the league's best run defense."),
     ('NE', 'LAC', 'NE −3', '35.5', '4:05 PM ET', 'DOME', "Two backup QBs, DeVito and Uiagalelei, and the lowest total of the day: tight-end checkdowns and the Chargers' run game."),
     ('WAS', 'ARI', 'WAS −6.5', '41.5', '4:25 PM ET', 'DOME', "Backup Josh Johnson leans on McBride against the defense that allows the most tight-end catches."),
-    ('SEA', 'SF', 'SEA −1.5', '41.5', '4:25 PM ET', "LEVI'S", "Purdy is out; Mac Jones starts against a defense that stops the run, so San Francisco throws short. Darnold is back for Seattle."),
-    ('LV', 'CLE', 'CLE −5.5', '38.5', '8:20 PM ET', 'SNF', "Sunday night: Watson's legs are Cleveland's offense."),
+    ('SEA', 'SF', 'SEA −1.5', '41.5', '4:25 PM ET', 'WIND · GUSTS 32', "Purdy is out and Mac Jones starts in a 17 mph wind with rain arriving late. Seattle stops the run, so San Francisco throws short. Darnold is back for Seattle."),
+    ('LV', 'CLE', 'CLE −5.5', '38.5', '8:20 PM ET', 'RAIN · 47°F', "Sunday night in steady rain (near 100%): a ground game, and Watson's legs are Cleveland's offense."),
 ]
 ODDS_WORD = {'SAFE': 'SAFE', 'MODERATE': 'MODERATE', 'MEDIUM': 'MEDIUM', 'HIGH': 'HIGH', 'LOTTERY': 'LOTTERY'}
 
@@ -117,7 +117,7 @@ notes = """<div class="notes"><h3>BEFORE YOU BET</h3><ul>
 <li><b>Prices were captured at 8:15 AM ET.</b> If a line has moved by the time you bet, the price on your slip is the real one.</li>
 <li><b>The Moderate and High overlap.</b> McBride, Bijan, Hall and McCaffrey are on both, so one miss sinks both.</li>
 <li><b>Check inactives:</b> about 11:30 AM for the 1:00 games, 2:35 PM for 4:05, 2:55 PM for 4:25, and 6:50 PM for Sunday night. Every player on the card is active and off the injury report as of this morning.</li>
-<li><b>Weather was not confirmed</b> for the outdoor games (Cincinnati, Miami, San Francisco, Cleveland). Rain or wind usually means more runs and short throws, which is what most of these legs are.</li>
+<li><b>Weather (National Weather Service, issued early this morning, at each kickoff):</b> rain in Cincinnati and Cleveland, wind gusting to 32 mph with rain arriving late in Santa Clara, dry and 80°F in Miami. Wet and windy games lean toward runs and short throws, which is what these legs are.</li>
 </ul></div>"""
 pages.append(f'''<section class="page"><div class="mast"><svg class="crest" viewBox="0 0 330 110">{CREST}</svg>
 <div class="titlebar"><div class="a">SUNDAY SLATE</div><div class="b">WEEK 12 · SUN NOV 29 2026 · FANDUEL LINES 8:15 AM ET</div></div></div>
