@@ -9,12 +9,12 @@ MODERATE,Trey McBride,ARI,receptions,5.5,-275.0,5.61624,1.02,69a1dbe9de3d3212c3a
 MODERATE,Bijan Robinson,ATL,rush_yards,59.5,-250.0,61.474476107801,1.03,6a05021bdb6bab24b9bb381ffff10f0c,PENDING,,awaiting nflverse weekly stats
 MODERATE,Breece Hall,NYJ,receptions,1.5,-360.0,2.11644,1.41,5ea0e3ea5944b0ad5169f21c0787b331,MISS,,operator report 2026-11-29 ~4:10 PM ET; verify against nflverse weekly stats
 MODERATE,Christian McCaffrey,SF,receptions,2.5,-420.0,3.42104,1.37,d68dced0b26726890b9c79bd19a5ffe5,PENDING,,awaiting nflverse weekly stats
-MODERATE,J.J. McCarthy,NYG,rush_yards,9.5,-250.0,11.061349642633726,1.16,e9da808e36e1b7475698a57465ad4519,PENDING,,awaiting nflverse weekly stats
+MODERATE,J.J. McCarthy,NYG,rush_yards,9.5,-250.0,11.061349642633726,1.16,e9da808e36e1b7475698a57465ad4519,MISS,,operator report 2026-11-29 (McCarthy did not hit); verify against nflverse weekly stats
 MEDIUM,Chase Brown,CIN,receptions,2.5,-450.0,2.98476,1.19,f7d3ae7a8fe2438cef7d7d7bc67e31db,MISS,,operator report 2026-11-29 ~4:10 PM ET; verify against nflverse weekly stats
 MEDIUM,Omarion Hampton,LAC,rush_yards,39.5,-400.0,52.1866021416777,1.32,c64ceba13ede564e8658693e3171e7f9,PENDING,,awaiting nflverse weekly stats
 MEDIUM,Ollie Gordon II,MIA,rush_yards,39.5,-670.0,43.79682016824009,1.11,5ea0e3ea5944b0ad5169f21c0787b331,PENDING,,awaiting nflverse weekly stats
 MEDIUM,Jayden Daniels,WAS,rush_yards,19.5,-350.0,21.596937993469407,1.11,69a1dbe9de3d3212c3a7a55be5d204ab,PENDING,,awaiting nflverse weekly stats
-MEDIUM,J.J. McCarthy,NYG,rush_yards,9.5,-250.0,11.061349642633726,1.16,e9da808e36e1b7475698a57465ad4519,PENDING,,awaiting nflverse weekly stats
+MEDIUM,J.J. McCarthy,NYG,rush_yards,9.5,-250.0,11.061349642633726,1.16,e9da808e36e1b7475698a57465ad4519,MISS,,operator report 2026-11-29 (McCarthy did not hit); verify against nflverse weekly stats
 MEDIUM,T.J. Hockenson,MIN,receptions,2.5,-750.0,3.46912,1.39,6a05021bdb6bab24b9bb381ffff10f0c,PENDING,,awaiting nflverse weekly stats
 MEDIUM,Chig Okonkwo,WAS,receptions,2.5,-380.0,3.18828,1.28,69a1dbe9de3d3212c3a7a55be5d204ab,PENDING,,awaiting nflverse weekly stats
 HIGH,Tyler Shough,NO,rush_yards,14.5,-290.0,14.788845437345644,1.02,f7d3ae7a8fe2438cef7d7d7bc67e31db,PENDING,,awaiting nflverse weekly stats
@@ -29,5 +29,5 @@ LOTTERY,Bijan Robinson,ATL,rush_yards,99.5,225.0,61.474476107801,0.62,6a05021bdb
 LOTTERY,Tyler Shough,NO,rush_yards,29.5,164.0,14.788845437345644,0.5,f7d3ae7a8fe2438cef7d7d7bc67e31db,MISS,,operator report 2026-11-29 ~4:10 PM ET; verify against nflverse weekly stats
 LOTTERY,Trey McBride,ARI,receptions,8.5,182.0,5.61624,0.66,69a1dbe9de3d3212c3a7a55be5d204ab,PENDING,,awaiting nflverse weekly stats
 LOTTERY,Christian McCaffrey,SF,receptions,5.5,178.0,3.42104,0.62,d68dced0b26726890b9c79bd19a5ffe5,PENDING,,awaiting nflverse weekly stats
-LOTTERY,J.J. McCarthy,NYG,rush_yards,24.5,220.0,11.061349642633726,0.45,e9da808e36e1b7475698a57465ad4519,PENDING,,awaiting nflverse weekly stats
+LOTTERY,J.J. McCarthy,NYG,rush_yards,24.5,220.0,11.061349642633726,0.45,e9da808e36e1b7475698a57465ad4519,MISS,,operator report 2026-11-29 (McCarthy did not hit); verify against nflverse weekly stats
 LOTTERY,Deshaun Watson,CLE,rush_yards,39.5,260.0,22.13369094732704,0.56,eaa993c3d62d6b5aeb6142cdd7862fd5,PENDING,,awaiting nflverse weekly stats
