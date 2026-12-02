@@ -28,13 +28,25 @@ legs sit above the projection by design). A `window_exception` cannot clear it y
 measure has been shown to find window bets that pay (the floor + football test of 2026-12-02 failed). An `operator_override` naming
 "rule 25" downgrades it to a warning, so his own call is recorded, never silent.
 
-Two-ticket limit: the LOTTERY does not count (operator's waiver, 2026-11-26, rule 14).
+Rule 26 (operator, 2026-12-02): every OVER leg on EVERY ticket, LOTTERY included, passes the
+check for its price (scripts/research/leg_checks_v1.py): price -150 or shorter needs the
+player's own floor + a steady snap role; -149 to +500 needs the model to agree, a steady role and
+a rung within 25% of the projection; WR/TE catch counts and anything over +500 fail. Each leg
+needs `pos`, `own_n`, `own_rate`, `own_last5`, `role_ok` (the builder fills them). An
+`operator_override` naming "rule 26" downgrades a failure to a warning. UNDER legs have no
+measured check yet and are warned. The football read is still required on top (rule 24).
+
+Two-ticket limit: a PLAYER may be on at most two tickets; the LOTTERY does not count (operator's
+waiver, 2026-11-26, rule 14). A GAME is not capped (operator, 2026-12-02): another validated
+player from the same game may be used.
 
 Exit code 1 if any ERROR is raised. WARNINGs never fail the run but are printed.
 """
 from __future__ import annotations
 import argparse, sys
 import pandas as pd
+
+from scripts.research.leg_checks_v1 import check as leg_check
 
 SAFE_FLOOR_AMERICAN = 150            # strictly over, per the 2026-11-13 addendum
 LOTTERY_MIN_AMERICAN = 24900         # 250x gross on the stake (override + rejection record)
@@ -47,6 +59,7 @@ REFUSED_STATES = {"DNP_INACTIVE", "UNRESOLVED_CONTEXT"}
 NEED = ["ticket", "tier", "player", "market", "side", "threshold", "price_american",
         "book", "football_reason", "state_label", "price_basis"]
 RULE25_NEED = ["main_line", "model_proj"]
+RULE26_NEED = ["pos", "own_n", "own_rate", "own_last5", "role_ok"]
 # The operator waived the two-ticket limit for the lottery on 2026-11-26 (rule 14).
 CAP_TIERS = REGULAR - {"LOTTERY"}
 
@@ -80,6 +93,22 @@ def rule25(t, tier, r, E, W) -> None:
         E(t, msg)
 
 
+def rule26(t, tier, r, E, W) -> None:
+    """Every leg passes the check for its price (operator, 2026-12-02)."""
+    g = lambda c: getattr(r, c, None)
+    status, why = leg_check(r.price_american, g("pos"), r.market, r.side, g("threshold"), g("model_proj"),
+                            g("main_line"), g("own_n"), g("own_rate"), g("own_last5"), g("role_ok"))
+    if status == "PASS":
+        return
+    msg = f"{r.player} {r.market} {r.side} {float(r.price_american):+.0f}: {why} (rule 26 leg check)"
+    if status == "NOT_COVERED":
+        W(t, msg)
+    elif "rule 26" in str(g("operator_override") or "").lower():
+        W(t, msg + "; played on the operator's recorded override")
+    else:
+        E(t, msg)
+
+
 def dec(a: float) -> float:
     a = float(a)
     return 1 + a / 100 if a > 0 else 1 + 100 / -a
@@ -103,6 +132,10 @@ def validate(df: pd.DataFrame, safe_floor: float = SAFE_FLOOR_AMERICAN) -> list[
     miss25 = [c for c in RULE25_NEED if c not in d.columns]
     if miss25:
         E("-", f"rule 25 cannot be checked: the card has no {miss25} column(s); every leg needs both")
+    miss26 = [c for c in RULE26_NEED if c not in d.columns]
+    if miss26:
+        E("-", f"rule 26 leg checks cannot run: the card has no {miss26} column(s); "
+               "fill them with scripts/research/leg_checks_v1.py")
     for t, g in d.groupby("ticket", sort=False):
         tier = g.tier.iloc[0]
         if g.tier.nunique() > 1:
@@ -163,6 +196,8 @@ def validate(df: pd.DataFrame, safe_floor: float = SAFE_FLOOR_AMERICAN) -> list[
                      "needs an explicit football exception")
             if not miss25:
                 rule25(t, tier, r, E, W)
+            if not miss26:
+                rule26(t, tier, r, E, W)
     reg = d[d.tier.isin(CAP_TIERS)]
     cnt = reg.groupby("player").ticket.nunique()
     for p, n in cnt[cnt > MAX_REGULAR_TICKETS_PER_PLAYER].items():

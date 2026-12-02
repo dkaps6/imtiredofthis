@@ -80,6 +80,11 @@
 >     invented per-leg pricing or false independence. (Nov 1)
 > 18. **No player on more than two tickets**; don't copy the same fragile legs
 >     onto every ticket — "we are over covered and over exposed." (Nov 1)
+>     - **The game is not capped** (Dec 2): "I'm fine with the game, maybe not the
+>       player. The player shouldn't be stacked on anymore that 2 parlays. That's it.
+>       But if we have another guy we like in that same game, I'm ok using a
+>       different player from that game as long as it's validated."
+>     - The lottery still does not count toward the two (Nov 26 waiver, rule 14).
 > 19. **HIGH/LOTTERY are less likely, not worse legs.** "A parlay that still
 >     has an edge but is way less likely to hit... smart football decisions...
 >     not just random shots." (Nov 13)
@@ -189,6 +194,40 @@
 >         reads the same game logs.
 >     - **His own override still stands.** An `operator_override` naming "rule 25" is
 >       recorded as a warning, so his call is on the card, never silent.
+>     - **Asked Dec 2, not yet answered:** rule 25 helps on plus-money legs (model
+>       agrees -7% vs model under -14%) but not on minus-money legs. Among minus legs
+>       that pass rule 26's check, the ones rule 25 refuses did +1.0% and the ones it
+>       allows -3.8%. Until he decides, rule 25 stands as written.
+> 26. **Every leg, on every ticket, is validated on its own; stacking good legs is
+>     what builds the payout.** (Dec 2) "make really really sharp parlays with '-'
+>     money legs which add up to being substaintial '+' money parlays... if we
+>     independently verify each line before adding it, we may have like 7 or 8 legs
+>     that were independently validated as an edge or not necessarily negative...
+>     they should still be really well vetted and validated probable things that can
+>     happen. And that comes with our football logic as well when we build those."
+>     - **Why:** his people want big payouts from small stakes; SAFE is the bankroll
+>       builder. Sunday weeks 9-12: SAFE won 3 of 4; every bigger ticket 0 for 16.
+>       Our hand-picked minus legs (weeks 10-12) hit 72% where the price needed 79%.
+>       Eight legs that are each 9% short leave a ticket worth about half its stake.
+>     - **The check for each leg's price** (`scripts/research/leg_checks_v1.py`):
+>       - **-150 or shorter:** he has cleared that number in 80%+ of his games this
+>         season (5+ games) and in 4 of his last 5, and his snap share is steady.
+>       - **-149 to +500:** the model has him over his main line, the rung is no more
+>         than 25% above the projection, and his snap share is steady.
+>       - **Never:** WR or TE catch counts (they lost 4-31% at every price), or legs
+>         over +500 (nothing there held its price).
+>       - Weeks 9-12, both checks ran about at the price: -2.5% to 0% counted once
+>         per player-game (unchecked legs -8% to -10%). That is "not necessarily
+>         negative", **not yet an edge**, and the checks were found on those same
+>         weeks, so they are tracked forward from week 13
+>         (`LEG_CHECKS_V1_PREREGISTRATION.md`).
+>     - **Then the football read** on every leg (rule 24): it confirms the numbers or
+>       overrules them. The check alone is never enough.
+>     - Tiers differ in how many legs and the mix of minus and plus prices, never
+>       in leg quality (rule 19).
+>     - **Enforced** by `validate_ticket_card_v1.py` on every tier. An
+>       `operator_override` naming "rule 26" records his own call as a warning.
+>       UNDER legs have no measured check yet and are warned.
 >
 > ### Rules a session invented that are NOT his (do not reapply)
 > * one leg per game per ticket (removed Nov 9; reapplied by mistake Nov 15);
@@ -201,9 +240,13 @@
 > * parlay legs limited to QB rushing and passing (proposed Dec 2 after the
 >   main-line scan, **declined by him**): "QB rushinh and passing yards limit us on
 >   the whole board for making parlays, i dont like that."
-> * the construction limits proposed Nov 29 (no game or player on more than two
->   tickets; SAFE shares no player; a leg that missed last week stays off) are
+> * the construction limits proposed Nov 29: **no game on more than two tickets
+>   was declined Dec 2** (rule 18). The player limit was already his (rule 18).
+>   "SAFE shares no player" and "a leg that missed last week stays off" are still
 >   **held, not adopted**: "Let's hold first" (Nov 29).
+> * "short tickets by default; build fewer HIGH/LOTTERY" (proposed Dec 2,
+>   **declined**): his people want big payouts; the answer is sharper legs
+>   (rule 26), not fewer big tickets.
 >
 > ---
 

@@ -195,7 +195,23 @@
       own records. The snap-role check helped and the spread check hurt (big-favorite receivers
       reach their floors). Conflict vs agreeing makes no difference at deep rungs (-6.7% vs -7.3%
       per player-game).
-    - **Still the operator's to decide:** rule 25 on the LOTTERY, and the Nov 29 construction rules.
+    - **RULE 26 (operator's, approved Dec 2): every leg on every ticket passes the check for its
+      price, then the football read.** His approach: stack validated minus legs (plus some plus
+      legs on HIGH/LOTTERY) into big payouts for his people; SAFE is the bankroll builder. He
+      **declined** "short tickets by default" and any QB-only focus.
+      - Checks (`scripts/research/leg_checks_v1.py`): -150 or shorter = own floor (80%+, 4 of 5,
+        5+ games) + steady snaps; -149 to +500 = model over main line + rung within 25% of the
+        projection + steady snaps; never WR/TE catch counts or over +500.
+      - Weeks 9-12: both run about at the price (-2.5% to 0% per player-game) vs -9% for our
+        hand-picked card legs. **Not yet an edge.** Forward test frozen for weeks 13-16
+        (`LEG_CHECKS_V1_PREREGISTRATION.md`). Enforced in `validate_ticket_card_v1.py`.
+    - **Game cap declined (Dec 2):** one game may feed many tickets; a PLAYER max 2 tickets (rule
+      18; the lottery still doesn't count, Nov 26 waiver).
+    - **Open, asked Dec 2:** rule 25 helps plus-money legs (-7% vs -14%) but not minus-money legs
+      (rule-26 minus passes: model under +1.0%, model agrees -3.8%). Rule 25 stands until he decides.
+    - **Week 13:** Thu KC @ LA Dec 3 20:15 ET. No week-13 board yet; a paid pull needs his OK.
+    - **Still the operator's to decide:** rule 25 on minus legs and the LOTTERY; "SAFE shares no
+      player" and "last week's misses stay off" (held since Nov 29).
 
 ### V29 items (2026-11-19)
 

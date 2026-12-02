@@ -3,11 +3,13 @@ from scripts.research.validate_ticket_card_v1 import validate, amer, dec
 
 def leg(ticket, tier, player, price, book="fanduel", market="rec_yards", side="OVER",
         reason="named role and usage", state="HEALTHY_FULL", basis="quote", main_line=14.5,
-        model_proj=17.0, **x):
-    # Default: the model is OVER the main line, so rule 25 is satisfied unless a test changes it.
-    return dict(ticket=ticket, tier=tier, player=player, market=market, side=side, threshold=10.5,
+        model_proj=17.0, pos="RB", own_n=8, own_rate=0.9, own_last5=5, role_ok=True,
+        threshold=10.5, **x):
+    # Defaults satisfy rule 25 (model over the main line) and rule 26 (floor, role, cushion).
+    return dict(ticket=ticket, tier=tier, player=player, market=market, side=side, threshold=threshold,
                 price_american=price, book=book, football_reason=reason, state_label=state,
-                price_basis=basis, main_line=main_line, model_proj=model_proj, **x)
+                price_basis=basis, main_line=main_line, model_proj=model_proj, pos=pos, own_n=own_n,
+                own_rate=own_rate, own_last5=own_last5, role_ok=role_ok, **x)
 
 def errs(rows, **kw): return [m for s, _, m in validate(pd.DataFrame(rows), **kw) if s == "ERROR"]
 def warns(rows): return [m for s, _, m in validate(pd.DataFrame(rows)) if s == "WARNING"]
@@ -160,3 +162,53 @@ def test_week12_sunday_card_fails_rule25_on_its_qb_rushing_legs():
 def test_lottery_does_not_count_toward_the_two_ticket_limit():
     rows = [leg("A", "SAFE", "F", 200), leg("B", "MODERATE", "F", 200), leg("L", "LOTTERY", "F", 900)]
     assert not [e for e in errs(rows) if "appears on" in e]
+
+
+# ---- rule 26 (operator, 2026-12-02): every leg passes the check for its price
+
+def r26(rows): return [e for e in errs(rows) if "rule 26" in e]
+
+
+def test_rule26_minus_leg_needs_the_players_own_floor():
+    assert not r26([leg("A", "SAFE", "P1", -300)])
+    assert r26([leg("A", "SAFE", "P1", -300, own_rate=0.70)])          # cleared only 70%
+    assert r26([leg("A", "SAFE", "P1", -300, own_last5=3)])            # 3 of last 5
+    assert r26([leg("A", "SAFE", "P1", -300, own_n=4)])                # too few games
+
+
+def test_rule26_minus_leg_needs_a_steady_role():
+    assert r26([leg("A", "MEDIUM", "P1", -250, role_ok=False)])
+    assert r26([leg("A", "MEDIUM", "P1", -250, role_ok="False")])      # as read from a CSV
+
+
+def test_rule26_plus_leg_needs_the_model_and_a_near_rung():
+    assert not r26([leg("L", "LOTTERY", "P1", 180, threshold=15.5)])                 # 17.0 / 15.5
+    assert r26([leg("L", "LOTTERY", "P1", 180, main_line=20.5)])                    # model under
+    assert r26([leg("L", "LOTTERY", "P1", 180, threshold=24.5)])                    # 17.0 / 24.5 < 0.80
+    assert r26([leg("H", "HIGH", "P1", 120, role_ok=False)])
+
+
+def test_rule26_wr_te_catch_counts_and_long_shots_fail():
+    for pos in ("WR", "TE"):
+        assert r26([leg("A", "MODERATE", "P1", -300, market="receptions", pos=pos)]), pos
+    assert not r26([leg("A", "MODERATE", "P1", -300, market="receptions", pos="RB")])
+    assert any("over +500" in e for e in r26([leg("L", "LOTTERY", "P1", 650)]))
+
+
+def test_rule26_missing_inputs_fail_and_override_is_recorded():
+    df = pd.DataFrame([leg("A", "SAFE", "P1", -300)]).drop(columns=["own_rate"])
+    assert any("rule 26 leg checks cannot run" in m for s, _, m in validate(df) if s == "ERROR")
+    over = [leg("A", "HIGH", "P1", 650, operator_override="rule 26: his call")]
+    assert not r26(over) and any("rule 26" in m and "override" in m for m in warns(over))
+
+
+def test_rule26_under_legs_are_warned_not_refused():
+    rows = [leg("A", "MODERATE", "P1", -200, side="UNDER", market="pass_yards", model_proj=12.0)]
+    assert not r26(rows) and any("rule 26" in m and "UNDER" in m for m in warns(rows))
+
+
+def test_one_game_may_feed_many_tickets_with_different_players():
+    # Operator, 2026-12-02: the game is not capped, the player is (two tickets).
+    rows = [leg(t, tier, p, 200, event_id="KC@LA") for t, tier, p in
+            (("A", "SAFE", "P1"), ("B", "MODERATE", "P2"), ("C", "MEDIUM", "P3"), ("D", "HIGH", "P4"))]
+    assert not errs(rows)
