@@ -219,6 +219,11 @@
       floor and the G-gates are information only. No rule changes after a loss before week 16 is
       graded. See the box at the top of `YOUR_RULES_PLAIN_ENGLISH.md`.
     - **Week 13 Thursday paid pull:** run 46932629409 (label thu, ~10 credits), archived 51811cc6.
+    - **Thursday card** `data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv` + Broadcast PDF: the
+      operator likes this construction ("i actualyl like the way we constructed our tickets"). A
+      separate single-game rule box (script first, looser player cap, rule 26 as information) was
+      proposed Dec 2 and NOT adopted; rule 21 ("single games are built differently") stands as is.
+      Free check-ins scheduled: Dec 2 17:15 ET (final injury report), Dec 3 18:50 ET (inactives).
     - **+500 alt hits study** (`PLUS500_ALT_HITS_WK09_12_V1.md`, descriptive): +500 rungs hit 7.1%
       vs 10.5% needed (-36%). 104 of 301 players hit one (89 once, 13 twice, Hill and Perine 3x).
       The model never projected a hit; its main-line side made no difference (10.2% vs 9.6%). By
