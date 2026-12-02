@@ -228,3 +228,43 @@ week; the samples are small.
 4. **Catch legs on a team expected to lead early are fragile.** Two weeks, outcome-sorted; test
    it properly before it becomes a rule.
 5. **Earlier lines did better than game-day lines, two weeks running.**
+
+## 12. Model audit (added 2026-12-02 at the operator's request)
+
+**Integrity:**
+- **QB passing:** all 32 starters' final projections equal the promoted M89/M90 synthesis
+  (max gap 1e-13), as AGENTS.md section 7 requires.
+- **Board coverage:** 1,172 two-sided main lines, 16 games, 247 players, both books.
+
+**Each model component vs the FanDuel line** (MAE, one row per player and market):
+
+| market | n | MC | ML | State | ensemble | final | line |
+|---|---|---|---|---|---|---|---|
+| pass_yards | 32 | 62.0 | 65.7 | **56.5** | 59.9 | 58.9 | **55.2** |
+| rec_yards | 203 | 19.5 | 20.9 | 24.0 | 19.5 | 19.5 | **18.4** |
+| receptions | 201 | **1.45** | 1.59 | 1.73 | 1.46 | 1.46 | 1.46 |
+| rush_yards | 97 | 24.1 | **20.5** | 23.4 | 21.2 | 21.2 | **19.2** |
+| rush_rec_yards | 53 | 35.7 | **31.8** | 38.0 | 33.2 | 35.1 | 34.4 |
+
+- **The line beat every component in every market but receptions** (a tie) and rush+rec (ML 31.8
+  vs line 34.4).
+- **ML was the best component for rushing; State was the best for passing.** The ensemble does
+  not pick the best component per market.
+
+**The two RB fixes shipped 2026-11-24, first forward weeks:**
+
+| fix | rows | without | with | gain |
+|---|---|---|---|---|
+| carry-share recency V2, carries MAE, weeks 11-12 (`evaluate_rb_recency_forward_v1.py`) | 168 | 4.08 | 4.05 | **+0.03** [-0.04, +0.10] |
+| same, lead backs | 58 | | | -0.02 [-0.18, +0.13] |
+| RB receptions opponent adjustment, week 12 | 48 | 1.393 | 1.401 | **-0.008** (17 better, 31 worse) |
+
+- **Recency:** the gain is in the same direction as the preregistered test (+0.04 in 2026) but too
+  small to separate from zero in two weeks (week 11 -0.05, week 12 +0.09).
+  - It moved Chase Brown down (14.6 to 13.1 carries; actual 12) and Perine up (7.6 to 9.1;
+    actual 14), the right way in the game that sank the card, but far short of the actual split.
+  - Breece Hall was withheld by the anomaly gate (a return-from-injury game in his window).
+- **Receptions adjustment:** tiny by design (factor 0.96-1.05, average change 0.04 catches) and
+  flat to slightly worse this week. One week cannot judge it.
+- **The carries misses that matter are volume, not share:** Corum 32 carries (projected 12.9),
+  Hubbard 25 (12.6), Gibbs 21 (15.3). That is the known star-compression defect.
