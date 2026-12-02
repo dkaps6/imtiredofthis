@@ -2,10 +2,12 @@ import pandas as pd
 from scripts.research.validate_ticket_card_v1 import validate, amer, dec
 
 def leg(ticket, tier, player, price, book="fanduel", market="rec_yards", side="OVER",
-        reason="named role and usage", state="HEALTHY_FULL", basis="quote", **x):
+        reason="named role and usage", state="HEALTHY_FULL", basis="quote", main_line=14.5,
+        model_proj=17.0, **x):
+    # Default: the model is OVER the main line, so rule 25 is satisfied unless a test changes it.
     return dict(ticket=ticket, tier=tier, player=player, market=market, side=side, threshold=10.5,
                 price_american=price, book=book, football_reason=reason, state_label=state,
-                price_basis=basis, **x)
+                price_basis=basis, main_line=main_line, model_proj=model_proj, **x)
 
 def errs(rows, **kw): return [m for s, _, m in validate(pd.DataFrame(rows), **kw) if s == "ERROR"]
 def warns(rows): return [m for s, _, m in validate(pd.DataFrame(rows)) if s == "WARNING"]
@@ -72,7 +74,8 @@ def test_tonights_card_would_have_been_rejected():
     rows = [leg(t, tier, "FIELDS", p, basis="naive_product") for t, tier, p in
             (("SAFE", "SAFE", -260), ("MOD", "MODERATE", -260), ("MED", "MEDIUM", 134), ("HIGH", "HIGH", 320), ("LOT", "LOTTERY", 700))]
     e = errs(rows)
-    assert any("appears on 5" in m for m in e) and any("250x" in m for m in e)
+    # The lottery stopped counting toward the two-ticket limit on 2026-11-26 (operator's waiver).
+    assert any("appears on 4" in m for m in e) and any("250x" in m for m in e)
 
 
 def test_a_leg_without_an_edge_is_refused_on_every_tier():
@@ -106,3 +109,54 @@ def test_team_change_state_flags_a_traded_player():
     assert team_change_state(["IND"] * 5 + ["SF"] * 3, "SF")[1] == "HEALTHY_FULL"
     assert team_change_state(["LA"] * 9, "LAR") == (9, "HEALTHY_FULL", "LA:9")
     assert team_change_state([], "SF") == (0, "HEALTHY_FULL", "")
+
+
+# ---- rule 25 (operator, 2026-12-02): no alt OVER on a player the model has under his main line
+
+def test_rule25_conflict_is_refused_on_regular_tickets():
+    # McCarthy, week 12: model 11.1 vs main line 15.5, card bet 10+ rushing
+    for tier in ("SAFE", "MODERATE", "MEDIUM", "HIGH"):
+        rows = [leg("A", tier, "MCCARTHY", -250, market="rush_yards", main_line=15.5, model_proj=11.1)]
+        assert any("rule 25" in e for e in errs(rows)), tier
+
+
+def test_rule25_agreeing_leg_passes():
+    rows = [leg("A", "MODERATE", "BROWN", -280, market="rush_yards", main_line=41.5, model_proj=47.6)]
+    assert not [e for e in errs(rows) if "rule 25" in e]
+
+
+def test_rule25_needs_main_line_and_projection():
+    rows = [leg("A", "MODERATE", "P1", 200, main_line=None)]
+    assert any("rule 25 cannot be checked" in e for e in errs(rows))
+    df = pd.DataFrame([leg("A", "MODERATE", "P1", 200)]).drop(columns=["main_line", "model_proj"])
+    assert any("rule 25 cannot be checked" in m for s, _, m in validate(df) if s == "ERROR")
+
+
+def test_rule25_lottery_is_warned_not_refused_until_the_operator_decides():
+    rows = [leg("L", "LOTTERY", "BIJAN", 225, market="rush_yards", main_line=75.5, model_proj=61.5)]
+    assert not [e for e in errs(rows) if "rule 25" in e]
+    assert any("rule 25" in m and "LOTTERY" in m for m in warns(rows))
+
+
+def test_rule25_window_exception_is_not_available_yet():
+    rows = [leg("A", "MODERATE", "P1", -450, main_line=50.5, model_proj=42.0, window_exception="lands between 20 and 50")]
+    assert any("window exception is not available" in e for e in errs(rows))
+
+
+def test_rule25_operator_override_is_recorded_as_a_warning():
+    rows = [leg("A", "MODERATE", "P1", -450, main_line=50.5, model_proj=42.0, operator_override="Rule 25 override: his call")]
+    assert not [e for e in errs(rows) if "rule 25" in e]
+    assert any("operator's recorded override" in m for m in warns(rows))
+
+
+def test_week12_sunday_card_fails_rule25_on_its_qb_rushing_legs():
+    # All four QB rushing players on the week-12 Sunday card were model-under conflicts.
+    qbs = [("MCCARTHY", 15.5, 11.1), ("SHOUGH", 22.5, 14.8), ("WATSON", 25.5, 22.1), ("DANIELS", 31.5, 21.6)]
+    rows = [leg("M", "MEDIUM", p, -300, market="rush_yards", main_line=ml, model_proj=mp) for p, ml, mp in qbs]
+    e = [m for m in errs(rows) if "rule 25" in m]
+    assert len(e) == 4
+
+
+def test_lottery_does_not_count_toward_the_two_ticket_limit():
+    rows = [leg("A", "SAFE", "F", 200), leg("B", "MODERATE", "F", 200), leg("L", "LOTTERY", "F", 900)]
+    assert not [e for e in errs(rows) if "appears on" in e]

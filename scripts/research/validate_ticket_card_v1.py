@@ -20,6 +20,16 @@ EVERY tier -- HIGH and LOTTERY lower the combined probability through leg count,
 do not lower the standard each leg must meet.
 Optional per-ticket column `status` = UNSOLVED for a LOTTERY that cannot be built.
 
+Rule 25 (operator, 2026-12-02, YOUR_RULES_PLAIN_ENGLISH.md): no OVER leg on a player whose
+model projection is below his main line. Every leg therefore needs `main_line` and
+`model_proj`. A conflict is refused on SAFE through HIGH. On a LOTTERY leg it is only
+warned, because the operator has not decided whether rule 25 applies to the lottery (whose
+legs sit above the projection by design). A `window_exception` cannot clear it yet: no
+measure has been shown to find window bets that pay. An `operator_override` naming
+"rule 25" downgrades it to a warning, so his own call is recorded, never silent.
+
+Two-ticket limit: the LOTTERY does not count (operator's waiver, 2026-11-26, rule 14).
+
 Exit code 1 if any ERROR is raised. WARNINGs never fail the run but are printed.
 """
 from __future__ import annotations
@@ -36,6 +46,37 @@ BAD_STATES = {"DNP_INACTIVE", "RETURN_FROM_INJURY", "UNRESOLVED_CONTEXT", "PARTI
 REFUSED_STATES = {"DNP_INACTIVE", "UNRESOLVED_CONTEXT"}
 NEED = ["ticket", "tier", "player", "market", "side", "threshold", "price_american",
         "book", "football_reason", "state_label", "price_basis"]
+RULE25_NEED = ["main_line", "model_proj"]
+# The operator waived the two-ticket limit for the lottery on 2026-11-26 (rule 14).
+CAP_TIERS = REGULAR - {"LOTTERY"}
+
+
+def _blank(v) -> bool:
+    return v is None or (isinstance(v, float) and pd.isna(v)) or str(v).strip().lower() in {"", "nan", "none"}
+
+
+def rule25(t, tier, r, E, W) -> None:
+    """No OVER on a player the model has under his main line (operator, 2026-12-02)."""
+    mp, ml = getattr(r, "model_proj", None), getattr(r, "main_line", None)
+    if _blank(mp) or _blank(ml):
+        E(t, f"{r.player} {r.market}: rule 25 cannot be checked, main_line or model_proj is missing")
+        return
+    mp, ml = float(mp), float(ml)
+    if r.side == "UNDER" and mp > ml:
+        W(t, f"{r.player} {r.market} UNDER while the model projects {mp:.1f} above the main line {ml:g} "
+             "(the mirror of rule 25; not his rule, flagged only)")
+    if r.side != "OVER" or not mp < ml:
+        return
+    msg = (f"{r.player} {r.market} OVER while the model projects {mp:.1f}, below his main line {ml:g} "
+           "(rule 25: no alt OVER on a player the model has under)")
+    if "rule 25" in str(getattr(r, "operator_override", "") or "").lower():
+        W(t, msg + "; played on the operator's recorded override")
+    elif tier == "LOTTERY":
+        W(t, msg + "; on the LOTTERY this is only warned until the operator decides")
+    elif not _blank(getattr(r, "window_exception", None)):
+        E(t, msg + "; a window exception is not available yet, no measure has been validated")
+    else:
+        E(t, msg)
 
 
 def dec(a: float) -> float:
@@ -58,6 +99,9 @@ def validate(df: pd.DataFrame, safe_floor: float = SAFE_FLOOR_AMERICAN) -> list[
     d["tier"] = d.tier.astype(str).str.upper().str.strip()
     d["side"] = d.side.astype(str).str.upper().str.strip()
     d["market"] = d.market.astype(str).str.lower().str.strip()
+    miss25 = [c for c in RULE25_NEED if c not in d.columns]
+    if miss25:
+        E("-", f"rule 25 cannot be checked: the card has no {miss25} column(s); every leg needs both")
     for t, g in d.groupby("ticket", sort=False):
         tier = g.tier.iloc[0]
         if g.tier.nunique() > 1:
@@ -116,7 +160,9 @@ def validate(df: pd.DataFrame, safe_floor: float = SAFE_FLOOR_AMERICAN) -> list[
             if r.market in {"rush_yards", "rush_rec_yards"} and r.side == "UNDER":
                 W(t, f"{r.player} {r.market} UNDER is in the known-systematic RB under family; "
                      "needs an explicit football exception")
-    reg = d[d.tier.isin(REGULAR)]
+            if not miss25:
+                rule25(t, tier, r, E, W)
+    reg = d[d.tier.isin(CAP_TIERS)]
     cnt = reg.groupby("player").ticket.nunique()
     for p, n in cnt[cnt > MAX_REGULAR_TICKETS_PER_PLAYER].items():
         E("-", f"{p} appears on {n} regular tickets (limit {MAX_REGULAR_TICKETS_PER_PLAYER})")

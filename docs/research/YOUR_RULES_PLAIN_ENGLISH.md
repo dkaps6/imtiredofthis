@@ -152,6 +152,37 @@
 >       and who is forced to throw. The situation alone is not enough.
 >     - In primetime single games, rungs near the projection came out about even
 >       (-2%, 6 games). On Sunday afternoons the same rungs lost 13%.
+> 25. **No alt OVER on a player the model has UNDER his main line.** (Dec 2) "If
+>     we project a player as an under and we are hitting those, then we shouldnt be
+>     taking their alt line 'over' thats a conflict of interest correct?"
+>     - **Measured, weeks 9-12** (`MAINLINE_WINNERS_AND_ALT_CONFLICT_V1.md`):
+>       - FanDuel alt overs on players the model had under the main line lost 18.9%,
+>         vs 12.7% when the model agreed;
+>       - QB rushing: -30% vs +42%;
+>       - 14 of the 17 week-12 Sunday player-stats were this conflict.
+>     - **Enforced** by `scripts/research/validate_ticket_card_v1.py`:
+>       - every leg must carry `main_line` and `model_proj`;
+>       - a conflicting OVER is refused on SAFE, MODERATE, MEDIUM and HIGH.
+>     - **The lottery is not decided.** Its legs sit above the projection by design
+>       (rule 14), and the model has most lottery players under the main line, so a
+>       lottery conflict is only warned until he says whether rule 25 applies there.
+>     - **His caveat, the window (OPEN):** "if we have an alt line of lets say 20
+>       receiving yards for a player and we make that play but the model likes their
+>       under (say their line is 50 yards) but the player actually goes for 45, we hit
+>       the alt rung and the under.. thats in between gap that we can capilize on, but
+>       we need to find a way to determine that."
+>       - No measure has yet been shown to find window bets that pay. The model's
+>         probability, raw or recalibrated, lost; the price already charges for the
+>         window. Until a measure is validated, the conflict is refused; a
+>         `window_exception` cannot clear it yet.
+>       - **How the window will be judged, in his words:** "Geting a floor is
+>         important but we cant just rely on the floor, we have to use fotball logic
+>         when evelauating plahs like we have been doing too. Its the layer of
+>         importance that validates what our math says too."
+>       - The floor (the player's own record at the rung) and the model are the math.
+>         The football read validates or overrules them. Never the floor alone.
+>     - **His own override still stands.** An `operator_override` naming "rule 25" is
+>       recorded as a warning, so his call is on the card, never silent.
 >
 > ### Rules a session invented that are NOT his (do not reapply)
 > * one leg per game per ticket (removed Nov 9; reapplied by mistake Nov 15);
@@ -161,6 +192,12 @@
 > * MODERATE >= +500 / MEDIUM >= +1200 / HIGH >= +3000 minimums (Nov 15);
 > * an all-teammates exact-match context check (Nov 15) — the anomaly gate is
 >   his, that implementation was not.
+> * parlay legs limited to QB rushing and passing (proposed Dec 2 after the
+>   main-line scan, **declined by him**): "QB rushinh and passing yards limit us on
+>   the whole board for making parlays, i dont like that."
+> * the construction limits proposed Nov 29 (no game or player on more than two
+>   tickets; SAFE shares no player; a leg that missed last week stays off) are
+>   **held, not adopted**: "Let's hold first" (Nov 29).
 >
 > ---
 
