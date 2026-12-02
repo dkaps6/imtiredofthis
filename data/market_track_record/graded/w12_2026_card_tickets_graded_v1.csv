@@ -1,0 +1,11 @@
+card,ticket,legs,hit,void,result,naive_payout_x,missed
+WED_GB_LAR_V1 (skipped),MODERATE,4,3,0,LOST,1.83,Tyler Higbee receptions 1.5+ (1)
+THU_CARD_V6,MODERATE,4,4,0,WON,2.33,
+THU_CARD_V6,HIGH,8,6,0,LOST,7.54,Emmett Johnson rush_yards 79.5+ (72); Colston Loveland receptions 3.5+ (1)
+THU_CARD_V6,LOTTERY,6,3,0,LOST,278.03,Colston Loveland receptions 5.5+ (1); Dallas Goedert receptions 4.5+ (1); Travis Kelce receptions 5.5+ (4)
+FRI_DEN_PIT_READ (not played),FRI_READ,4,1,0,LOST,4.05,Pat Freiermuth receptions 1.5+ (1); Jaylen Warren receptions 1.5+ (1); Darnell Washington receptions 1.5+ (0)
+SUN_CARD_V3,SAFE,6,5,0,LOST,3.54,Chase Brown rush_yards 29.5+ (27)
+SUN_CARD_V3,MODERATE,5,3,0,LOST,4.23,Breece Hall receptions 1.5+ (0); J.J. McCarthy rush_yards 9.5+ (-1)
+SUN_CARD_V3,MEDIUM,7,5,0,LOST,4.52,Chase Brown receptions 2.5+ (1); J.J. McCarthy rush_yards 9.5+ (-1)
+SUN_CARD_V3,HIGH,8,7,0,LOST,9.64,Breece Hall receptions 1.5+ (0)
+SUN_CARD_V3,LOTTERY,6,1,0,LOST,774.88,Tyler Shough rush_yards 29.5+ (17); Trey McBride receptions 8.5+ (6); Christian McCaffrey receptions 5.5+ (5); J.J. McCarthy rush_yards 24.5+ (-1); Deshaun Watson rush_yards 39.5+ (26)

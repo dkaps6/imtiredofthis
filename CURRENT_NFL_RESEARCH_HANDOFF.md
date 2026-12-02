@@ -155,6 +155,30 @@
       - near-projection rungs ran about even in primetime single games (-2%, 6 games) vs -13%
         on Sundays;
       - this was added next to rule 24 as context, not a rule.
+27. **Week 12 is fully graded** (`WK12_2026_BACKTEST_V1.md`, script
+    `scripts/research/grade_week12_2026_v1.py`, rows `data/market_track_record/graded/w12_2026_*.csv`).
+    - **Cards:** Thu MODERATE won (+133). Every Sunday ticket lost: SAFE 5/6 (Chase Brown 27 vs
+      30), HIGH 7/8 (Breece Hall 0 catches). Legs hit at their price-implied rate (Sun 15/19 = 79%
+      vs 79%); **the card lost on construction**: NO @ CIN reached four tickets, Hall two. Same
+      failure as weeks 9 (Roschon) and 10 (Rodgers). Sunday's bigger tickets are 0 for 4 Sundays.
+    - **Misses, from play-by-play:** Cincinnati led as read but Perine out-carried Brown (14-64 vs
+      12-27; Brown 59% snaps two weeks running); Hall fell to 35% snaps as Braelon Allen closed;
+      McCarthy ran once in a shootout (-1).
+    - **Card used a matchup reason our own Nov 22 study rejects** (opponent QB-rush allowed) and
+      priced QB rushing legs above the QB-norm hit rate (15-25 norm reaches 10+ about 63%).
+    - **Board:** model picks -1.3% to -3.3%; Sunday afternoon +1.5%, Fri/MNF/SNF -15 to -17%;
+      70-80% stated hit 49%. RB rushing under-projected by 17 yds; QB passing +14 high.
+    - **Alt shortlist band:** -10.8% (weeks 9-12: +11.3 / -15.6 / -3.8 / -10.8).
+    - **Rule-23 record after week 12** (`w9_w12_2026_leg_type_record_v1.csv`): QB rushing alt
+      +15.7% (n=26), RB receiving-yards alt +2.1% (new), TE receptions alt +0.1%; **RB rushing alt
+      and RB receptions alt drop out.**
+    - **Line movement:** Wednesday picks +4.9% (n=538), +19.6% when the line moved toward the
+      model (n=122). Second week supporting earlier capture.
+    - **RB-under tracker:** 2-3 (-1.25u); 5-5, -0.61u to date.
+    - **Grader fix:** zero-touch snapped players now grade as 0, not void.
+    - **Construction rules proposed, held for the operator** (2026-11-29): no game or player on
+      more than two tickets; SAFE shares no player; a leg that missed last week stays off unless
+      its context changed.
 
 ### V29 items (2026-11-19)
 
