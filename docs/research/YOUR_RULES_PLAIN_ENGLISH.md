@@ -157,47 +157,45 @@
 >       and who is forced to throw. The situation alone is not enough.
 >     - In primetime single games, rungs near the projection came out about even
 >       (-2%, 6 games). On Sunday afternoons the same rungs lost 13%.
-> 25. **No alt OVER on a player the model has UNDER his main line.** (Dec 2) "If
->     we project a player as an under and we are hitting those, then we shouldnt be
->     taking their alt line 'over' thats a conflict of interest correct?"
->     - **Measured, weeks 9-12** (`MAINLINE_WINNERS_AND_ALT_CONFLICT_V1.md`):
->       - FanDuel alt overs on players the model had under the main line lost 18.9%,
->         vs 12.7% when the model agreed;
->       - QB rushing: -30% vs +42%;
->       - 14 of the 17 week-12 Sunday player-stats were this conflict.
->     - **Enforced** by `scripts/research/validate_ticket_card_v1.py`:
->       - every leg must carry `main_line` and `model_proj`;
->       - a conflicting OVER is refused on SAFE, MODERATE, MEDIUM and HIGH.
->     - **The lottery is not decided.** Its legs sit above the projection by design
->       (rule 14), and the model has most lottery players under the main line, so a
->       lottery conflict is only warned until he says whether rule 25 applies there.
->     - **His caveat, the window (OPEN):** "if we have an alt line of lets say 20
->       receiving yards for a player and we make that play but the model likes their
->       under (say their line is 50 yards) but the player actually goes for 45, we hit
->       the alt rung and the under.. thats in between gap that we can capilize on, but
->       we need to find a way to determine that."
->       - No measure has yet been shown to find window bets that pay. The model's
->         probability, raw or recalibrated, lost; the price already charges for the
->         window. Until a measure is validated, the conflict is refused; a
->         `window_exception` cannot clear it yet.
->       - **How the window will be judged, in his words:** "Geting a floor is
->         important but we cant just rely on the floor, we have to use fotball logic
->         when evelauating plahs like we have been doing too. Its the layer of
->         importance that validates what our math says too."
->       - The floor (the player's own record at the rung) and the model are the math.
->         The football read validates or overrules them. Never the floor alone.
->       - **Tested Dec 2** (`ALT_WINDOW_FLOOR_FOOTBALL_RESULTS_V1.md`, written down
->         before the run): floor + steady snap role + spread script on conflict legs
->         lost 2.2% (6.7% counted once per player-game). It was positive in 2 of 4
->         weeks. **Failed; the window stays closed.** The floor finds rungs a player
->         clears about 80% of the time, but FanDuel prices them at 82-85%. The book
->         reads the same game logs.
->     - **His own override still stands.** An `operator_override` naming "rule 25" is
->       recorded as a warning, so his call is on the card, never silent.
->     - **Asked Dec 2, not yet answered:** rule 25 helps on plus-money legs (model
->       agrees -7% vs model under -14%) but not on minus-money legs. Among minus legs
->       that pass rule 26's check, the ones rule 25 refuses did +1.0% and the ones it
->       allows -3.8%. Until he decides, rule 25 stands as written.
+> 25. **On plus-money legs (-149 to +500), the model must have him over his main
+>     line. Minus-money legs (-150 and shorter) are judged by his own record.**
+>     - **Made Dec 2:** "If we project a player as an under and we are hitting those,
+>       then we shouldnt be taking their alt line 'over' thats a conflict of interest
+>       correct?"
+>     - **Narrowed the same day:** "sounds like rule 25 is something we need to
+>       address then here. It's causing issues."
+>     - **Why it was narrowed (weeks 9-12, FanDuel alt overs):**
+>       - Plus money: model agrees -7%, model under -14%. The rule helps; it stays.
+>       - Minus money, legs that pass rule 26's floor check: the model-under ones
+>         went +1.0%, the agreeing ones -3.8%. The rule was blocking the better half.
+>         Deep rungs get cleared whatever the model's lean on the main line, and the
+>         player's own record says more about them than the model does.
+>       - Whole board (`MAINLINE_WINNERS_AND_ALT_CONFLICT_V1.md`): conflict alt overs
+>         -18.9% vs -12.7%; QB rushing -30% vs +42%. Most of that came from
+>         plus-money and near-the-line rungs, which the rule still covers.
+>     - **This settles the lottery question:** a plus-money lottery leg needs the model
+>       to agree like every other tier; a minus-money lottery leg follows the floor
+>       check.
+>     - **His window caveat is now allowed through the player's own record:** "if we
+>       have an alt line of lets say 20 receiving yards for a player and we make that
+>       play but the model likes their under (say their line is 50 yards) but the
+>       player actually goes for 45, we hit the alt rung and the under.. thats in
+>       between gap that we can capilize on, but we need to find a way to determine
+>       that."
+>       - How: the 20 is a minus-money rung. It is allowed when he has cleared 20 in
+>         80%+ of his games (4 of the last 5) with a steady snap share (rule 26), and
+>         the football read backs it. In his words: "Geting a floor is important but
+>         we cant just rely on the floor, we have to use fotball logic when evelauating
+>         plahs like we have been doing too. Its the layer of importance that validates
+>         what our math says too."
+>       - The earlier window test (`ALT_WINDOW_FLOOR_FOOTBALL_RESULTS_V1.md`) used a
+>         spread condition that hurt; without it, the floor + role legs on model-under
+>         players ran +1.0%. **Not yet an edge.** These legs are tracked separately in
+>         the week 13-16 forward test (`LEG_CHECKS_V1_PREREGISTRATION.md`); if they run
+>         below -3%, this comes back to him.
+>     - **Enforced** by `validate_ticket_card_v1.py`, through rule 26's plus check.
+>       Every leg still carries `main_line` and `model_proj`. An `operator_override`
+>       naming "rule 25" or "rule 26" records his own call as a warning.
 > 26. **Every leg, on every ticket, is validated on its own; stacking good legs is
 >     what builds the payout.** (Dec 2) "make really really sharp parlays with '-'
 >     money legs which add up to being substaintial '+' money parlays... if we
@@ -215,7 +213,9 @@
 >       - **-149 to +500:** the model has him over his main line, the rung is no more
 >         than 25% above the projection, and his snap share is steady.
 >       - **Never:** WR or TE catch counts (they lost 4-31% at every price), or legs
->         over +500 (nothing there held its price).
+>         over +500 (nothing there held its price). Dec 2, after the +500 study
+>         (`PLUS500_ALT_HITS_WK09_12_V1.md`): "Agreed, we cannot use these long shot
+>         legs that are +500 or more. It doesn't even make sense to do so."
 >       - Weeks 9-12, both checks ran about at the price: -2.5% to 0% counted once
 >         per player-game (unchecked legs -8% to -10%). That is "not necessarily
 >         negative", **not yet an edge**, and the checks were found on those same

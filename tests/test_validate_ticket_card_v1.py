@@ -113,18 +113,36 @@ def test_team_change_state_flags_a_traded_player():
     assert team_change_state([], "SF") == (0, "HEALTHY_FULL", "")
 
 
-# ---- rule 25 (operator, 2026-12-02): no alt OVER on a player the model has under his main line
+# ---- rule 25 (operator, 2026-12-02), narrowed the same day: plus-money legs only
 
-def test_rule25_conflict_is_refused_on_regular_tickets():
-    # McCarthy, week 12: model 11.1 vs main line 15.5, card bet 10+ rushing
-    for tier in ("SAFE", "MODERATE", "MEDIUM", "HIGH"):
-        rows = [leg("A", tier, "MCCARTHY", -250, market="rush_yards", main_line=15.5, model_proj=11.1)]
-        assert any("rule 25" in e for e in errs(rows)), tier
+def r25(rows): return [e for e in errs(rows) if "rule 25" in e]
+
+
+def test_rule25_plus_money_conflict_is_refused_on_every_tier():
+    # model 11.1 under a 15.5 main line, priced +150
+    for tier in ("SAFE", "MODERATE", "MEDIUM", "HIGH", "LOTTERY"):
+        rows = [leg("A", tier, "MCCARTHY", 150, market="rush_yards", main_line=15.5, model_proj=11.1, threshold=12.5)]
+        assert r25(rows), tier
+
+
+def test_rule25_minus_money_conflict_is_not_refused():
+    # Operator, Dec 2: "It's causing issues". McCarthy 10+ at -250 with the model under his line is
+    # judged by his own floor and role, not refused for the conflict.
+    rows = [leg("A", "MODERATE", "MCCARTHY", -250, market="rush_yards", main_line=15.5, model_proj=11.1)]
+    assert not r25(rows) and not errs(rows)
+    no_floor = [leg("A", "MODERATE", "MCCARTHY", -250, market="rush_yards", main_line=15.5, model_proj=11.1, own_rate=0.6)]
+    assert any("floor not met" in e for e in errs(no_floor))
+
+
+def test_rule25_the_window_leg_is_allowed_when_his_record_backs_it():
+    # His caveat: alt 20 when the main line is 50 and the model is under.
+    rows = [leg("A", "MEDIUM", "P1", -450, threshold=19.5, main_line=50.5, model_proj=42.0)]
+    assert not errs(rows)
 
 
 def test_rule25_agreeing_leg_passes():
-    rows = [leg("A", "MODERATE", "BROWN", -280, market="rush_yards", main_line=41.5, model_proj=47.6)]
-    assert not [e for e in errs(rows) if "rule 25" in e]
+    rows = [leg("A", "MODERATE", "BROWN", 140, market="rush_yards", main_line=41.5, model_proj=47.6, threshold=44.5)]
+    assert not r25(rows)
 
 
 def test_rule25_needs_main_line_and_projection():
@@ -134,29 +152,11 @@ def test_rule25_needs_main_line_and_projection():
     assert any("rule 25 cannot be checked" in m for s, _, m in validate(df) if s == "ERROR")
 
 
-def test_rule25_lottery_is_warned_not_refused_until_the_operator_decides():
-    rows = [leg("L", "LOTTERY", "BIJAN", 225, market="rush_yards", main_line=75.5, model_proj=61.5)]
-    assert not [e for e in errs(rows) if "rule 25" in e]
-    assert any("rule 25" in m and "LOTTERY" in m for m in warns(rows))
-
-
-def test_rule25_window_exception_is_not_available_yet():
-    rows = [leg("A", "MODERATE", "P1", -450, main_line=50.5, model_proj=42.0, window_exception="lands between 20 and 50")]
-    assert any("window exception is not available" in e for e in errs(rows))
-
-
 def test_rule25_operator_override_is_recorded_as_a_warning():
-    rows = [leg("A", "MODERATE", "P1", -450, main_line=50.5, model_proj=42.0, operator_override="Rule 25 override: his call")]
-    assert not [e for e in errs(rows) if "rule 25" in e]
-    assert any("operator's recorded override" in m for m in warns(rows))
-
-
-def test_week12_sunday_card_fails_rule25_on_its_qb_rushing_legs():
-    # All four QB rushing players on the week-12 Sunday card were model-under conflicts.
-    qbs = [("MCCARTHY", 15.5, 11.1), ("SHOUGH", 22.5, 14.8), ("WATSON", 25.5, 22.1), ("DANIELS", 31.5, 21.6)]
-    rows = [leg("M", "MEDIUM", p, -300, market="rush_yards", main_line=ml, model_proj=mp) for p, ml, mp in qbs]
-    e = [m for m in errs(rows) if "rule 25" in m]
-    assert len(e) == 4
+    rows = [leg("A", "MODERATE", "P1", 150, main_line=50.5, model_proj=42.0, threshold=44.5,
+                operator_override="Rule 25 override: his call")]
+    assert not r25(rows)
+    assert any("override" in m for m in warns(rows))
 
 
 def test_lottery_does_not_count_toward_the_two_ticket_limit():

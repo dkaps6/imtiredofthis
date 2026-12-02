@@ -104,6 +104,13 @@ rows only. No offensive player collides, so no layer definition changed.
   Any new window measure (for example the RB and receiving-yards subgroups) needs its own
   preregistration first.
 
+## Superseded the same day (Dec 2)
+
+The operator narrowed rule 25 to plus-money legs ("It's causing issues"). A minus-money rung on a
+model-under player is now judged by rule 26's floor + role check and the football read, without
+the spread condition that hurt here. Those legs ran +1.0% in weeks 9-12 and are tracked forward from
+week 13 (`LEG_CHECKS_V1_PREREGISTRATION.md`).
+
 ## What stays the operator's to decide
 
 - **Rule 25 is his rule, and it stands as written.** This test only shows that no tested

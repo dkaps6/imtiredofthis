@@ -89,7 +89,7 @@ def check(price, pos, market, side, threshold, model_proj, main_line,
     if mp is None or ml is None or th is None or th <= 0:
         return "MISSING", "no model_proj, main_line or threshold"
     if mp < ml:
-        return "FAIL", f"model {mp:.1f} is under the main line {ml:g} (plus-money legs need the model to agree)"
+        return "FAIL", f"model {mp:.1f} is under the main line {ml:g} (plus-money legs need the model to agree, rule 25)"
     if mp / th < CUSHION_MIN:
         return "FAIL", f"rung {th:g} is more than 25% above the projection {mp:.1f}"
     if not role:

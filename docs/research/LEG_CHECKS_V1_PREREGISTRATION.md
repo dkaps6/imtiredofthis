@@ -44,7 +44,12 @@ were. Each week, after grading:
         --out data/research/leg_checks_forward/wkNN_2026_leg_checks_v1.csv
 
 **Also tracked:** every leg actually placed on a card, against the 72%-vs-79% baseline above.
-Also each MINUS pass split by the model's side, for the open rule 25 question.
+Also each MINUS pass split by the model's side.
+
+**Addendum, Dec 2 (same day, before week 13):** the operator narrowed rule 25 to plus-money legs.
+MINUS passes on players the model has under (weeks 9-12: +1.0% per rung, -1.3% per player-game) are
+therefore allowed on cards. If that subgroup runs below -3% per player-game over weeks 13-16, the
+rule 25 question goes back to him. No check threshold changed.
 
 **Bars, judged after week 16, per check, counted once per player-game:**
 

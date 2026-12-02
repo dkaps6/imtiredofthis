@@ -207,8 +207,12 @@
         (`LEG_CHECKS_V1_PREREGISTRATION.md`). Enforced in `validate_ticket_card_v1.py`.
     - **Game cap declined (Dec 2):** one game may feed many tickets; a PLAYER max 2 tickets (rule
       18; the lottery still doesn't count, Nov 26 waiver).
-    - **Open, asked Dec 2:** rule 25 helps plus-money legs (-7% vs -14%) but not minus-money legs
-      (rule-26 minus passes: model under +1.0%, model agrees -3.8%). Rule 25 stands until he decides.
+    - **Rule 25 narrowed by the operator (Dec 2, "It's causing issues"):** it applies only to legs
+      priced -149 to +500 (the model must agree; enforced through rule 26's plus check, all tiers
+      incl. LOTTERY). Minus-money legs are judged by the floor + role check and the football read
+      (model-under minus passes ran +1.0% vs -3.8% agreeing). That opens his window caveat through
+      the player's own record. Tracked forward; below -3% goes back to him.
+    - **+500 legs: operator agrees they are out** ("It doesn't even make sense to do so").
     - **+500 alt hits study** (`PLUS500_ALT_HITS_WK09_12_V1.md`, descriptive): +500 rungs hit 7.1%
       vs 10.5% needed (-36%). 104 of 301 players hit one (89 once, 13 twice, Hill and Perine 3x).
       The model never projected a hit; its main-line side made no difference (10.2% vs 9.6%). By
@@ -216,8 +220,8 @@
       usage spikes. No before-kickoff signal (teammate out, QB change, rising role, spread) reached
       the price; game total 46+ came closest (11.8% vs 8.7%). Supports rule 26's +500 cut.
     - **Week 13:** Thu KC @ LA Dec 3 20:15 ET. No week-13 board yet; a paid pull needs his OK.
-    - **Still the operator's to decide:** rule 25 on minus legs and the LOTTERY; "SAFE shares no
-      player" and "last week's misses stay off" (held since Nov 29).
+    - **Still the operator's to decide:** "SAFE shares no player" and "last week's misses stay off"
+      (held since Nov 29).
 
 ### V29 items (2026-11-19)
 

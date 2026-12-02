@@ -20,13 +20,13 @@ EVERY tier -- HIGH and LOTTERY lower the combined probability through leg count,
 do not lower the standard each leg must meet.
 Optional per-ticket column `status` = UNSOLVED for a LOTTERY that cannot be built.
 
-Rule 25 (operator, 2026-12-02, YOUR_RULES_PLAIN_ENGLISH.md): no OVER leg on a player whose
-model projection is below his main line. Every leg therefore needs `main_line` and
-`model_proj`. A conflict is refused on SAFE through HIGH. On a LOTTERY leg it is only
-warned, because the operator has not decided whether rule 25 applies to the lottery (whose
-legs sit above the projection by design). A `window_exception` cannot clear it yet: no
-measure has been shown to find window bets that pay (the floor + football test of 2026-12-02 failed). An `operator_override` naming
-"rule 25" downgrades it to a warning, so his own call is recorded, never silent.
+Rule 25 (operator, 2026-12-02, YOUR_RULES_PLAIN_ENGLISH.md), as narrowed by him the same day
+("It's causing issues"): an OVER leg priced -149 to +500 needs the model projection at or above
+the main line, on every tier including the LOTTERY. That is rule 26's plus check, which reports
+it. A minus-money leg (-150 or shorter) is NOT refused for a model-under conflict: the player's
+own floor, his snap role and the football read decide (weeks 9-12: such legs that passed the
+floor ran +1.0% vs -3.8% for model-agreeing ones). Every leg still needs `main_line` and
+`model_proj`. An `operator_override` naming "rule 25" or "rule 26" records his own call.
 
 Rule 26 (operator, 2026-12-02): every OVER leg on EVERY ticket, LOTTERY included, passes the
 check for its price (scripts/research/leg_checks_v1.py): price -150 or shorter needs the
@@ -69,7 +69,8 @@ def _blank(v) -> bool:
 
 
 def rule25(t, tier, r, E, W) -> None:
-    """No OVER on a player the model has under his main line (operator, 2026-12-02)."""
+    """Rule 25 inputs must be present. The conflict itself is judged by rule 26's plus check
+    (legs priced -149 to +500); minus-money legs are not refused for it (operator, 2026-12-02)."""
     mp, ml = getattr(r, "model_proj", None), getattr(r, "main_line", None)
     if _blank(mp) or _blank(ml):
         E(t, f"{r.player} {r.market}: rule 25 cannot be checked, main_line or model_proj is missing")
@@ -78,19 +79,6 @@ def rule25(t, tier, r, E, W) -> None:
     if r.side == "UNDER" and mp > ml:
         W(t, f"{r.player} {r.market} UNDER while the model projects {mp:.1f} above the main line {ml:g} "
              "(the mirror of rule 25; not his rule, flagged only)")
-    if r.side != "OVER" or not mp < ml:
-        return
-    msg = (f"{r.player} {r.market} OVER while the model projects {mp:.1f}, below his main line {ml:g} "
-           "(rule 25: no alt OVER on a player the model has under)")
-    if "rule 25" in str(getattr(r, "operator_override", "") or "").lower():
-        W(t, msg + "; played on the operator's recorded override")
-    elif tier == "LOTTERY":
-        W(t, msg + "; on the LOTTERY this is only warned until the operator decides")
-    elif not _blank(getattr(r, "window_exception", None)):
-        E(t, msg + "; a window exception is not available yet, no measure has been validated "
-                   "(floor + football test, 2026-12-02: failed, ALT_WINDOW_FLOOR_FOOTBALL_RESULTS_V1.md)")
-    else:
-        E(t, msg)
 
 
 def rule26(t, tier, r, E, W) -> None:
@@ -103,7 +91,7 @@ def rule26(t, tier, r, E, W) -> None:
     msg = f"{r.player} {r.market} {r.side} {float(r.price_american):+.0f}: {why} (rule 26 leg check)"
     if status == "NOT_COVERED":
         W(t, msg)
-    elif "rule 26" in str(g("operator_override") or "").lower():
+    elif any(x in str(g("operator_override") or "").lower() for x in ("rule 26", "rule 25")):
         W(t, msg + "; played on the operator's recorded override")
     else:
         E(t, msg)
