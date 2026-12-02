@@ -209,6 +209,12 @@
       18; the lottery still doesn't count, Nov 26 waiver).
     - **Open, asked Dec 2:** rule 25 helps plus-money legs (-7% vs -14%) but not minus-money legs
       (rule-26 minus passes: model under +1.0%, model agrees -3.8%). Rule 25 stands until he decides.
+    - **+500 alt hits study** (`PLUS500_ALT_HITS_WK09_12_V1.md`, descriptive): +500 rungs hit 7.1%
+      vs 10.5% needed (-36%). 104 of 301 players hit one (89 once, 13 twice, Hill and Perine 3x).
+      The model never projected a hit; its main-line side made no difference (10.2% vs 9.6%). By
+      position RB 11.5%, QB 10.4%, WR 9.8%, TE 8.0% vs about 13% needed. 63% of hits were same-day
+      usage spikes. No before-kickoff signal (teammate out, QB change, rising role, spread) reached
+      the price; game total 46+ came closest (11.8% vs 8.7%). Supports rule 26's +500 cut.
     - **Week 13:** Thu KC @ LA Dec 3 20:15 ET. No week-13 board yet; a paid pull needs his OK.
     - **Still the operator's to decide:** rule 25 on minus legs and the LOTTERY; "SAFE shares no
       player" and "last week's misses stay off" (held since Nov 29).
