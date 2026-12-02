@@ -20,6 +20,7 @@ STAT = {"rec_yards": "receiving_yards", "receptions": "receptions", "rush_yards"
 CANON = {"LA": "LAR", "LAR": "LAR"}
 FLOOR_MIN_GAMES, FLOOR_RATE, FLOOR_LAST5 = 5, 0.80, 4
 ROLE_SNAP, ROLE_DROP = 0.50, 0.85
+OFF = {"QB", "RB", "FB", "WR", "TE"}
 
 
 def _pd(x):
@@ -28,13 +29,14 @@ def _pd(x):
 
 def history() -> tuple[pd.DataFrame, pd.DataFrame]:
     st = _pd(nfl.load_player_stats(seasons=[2026]))
-    st = st[st.season_type == "REG"].copy()
+    # Offensive positions only: defensive namesakes (Byron Murphy CB/DT) collide on the name key.
+    st = st[(st.season_type == "REG") & st.position.isin(OFF)].copy()
     for c in ["receiving_yards", "receptions", "rushing_yards", "passing_yards"]:
         st[c] = st[c].fillna(0)
     st["rush_rec_yards"] = st.rushing_yards + st.receiving_yards
     st["k"] = st.player_display_name.map(G.key)
     sn = _pd(nfl.load_snap_counts(seasons=[2026]))
-    sn = sn[sn.game_type == "REG"].copy() if "game_type" in sn else sn.copy()
+    sn = sn[(sn.game_type == "REG") & sn.position.isin(OFF)].copy()
     sn["k"] = sn.player.map(G.key)
     sn = sn.groupby(["k", "week"], as_index=False).offense_pct.max()
     return st, sn
@@ -126,7 +128,28 @@ def main() -> int:
     print(f"\nPREREGISTERED BAR for E (window): n>=40, ROI>0, positive in >=3 of 4 weeks -> {'PASS (forward test next)' if passed else 'FAIL (exception stays closed)'}")
     for col in ("pos", "market"):
         print(f"\nE by {col}:"); print(e.groupby(col).agg(n=("hit", "size"), hit=("hit", "mean"), roi=("pnl", "mean")).round(3).to_string())
+    posthoc(L)
     return 0
+
+
+def posthoc(L: pd.DataFrame) -> None:
+    """Diagnostics added after the run. NOT part of the preregistered bar; nothing here re-tunes a layer."""
+    agg = dict(n=("hit", "size"), hit=("hit", "mean"), be=("be", "mean"), roi=("pnl", "mean"))
+    rows = []
+    D = L.FLOOR & L.ROLE & L.SCRIPT
+    for name, m in (("E window, one rung per player-game", D & ~L.MODEL), ("F agreeing, one rung per player-game", D & L.MODEL)):
+        g = L[m].sort_values("line").groupby(["week", "player", "market"]).tail(1)  # highest rung that passed
+        wk = g.groupby("week").pnl.mean()
+        rows.append(dict(view=name, n=len(g), hit=g.hit.mean(), be=g.be.mean(), roi=g.pnl.mean(),
+                         weeks_positive=f"{int((wk > 0).sum())}/{len(wk)}"))
+    print("\n== POST-HOC (not the bar): one bet per player-game, rungs on one player-game are not independent")
+    print(pd.DataFrame(rows).round(3).to_string(index=False))
+    C = L[L.FLOOR & L.ROLE]
+    print("\n== POST-HOC: what the SCRIPT layer kept (True) and removed (False), FLOOR+ROLE rows")
+    print(C.groupby(["market", "SCRIPT"]).agg(**agg).round(3).to_string())
+    B = L[L.FLOOR].assign(price=pd.cut(L.price_american, [-5000, -1000, -600, -400, -150, 1000]))
+    print("\n== POST-HOC: FLOOR rows by price (does the book already price the floor?)")
+    print(B.groupby("price", observed=True).agg(**agg).round(3).to_string())
 
 
 if __name__ == "__main__":

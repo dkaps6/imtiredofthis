@@ -181,6 +181,12 @@
 >         importance that validates what our math says too."
 >       - The floor (the player's own record at the rung) and the model are the math.
 >         The football read validates or overrules them. Never the floor alone.
+>       - **Tested Dec 2** (`ALT_WINDOW_FLOOR_FOOTBALL_RESULTS_V1.md`, written down
+>         before the run): floor + steady snap role + spread script on conflict legs
+>         lost 2.2% (6.7% counted once per player-game). It was positive in 2 of 4
+>         weeks. **Failed; the window stays closed.** The floor finds rungs a player
+>         clears about 80% of the time, but FanDuel prices them at 82-85%. The book
+>         reads the same game logs.
 >     - **His own override still stands.** An `operator_override` naming "rule 25" is
 >       recorded as a warning, so his call is on the card, never silent.
 >

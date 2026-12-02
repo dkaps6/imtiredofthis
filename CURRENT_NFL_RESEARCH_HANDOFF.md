@@ -179,6 +179,23 @@
     - **Construction rules proposed, held for the operator** (2026-11-29): no game or player on
       more than two tickets; SAFE shares no player; a leg that missed last week stays off unless
       its context changed.
+28. **2026-12-02: main lines, rule 25, the window test.**
+    - **Main lines only, weeks 9-12** (`WK12_2026_BACKTEST_V1.md` §13): model side 52.3%, -3.5%
+      (about 54.2% needed). Unders 54.1% (-1%), overs 50.3% (-6.3%).
+    - **Which picks win** (`MAINLINE_WINNERS_AND_ALT_CONFLICT_V1.md`, weeks 1, 2, 6-12, 14
+      filters declared first): only QB holds, +4.0% in 7 of 9 weeks (holdout +2.9%); QB rushing
+      UNDER +15.5%. The operator **declined a QB-only parlay limit**.
+    - **RULE 25 (operator's): no alt OVER on a player the model has under his main line.** Conflict
+      alt overs -18.9% vs -12.7% agreeing; QB rushing -30% vs +42%. It is in
+      `YOUR_RULES_PLAIN_ENGLISH.md` and enforced in `validate_ticket_card_v1.py`. Every leg needs
+      `main_line` and `model_proj`. The LOTTERY is only warned until he decides.
+    - **His window caveat** (rung 20, line 50, he goes 45): tested with the floor plus football
+      logic, preregistered (`ALT_WINDOW_FLOOR_FOOTBALL_RESULTS_V1.md`). **Failed: -2.2%, 2 of 4
+      weeks; the exception stays closed.** The floor loses at every price; the book prices players'
+      own records. The snap-role check helped and the spread check hurt (big-favorite receivers
+      reach their floors). Conflict vs agreeing makes no difference at deep rungs (-6.7% vs -7.3%
+      per player-game).
+    - **Still the operator's to decide:** rule 25 on the LOTTERY, and the Nov 29 construction rules.
 
 ### V29 items (2026-11-19)
 

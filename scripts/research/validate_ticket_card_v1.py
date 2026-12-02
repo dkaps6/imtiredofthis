@@ -25,7 +25,7 @@ model projection is below his main line. Every leg therefore needs `main_line` a
 `model_proj`. A conflict is refused on SAFE through HIGH. On a LOTTERY leg it is only
 warned, because the operator has not decided whether rule 25 applies to the lottery (whose
 legs sit above the projection by design). A `window_exception` cannot clear it yet: no
-measure has been shown to find window bets that pay. An `operator_override` naming
+measure has been shown to find window bets that pay (the floor + football test of 2026-12-02 failed). An `operator_override` naming
 "rule 25" downgrades it to a warning, so his own call is recorded, never silent.
 
 Two-ticket limit: the LOTTERY does not count (operator's waiver, 2026-11-26, rule 14).
@@ -74,7 +74,8 @@ def rule25(t, tier, r, E, W) -> None:
     elif tier == "LOTTERY":
         W(t, msg + "; on the LOTTERY this is only warned until the operator decides")
     elif not _blank(getattr(r, "window_exception", None)):
-        E(t, msg + "; a window exception is not available yet, no measure has been validated")
+        E(t, msg + "; a window exception is not available yet, no measure has been validated "
+                   "(floor + football test, 2026-12-02: failed, ALT_WINDOW_FLOOR_FOOTBALL_RESULTS_V1.md)")
     else:
         E(t, msg)
 

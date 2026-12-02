@@ -124,7 +124,12 @@ is how to find the bets in it that pay.
 **Conclusion so far:** the window exists, but **the book already charges for it.** The deep rungs
 on these players cost -500 to -1000, and nothing tested here picks the ones that beat that price.
 
-**Next measures to test**, preregistered, fit on earlier weeks, tested forward:
+**Tested the same day** (`ALT_WINDOW_FLOOR_FOOTBALL_RESULTS_V1.md`, preregistered first): the
+player's own record + snap role + spread script on conflict legs lost 2.2% per rung and 6.7% per
+player-game, positive in 2 of 4 weeks. **It failed the bar; the exception stays closed.** The floor
+finds rungs players clear about 80% of the time, but the book prices them at about 82-85%.
+
+**The measures that were queued for that test:**
 - the player's own record at the rung (how often he has cleared 20 this season, strictly prior);
 - a spread calibrated per market and position rather than one global fit;
 - snap-share stability, given week 12's Brown and Hall misses.
