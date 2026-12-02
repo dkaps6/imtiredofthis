@@ -95,3 +95,36 @@ over nine weeks. Weeks 11-12 are held out: no filter was chosen on them.
 
 **Not decided here:** both rules change how cards are built, so they are the operator's to adopt.
 Nothing in production or in `YOUR_RULES_PLAIN_ENGLISH.md` has changed.
+
+## 4. The operator's window caveat (added the same day)
+
+**His caveat:** a player's main line is 50, the model likes the under, and the card takes his alt
+over at 20. If he goes 45, both the alt over and the under win. That window is real; the question
+is how to find the bets in it that pay.
+
+**Script:** `scripts/research/alt_window_model_prob_v1.py`. **Rows:**
+`data/market_track_record/graded/wk09_12_2026_alt_over_model_prob_v1.csv`.
+
+1. **Using the model's own probability of clearing the rung** (gamma from model_proj and
+   model_sd, as the alt builder does), on players the model has under the main line:
+   - Only 211 of 7,406 alt overs had the model's probability above the price's breakeven.
+   - They hit 84-93% and still lost about 4%, in 3 of 4 weeks.
+   - The one bright spot is RB rushing: 34 for 34, +15.6%. That is too few to trust.
+2. **The model is overconfident:**
+   - it said 90%, and those bets hit 85%;
+   - at its biggest edges it said 79%, and they hit 46%.
+   - Its spread is too narrow.
+3. **Recalibrating** (an isotonic fit on earlier weeks, tested on the next) makes the stated chances
+   match reality out of sample.
+   - **But betting the recalibrated edges still loses:** -30% on model-under players, -15% on
+     model-over players.
+   - The global recalibration mostly lifts long shots, so the "edges" it finds are plus-money
+     rungs that do not pay.
+
+**Conclusion so far:** the window exists, but **the book already charges for it.** The deep rungs
+on these players cost -500 to -1000, and nothing tested here picks the ones that beat that price.
+
+**Next measures to test**, preregistered, fit on earlier weeks, tested forward:
+- the player's own record at the rung (how often he has cleared 20 this season, strictly prior);
+- a spread calibrated per market and position rather than one global fit;
+- snap-share stability, given week 12's Brown and Hall misses.
