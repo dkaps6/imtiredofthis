@@ -212,3 +212,29 @@ def test_one_game_may_feed_many_tickets_with_different_players():
     rows = [leg(t, tier, p, 200, event_id="KC@LA") for t, tier, p in
             (("A", "SAFE", "P1"), ("B", "MODERATE", "P2"), ("C", "MEDIUM", "P3"), ("D", "HIGH", "P4"))]
     assert not errs(rows)
+
+
+# ---- role-change exception (operator, 2026-12-02): flagged, not refused
+
+def test_role_change_lets_a_minus_leg_skip_his_old_record_and_is_flagged():
+    base = dict(own_rate=0.40, own_last5=1, role_ok=False)          # backup until this week
+    assert r26([leg("A", "MODERATE", "BACKUP", -300, **base)])
+    rows = [leg("A", "MODERATE", "BACKUP", -300, role_change="starter ahead of him ruled out", **base)]
+    assert not r26(rows)
+    assert any(m.startswith("FLAG BACKUP") and "ROLE CHANGE" in m for m in warns(rows))
+
+
+def test_role_change_on_plus_money_still_needs_the_model():
+    ok = [leg("H", "HIGH", "P1", 180, threshold=15.5, role_ok=False, role_change="new starting QB")]
+    assert not r26(ok) and any("ROLE CHANGE" in m for m in warns(ok))
+    under = [leg("H", "HIGH", "P1", 180, threshold=15.5, main_line=20.5, role_change="new starting QB")]
+    assert r26(under)
+
+
+def test_role_change_does_not_open_catch_counts_or_long_shots():
+    assert r26([leg("A", "MODERATE", "P1", -300, market="receptions", pos="WR", role_change="WR1 out")])
+    assert r26([leg("L", "LOTTERY", "P1", 650, role_change="WR1 out")])
+
+
+def test_blank_role_change_changes_nothing():
+    assert r26([leg("A", "MODERATE", "P1", -300, own_rate=0.5, role_change="  ")])

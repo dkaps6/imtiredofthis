@@ -61,3 +61,8 @@ rule 25 question goes back to him. No check threshold changed.
 
 No threshold (80%, 4 of 5, 0.80, +500, the snap cut-offs) changes during weeks 13-16. A change
 needs the operator, and the clock restarts.
+
+**Addendum, Dec 2 (before week 13): role-change exception.** The operator added it: "if there is
+truly role just changed... we need to adjust... we should flag it when it does pop up." A leg with
+a named `role_change` skips the floor and snap-role parts. It returns ROLE_CHANGE, not PASS, and is
+graded as its own group, never pooled with PASS legs. There is no in-sample data for it.

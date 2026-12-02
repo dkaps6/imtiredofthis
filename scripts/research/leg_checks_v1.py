@@ -13,6 +13,14 @@ docs/research/LEG_CHECKS_V1_PREREGISTRATION.md before week 13 kicked off.
       + not a WR/TE catch count.
   Over +500: no check has held (weeks 9-12: 14 legs passed, -54%); refused.
 
+  ROLE CHANGE exception (operator, 2026-12-02): "if there is truly role just changed: the starter
+  ahead of him is out, he got promoted, or there's a new QB or something like this, then yes we
+  need to adjust. But this doesn't happen often and we should flag it when it does pop up."
+  When `role_change` names the change, his season record and snap history describe his old job,
+  so the floor and the snap-role parts are not used. Everything else still applies (model
+  agreement and cushion on plus money, no WR/TE catch counts, nothing over +500). The result is
+  ROLE_CHANGE, always flagged on the card and tracked separately; there is no data on it yet.
+
 Floor and role are exactly the frozen definitions of ALT_WINDOW_FLOOR_FOOTBALL_PREREGISTRATION_V1.
 The check only qualifies a leg. The written football read is still required on top of it
 and can still overrule it (rule 24).
@@ -61,9 +69,15 @@ def floor_ok(own_n, own_rate, own_last5) -> bool:
     return own_n >= FLOOR_MIN_GAMES and own_rate >= FLOOR_RATE and own_last5 >= FLOOR_LAST5
 
 
+def _text(v) -> str:
+    s = "" if v is None else str(v).strip()
+    return "" if s.lower() in {"", "nan", "none"} else s
+
+
 def check(price, pos, market, side, threshold, model_proj, main_line,
-          own_n=None, own_rate=None, own_last5=None, role_ok=None) -> tuple[str, str]:
-    """Return (PASS | FAIL | MISSING | NOT_COVERED, plain reason)."""
+          own_n=None, own_rate=None, own_last5=None, role_ok=None, role_change=None) -> tuple[str, str]:
+    """Return (PASS | ROLE_CHANGE | FAIL | MISSING | NOT_COVERED, plain reason)."""
+    rc = _text(role_change)
     if str(side).strip().upper() != "OVER":
         return "NOT_COVERED", "no measured check for UNDER legs yet"
     p = _num(price)
@@ -74,7 +88,9 @@ def check(price, pos, market, side, threshold, model_proj, main_line,
     if str(pos).strip().upper() in CATCH_EXCLUDED and str(market).strip().lower() == "receptions":
         return "FAIL", "WR/TE catch counts lost 4-31% at every price"
     role = _bool(role_ok)
-    if role is None:
+    if rc and p <= MINUS_MAX:
+        return "ROLE_CHANGE", f"ROLE CHANGE: {rc}; his season record and snap history were not used"
+    if role is None and not rc:
         return "MISSING", "no snap-role result"
     if p <= MINUS_MAX:
         n, r, l5 = _num(own_n), _num(own_rate), _num(own_last5)
@@ -92,6 +108,8 @@ def check(price, pos, market, side, threshold, model_proj, main_line,
         return "FAIL", f"model {mp:.1f} is under the main line {ml:g} (plus-money legs need the model to agree, rule 25)"
     if mp / th < CUSHION_MIN:
         return "FAIL", f"rung {th:g} is more than 25% above the projection {mp:.1f}"
+    if rc:
+        return "ROLE_CHANGE", f"ROLE CHANGE: {rc}; model {mp:.1f} over main line {ml:g}, snap history not used"
     if not role:
         return "FAIL", "snap role not steady (last 3 under 50% or a fresh drop)"
     return "PASS", f"plus check: model {mp:.1f} over main line {ml:g}, rung within 25% of it, steady role"
@@ -134,7 +152,8 @@ def annotate(legs: pd.DataFrame, week: int) -> pd.DataFrame:
              for r in d.itertuples()]
     d = pd.concat([d.reset_index(drop=True), pd.DataFrame(extra)], axis=1)
     res = [check(r.price_american, r.pos, r.market, getattr(r, "side", "OVER"), r.threshold, r.model_proj,
-                 r.main_line, r.own_n, r.own_rate, r.own_last5, r.role_ok) for r in d.itertuples()]
+                 r.main_line, r.own_n, r.own_rate, r.own_last5, r.role_ok, getattr(r, "role_change", None))
+           for r in d.itertuples()]
     d["leg_check"], d["leg_check_reason"] = zip(*res) if res else ([], [])
     return d
 

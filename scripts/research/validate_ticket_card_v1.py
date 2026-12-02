@@ -35,6 +35,8 @@ a rung within 25% of the projection; WR/TE catch counts and anything over +500 f
 needs `pos`, `own_n`, `own_rate`, `own_last5`, `role_ok` (the builder fills them). An
 `operator_override` naming "rule 26" downgrades a failure to a warning. UNDER legs have no
 measured check yet and are warned. The football read is still required on top (rule 24).
+A leg whose `role_change` column names a real role change (starter ahead of him out, promoted,
+new QB) skips the floor and snap-role parts and is always flagged as a ROLE CHANGE warning.
 
 Two-ticket limit: a PLAYER may be on at most two tickets; the LOTTERY does not count (operator's
 waiver, 2026-11-26, rule 14). A GAME is not capped (operator, 2026-12-02): another validated
@@ -85,8 +87,12 @@ def rule26(t, tier, r, E, W) -> None:
     """Every leg passes the check for its price (operator, 2026-12-02)."""
     g = lambda c: getattr(r, c, None)
     status, why = leg_check(r.price_american, g("pos"), r.market, r.side, g("threshold"), g("model_proj"),
-                            g("main_line"), g("own_n"), g("own_rate"), g("own_last5"), g("role_ok"))
+                            g("main_line"), g("own_n"), g("own_rate"), g("own_last5"), g("role_ok"),
+                            g("role_change"))
     if status == "PASS":
+        return
+    if status == "ROLE_CHANGE":
+        W(t, f"FLAG {r.player} {r.market}: {why} (rule 26 role-change exception; tracked separately)")
         return
     msg = f"{r.player} {r.market} {r.side} {float(r.price_american):+.0f}: {why} (rule 26 leg check)"
     if status == "NOT_COVERED":

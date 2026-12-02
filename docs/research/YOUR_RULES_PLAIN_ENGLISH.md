@@ -222,7 +222,20 @@
 >         weeks, so they are tracked forward from week 13
 >         (`LEG_CHECKS_V1_PREREGISTRATION.md`).
 >     - **Then the football read** on every leg (rule 24): it confirms the numbers or
->       overrules them. The check alone is never enough.
+>       overrules them. The check alone is never enough. In his words: "I just didn't
+>       want us solely relying on how many times a player has crossed a certain
+>       treshold. It shouldn't be the deciding factor, but it def can be a portion of
+>       what goes into being decided."
+>     - **Role-change exception, always flagged** (Dec 2): "if there is truly role just
+>       changed: the starter ahead of him is out, he got promoted, or there's a new QB
+>       or something like this, then yes we need to adjust. But this doesn't happen
+>       often and we should flag it when it does pop up for a player."
+>       - The card's `role_change` column names the change. His season record and snap
+>         history describe his old job, so they are not used for that leg.
+>       - Everything else still applies: on plus money the model must agree; no WR/TE
+>         catch counts; nothing over +500; the football read.
+>       - The card shows it as a FLAG. It is tracked separately because there is no
+>         data on these legs yet.
 >     - Tiers differ in how many legs and the mix of minus and plus prices, never
 >       in leg quality (rule 19).
 >     - **Enforced** by `validate_ticket_card_v1.py` on every tier. An
