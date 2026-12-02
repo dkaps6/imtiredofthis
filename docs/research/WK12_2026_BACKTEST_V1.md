@@ -268,3 +268,31 @@ week; the samples are small.
   flat to slightly worse this week. One week cannot judge it.
 - **The carries misses that matter are volume, not share:** Corum 32 carries (projected 12.9),
   Hubbard 25 (12.6), Gibbs 21 (15.3). That is the known star-compression defect.
+
+## 13. Main lines only: the model's side, no alt lines (added 2026-12-02)
+
+The model's side on each FanDuel main line: over if its projection was above the line, under if
+below. One bet per player and stat.
+
+| weeks | lines | hit | ROI |
+|---|---|---|---|
+| 6-8 | 1,137 | 52.7% | -2.8% |
+| 10 | 478 | 47.7% | -12.5% |
+| 11 | 443 | 53.0% | -2.0% |
+| **12** | **586** | **53.2%** | **-2.1%** |
+
+- Week 12 needed about 54.2% at FanDuel's prices to break even. Week 9 has no main-line board.
+- **Week 12, where it was better:**
+  - TE 59.4% (+8.0%, n=96);
+  - QB 56.2% (+6.6%, n=64);
+  - receptions 57.7% (+1.6%, n=201);
+  - Sunday afternoon 54.8% (+1.1%, n=314).
+- **Week 12, where it was worse:**
+  - WR 50.2% (-8.6%, n=221);
+  - receiving yards 48.8% (-8.0%, n=203);
+  - Friday, Sunday night and Monday night 45-48%.
+- **The players on the Thursday and Sunday cards, main lines only:**
+  - the model's side went **15 of 26 (58%)**: Sunday 10 of 17 (+8.8%), Thursday 5 of 9 (-3.2%);
+  - **the model was on the UNDER for 22 of those 26**, while the card bet alt OVERS below its
+    projection;
+  - the main-line OVER on the same players went 11 of 26 (42%).
