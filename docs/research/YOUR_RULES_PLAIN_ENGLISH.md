@@ -2,6 +2,28 @@
 
 > ## CURRENT RULES (re-read from the full transcript 2026-11-15). READ THIS FIRST.
 >
+> ### THE SHORT LIST, FROZEN THROUGH WEEK 16 (operator, 2026-12-02). This box wins.
+> After a day of new rules he said: "See this is where we get in to trouble, having
+> rules decide which plays stay and which ones don't... I keep getting burned." He
+> approved ("Sure") keeping only blocks for mistakes we have actually paid for, and
+> making everything else information for his read.
+>
+> **Hard blocks (a leg that fails one is off the card):**
+> 1. The player is active and his role this week is real. Inactives, injuries,
+>    trades and role changes are checked (rule 7; the role-change flag of rule 26).
+> 2. Nothing over +500; no WR or TE catch counts (rule 26).
+> 3. No player on more than two tickets; the lottery does not count (rule 18).
+> 4. Every leg has a written football reason (rule 24).
+> 5. Rule 26's check for the leg's price (rule 25 lives inside it for plus money),
+>    with the flagged role-change exception.
+>
+> **Information only, shown on every leg, never a block:** rule 23's leg-type record,
+> the model's lean, matchup ranks, the player's floor, the nine G-gates.
+>
+> **Frozen:** no rule is added, removed or changed after a loss before week 16 is
+> graded. The list is then judged on its four-week record (weeks 13-16), not one
+> night. A change before then needs him to ask for it.
+>
 > On 2026-11-15 the Sunday card was rebuilt five times in one morning because the
 > session worked from a compressed summary instead of these rules. Every rule
 > below is the operator's, with the date and his words. Where an older section
@@ -92,7 +114,7 @@
 > 21. **Single-game slates (TNF/SNF/MNF) are built differently** from the full
 >     slate; the Sunday full slate comes first. (Nov 13)
 > 22. **His ideas get tested, not just acknowledged** (see bottom of this file).
-> 23. **Nothing goes in a parlay unless that kind of leg has been graded before.**
+> 23. **(INFORMATION ONLY since Dec 2, see the short list.)** **Nothing goes in a parlay unless that kind of leg has been graded before.**
 >     "Stop putting shit in parlays that haven't been fucking graded before."
 >     (Nov 22, SNF). A leg type is market x side x line type (alt / main) x
 >     position, e.g. "QB rushing alt over" or "RB rushing main-line under, all

@@ -213,6 +213,12 @@
       (model-under minus passes ran +1.0% vs -3.8% agreeing). That opens his window caveat through
       the player's own record. Tracked forward; below -3% goes back to him.
     - **+500 legs: operator agrees they are out** ("It doesn't even make sense to do so").
+    - **SHORT LIST FROZEN THROUGH WEEK 16 (operator, Dec 2):** hard blocks only (active + real
+      role incl. role-change flag; nothing over +500 and no WR/TE catch counts; player max 2
+      tickets; football reason; rule 26 check). Rule 23, the model's lean, matchup ranks, the
+      floor and the G-gates are information only. No rule changes after a loss before week 16 is
+      graded. See the box at the top of `YOUR_RULES_PLAIN_ENGLISH.md`.
+    - **Week 13 Thursday paid pull:** run 46932629409 (label thu, ~10 credits), archived 51811cc6.
     - **+500 alt hits study** (`PLUS500_ALT_HITS_WK09_12_V1.md`, descriptive): +500 rungs hit 7.1%
       vs 10.5% needed (-36%). 104 of 301 players hit one (89 once, 13 twice, Hill and Perine 3x).
       The model never projected a hit; its main-line side made no difference (10.2% vs 9.6%). By

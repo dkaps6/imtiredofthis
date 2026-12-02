@@ -1,0 +1,120 @@
+<!doctype html><html><head><meta charset="utf-8"><title>PRISM Week 13 Thursday Card</title><link rel="stylesheet" href="fonts.css"><style>
+/* Broadcast graphics package, three letter pages: games + Moderate, High, Lottery + notes. */
+:root{
+  --deep:#0b1426; --panel:#13213b; --panel2:#1b2d4f; --chalk:#f2f5fa; --muted:#9db0cc; --body:#dde6f2;
+  --gold:#ffcf3f; --flag:#e63946; --risk:#f4a261;
+}
+@page{size:letter;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--deep)}
+body{font-family:Inter,system-ui,sans-serif;color:var(--chalk);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;padding:.38in .42in .32in;position:relative;overflow:hidden;break-after:page;
+  background:radial-gradient(ellipse at 85% -8%,#203a66 0%,var(--deep) 52%)}
+.page:last-child{break-after:auto}
+svg text{font-family:'Barlow Condensed'}
+.wm{font-style:italic;font-weight:800}
+
+/* page-1 masthead */
+.mast{display:flex;align-items:stretch}
+.crest{width:2.55in;flex:none}
+.titlebar{flex:1;display:flex;flex-direction:column;justify-content:center;padding-left:16px;border-left:5px solid var(--gold);margin-left:6px}
+.titlebar .a{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:25pt;line-height:1;letter-spacing:.02em}
+.titlebar .b{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:10.5pt;color:var(--muted);letter-spacing:.14em;margin-top:4px}
+/* running header pages 2-3 */
+.run{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--panel2);padding-bottom:8px}
+.run svg{width:1.55in;height:auto}
+.run .t{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:10pt;color:var(--muted);letter-spacing:.16em;margin-left:auto;text-align:right}
+
+/* score bugs */
+.bugs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 14px}
+.bug{background:var(--panel);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.bug .row{display:grid;grid-template-columns:1fr auto;align-items:center;padding:3px 10px;border-bottom:1px solid var(--panel2)}
+.bug .tm{font-family:Teko,sans-serif;font-weight:600;font-size:21pt;line-height:1.05}
+.bug .ln{font-family:Teko,sans-serif;font-weight:500;font-size:15pt;color:var(--muted)}
+.bug .ft{display:flex;justify-content:space-between;padding:3px 10px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:9pt;letter-spacing:.1em;color:var(--deep);background:var(--gold)}
+.bug .rd{padding:6px 10px 8px;font-size:8.3pt;line-height:1.35;color:var(--body)}
+
+/* ticket */
+.seg{display:flex;align-items:flex-end;gap:12px;margin:4px 0 8px}
+.seg .tier{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:33pt;line-height:.9;letter-spacing:.02em}
+.seg .meta{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:10.5pt;color:var(--muted);letter-spacing:.12em;padding-bottom:3px}
+.seg .odds{margin-left:auto;text-align:right}
+.seg .odds .n{font-family:Teko,sans-serif;font-weight:700;font-size:34pt;line-height:.85;color:var(--gold)}
+.seg .odds .l{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:8.5pt;color:var(--muted);letter-spacing:.1em}
+.lt{display:grid;grid-template-columns:.3in 1fr .9in;align-items:stretch;margin-bottom:5px;transform:skewX(-8deg);margin-left:6px;margin-right:4px}
+.lt>*{transform:skewX(8deg)}
+.lt .n{background:var(--gold);color:var(--deep);font-family:Teko,sans-serif;font-weight:700;font-size:16pt;display:flex;align-items:center;justify-content:center}
+.lt .body{background:var(--chalk);color:var(--deep);padding:4px 12px;display:flex;align-items:baseline;gap:9px;min-width:0}
+.lt .nm{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:15pt;text-transform:uppercase;white-space:nowrap}
+.lt .ps{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:9pt;color:#4a5a75;letter-spacing:.1em;white-space:nowrap}
+.lt .gm{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:9pt;color:#6a7a94;letter-spacing:.06em;white-space:nowrap}
+.lt .cl{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:12.5pt;margin-left:auto;white-space:nowrap}
+.lt .px{background:var(--panel2);font-family:Teko,sans-serif;font-weight:600;font-size:18pt;display:flex;align-items:center;justify-content:center}
+.ov{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:8pt;background:var(--flag);color:#fff;padding:1px 6px;letter-spacing:.1em;align-self:center;white-space:nowrap}
+
+/* write-ups */
+.tele{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.tc{background:var(--panel);border-radius:4px;padding:8px 11px 9px 14px;position:relative}
+.tc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
+.tc h4{margin:0;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:13.5pt;text-transform:uppercase;letter-spacing:.02em;line-height:1.1}
+.tc .c{font-family:'Barlow Condensed',sans-serif;font-weight:700;color:var(--muted);letter-spacing:.1em;font-size:8.8pt}
+.tc p{margin:4px 0 0;font-size:8.6pt;line-height:1.38;color:var(--body)}
+.tc .f{font-family:Teko,sans-serif;font-weight:500;font-size:14pt;line-height:1;margin-top:5px;letter-spacing:.04em;color:var(--gold)}
+.tc .rk{font-size:8.2pt;color:var(--risk);margin-top:3px}
+.tc .oc{font-size:8.2pt;color:#ff8f97;margin-top:3px}
+.same{grid-column:1 / -1;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.08em;font-size:9.5pt;color:var(--muted);padding:2px 2px 0}
+.intro{font-size:9pt;color:var(--body);margin:0 0 8px;max-width:72ch}
+
+/* notes */
+.notes{margin-top:10px;background:var(--panel);border-radius:4px;padding:9px 14px 10px;border-top:3px solid var(--gold)}
+.notes h3{margin:0 0 4px;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:14pt;letter-spacing:.03em}
+.notes ul{margin:0;padding-left:16px;display:grid;gap:3px}
+.notes li{font-size:8.5pt;line-height:1.38;color:var(--body)}
+.notes b{color:var(--chalk)}
+.foot{position:absolute;left:.42in;right:.42in;bottom:.22in;display:flex;justify-content:space-between;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.14em;color:#6f84a6;font-size:8.5pt}
+
+.flag{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:3px;background:var(--gold);color:#13213b;
+ font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:7.5pt;letter-spacing:.08em;vertical-align:middle}
+.bigbug{background:var(--panel);border-radius:4px;overflow:hidden;display:grid;grid-template-columns:1.9in 1fr;margin:14px 0 10px}
+.bigbug .sc{background:var(--panel2);padding:10px 12px;display:flex;flex-direction:column;justify-content:center}
+.bigbug .tm{font-family:Teko,sans-serif;font-weight:600;font-size:26pt;line-height:1}
+.bigbug .ln{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:10pt;color:var(--gold);letter-spacing:.06em}
+.bigbug .ko{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:9pt;color:var(--muted);letter-spacing:.08em}
+.bigbug .rd{padding:10px 14px;font-size:9pt;line-height:1.4;color:var(--body)}
+.bigbug .rd b{color:var(--ink,#f2f5fa)}
+.glance{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.gl{background:var(--panel);border-radius:4px;padding:8px 10px;border-top:3px solid var(--gold)}
+.gl .k{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:14pt;letter-spacing:.02em}
+.gl .v{font-family:Teko,sans-serif;font-weight:700;font-size:22pt;line-height:1;color:var(--gold)}
+.gl .s{font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:8.5pt;color:var(--muted);letter-spacing:.1em}
+.h2{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:15pt;letter-spacing:.03em;margin:12px 0 2px}
+</style></head><body>
+<section class="page"><div class="mast"><svg class="crest" viewBox="0 0 330 110"><path d="M10 6 H90 V58 C90 84 70 98 50 106 C30 98 10 84 10 58 Z" fill="#13213b" stroke="#ffcf3f" stroke-width="5"/><polygon points="50,24 28,70 72,70" fill="#f2f5fa"/><polygon points="50,24 50,70 72,70" fill="#c9d4e4"/><rect x="22" y="80" width="56" height="5" fill="#ffcf3f"/><text class="wm" x="108" y="74" font-size="74" fill="#f2f5fa">PRISM</text><text x="110" y="98" font-size="17" fill="#ffcf3f" letter-spacing="5" font-weight="700">FOOTBALL MODEL</text></svg>
+<div class="titlebar"><div class="a">THURSDAY NIGHT</div><div class="b">WEEK 13 · THU DEC 3 2026 · FANDUEL LINES WED 12:20 PM ET</div></div></div>
+<div class="bigbug"><div class="sc"><div class="tm">KC @ LA</div><div class="ln">KC −2.5 · O/U 42.5</div>
+<div class="ko">8:15 PM ET · SOFI · INDOORS</div></div><div class="rd"><b>Kansas City's line is hurting.</b> Right guard Trey Smith is out, and two more linemen are limited, against the Rams' front. Expect Mahomes to get the ball out fast: Kelce, Rice and throws to the backs. Kenneth Walker III is back from a groin injury, so Emmett Johnson goes back to a backup role.<br><b>The Rams are without Puka Nacua and Davante Adams.</b> The offense runs through Blake Corum, who has taken over the backfield, while Higbee's role has shrunk. Both defenses are among the toughest on receivers. A low total (42.5) says a grind.</div></div>
+<div class="h2">THE CARD AT A GLANCE</div><div class="glance"><div class="gl"><div class="k">SAFE</div><div class="v">+167</div><div class="s">5 LEGS · ESTIMATE</div></div><div class="gl"><div class="k">MODERATE</div><div class="v">+404</div><div class="s">4 LEGS · ESTIMATE</div></div><div class="gl"><div class="k">HIGH</div><div class="v">+776</div><div class="s">4 LEGS · ESTIMATE</div></div></div>
+<div class="notes"><h3>BEFORE YOU BET</h3><ul>
+<li><b>The payouts are estimates.</b> All legs are from one game, so FanDuel prices them together as a same-game parlay. The number on your slip will differ; if SAFE comes back under +150, a leg needs swapping.</li>
+<li><b>Prices were captured Wednesday, Dec 2 at 12:20 PM ET.</b> If a line has moved, the price on your slip is the real one.</li>
+<li><b>Two flagged legs.</b> <b>Corum, ROLE CHANGE:</b> he was the backup early in the season and is now the lead back, so his season record was not used. <b>Walker, FIRST GAME BACK:</b> a full week of practice and no injury tag, but his workload could be managed.</li>
+<li><b>The tickets share players.</b> Kelce, Walker and Stafford are on SAFE and MODERATE; Corum and Rice on SAFE and HIGH; Higbee on MODERATE and HIGH. No player is on more than two.</li>
+<li><b>Check inactives about 6:45 PM ET Thursday.</b> Indoors at SoFi, so weather is not a factor.</li>
+</ul></div><div class="foot"><span>PRISM · PLAYER ROLE &amp; INDIVIDUAL SITUATION MODEL</span><span>1 / 4</span></div></section>
+<section class="page"><div class="run"><svg viewBox="0 0 330 110"><path d="M10 6 H90 V58 C90 84 70 98 50 106 C30 98 10 84 10 58 Z" fill="#13213b" stroke="#ffcf3f" stroke-width="5"/><polygon points="50,24 28,70 72,70" fill="#f2f5fa"/><polygon points="50,24 50,70 72,70" fill="#c9d4e4"/><rect x="22" y="80" width="56" height="5" fill="#ffcf3f"/><text class="wm" x="108" y="74" font-size="74" fill="#f2f5fa">PRISM</text><text x="110" y="98" font-size="17" fill="#ffcf3f" letter-spacing="5" font-weight="700">FOOTBALL MODEL</text></svg><div class="t">THURSDAY NIGHT<br>WEEK 13 · KC @ LA · THU DEC 3</div></div><div style="height:12px"></div><div class="seg"><div class="tier">SAFE</div><div class="meta">5 LEGS · ONE GAME</div><div class="odds"><div class="n">≈ +167</div><div class="l">ESTIMATE · FANDUEL SETS THE FINAL</div></div></div>
+<div class="lt"><div class="n">1</div><div class="body"><span class="nm">Travis Kelce</span><span class="ps">KC · TE</span><span class="gm">KC @ LA 8:15</span><span class="cl">40+ REC YDS</span></div><div class="px">−194</div></div>
+<div class="lt"><div class="n">2</div><div class="body"><span class="nm">Kenneth Walker III</span> <span class="flag">FIRST GAME BACK</span><span class="ps">KC · RB</span><span class="gm">KC @ LA 8:15</span><span class="cl">30+ RUSH YDS</span></div><div class="px">−800</div></div>
+<div class="lt"><div class="n">3</div><div class="body"><span class="nm">Blake Corum</span> <span class="flag">ROLE CHANGE</span><span class="ps">LAR · RB</span><span class="gm">KC @ LA 8:15</span><span class="cl">50+ RUSH YDS</span></div><div class="px">−360</div></div>
+<div class="lt"><div class="n">4</div><div class="body"><span class="nm">Matthew Stafford</span><span class="ps">LAR · QB</span><span class="gm">KC @ LA 8:15</span><span class="cl">150+ PASS YDS</span></div><div class="px">−750</div></div>
+<div class="lt"><div class="n">5</div><div class="body"><span class="nm">Rashee Rice</span><span class="ps">KC · WR</span><span class="gm">KC @ LA 8:15</span><span class="cl">15+ REC YDS</span></div><div class="px">−1200</div></div><div class="tele"><div class="tc"><h4>Travis Kelce</h4><div class="c">40+ REC YDS · −194</div><p>KC is down its right guard (Trey Smith out) with two linemen limited, facing the Rams front. Mahomes has to get the ball out fast and Kelce is the quick outlet: 40+ in 4 of his last 5 (67, 72, 74, 71) and 9 of 11 this season.</p><div class="f">LAST 5 · 67 · 72 · 30 · 74 · 71</div><div class="rk">Watch: If the Rams double him and KC leans on Rice, this is the leg that wobbles.</div></div><div class="tc"><h4>Kenneth Walker III <span class="flag">FIRST GAME BACK</span></h4><div class="c">30+ RUSH YDS · −800</div><p>Back from a groin injury with a full week of practice and no injury tag. When healthy he was the workhorse: 14-24 carries and 30+ yards in all 8 games he played. KC is favored, which keeps the run game alive.</p><div class="f">LAST 5 · 177 · 128 · 36 · 69 · 102 (before the injury)</div><div class="rk">Watch: First game back: watch for a pitch count, and the Rams allow the 3rd-fewest rushing yards to backs.</div></div><div class="tc"><h4>Blake Corum <span class="flag">ROLE CHANGE</span></h4><div class="c">50+ RUSH YDS · −360</div><p>Corum has taken the Rams backfield: 58, 100 and 184 yards in his last three as his snaps climbed to 74%. With Nacua and Adams out, the Rams run the offense through him.</p><div class="f">LAST 5 · 93 · 73 · 58 · 100 · 184</div><div class="rk">Watch: KC allows the 7th-fewest rushing yards to backs; a negative game script would put the ball in Stafford&#x27;s hands.</div></div><div class="tc"><h4>Matthew Stafford</h4><div class="c">150+ PASS YDS · −750</div><p>Even with a thin receiver room Stafford has thrown for 150+ in 10 of 11 games (157, 228, 249 before last week). KC is favored, so the Rams should need to throw.</p><div class="f">LAST 5 · 195 · 157 · 228 · 249 · 140</div><div class="rk">Watch: Last week he threw only 140 in a game the Rams controlled on the ground.</div></div><div class="tc"><h4>Rashee Rice</h4><div class="c">15+ REC YDS · −1200</div><p>KC&#x27;s top receiver has gone for 19+ yards in every game this season (lowest 19). A floor leg.</p><div class="f">LAST 5 · 53 · 49 · 82 · 53 · 19</div><div class="rk">Watch: The Rams are the 2nd-stingiest defense against receivers.</div></div></div><div class="foot"><span>PRISM · PLAYER ROLE &amp; INDIVIDUAL SITUATION MODEL</span><span>2 / 4</span></div></section>
+<section class="page"><div class="run"><svg viewBox="0 0 330 110"><path d="M10 6 H90 V58 C90 84 70 98 50 106 C30 98 10 84 10 58 Z" fill="#13213b" stroke="#ffcf3f" stroke-width="5"/><polygon points="50,24 28,70 72,70" fill="#f2f5fa"/><polygon points="50,24 50,70 72,70" fill="#c9d4e4"/><rect x="22" y="80" width="56" height="5" fill="#ffcf3f"/><text class="wm" x="108" y="74" font-size="74" fill="#f2f5fa">PRISM</text><text x="110" y="98" font-size="17" fill="#ffcf3f" letter-spacing="5" font-weight="700">FOOTBALL MODEL</text></svg><div class="t">THURSDAY NIGHT<br>WEEK 13 · KC @ LA · THU DEC 3</div></div><div style="height:12px"></div><div class="seg"><div class="tier">MODERATE</div><div class="meta">4 LEGS · ONE GAME</div><div class="odds"><div class="n">≈ +404</div><div class="l">ESTIMATE · FANDUEL SETS THE FINAL</div></div></div>
+<div class="lt"><div class="n">1</div><div class="body"><span class="nm">Travis Kelce</span><span class="ps">KC · TE</span><span class="gm">KC @ LA 8:15</span><span class="cl">30+ REC YDS</span></div><div class="px">−380</div></div>
+<div class="lt"><div class="n">2</div><div class="body"><span class="nm">Kenneth Walker III</span> <span class="flag">FIRST GAME BACK</span><span class="ps">KC · RB</span><span class="gm">KC @ LA 8:15</span><span class="cl">15+ REC YDS</span></div><div class="px">−114</div></div>
+<div class="lt"><div class="n">3</div><div class="body"><span class="nm">Tyler Higbee</span><span class="ps">LAR · TE</span><span class="gm">KC @ LA 8:15</span><span class="cl">UNDER 29.5 REC YDS</span></div><div class="px">−114</div></div>
+<div class="lt"><div class="n">4</div><div class="body"><span class="nm">Matthew Stafford</span><span class="ps">LAR · QB</span><span class="gm">KC @ LA 8:15</span><span class="cl">150+ PASS YDS</span></div><div class="px">−750</div></div><div class="tele"><div class="same">MATTHEW STAFFORD: SAME LINE AND READ AS AN EARLIER TICKET.</div><div class="tc"><h4>Travis Kelce</h4><div class="c">30+ REC YDS · −380</div><p>Same quick-game read as SAFE at a deeper number: 30+ in 10 of 11 games.</p><div class="f">LAST 5 · 67 · 72 · 30 · 74 · 71</div><div class="rk">Watch: Kelce is on SAFE and MODERATE only (two-ticket limit).</div></div><div class="tc"><h4>Kenneth Walker III <span class="flag">FIRST GAME BACK</span></h4><div class="c">15+ REC YDS · −114</div><p>The Rams give up the 4th-most receiving yards to running backs, and a pressured Mahomes checks it down. The model has him at 16.5 over a 14.5 line.</p><div class="f">LAST 5 · 2 · 11 · 21 · 15 · 41 (before the injury)</div><div class="rk">Watch: Emmett Johnson may keep some passing-down snaps.</div></div><div class="tc"><h4>Tyler Higbee</h4><div class="c">UNDER 29.5 REC YDS · −114</div><p>Main-line UNDER. Higbee has been under 29.5 in all 6 games since week 6 (13-22 yards) as Parkinson, Davis Allen and Max Klare split the tight end work, and he is limited in practice. Model 20.3.</p><div class="f">LAST 5 · 14 · 14 · 13 · 17 · 14</div><div class="rk">Watch: KC allows the 9th-most yards to tight ends; one long catch beats it.</div></div></div><div class="foot"><span>PRISM · PLAYER ROLE &amp; INDIVIDUAL SITUATION MODEL</span><span>3 / 4</span></div></section>
+<section class="page"><div class="run"><svg viewBox="0 0 330 110"><path d="M10 6 H90 V58 C90 84 70 98 50 106 C30 98 10 84 10 58 Z" fill="#13213b" stroke="#ffcf3f" stroke-width="5"/><polygon points="50,24 28,70 72,70" fill="#f2f5fa"/><polygon points="50,24 50,70 72,70" fill="#c9d4e4"/><rect x="22" y="80" width="56" height="5" fill="#ffcf3f"/><text class="wm" x="108" y="74" font-size="74" fill="#f2f5fa">PRISM</text><text x="110" y="98" font-size="17" fill="#ffcf3f" letter-spacing="5" font-weight="700">FOOTBALL MODEL</text></svg><div class="t">THURSDAY NIGHT<br>WEEK 13 · KC @ LA · THU DEC 3</div></div><div style="height:12px"></div><div class="seg"><div class="tier">HIGH</div><div class="meta">4 LEGS · ONE GAME</div><div class="odds"><div class="n">≈ +776</div><div class="l">ESTIMATE · FANDUEL SETS THE FINAL</div></div></div>
+<div class="lt"><div class="n">1</div><div class="body"><span class="nm">Blake Corum</span> <span class="flag">ROLE CHANGE</span><span class="ps">LAR · RB</span><span class="gm">KC @ LA 8:15</span><span class="cl">60+ RUSH YDS</span></div><div class="px">−210</div></div>
+<div class="lt"><div class="n">2</div><div class="body"><span class="nm">Rashee Rice</span><span class="ps">KC · WR</span><span class="gm">KC @ LA 8:15</span><span class="cl">40+ REC YDS</span></div><div class="px">−146</div></div>
+<div class="lt"><div class="n">3</div><div class="body"><span class="nm">Patrick Mahomes</span><span class="ps">KC · QB</span><span class="gm">KC @ LA 8:15</span><span class="cl">UNDER 9.5 RUSH YDS</span></div><div class="px">−114</div></div>
+<div class="lt"><div class="n">4</div><div class="body"><span class="nm">Tyler Higbee</span><span class="ps">LAR · TE</span><span class="gm">KC @ LA 8:15</span><span class="cl">UNDER 29.5 REC YDS</span></div><div class="px">−114</div></div><div class="tele"><div class="same">TYLER HIGBEE: SAME LINE AND READ AS AN EARLIER TICKET.</div><div class="tc"><h4>Blake Corum <span class="flag">ROLE CHANGE</span></h4><div class="c">60+ RUSH YDS · −210</div><p>If the Rams stay close they keep feeding the lead back: 60+ in 4 of his last 5 (93, 73, 100, 184).</p><div class="f">LAST 5 · 93 · 73 · 58 · 100 · 184</div><div class="rk">Watch: Corum is on SAFE and HIGH only.</div></div><div class="tc"><h4>Rashee Rice</h4><div class="c">40+ REC YDS · −146</div><p>Rice gets the volume when Mahomes is under pressure: 5-9 targets every game since returning and 40+ in 4 of his last 5 (53, 49, 82, 53). Model agrees (43.6 over 43.5).</p><div class="f">LAST 5 · 53 · 49 · 82 · 53 · 19</div><div class="rk">Watch: He had 19 on Thanksgiving in Buffalo.</div></div><div class="tc"><h4>Patrick Mahomes</h4><div class="c">UNDER 9.5 RUSH YDS · −114</div><p>Main-line UNDER. Mahomes has been nursing knee and elbow injuries and has run less: under 9.5 in 4 of his last 5 (6, 8, 0, 2; 15 the outlier). Model 3.5. QB rushing unders were the steadiest winner in our main-line scan.</p><div class="f">LAST 5 · 6 · 8 · 15 · 0 · 2</div><div class="rk">Watch: A collapsing pocket can force scrambles.</div></div></div><div class="foot"><span>PRISM · PLAYER ROLE &amp; INDIVIDUAL SITUATION MODEL · BET ONLY WHAT YOU'RE FINE LOSING</span><span>4 / 4</span></div></section>
+</body></html>
