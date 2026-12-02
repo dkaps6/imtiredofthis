@@ -271,28 +271,54 @@ week; the samples are small.
 
 ## 13. Main lines only: the model's side, no alt lines (added 2026-12-02)
 
-The model's side on each FanDuel main line: over if its projection was above the line, under if
-below. One bet per player and stat.
+`scripts/research/mainline_model_side_wk09_12_v1.py` runs one method on every week:
+- each week's archived board, each game's latest capture;
+- FanDuel two-sided main lines, one bet per player and stat;
+- the model's side is OVER if its projection was above the line, UNDER if below;
+- graded with the week-12 rule (snapped players with no stat row count as 0).
 
-| weeks | lines | hit | ROI |
+Rows: `data/market_track_record/graded/wk09_12_2026_mainline_model_side_v1.csv`, plus a
+`_summary_v1.csv`.
+
+(An earlier version of this section said week 9 had no main-line board. That was wrong:
+`boards/2026_wk09.csv` has 15 games.)
+
+| week | lines | model hit | needed | ROI |
+|---|---|---|---|---|
+| 9 | 503 | 55.3% | 54.1% | **+2.8%** |
+| 10 | 482 | 47.5% | 54.5% | -12.9% |
+| 11 | 453 | 53.0% | 54.3% | -2.2% |
+| 12 | 586 | 53.2% | 54.2% | -2.1% |
+| **9-12** | **2,024** | **52.3%** | 54.2% | **-3.5%** |
+
+| split (weeks 9-12) | n | hit | ROI |
 |---|---|---|---|
-| 6-8 | 1,137 | 52.7% | -2.8% |
-| 10 | 478 | 47.7% | -12.5% |
-| 11 | 443 | 53.0% | -2.0% |
-| **12** | **586** | **53.2%** | **-2.1%** |
+| model UNDER picks | 1,079 | 54.1% | -1.0% |
+| model OVER picks | 945 | 50.3% | -6.3% |
+| QB | 226 | 54.0% | +2.1% |
+| TE | 351 | 55.0% | +0.2% |
+| WR | 747 | 52.1% | -4.7% |
+| RB | 696 | 50.6% | **-6.1%** |
+| rush+rec yards | 169 | 53.3% | +0.3% |
+| receptions | 707 | 54.7% | -2.9% |
+| rec / rush / pass yards | 711 / 323 / 114 | 50.6% / 50.8% / 50.9% | about -4% |
 
-- Week 12 needed about 54.2% at FanDuel's prices to break even. Week 9 has no main-line board.
-- **Week 12, where it was better:**
-  - TE 59.4% (+8.0%, n=96);
-  - QB 56.2% (+6.6%, n=64);
-  - receptions 57.7% (+1.6%, n=201);
-  - Sunday afternoon 54.8% (+1.1%, n=314).
-- **Week 12, where it was worse:**
-  - WR 50.2% (-8.6%, n=221);
-  - receiving yards 48.8% (-8.0%, n=203);
-  - Friday, Sunday night and Monday night 45-48%.
-- **The players on the Thursday and Sunday cards, main lines only:**
-  - the model's side went **15 of 26 (58%)**: Sunday 10 of 17 (+8.8%), Thursday 5 of 9 (-3.2%);
-  - **the model was on the UNDER for 22 of those 26**, while the card bet alt OVERS below its
-    projection;
-  - the main-line OVER on the same players went 11 of 26 (42%).
+- **No market is positive in all four weeks.** QB and TE are around breakeven, and RB is the
+  worst.
+- **Model overs lose and model unders are close to breakeven,** the same as the
+  reverse-engineering study found for weeks 6-10.
+
+**The players on our own cards, main lines only:**
+
+| week | player-stats | model side | ROI | model on the UNDER | main-line OVER |
+|---|---|---|---|---|---|
+| 9 | 12 | 75% | +58.7% | 2 | 75% |
+| 10 | 66 | 44% | -17.3% | 41 | 45% |
+| 11 | 23 | 30% | -42.7% | 14 | 48% |
+| 12 | 30 | 57% | +2.8% | 26 | 43% |
+| **all** | **131** | **47%** | **-10.2%** | **83** | 48% |
+
+- **Correction:** week 12 alone suggested the card bet against a good model opinion (58% on its
+  players' main lines). **Over four weeks it does not hold.** On the card players, the model's
+  main-line side went 47%, worse than its 52.3% on the whole board.
+- The card players are not players the model reads well on main lines.
