@@ -1,0 +1,42 @@
+name: Research Ourlads duplicate identities v1
+
+# Diagnostic only; not part of Full Slate. Runs the same Ourlads scraper Full Slate
+# uses and prints every (team, player_clean_key) that appears more than once, so a
+# "duplicate team/player identities" gate failure can be traced to a real player
+# before anything is changed. Makes no sportsbook request and writes nothing back.
+
+on:
+  push:
+    paths:
+      - ".github/workflows/research-ourlads-duplicates-v1.yml"
+      - "data/research/ourlads_debug/trigger.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install beautifulsoup4 lxml
+      - name: Build Ourlads roles and list duplicates
+        run: |
+          export PYTHONPATH="${PWD}"
+          python scripts/providers/ourlads_depth.py --season 2026 > /dev/null
+          python - <<'EOF'
+          import pandas as pd
+          r = pd.read_csv("data/roles_ourlads.csv")
+          d = r[r.duplicated(["team", "player_clean_key"], keep=False)]
+          pd.set_option("display.width", 250)
+          print(f"rows={len(r)} duplicate_rows={len(d)}")
+          print(d.sort_values(["team", "player_clean_key"]).to_string(index=False))
+          EOF
