@@ -224,6 +224,18 @@
       separate single-game rule box (script first, looser player cap, rule 26 as information) was
       proposed Dec 2 and NOT adopted; rule 21 ("single games are built differently") stands as is.
       Free check-ins scheduled: Dec 2 17:15 ET (final injury report), Dec 3 18:50 ET (inactives).
+    - **Thursday re-pull (operator, Dec 3, "just want to see what has shifted"):** the first try,
+      47198004431, failed closed BEFORE the paid fetch (no credits spent). Cause: Ourlads listed CAR
+      Trevor Etienne at RB2 and RB3. Fix: `collapse_same_player_slots` in
+      `scripts/providers/ourlads_depth.py` keeps one row when team, exact name, key and position
+      group all match; the identity gate itself is unchanged (tests added). Re-run 47199416095
+      succeeded (label thu2, ~10 credits), archived 5b64a0df. Diagnostic workflow
+      `research-ourlads-duplicates-v1.yml` prints duplicates from a runner (ourlads.com is blocked
+      from the session).
+      - Shifts Wed -> Thu 20:49Z: game unchanged (KC -2.5, 42.5). Mahomes rush main line 9.5 -> 11.5;
+        Corum rush 71.5 -> 69.5 (his 50+ -360 -> -330); Kelce yards 48.5 -> 47.5 (40+ -194 -> -180);
+        Rice receptions 4.5 -> 3.5; Walker 30+ -800 -> -1000; Stafford 150+ -750 -> -1100.
+        Card: SAFE +167 -> +165, MODERATE +404 -> +374, HIGH about +811 with Mahomes U11.5.
     - **+500 alt hits study** (`PLUS500_ALT_HITS_WK09_12_V1.md`, descriptive): +500 rungs hit 7.1%
       vs 10.5% needed (-36%). 104 of 301 players hit one (89 once, 13 twice, Hill and Perine 3x).
       The model never projected a hit; its main-line side made no difference (10.2% vs 9.6%). By
