@@ -571,6 +571,29 @@ def fetch_team_roles(team: str, soup: BeautifulSoup, include_inactive: bool) -> 
     return records
 
 
+def collapse_same_player_slots(df: pd.DataFrame) -> Tuple[pd.DataFrame, List[str]]:
+    """One person, one row per position group.
+
+    Ourlads sometimes lists the same player in two depth slots of one position (2026-12-03:
+    CAR Trevor Etienne at RB2 and RB3), which the pre-model identity gate rightly refuses.
+    Keep his highest slot (lowest depth_index). Only rows that share team, the exact player
+    name, player_clean_key AND position group are collapsed; any other duplicate identity
+    still reaches the gate.
+    """
+    if df.empty or "player_clean_key" not in df.columns:
+        return df, []
+    grp = "position_group" if "position_group" in df.columns else "position"
+    key = ["team", "player", "player_clean_key", grp]
+    dup = df.duplicated(key, keep=False)
+    if not dup.any():
+        return df, []
+    order = df.assign(_d=pd.to_numeric(df.get("depth_index"), errors="coerce")).sort_values("_d", kind="stable")
+    keep = order.drop_duplicates(key, keep="first").drop(columns="_d")
+    dropped = df[dup & ~df.index.isin(keep.index)]
+    notes = [f"{r['team']} {r['player']} {r.get('role', '')}" for _, r in dropped.iterrows()]
+    return df.loc[df.index.isin(keep.index)], notes
+
+
 def main(*, season: Optional[int] = None, include_inactive: bool = True):
     warnings.simplefilter("ignore")
     logging.basicConfig(
@@ -663,6 +686,9 @@ def main(*, season: Optional[int] = None, include_inactive: bool = True):
     roles_all["player"] = key_df["player_cleaned"]
     roles_all["player_key"] = key_df["player_key"]
     roles_all["player_clean_key"] = key_df["player_clean_key"]
+    roles_all, collapsed = collapse_same_player_slots(roles_all)
+    for note in collapsed:
+        logger.warning("[OUR-LADS] same player listed twice at one position; dropped the lower slot: %s", note)
 
     cols = [
         "team",
