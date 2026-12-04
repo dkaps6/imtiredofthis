@@ -9,14 +9,17 @@ For every skill player in a game, built strictly from data before the game's wee
                share (season and last 3), red-zone share, Next Gen air-yard share and separation.
   2. STATE     this week's practice and game status; recent games labelled (partial / missed).
   3. TEAM      same-position teammates OUT or RETURNING, offensive linemen OUT, starting QB.
-  4. DEFENSE   how this defense treats THIS ROLE: opposing players in the same role, measured
+  4. DEFENSE   how this defense treated THIS ROLE: opposing players in the same role, measured
                against their own average (leave-one-out), ranked 1-32, with named examples.
-               (The Kelce lesson: the Rams were 9th-stingiest to all TEs but 1st on TE1s.)
+               INFORMATION ONLY: tested walk-forward on 2026 weeks 5-12 it did not predict players'
+               next results (r about 0), so it never raises a flag.
   5. SCHEME    the defense's blitz rate and men in the box (FTN charting).
   6. HISTORY   his games against this opponent, 2024-2026, against his own average.
   7. SCRIPT    his production when his team won by 7+, within 7, lost by 7+ (2025-2026).
   8. MARKET    main line and model projection from the archived board, when given.
-Then RED / GREEN flags. The dossier is information for the football read; it decides nothing.
+Then flags. RED is reserved for role and availability facts, the things that are shown to carry
+over (role repeats week to week, r 0.8-0.9): a fresh snap drop, a starter returning at his
+position, his own first game back, an injury designation. NOTE = worth reading, untested.
 
 usage:
   python -m scripts.research.player_dossier_v1 --away KC --home LA --week 13 [--board CSV]
@@ -224,10 +227,10 @@ def dossier(p, D, R, H, opp: str, week: int, board: pd.DataFrame | None) -> tupl
     if len(ol_out) >= 2:
         msg = f"{len(ol_out)} offensive linemen out ({', '.join(ol_out)})"
         if pos == "TE":
-            msg += ": tight ends often stay in to block, fewer routes"
+            msg += ": tight ends may stay in to block (untested)"
         elif pos == "QB":
-            msg += ": more pressure, more hurried throws and scrambles"
-        flags.append(("RED" if pos in ("TE", "QB") else "NOTE", msg))
+            msg += ": more pressure likely (untested)"
+        flags.append(("NOTE", msg))
 
     # 4. DEFENSE vs this role, for each stat of his position
     for stat in STAT[pos]:
@@ -238,12 +241,11 @@ def dossier(p, D, R, H, opp: str, week: int, board: pd.DataFrame | None) -> tupl
         rows = dv.attrs["rows"]
         ex = rows[rows.opponent_team == opp].sort_values("own_avg", ascending=False).head(4)
         exs = "; ".join(f"{e.player_display_name} {e[stat]:.0f} vs {e.own_avg:.0f}" for _, e in ex.iterrows())
-        lines.append(f"- **{opp} vs {role}s, {LABEL[stat]}:** {r['diff']:+.1f} vs their own average "
-                     f"(#{int(r.rank_toughest)} toughest of {len(dv)}; {int(r.n)} games). {exs}.")
-        if r.rank_toughest <= 5:
-            flags.append(("RED", f"{opp} is #{int(r.rank_toughest)} toughest on {role}s for {LABEL[stat]} ({r['diff']:+.1f}): {exs}"))
-        elif r.rank_toughest >= len(dv) - 4:
-            flags.append(("GREEN", f"{opp} is among the most generous to {role}s for {LABEL[stat]} ({r['diff']:+.1f})"))
+        lines.append(f"- **{opp} vs {role}s, {LABEL[stat]} (information only, NOT predictive):** {r['diff']:+.1f} vs "
+                     f"their own average (#{int(r.rank_toughest)} toughest of {len(dv)}; {int(r.n)} games). {exs}.")
+        # Not a flag: walk-forward 2026 weeks 5-12 (data/research/dossiers/def_vs_role_walkforward_wk05_12_2026_v1.csv)
+        # found r = -0.10..+0.07 between this measure and players' next results; TE1s facing the
+        # "toughest 5" did +5.8 yds vs their own average. It describes the past, it does not predict.
 
     # 5. SCHEME (opponent defense)
     if len(ftn):

@@ -374,6 +374,11 @@ Do not spend production-overhaul time rewriting historical/backtest code simply 
 
 ## 10) Weekly ticket cards — the operator's rules, not a session's
 
+**Before anything else, read `docs/research/OPERATOR_LEDGER_V1.md`**: every instruction the operator has
+given, every lesson that was lost and re-taught, and what the record shows (written 2026-12-04
+after a full review of the saved session and the repo; long chats are compressed and lose his
+corrections, so this file is the memory). Add to it after every slate.
+
 **Before building any card, read `docs/research/YOUR_RULES_PLAIN_ENGLISH.md`
 (the CURRENT RULES block), `docs/research/MODEL_BACKED_ALT_LINE_PARLAY_CONSTRUCTION_V1.md`
 and `docs/research/PRISM_ALT_CUSHION_STRATEGY_2026_W9.md`.** Those are the

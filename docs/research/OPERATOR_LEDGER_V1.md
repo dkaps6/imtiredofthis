@@ -1,0 +1,225 @@
+# Operator ledger V1: everything he has told us, everything we got wrong, what the record shows
+
+**Read this before any card, before any research, before answering him about the past.**
+Written 2026-12-04 after he said: "Go through eveything. Every record. Every message. Every log.
+Every fucking thing." It exists because the assistant does not remember: long chats are compressed
+into summaries that keep headlines and drop his corrections, so the same lessons were lost and
+re-taught. **This file is the memory. Add to it every week; never rebuild it from a summary.**
+
+## 0. What was reviewed
+
+- All 194 of his messages in the saved session record (2026-11-15 to 2026-12-04), word for word.
+- All 6 compressed summaries of the same session (they reach back to week 10 and carry his
+  earlier quotes).
+- The repo's archives back to 2026-09-10: 156 handoff and next-chat files in `docs/handoffs/`,
+  `CURRENT_NFL_RESEARCH_HANDOFF.md`, `YOUR_RULES_PLAIN_ENGLISH.md`,
+  `MODEL_BACKED_ALT_LINE_PARLAY_CONSTRUCTION_V1.md`, the week 7 and week 8 ticket evidence
+  (`docs/research/evidence/`), every graded card file, the weekly backtests, and
+  `WHAT_WE_KNOW_2026_W11.md`.
+- Before 2026-11-15 the only record is those summaries and files; the raw messages are not on
+  this machine.
+
+---
+
+## 1. What the record shows (measured, not remembered)
+
+### 1a. ChatGPT-era tickets vs mine, leg by leg
+
+Same grading for both (rows: `data/research/operator_ledger/eras_card_legs_v1.csv`). ChatGPT era =
+weeks 7-8 (built in the GPT chat, `evidence/2026-10-25_week7_ticket_ledger/`, `2026-11-01_week8`);
+mine = weeks 10-12 graded card legs.
+
+| | ChatGPT wk 7-8 | Mine wk 10-12 |
+|---|---|---|
+| legs, hit rate | 210, 58.1% | 402, 61.2% |
+| **receiving-yards legs** | 40% of legs; hit 71%, price needed 65%, **+10%** | 48% of legs; hit 69%, price needed **77%**, **-9%** |
+| **passing-yards legs** | 26% of legs, **+18%** | 17% of legs |
+| rushing-yards legs | 8%, lost | **24%**, -13% |
+| catch-count legs | 8%, lost | 11%, -37% |
+| anytime TD | 18%, 42% hit (a trap) | none |
+| 4-leg tickets | **won 4 of 10** | won 1 of 10 |
+
+**The difference is not that the players hit more often. It is what was bought and at what price.**
+The winning week 7 card was QB passing yards 175+/200+ and WR/TE receiving yards 20+ to 40+ at
+about -130 to -300, SAFE at 3-4 legs (week 7 SAFE legs hit 93%; SAFE won 3 of 4). I bought deeper
+rungs at about -340 that needed 77%, and moved a third of the card into rushing and catch counts,
+which lost for both of us. **Caveat:** week 8 (also ChatGPT) was a bad week (legs 31.9%), and two
+weeks is a small sample. Week 7 is the best documented week of the season, and its style is
+recorded in `MODEL_BACKED_ALT_LINE_PARLAY_CONSTRUCTION_V1.md` and the Nov 1 binding override
+("Restore the user's proven style from Oct19 2026 successful MNF ticket construction").
+
+### 1b. Lessons he taught that were lost and re-taught
+
+| lesson | first | lost again |
+|---|---|---|
+| **No QB rushing yards.** "Since when do we ever play rushing yards for fucking qbs" (Purdy) | Nov 23 | the response was a matchup-code fix, not a stop; QB rushing then became "rule-23 eligible" (+15%), four QB rushing legs on the week-12 card, Mahomes on Dec 3. Rule 27 only on Dec 3. |
+| **Never judge a leg only by how often he cleared the number.** | Nov 15 (three times that day) | Nov 16 SNF built on hit history; Dec 2 "I just didn't want us solely relying on how many times a player has crossed a certain treshold" |
+| **Alt OVER on a player the model has UNDER = pass.** | October contract: "Alt direction conflicting with canonical main-line direction => PASS" | rediscovered as "rule 25" on Dec 2 |
+| **Cushion is not safety; never call ~41% "Safe".** | October contract | the cushion rule (1.5-3.0x) drove deep, expensive rungs; SAFE legs went 93% then 25% (wk 7 to 8) |
+| **Don't stack one player or game across tickets.** | Oct contract; Nov 1 override | wk 10 SNF 0/14 (Rodgers on every ticket); wk 12 NO@CIN on 4 tickets; wk 13 Kelce on two tickets with the riskier number on SAFE (rule 29) |
+| **Single games are built differently (game script).** | Nov 13; Nov 16; Nov 23; Dec 2 | re-explained four times |
+| **Don't invent defense-vs-position boosts after seeing results.** | Oct 8 method doc | Dec 4 dossier flag built from one Kelce loss; tested walk-forward: not predictive (section 4) |
+| **Role changes drive the biggest misses.** | wk 10 Emmett Johnson (model 6, book 73, actual 101) | wk 11 Johnson missed again; wk 13 the reverse (Walker back) |
+| **Don't keep re-teaching the project.** | October handoffs ("NO RETEACH", "same assistant continuing") | Nov 15, Nov 29, Dec 4 |
+
+### 1c. Model problems documented and still open
+
+| defect | first documented | status |
+|---|---|---|
+| Team pass/run split is a constant 0.57 for every team; leading/trailing does not change it | Oct 26 handoff | open (team tendency beat it 9-13%, Nov 19) |
+| Backups get the group-mean share until they play (Emmett Johnson) | wk 10 | fix (D1 allocative prior) in a frozen forward test; interim after week 14 |
+| Vacated targets of an absent player are not redistributed | Nov 26 | open |
+| Stars projected too low (compression) | wk 10-11 | open |
+| Stated probabilities 12-30 points too confident | wk 10-12 | open |
+| Opponent run-defense / explosive-play data collected but never used | Oct | open; opponent position adjustments tested null except RB receptions (shipped) |
+| Weather builder asks NWS for midnight (date-only kickoff) | Nov 29 | open; research workflow is the workaround |
+| Joe Milton rushing broken (no history) | Nov 26 | open |
+
+He said on Nov 23: "We haven't changed a thing all fucking season." For these items, that is true.
+Shipped this season: RB carry-share recency, RB receptions opponent adjustment (Nov 24).
+
+---
+
+## 2. His standing instructions, by topic (his words, dated)
+
+### How to judge a player and a leg
+- "Blend everything... model + the Vegas line + football knowledge + the individual player +
+  matchup + environment. They all need to logically be applied together." (Nov 9, 12)
+- "we cannot and absolutely cannot ONLY determine if it's a good play based on JUST [hit
+  history]." (Nov 16) "It shouldn't be the deciding factor, but it def can be a portion." (Dec 2)
+- "FOOTBALL DECISIONS ARE DIFFERENT FROM A MATH PROBLEM... I used football logic first then
+  asked what the model thought." (Nov 23) "It's not a rule. Every game is different. It's
+  fluid." (Nov 24)
+- "No nothing should be a guess... things that could absolutely happen backed by true logic. We
+  aren't playing roulette here." (Nov 22)
+- "In season metrics are incredibly important." (Nov 13) Verify QB, depth chart, injuries,
+  trades, teammates: "don't fire from the hip" (Nov 12-15). Keenan Allen's first game on a new
+  team "def worries me" (Nov 15).
+- "Weather. That's important too." (Nov 29)
+- Role changes: "if there is truly role just changed... we need to adjust... flag it" (Dec 2).
+  His own role calls override the model ("He is the lead back tonight", Johnson, Nov 26).
+- "massive deep dive research before making plays... look at everything for every player no
+  matter how long it takes." (Dec 4)
+- "If a guy does not have an active line tonight then that's indication he shouldn't be
+  playing." (Nov 12-15)
+
+### What the cards are for
+- "say I have $100 bankroll... the safe and moderate parlays, if they hit, should give me my
+  money back or more... medium, high, and lottery become free." (Nov 22)
+- "People like the safe ones for like a 'bankroll builder' But the population of people i
+  support really really want sharp parlays... good money off little dollar amounts." (Dec 2)
+- "make really really sharp parlays with '-' money legs which add up to being substantial '+'
+  money parlays... if we independently verify each line before adding it." (Dec 2)
+- Lottery: "Something fun but still could be plausible... if everything goes to plan perfectly
+  it hits." (Nov 26) "I only feel comfortable having 2 100 yard+ rushers." (Nov 26)
+- HIGH/LOTTERY: "smart football decisions... not just random shots." (Nov 13)
+- "we just need to identity this % of bets before game time so we can Capitalize on those
+  players." (Nov 19) "how do we cherry pick the right players out of those other categories."
+  (Nov 22)
+
+### How to build tickets
+- Five tiers; don't skip tiers ("Confused why we skip medium and moderate", Nov 16); always
+  produce a lottery when asked (Nov 15).
+- SAFE strictly over +150 (Nov 13); HIGH/LOTTERY over +600; LOTTERY at least 250x or UNSOLVED.
+- No hard-coded leg count (Nov 1); "Are you limiting yourself to 6 legs on purpose?" (Nov 26).
+- A player on at most two tickets; the game is not capped (Dec 2); the lottery may break it
+  (Nov 26). Don't put the same fragile leg everywhere (Nov 1; "all 3 lines we played were in all
+  bets in some capacity", Nov 29).
+- The safer ticket holds the safer number (Dec 4).
+- Main lines and alt lines both allowed, especially on MEDIUM/HIGH/LOTTERY (Nov 22).
+- Single games: "constructed differently... trying to get game script right" (Nov 16, Dec 2). He
+  liked the Dec 3 single-game construction as built.
+- Don't build cards from rules alone: "this is where we get in to trouble, having rules decide
+  which plays stay and which ones don't." (Dec 2)
+
+### Markets
+- FanDuel only. No anytime TDs. No legs over +500 ("It doesn't even make sense", Dec 2). No QB
+  rushing yards, over or under (Dec 3). Every market otherwise fair game; "not one entire parlay
+  full of just alt reception lines" (Nov 13).
+- "6+ means 6 or more." (Nov 27) Say "receiving yards" or "receptions", never "rec" (Nov 15).
+
+### Research and the model
+- "If you're going to do more research, make sure we haven't done it already, and if we have,
+  dissect it and make sure it was a valid research test." (Nov 19)
+- "Only do something if it's going to help. Improve my model. You're not allowed to just make
+  shit up and then bury it... Never give up." (Nov 23)
+- "I want a full backtest here and validation from everything.. not half way done." (Nov 24)
+- Find the winners: "how do we identify those 49% of lines before the game?" (Nov 20) "we need to
+  be indentfying the 52.3% of the bets we are winning and using those... as our parlay plays."
+  (Dec 2)
+- He does not want PRISM thrown away or rebuilt; player-first; position MAE is a diagnostic, not
+  the goal (October handoffs, AGENTS.md).
+
+### Presentation
+- Team, position and game next to every leg; clean, shareable layout (Nov 22). Football reason
+  under each leg (Nov 26, Nov 29). Broadcast PDF, navy Crest, triangle, no rainbow (Nov 26).
+
+### Operations
+- No paid odds pull without his explicit go; tell him credits and cost first. Archive every paid
+  pull to git (AGENTS.md 5a). Check inactives ~90 minutes before each window. Re-pull Sunday
+  morning when midweek injury reports were empty. Lines that move are information.
+
+---
+
+## 3. My mistakes and the lesson from each
+
+| date | what happened | lesson | enforced by |
+|---|---|---|---|
+| Nov 15 | card rebuilt five times; rules he removed reapplied; invented filters (13 players) | work from the written rules, never from a summary | rules doc + AGENTS.md 10 |
+| Nov 15 | Keenan Allen's trade missed | check team changes, not only QBs | `team_change_state`, validator refuses UNRESOLVED |
+| Nov 16 | SNF built on hit history | hit history is a portion, never the decider | rule 26 + rule 28 |
+| Nov 22-23 | Purdy rushing on two tickets; "fixed" the matchup code instead of stopping | when he says stop, stop | rule 27 (Dec 3) |
+| Nov 23 | turned his football read into a checklist | reads are fluid, not templates | rule 24 |
+| Nov 23 | opened research and left it unfinished | finish, ship or close every problem | handoff open-items list |
+| Nov 29 | Bowers questionable but passed the gate (status field missing) | check every card player's status directly | open: builder injury field |
+| Nov 29 | NO@CIN on four tickets; Brown and Hall everywhere | concentration kills cards | player cap; dossier first |
+| Dec 2 | proposed QB-only focus five minutes after he rejected it | re-read his last message before proposing | this ledger |
+| Dec 2 | stated +7.4% for the plus check, true figure about 0% | report the version that does not flatter | ledger + forward test |
+| Dec 3 | Kelce read: a story (KC's line) never tested; Kelce on two tickets, 40+ on SAFE and 30+ on MODERATE | dossier first; safer number on safer ticket | rules 28-29 |
+| Dec 3 | Higbee under played despite the written risk (KC allows TE yards) | a written risk must be answered, not noted | rule 28 (role/availability flags) |
+| Dec 4 | told him the dossier "would have caught Kelce"; the defense-vs-role flag tested walk-forward is not predictive | test a new signal before trusting it; one game is not evidence | dossier demoted it to information |
+| Dec 4 | never told him the chat is compressed and lessons fade | build the memory in files, not in the chat | this ledger + AGENTS.md pointer |
+
+---
+
+## 4. Settled facts (held across weeks, seasons or independent tests)
+
+- **Blind overs lose 7-12% in every market, every season (2024-2026).** Unders lose about the vig;
+  rushing unders were the best blind main-line family in 2026.
+- **Role repeats (snap, target, carry share r 0.8-0.9); efficiency does not (r 0.2-0.3).**
+- **The book's yardage lines beat every projection we have**, except passing yards, where PRISM
+  matches the line.
+- **Our hand-picked legs hit at their price-implied rate** (week 12 Sunday 79% vs 79%): no edge,
+  so every extra leg costs money.
+- **Legs over +500 hit 7.1% vs 10.5% needed (-36%)**; no pregame signal fixed it.
+- **The score sets the game plan; defenses do not dictate it (r 0.00).**
+- **How a defense treated a role in past games does not predict the next player in that role**
+  (walk-forward 2026 weeks 5-12, r -0.10 to +0.07;
+  `data/research/dossiers/def_vs_role_walkforward_wk05_12_2026_v1.csv`).
+- **Week-7 style legs (QB passing 175-200+, WR/TE receiving 20-40+ at -130 to -300) are the best
+  documented card legs of the season** (section 1a); deep rungs at -300 to -1000 hit as often but
+  pay too little.
+- Lines moving toward the model: +9.7% (wk 11), +19.6% (wk 12). Two weeks; earlier capture helped.
+
+---
+
+## 5. For his decision (not adopted; the rules box is frozen until he says otherwise)
+
+1. **Go back to the week-7 build** for SAFE and MODERATE: QB passing-yards and WR/TE
+   receiving-yards alts at about -130 to -300 on real roles, 3-4 legs, with the dossier and the
+   football read. Fewer rushing and catch-count legs.
+2. **Price discipline:** prefer the rung where the hit rate is high enough at a fair price over
+   the deepest rung; the deep rungs hit as often as the shallow ones relative to their price.
+3. **SAFE tension:** "SAFE over +150" means SAFE is a 40%-or-less ticket by construction. The
+   October contract said never call ~41% "Safe". He decides whether SAFE stays a label or becomes
+   a smaller-payout, higher-probability ticket.
+
+---
+
+## 6. How to keep this file true
+
+- After every slate: add what happened, his words, any new correction, and the lesson's
+  enforcement (code, reading, or open).
+- A lesson that can be checked by code goes into `validate_ticket_card_v1.py` or the dossier.
+- Never delete a row; mark it superseded with the date and his words.
+- Machine-readable copy of the lessons: `data/research/operator_ledger/lessons_v1.csv`.

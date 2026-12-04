@@ -247,8 +247,15 @@
       defense vs THIS role against each player's own average (rank 1-32, named examples), FTN blitz
       and box rates, history vs opponent (2024-26), script splits, market vs model; RED/GREEN flags.
       The validator requires `dossier` on every leg and refuses any RED flag left without a
-      `red_flag_answer`. Replayed on the Thursday card it refuses Kelce (Rams #2 on TE1s; 2 OL out).
-      Lesson: use defense vs the player's ROLE, not vs the whole position group.
+      `red_flag_answer`. CORRECTED Dec 4: the defense-vs-role measure tested walk-forward (weeks
+      5-12) does not predict (r about 0), so it is information only; RED flags are role and
+      availability facts (returning starter, first game back, snap drop, designation).
+    - **OPERATOR LEDGER (Dec 4, read first): `docs/research/OPERATOR_LEDGER_V1.md`.** Full review of
+      his 194 messages, 6 session summaries, 156 handoff archives and the ticket evidence. Key
+      findings: ChatGPT-era week 7 legs were QB passing and WR/TE receiving alts at -130 to -300
+      (receiving +10%, passing +18%); mine were deeper rungs needing 77% (-9%) with a third in
+      rushing and catch counts. Lessons lost and re-taught (QB rushing Nov 23 -> Dec 3; conflict
+      rule in the Oct contract -> Dec 2). Model defects open since October listed there.
     - **+500 alt hits study** (`PLUS500_ALT_HITS_WK09_12_V1.md`, descriptive): +500 rungs hit 7.1%
       vs 10.5% needed (-36%). 104 of 301 players hit one (89 once, 13 twice, Hill and Perine 3x).
       The model never projected a hit; its main-line side made no difference (10.2% vs 9.6%). By

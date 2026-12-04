@@ -283,12 +283,13 @@
 >     massive deep dive research before making plays. Unacceptable. This isn't some pony
 >     show. This is real. You need to look at everything for every player no matter how
 >     long it takes to do and evaluate. You're surface level right now."
->     - **What was missed:** the card used yards allowed to ALL tight ends (Rams 9th
->       stingiest) and let a story (KC's line is hurt, so Kelce is the outlet) override
->       it. Measured against each top TE's own average, the Rams were the toughest
->       defense in the league on TE1s: Kittle 12 (avg 59), Kincaid 7 (50), Likely 33
->       (58), McBride 53 and 37 (63), Bowers 73 (85). And with two KC linemen out,
->       tight ends often stay in to block. Both were knowable before kickoff.
+>     - **What was missed:** the Kelce leg rested on one story (KC's line is hurt, so
+>       Kelce is the outlet) that was never tested. The same night a "how this defense
+>       treated TE1s" measure was built from that loss (Rams #1-2). **Tested walk-forward
+>       on 2026 weeks 5-12 it does not predict** (r about 0; TE1s facing the "toughest 5"
+>       did +5.8 yds vs their own average), so it is information only, not a flag. The
+>       honest finding: nothing validated would have stopped the Kelce leg; the lesson
+>       is the untested story and the two-ticket concentration (rule 29).
 >     - **The dossier** (`scripts/research/player_dossier_v1.py`, one file per game,
 >       `--all` for a whole week) covers, for every expected player: role now (recent
 >       usage, a returning starter re-ranks his position), snaps, target / carry and
@@ -296,7 +297,9 @@
 >       games missed, teammates out or back, linemen out, how THIS defense treats THIS
 >       role against each player's own average (ranked 1-32 with named examples), the
 >       defense's blitz and box rates, his history against this opponent, his numbers
->       by game script, and the market line vs the model. It ends in RED / GREEN flags.
+>       by game script, and the market line vs the model. RED flags are role and
+>       availability facts only (they carry over week to week); the defense measure
+>       and linemen-out are shown as information because they are not shown to predict.
 >     - **Enforced** by `validate_ticket_card_v1.py`: every leg names its `dossier`,
 >       and every RED flag for that player must be answered in `red_flag_answer`
 >       (how the read gets past it). An unanswered RED flag refuses the card.

@@ -1,0 +1,25 @@
+id,first_said,lost_again,topic,lesson,his_words,enforced_by
+L01,2026-11-23,2026-12-03,markets,"No QB rushing yards legs, over or under.",Since when do we ever play rushing yards for fucking qbs / We have to stop playing qb rush yards,code: rule 27 validator
+L02,2026-11-15,2026-12-02,leg judgement,"Hit history is a portion of the decision, never the decider.",we cannot and absolutely cannot ONLY determine if it's a good play based on JUST that,code: rule 26 + rule 28; reading
+L03,2026-10-26,2026-12-02,construction,Alt OVER on a player the model has under the main line: pass on plus money.,Alt direction conflicting with canonical main-line direction => PASS (Oct contract),code: rule 25 inside rule 26
+L04,2026-10-26,2026-12-03,construction,Cushion is not safety; deep expensive rungs pay too little.,raw yard cushion != safety; never label ~41% probability Safe (Oct contract),open: proposal 5.2
+L05,2026-11-01,2026-12-03,construction,Do not stack one player or fragile leg across tickets.,we are over covered and over exposed,code: player cap 2; rule 29
+L06,2026-12-04,,construction,The safer ticket holds the safer number.,why the fuck did we have kelce at 40 yards in the safe one but had his 30 yards in the moderate one?,code: rule 29
+L07,2026-11-13,2026-12-02,single game,Single-game slates are built around one game script.,single game parlays should be constructed differently than our main slate legs,reading: rule 21
+L08,2026-10-08,2026-12-04,research,Never invent defense-vs-position boosts after seeing results; test first.,Do not invent generic defense-vs-position boosts after seeing results (method doc),dossier: defense measure is information only (walk-forward null)
+L09,2026-11-15,2026-12-03,role,"Role changes (starter out or back, promotion, new QB) drive the biggest misses; flag them.",if there is truly role just changed... we need to adjust... flag it,code: role-change exception; dossier RED flags
+L10,2026-12-04,,process,Deep-dive dossier on every player before any play; answer every RED flag.,massive deep dive research before making plays... look at everything for every player,code: rule 28
+L11,2026-11-15,,availability,"Check trades and team changes, not only the QB.",Keenan Allen is on a brand new team today... That def worries me,"code: team_change_state, validator"
+L12,2026-11-29,,availability,Accurate weather for outdoor games.,Weather. That's important too right?,open: production weather defect; research workflow
+L13,2026-11-23,,research,"Finish, ship or close every problem; never bury research.",You're not allowed to just make shit up and then bury it... Never give up.,reading: handoff open items
+L14,2026-11-19,,research,"Before new research, check whether it was done and whether it was valid.","make sure we haven't done it already, and if we have, dissect it",reading
+L15,2026-11-22,,purpose,SAFE/MODERATE return the bankroll; MEDIUM/HIGH/LOTTERY are the paydays.,the safe and moderate parlays... should give me my money back or more,reading
+L16,2026-12-02,,purpose,His people want big payouts from small stakes: stack validated minus legs.,make really really sharp parlays with '-' money legs which add up to being substantial '+' money parlays,code: rule 26 checks
+L17,2026-12-02,,markets,No legs over +500.,we cannot use these long shot legs that are +500 or more,code: rule 26
+L18,2026-11-04,,markets,No anytime TDs.,(rule 10; week 7 TD legs hit 42%),reading: rule 10
+L19,2026-11-26,,lottery,Lottery: plausible if everything goes to plan; at most two 100-yard rushers.,I only feel comfortable having 2 100 yard+ rushers,reading: rule 14
+L20,2026-11-27,,presentation,"6+ means 6 or more; say receiving yards or receptions, never rec.",It's 6 + meaning he needed 6 or more,reading
+L21,2026-11-22,,presentation,"Team, position and game next to every leg; football reason under each.",I need the team next to the player or the game and position,code: card builder layout
+L22,2026-12-02,,process,"Rules must not pick plays; hard blocks only, frozen through week 16.",having rules decide which plays stay and which ones don't,reading: short-list box
+L23,2026-12-04,,process,The chat is compressed; memory lives in this ledger and the repo.,I've never started a new chat!!! I've stayed here the entire time!!!,this ledger; AGENTS.md pointer
+L24,2026-12-04,,evidence,"Week-7 style legs (QB passing 175-200+, WR/TE receiving 20-40+ at -130 to -300) are the best documented of the season.","Ever since I switched from ChatGPT to you for picks, we haven't had one winning week.",open: proposal 5.1 for his decision

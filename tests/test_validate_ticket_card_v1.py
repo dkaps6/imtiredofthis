@@ -276,10 +276,12 @@ def test_rule28_needs_a_dossier():
 
 
 def test_rule28_unanswered_red_flag_refuses_the_card():
-    # Kelce, week 13: the Rams were the toughest defense on TE1s and the card never said why that was fine
-    e = r28([leg("A", "SAFE", "KELCE", -180)])
-    assert e and "toughest on TE1s" in e[0]
-    assert not r28([leg("A", "SAFE", "KELCE", -180, red_flag_answer="they doubled McBride and he still got 53; KC has no WR1")])
+    # Emmett Johnson, week 13: Walker back from injury, so Johnson's fill-in numbers are not his role
+    e = r28([leg("A", "SAFE", "JOHNSON", -180, market="rush_yards")])
+    assert e and "back from missed games" in e[0]
+    assert not r28([leg("A", "SAFE", "JOHNSON", -180, market="rush_yards",
+                        red_flag_answer="coach says Johnson keeps the early downs; Walker on a pitch count")])
+    assert not r28([leg("A", "SAFE", "KELCE", -180)])     # no RED flags for this player
 
 
 # ---- rule 29 (operator, 2026-12-04): the safer ticket holds the safer number

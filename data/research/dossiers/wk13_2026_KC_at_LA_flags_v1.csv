@@ -1,30 +1,22 @@
 player,team,role,flag,detail
-Patrick Mahomes,KC,QB1,RED,"2 offensive linemen out (Jaylon Moore, Trey Smith): more pressure, more hurried throws and scrambles"
-Patrick Mahomes,KC,QB1,GREEN,LA is among the most generous to QB1s for rush yds (+7.0)
+Patrick Mahomes,KC,QB1,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith): more pressure likely (untested)"
 Kenneth Walker III,KC,RB1,RED,"first game back: his recent team's numbers were without him, workload unknown"
 Kenneth Walker III,KC,RB1,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith)"
-Kenneth Walker III,KC,RB1,RED,LA is #3 toughest on RB1s for rush yds (-16.3): James Cook 111 vs 112; Omarion Hampton 20 vs 67; Cam Skattebo 36 vs 67; Tyler Allgeier 14 vs 41
 Emmett Johnson,KC,RB2,RED,teammate Kenneth Walker III (RB1) is back from missed games: less work
 Emmett Johnson,KC,RB2,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith)"
-Travis Kelce,KC,TE1,RED,"2 offensive linemen out (Jaylon Moore, Trey Smith): tight ends often stay in to block, fewer routes"
-Travis Kelce,KC,TE1,RED,LA is #2 toughest on TE1s for rec yds (-8.4): Brock Bowers 73 vs 81; Trey McBride 37 vs 62; Trey McBride 53 vs 61; Isaiah Likely 33 vs 59
+Travis Kelce,KC,TE1,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith): tight ends may stay in to block (untested)"
 Noah Gray,KC,TE2,RED,snap share dropped: last game 58% vs 71% before
-Noah Gray,KC,TE2,RED,"2 offensive linemen out (Jaylon Moore, Trey Smith): tight ends often stay in to block, fewer routes"
+Noah Gray,KC,TE2,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith): tight ends may stay in to block (untested)"
 Jake Briningstool,KC,TE3,RED,snap share dropped: last game 13% vs 29% before
-Jake Briningstool,KC,TE3,RED,"2 offensive linemen out (Jaylon Moore, Trey Smith): tight ends often stay in to block, fewer routes"
+Jake Briningstool,KC,TE3,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith): tight ends may stay in to block (untested)"
 Rashee Rice,KC,WR1,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith)"
-Rashee Rice,KC,WR1,RED,LA is #4 toughest on WR1s for rec yds (-14.7): Matthew Golden 39 vs 84; Malik Nabers 1 vs 84; Michael Wilson 32 vs 65; Khalil Shakir 80 vs 49
-Rashee Rice,KC,WR1,RED,LA is #3 toughest on WR1s for catches (-1.5): Malik Nabers 1 vs 7; Michael Wilson 4 vs 6; Matthew Golden 1 vs 6; Stefon Diggs 3 vs 5
 Josh Downs,KC,WR2,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith)"
 Xavier Worthy,KC,WR3,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith)"
 Cyrus Allen,KC,WR4,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith)"
 Andrew Armstrong,KC,WR5,RED,snap share dropped: last game 9% vs 29% before
 Andrew Armstrong,KC,WR5,NOTE,"2 offensive linemen out (Jaylon Moore, Trey Smith)"
-Andrew Armstrong,KC,WR5,RED,LA is #2 toughest on WR5s for catches (-0.8): Skyy Moore 0 vs 1; Simi Fehoko 0 vs 1; Derius Davis 0 vs 0
-Matthew Stafford,LA,QB1,GREEN,KC is among the most generous to QB1s for rush yds (+6.5)
 Kyren Williams,LA,RB2,RED,snap share dropped: last game 49% vs 61% before
 Kyren Williams,LA,RB2,NOTE,practice: Limited Participation in Practice
 Tyler Higbee,LA,TE1,RED,snap share dropped: last game 51% vs 77% before
-Colby Parkinson,LA,TE2,GREEN,KC is among the most generous to TE2s for rec yds (+7.2)
 Davis Allen,LA,TE3,RED,snap share dropped: last game 21% vs 66% before
 Tutu Atwell,LA,WR2,RED,snap share dropped: last game 8% vs 36% before

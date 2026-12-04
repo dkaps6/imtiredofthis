@@ -1,0 +1,1312 @@
+week,role,stat,player,opp,def_diff,def_rank,n_def,outcome,bucket
+5,TE1,receiving_yards,Gunnar Helm,HOU,1.0,19,32,-15.0,middle
+5,TE1,receiving_yards,Harold Fannin Jr.,NYJ,-1.0,17,32,-34.25,middle
+5,TE1,receiving_yards,Tyler Higbee,BUF,0.16666666666666666,18,32,36.0,middle
+5,TE1,receiving_yards,Hunter Henry,LV,-37.25,2,32,10.75,toughest 5
+5,TE1,receiving_yards,Dalton Schultz,TEN,-23.0,8,32,-23.5,middle
+5,TE1,receiving_yards,Juwan Johnson,MIN,8.333333333333334,25,32,-42.0,middle
+5,TE1,receiving_yards,George Kittle,SEA,7.5,24,32,-37.0,middle
+5,TE1,receiving_yards,Mark Andrews,ATL,-8.5,15,32,-9.25,middle
+5,TE1,receiving_yards,Mike Gesicki,MIA,34.666666666666664,29,32,-47.666666666666664,most generous 5
+5,TE1,receiving_yards,Evan Engram,LAC,-24.5,7,32,38.5,middle
+5,TE1,receiving_yards,Kyle Pitts,BAL,-6.25,16,32,25.25,middle
+5,TE1,receiving_yards,T.J. Hockenson,NO,1.5,20,32,-41.75,middle
+5,TE1,receiving_yards,Isaiah Likely,WAS,29.333333333333332,28,32,46.5,most generous 5
+5,TE1,receiving_yards,Jake Ferguson,TB,-8.833333333333334,14,32,-1.75,middle
+5,TE1,receiving_yards,Pat Freiermuth,IND,9.75,26,32,12.75,middle
+5,TE1,receiving_yards,Greg Dulcich,CIN,65.5,32,32,7.0,most generous 5
+5,TE1,receiving_yards,Trey McBride,DET,54.333333333333336,31,32,5.5,most generous 5
+5,TE1,receiving_yards,Sam LaPorta,ARI,5.833333333333333,23,32,31.0,middle
+5,TE1,receiving_yards,Cade Otton,DAL,-25.666666666666668,5,32,-14.25,toughest 5
+5,TE1,receiving_yards,AJ Barner,SF,39.0,30,32,-5.5,most generous 5
+5,TE1,receiving_yards,Dalton Kincaid,LA,-9.0,13,32,-60.5,middle
+5,TE1,receiving_yards,Brenton Strange,PHI,3.5,21,32,26.25,middle
+5,TE1,receiving_yards,Tucker Kraft,CHI,-48.5,1,32,27.0,toughest 5
+5,TE1,receiving_yards,Oronde Gadsden II,DEN,-28.75,3,32,-21.5,toughest 5
+5,TE1,receiving_yards,Colston Loveland,GB,-22.75,9,32,-3.75,middle
+5,TE1,receiving_yards,Tyler Warren,PIT,-9.5,12,32,50.5,middle
+5,TE1,receiving_yards,Kenyon Sadiq,CLE,3.5,22,32,-32.75,middle
+5,WR1,receiving_yards,KC Concepcion,NYJ,-25.166666666666668,12,32,-31.0,middle
+5,WR1,receiving_yards,Tre Harris,DEN,43.333333333333336,30,32,-36.25,most generous 5
+5,WR1,receiving_yards,Matthew Golden,CHI,-55.0,3,32,54.5,toughest 5
+5,WR1,receiving_yards,Davante Adams,BUF,36.666666666666664,28,32,-46.5,most generous 5
+5,WR1,receiving_yards,Mike Evans,SEA,6.25,20,32,59.75,middle
+5,WR1,receiving_yards,Justin Jefferson,NO,-32.5,7,32,19.333333333333336,middle
+5,WR1,receiving_yards,CeeDee Lamb,TB,-33.25,6,32,-115.5,middle
+5,WR1,receiving_yards,Amon-Ra St. Brown,ARI,67.66666666666667,32,32,-6.75,most generous 5
+5,WR1,receiving_yards,DK Metcalf,IND,-5.166666666666667,17,32,-41.25,middle
+5,WR1,receiving_yards,Terry McLaurin,NYG,41.333333333333336,29,32,15.0,most generous 5
+5,WR1,receiving_yards,Garrett Wilson,CLE,32.25,26,32,36.5,middle
+5,WR1,receiving_yards,Romeo Doubs,LV,18.5,22,32,-34.75,middle
+5,WR1,receiving_yards,Tee Higgins,MIA,-10.666666666666666,15,32,-78.25,middle
+5,WR1,receiving_yards,Jaylen Waddle,LAC,-59.75,2,32,-27.25,toughest 5
+5,WR1,receiving_yards,Michael Wilson,DET,53.0,31,32,-34.5,most generous 5
+5,WR1,receiving_yards,Parker Washington,PHI,-32.0,8,32,67.0,middle
+5,WR1,receiving_yards,Drake London,BAL,6.0,19,32,25.5,middle
+5,WR1,receiving_yards,Chris Olave,MIN,19.0,23,32,-76.75,middle
+5,WR1,receiving_yards,Khalil Shakir,LA,-59.833333333333336,1,32,36.0,toughest 5
+5,WR1,receiving_yards,Zay Flowers,ATL,35.75,27,32,-64.33333333333333,middle
+5,WR1,receiving_yards,Malik Nabers,WAS,-14.5,14,32,69.0,middle
+5,WR1,receiving_yards,Jaxon Smith-Njigba,SF,-8.333333333333334,16,32,-18.25,middle
+5,WR1,receiving_yards,Tre Tucker,NE,-27.0,10,32,-17.25,middle
+5,WR1,receiving_yards,Dontayvion Wicks,JAX,-26.333333333333332,11,32,13.75,middle
+5,WR1,receiving_yards,Malik Washington,CIN,-37.833333333333336,5,32,-11.75,toughest 5
+5,WR1,receiving_yards,Josh Downs,PIT,-2.6666666666666665,18,32,-3.5,middle
+5,WR1,receiving_yards,Emeka Egbuka,DAL,13.0,21,32,-0.5,middle
+5,WR1,receiving_yards,Carnell Tate,HOU,20.333333333333332,24,32,-61.0,middle
+5,WR1,receiving_yards,Luther Burden III,GB,28.166666666666668,25,32,-7.75,middle
+5,WR2,receiving_yards,Chris Bell,CIN,0.75,19,32,-23.0,middle
+5,WR2,receiving_yards,Isaac TeSlaa,ARI,-4.333333333333333,13,32,-46.75,middle
+5,WR2,receiving_yards,Keenan Allen,PIT,5.333333333333333,22,32,11.666666666666664,middle
+5,WR2,receiving_yards,Jakobi Meyers,PHI,-30.5,4,32,-4.25,toughest 5
+5,WR2,receiving_yards,Kendrick Bourne,DET,-19.25,7,32,34.0,middle
+5,WR2,receiving_yards,Chris Godwin Jr.,DAL,-14.0,11,32,1.5,middle
+5,WR2,receiving_yards,Courtland Sutton,LAC,44.166666666666664,32,32,-3.5,most generous 5
+5,WR2,receiving_yards,Deebo Samuel Sr.,SEA,-39.25,1,32,-25.25,toughest 5
+5,WR2,receiving_yards,Cody White,NE,0.16666666666666666,17,32,28.0,middle
+5,WR2,receiving_yards,Rashid Shaheed,SF,-31.5,3,32,4.75,toughest 5
+5,WR2,receiving_yards,Jahan Dotson,BAL,9.333333333333334,23,32,30.25,middle
+5,WR2,receiving_yards,Rashod Bateman,ATL,19.833333333333332,27,32,19.25,middle
+5,WR2,receiving_yards,Ja'Marr Chase,MIA,-22.0,6,32,24.0,middle
+5,WR2,receiving_yards,Xavier Hutchinson,TEN,3.5,21,32,23.5,middle
+5,WR2,receiving_yards,DeMario Douglas,LV,0.6666666666666666,18,32,44.5,middle
+5,WR2,receiving_yards,George Pickens,TB,16.0,26,32,73.75,middle
+5,WR2,receiving_yards,Wan'Dale Robinson,HOU,13.25,25,32,22.25,middle
+5,WR2,receiving_yards,Christian Watson,CHI,-6.166666666666667,12,32,60.25,middle
+5,WR2,receiving_yards,Keon Coleman,LA,10.5,24,32,-47.25,middle
+5,WR2,receiving_yards,Devaughn Vele,MIN,-16.5,9,32,-30.5,middle
+5,WR2,receiving_yards,Isaiah Williams,CLE,-27.166666666666668,5,32,-17.75,toughest 5
+5,WR2,receiving_yards,Roman Wilson,IND,1.5,20,32,-47.0,middle
+5,WR2,receiving_yards,Rome Odunze,GB,-15.0,10,32,-18.25,middle
+5,WR2,receiving_yards,Malachi Fields,WAS,-16.833333333333332,8,32,-11.5,middle
+5,WR2,receiving_yards,Denzel Boston,NYJ,-36.0,2,32,-25.0,toughest 5
+5,WR2,receiving_yards,Antonio Williams,NYG,-1.0,15,32,0.0,middle
+5,WR2,receiving_yards,Makai Lemon,JAX,38.666666666666664,31,32,26.75,most generous 5
+5,RB1,rushing_yards,Omarion Hampton,DEN,0.16666666666666666,15,32,-26.5,middle
+5,RB1,rushing_yards,Cam Skattebo,WAS,-17.5,8,32,0.25,middle
+5,RB1,rushing_yards,Bhayshul Tuten,PHI,9.666666666666666,21,32,2.75,middle
+5,RB1,rushing_yards,Quinshon Judkins,NYJ,17.166666666666668,27,32,-0.25,middle
+5,RB1,rushing_yards,Derrick Henry,ATL,-27.25,6,32,8.5,middle
+5,RB1,rushing_yards,J.K. Dobbins,LAC,22.666666666666668,28,32,27.75,most generous 5
+5,RB1,rushing_yards,D'Andre Swift,GB,39.5,30,32,-34.75,most generous 5
+5,RB1,rushing_yards,Christian McCaffrey,SEA,-11.166666666666666,12,32,13.5,middle
+5,RB1,rushing_yards,Aaron Jones,NO,0.6666666666666666,16,32,38.75,middle
+5,RB1,rushing_yards,Alvin Kamara,MIN,-27.5,5,32,-12.666666666666668,toughest 5
+5,RB1,rushing_yards,Javonte Williams,TB,-28.166666666666668,4,32,-12.75,toughest 5
+5,RB1,rushing_yards,Tony Pollard,HOU,5.666666666666667,18,32,-3.25,middle
+5,RB1,rushing_yards,Jonathan Taylor,PIT,10.666666666666666,22,32,-43.25,middle
+5,RB1,rushing_yards,David Montgomery,TEN,-9.5,13,32,-20.75,middle
+5,RB1,rushing_yards,Kyren Williams,BUF,-17.0,9,32,-24.5,middle
+5,RB1,rushing_yards,James Cook,LA,-16.5,10,32,5.75,middle
+5,RB1,rushing_yards,Chase Brown,MIA,-18.166666666666668,7,32,-12.75,middle
+5,RB1,rushing_yards,Jaylen Warren,IND,-5.0,14,32,23.75,middle
+5,RB1,rushing_yards,Bucky Irving,DAL,12.833333333333334,24,32,104.75,middle
+5,RB1,rushing_yards,Bijan Robinson,BAL,15.5,26,32,-37.5,middle
+5,RB1,rushing_yards,Braelon Allen,CLE,12.666666666666666,23,32,86.0,middle
+5,RB1,rushing_yards,Emanuel Wilson,SF,-14.75,11,32,13.5,middle
+5,RB1,rushing_yards,Jahmyr Gibbs,ARI,4.0,17,32,62.75,middle
+5,RB1,rushing_yards,Jacory Croskey-Merritt,NYG,7.5,19,32,42.75,middle
+5,RB1,rushing_yards,Will Shipley,JAX,-34.5,2,32,-6.75,toughest 5
+5,RB1,rushing_yards,Kaleb Johnson,CHI,50.333333333333336,31,32,6.0,most generous 5
+5,RB1,rushing_yards,Ollie Gordon II,CIN,14.833333333333334,25,32,38.666666666666664,middle
+5,RB1,rushing_yards,Ashton Jeanty,NE,-44.166666666666664,1,32,-39.0,toughest 5
+5,RB1,rushing_yards,TreVeyon Henderson,LV,63.5,32,32,-25.0,most generous 5
+5,RB1,rushing_yards,Jeremiyah Love,DET,37.5,29,32,-33.75,most generous 5
+5,RB1,receiving_yards,Omarion Hampton,DEN,-4.666666666666667,15,32,-1.25,middle
+5,RB1,receiving_yards,Cam Skattebo,WAS,-6.5,10,32,-4.75,middle
+5,RB1,receiving_yards,Bhayshul Tuten,PHI,-5.333333333333333,13,32,10.5,middle
+5,RB1,receiving_yards,Quinshon Judkins,NYJ,-3.1666666666666665,17,32,-18.0,middle
+5,RB1,receiving_yards,Derrick Henry,ATL,-10.25,7,32,7.0,middle
+5,RB1,receiving_yards,J.K. Dobbins,LAC,-1.5,19,32,2.0,middle
+5,RB1,receiving_yards,D'Andre Swift,GB,3.5,24,32,9.0,middle
+5,RB1,receiving_yards,Christian McCaffrey,SEA,-5.0,14,32,-15.5,middle
+5,RB1,receiving_yards,Aaron Jones,NO,-0.16666666666666666,21,32,-13.0,middle
+5,RB1,receiving_yards,Alvin Kamara,MIN,27.75,29,32,-21.666666666666664,most generous 5
+5,RB1,receiving_yards,Javonte Williams,TB,15.833333333333334,28,32,-2.25,most generous 5
+5,RB1,receiving_yards,Tony Pollard,HOU,-15.333333333333334,3,32,-6.0,toughest 5
+5,RB1,receiving_yards,Jonathan Taylor,PIT,-7.333333333333333,9,32,19.75,middle
+5,RB1,receiving_yards,David Montgomery,TEN,11.333333333333334,27,32,-16.75,middle
+5,RB1,receiving_yards,Kyren Williams,BUF,-0.75,20,32,-16.25,middle
+5,RB1,receiving_yards,James Cook,LA,-3.1666666666666665,18,32,1.0,middle
+5,RB1,receiving_yards,Chase Brown,MIA,-3.8333333333333335,16,32,-4.75,middle
+5,RB1,receiving_yards,Jaylen Warren,IND,28.666666666666668,30,32,51.25,most generous 5
+5,RB1,receiving_yards,Bucky Irving,DAL,-8.0,8,32,-5.25,middle
+5,RB1,receiving_yards,Bijan Robinson,BAL,-12.5,5,32,2.0,toughest 5
+5,RB1,receiving_yards,Braelon Allen,CLE,1.8333333333333333,22,32,-4.75,middle
+5,RB1,receiving_yards,Emanuel Wilson,SF,6.0,25,32,1.25,middle
+5,RB1,receiving_yards,Jahmyr Gibbs,ARI,-10.75,6,32,9.25,middle
+5,RB1,receiving_yards,Jacory Croskey-Merritt,NYG,-20.5,1,32,-10.0,toughest 5
+5,RB1,receiving_yards,Will Shipley,JAX,29.0,31,32,1.0,most generous 5
+5,RB1,receiving_yards,Kaleb Johnson,CHI,-13.333333333333334,4,32,-2.5,toughest 5
+5,RB1,receiving_yards,Ollie Gordon II,CIN,7.833333333333333,26,32,-4.666666666666667,middle
+5,RB1,receiving_yards,Ashton Jeanty,NE,2.8333333333333335,23,32,8.75,middle
+5,RB1,receiving_yards,TreVeyon Henderson,LV,-6.5,11,32,14.0,middle
+5,RB1,receiving_yards,Jeremiyah Love,DET,-6.25,12,32,-9.0,middle
+5,QB1,passing_yards,Cam Ward,HOU,-10.666666666666666,15,32,-11.5,middle
+5,QB1,passing_yards,Jared Goff,ARI,44.5,25,32,-32.5,middle
+5,QB1,passing_yards,Jacoby Brissett,DET,65.83333333333333,29,32,87.5,most generous 5
+5,QB1,passing_yards,Geno Smith,CLE,21.25,21,32,-43.5,middle
+5,QB1,passing_yards,Dak Prescott,TB,0.25,18,32,49.75,middle
+5,QB1,passing_yards,Kyler Murray,NO,-15.0,13,32,84.66666666666666,middle
+5,QB1,passing_yards,Josh Allen,LA,-90.25,4,32,-49.75,toughest 5
+5,QB1,passing_yards,Sam Darnold,SF,58.666666666666664,27,32,8.333333333333343,middle
+5,QB1,passing_yards,Kirk Cousins,NE,-35.833333333333336,9,32,-13.5,middle
+5,QB1,passing_yards,Jameis Winston,WAS,-53.0,6,32,166.33333333333334,middle
+5,QB1,passing_yards,Aaron Rodgers,IND,-18.25,12,32,-14.75,middle
+5,QB1,passing_yards,Matthew Stafford,BUF,29.166666666666668,24,32,85.75,middle
+5,QB1,passing_yards,Justin Herbert,DEN,-7.166666666666667,16,32,-83.0,middle
+5,QB1,passing_yards,Deshaun Watson,NYJ,-105.0,2,32,-58.75,toughest 5
+5,QB1,passing_yards,Jordan Love,CHI,-95.25,3,32,106.75,toughest 5
+5,QB1,passing_yards,Trevor Lawrence,PHI,-30.0,10,32,120.25,middle
+5,QB1,passing_yards,Daniel Jones,PIT,5.166666666666667,20,32,78.5,middle
+5,QB1,passing_yards,Brock Purdy,SEA,-74.0,5,32,-62.75,toughest 5
+5,QB1,passing_yards,Joe Burrow,MIA,-14.0,14,32,-102.75,middle
+5,QB1,passing_yards,Jalen Hurts,JAX,77.33333333333333,32,32,41.75,most generous 5
+5,QB1,passing_yards,Malik Willis,CIN,62.166666666666664,28,32,-41.0,most generous 5
+5,QB1,passing_yards,Drake Maye,LV,-39.5,8,32,160.5,middle
+5,QB1,passing_yards,C.J. Stroud,TEN,76.25,31,32,-24.25,most generous 5
+5,QB1,passing_yards,Bo Nix,LAC,-50.0,7,32,-81.75,middle
+5,QB1,passing_yards,Tyler Shough,MIN,-118.5,1,32,-204.75,toughest 5
+6,TE1,receiving_yards,Kenyon Sadiq,NE,-22.0,3,32,-17.2,toughest 5
+6,TE1,receiving_yards,Harold Fannin Jr.,BAL,-1.416666666666666,21,32,-22.4,middle
+6,TE1,receiving_yards,Hunter Henry,NYJ,-15.083333333333336,7,32,12.600000000000001,middle
+6,TE1,receiving_yards,Tyler Higbee,ARI,11.416666666666668,26,32,-34.0,middle
+6,TE1,receiving_yards,Dallas Goedert,CAR,9.666666666666666,25,32,21.333333333333336,middle
+6,TE1,receiving_yards,Darren Waller,PHI,8.291666666666668,24,32,-37.0,middle
+6,TE1,receiving_yards,Travis Kelce,LAC,3.25,23,32,-8.5,middle
+6,TE1,receiving_yards,Dalton Schultz,JAX,-9.166666666666664,10,32,-15.799999999999997,middle
+6,TE1,receiving_yards,Mark Andrews,CLE,-6.083333333333334,14,32,-31.4,middle
+6,TE1,receiving_yards,Evan Engram,SEA,-13.222222222222221,8,32,-11.2,middle
+6,TE1,receiving_yards,George Kittle,WAS,31.416666666666664,30,32,15.399999999999999,most generous 5
+6,TE1,receiving_yards,Isaiah Likely,NO,-8.999999999999998,11,32,42.2,middle
+6,TE1,receiving_yards,Juwan Johnson,NYG,-2.7222222222222214,20,32,-49.6,middle
+6,TE1,receiving_yards,Kyle Pitts,CHI,-4.5,16,32,38.2,middle
+6,TE1,receiving_yards,Tucker Kraft,DAL,-18.416666666666664,5,32,-5.399999999999999,toughest 5
+6,TE1,receiving_yards,Pat Freiermuth,TB,-3.416666666666666,18,32,-22.799999999999997,middle
+6,TE1,receiving_yards,Cade Otton,PIT,13.166666666666666,27,32,-32.4,middle
+6,TE1,receiving_yards,AJ Barner,DEN,-19.333333333333332,4,32,-8.399999999999999,toughest 5
+6,TE1,receiving_yards,Jake Ferguson,GB,-11.0,9,32,-7.399999999999999,middle
+6,TE1,receiving_yards,Daniel Bellinger,IND,17.333333333333332,28,32,-6.0,most generous 5
+6,TE1,receiving_yards,Trey McBride,LA,-23.083333333333332,2,32,-8.600000000000001,toughest 5
+6,TE1,receiving_yards,Brenton Strange,HOU,-7.111111111111112,12,32,-3.0,middle
+6,TE1,receiving_yards,Chig Okonkwo,SF,-3.2222222222222228,19,32,42.0,middle
+6,TE1,receiving_yards,Dalton Kincaid,LV,-16.88888888888889,6,32,-17.4,middle
+6,TE1,receiving_yards,Brock Bowers,BUF,3.208333333333332,22,32,-34.0,middle
+6,TE1,receiving_yards,Colston Loveland,ATL,-7.041666666666668,13,32,43.0,middle
+6,TE1,receiving_yards,Oronde Gadsden II,KC,-5.333333333333332,15,32,-0.1999999999999993,middle
+6,WR1,receiving_yards,Tetairoa McMillan,PHI,4.666666666666664,19,32,-10.25,middle
+6,WR1,receiving_yards,Xavier Worthy,LAC,-51.666666666666664,2,32,39.75,toughest 5
+6,WR1,receiving_yards,Denzel Boston,BAL,27.583333333333332,29,32,-51.0,most generous 5
+6,WR1,receiving_yards,Matthew Golden,DAL,6.388888888888889,21,32,24.599999999999994,middle
+6,WR1,receiving_yards,Jaylen Waddle,SEA,8.958333333333334,23,32,-16.799999999999997,middle
+6,WR1,receiving_yards,Stefon Diggs,SF,-2.333333333333334,13,32,1.5,middle
+6,WR1,receiving_yards,Keenan Allen,TEN,-1.25,14,32,45.75,middle
+6,WR1,receiving_yards,Mike Evans,WAS,23.0,27,32,28.799999999999997,middle
+6,WR1,receiving_yards,Khalil Shakir,LV,5.541666666666664,20,32,-17.200000000000003,middle
+6,WR1,receiving_yards,CeeDee Lamb,GB,13.16666666666667,25,32,-31.400000000000006,middle
+6,WR1,receiving_yards,Nico Collins,JAX,-17.958333333333336,10,32,-9.0,middle
+6,WR1,receiving_yards,DK Metcalf,TB,-62.0,1,32,48.0,toughest 5
+6,WR1,receiving_yards,Chris Olave,NYG,42.04166666666667,32,32,-64.4,most generous 5
+6,WR1,receiving_yards,Drake London,CHI,0.16666666666666904,15,32,-35.599999999999994,middle
+6,WR1,receiving_yards,DeVonta Smith,CAR,-40.77777777777778,3,32,-3.3333333333333286,toughest 5
+6,WR1,receiving_yards,Romeo Doubs,NYJ,-27.999999999999996,8,32,-1.7999999999999972,middle
+6,WR1,receiving_yards,Garrett Wilson,NE,-28.041666666666664,7,32,-30.799999999999997,middle
+6,WR1,receiving_yards,Tre Tucker,BUF,8.083333333333332,22,32,42.2,middle
+6,WR1,receiving_yards,Michael Wilson,LA,-34.916666666666664,4,32,-25.6,toughest 5
+6,WR1,receiving_yards,Parker Washington,HOU,16.083333333333332,26,32,-6.400000000000006,middle
+6,WR1,receiving_yards,Jaxon Smith-Njigba,DEN,11.833333333333332,24,32,17.400000000000006,middle
+6,WR1,receiving_yards,Quentin Johnston,KC,-22.555555555555557,9,32,30.0,middle
+6,WR1,receiving_yards,Malik Nabers,NO,-4.833333333333333,12,32,99.2,middle
+6,WR1,receiving_yards,Luther Burden III,ATL,2.444444444444443,17,32,41.8,middle
+6,WR1,receiving_yards,Zay Flowers,CLE,36.77777777777778,30,32,-35.25,most generous 5
+6,WR1,receiving_yards,Emeka Egbuka,PIT,2.583333333333334,18,32,9.600000000000001,middle
+6,WR1,receiving_yards,Puka Nacua,ARI,40.0,31,32,-32.33333333333333,most generous 5
+6,WR1,receiving_yards,Carnell Tate,IND,-17.25,11,32,15.200000000000003,middle
+6,WR2,receiving_yards,Keon Coleman,LV,14.333333333333332,25,32,14.200000000000003,middle
+6,WR2,receiving_yards,Ladd McConkey,KC,-0.75,17,32,-28.75,middle
+6,WR2,receiving_yards,Jalen Royals,LAC,31.708333333333336,30,32,19.75,most generous 5
+6,WR2,receiving_yards,Darnell Mooney,NO,21.333333333333336,28,32,-21.8,most generous 5
+6,WR2,receiving_yards,Davante Adams,ARI,-21.25,3,32,-49.2,toughest 5
+6,WR2,receiving_yards,Jalen Nailor,BUF,-2.2777777777777786,15,32,-8.333333333333332,middle
+6,WR2,receiving_yards,Kendrick Bourne,LA,-9.166666666666666,13,32,2.5,middle
+6,WR2,receiving_yards,Jakobi Meyers,HOU,15.333333333333336,27,32,42.6,middle
+6,WR2,receiving_yards,Cooper Kupp,DEN,32.388888888888886,31,32,24.2,most generous 5
+6,WR2,receiving_yards,Chris Godwin Jr.,PIT,6.416666666666668,21,32,1.2000000000000028,middle
+6,WR2,receiving_yards,Courtland Sutton,SEA,-11.333333333333332,11,32,-1.8000000000000007,middle
+6,WR2,receiving_yards,Dontayvion Wicks,CAR,2.3333333333333335,18,32,-28.0,middle
+6,WR2,receiving_yards,Rashod Bateman,CLE,-24.125,2,32,-46.6,toughest 5
+6,WR2,receiving_yards,George Pickens,GB,-19.166666666666668,5,32,2.0,toughest 5
+6,WR2,receiving_yards,Terry McLaurin,SF,-14.722222222222223,8,32,-23.75,middle
+6,WR2,receiving_yards,Josh Downs,TEN,6.333333333333334,20,32,-9.799999999999997,middle
+6,WR2,receiving_yards,Xavier Hutchinson,JAX,40.375,32,32,-36.2,most generous 5
+6,WR2,receiving_yards,Wan'Dale Robinson,IND,-17.61111111111111,6,32,-13.200000000000003,middle
+6,WR2,receiving_yards,Christian Watson,DAL,-12.458333333333332,9,32,-30.799999999999997,middle
+6,WR2,receiving_yards,DeMario Douglas,NYJ,-33.58333333333333,1,32,56.6,toughest 5
+6,WR2,receiving_yards,Jahan Dotson,CHI,15.33333333333333,26,32,57.2,middle
+6,WR2,receiving_yards,Rome Odunze,ATL,11.291666666666668,24,32,-15.600000000000001,middle
+6,WR2,receiving_yards,Jalen Coker,PHI,-11.222222222222223,12,32,23.0,middle
+6,WR2,receiving_yards,Devaughn Vele,NYG,-1.25,16,32,-8.399999999999999,middle
+6,WR2,receiving_yards,KC Concepcion,BAL,8.166666666666668,22,32,7.199999999999999,middle
+6,WR2,receiving_yards,Germie Bernard,TB,26.958333333333336,29,32,52.0,most generous 5
+6,RB1,rushing_yards,Ashton Jeanty,BUF,-15.958333333333334,8,32,-36.2,middle
+6,RB1,rushing_yards,Braelon Allen,NE,-36.583333333333336,1,32,30.799999999999997,toughest 5
+6,RB1,rushing_yards,MarShawn Lloyd,DAL,28.083333333333336,30,32,-12.399999999999999,most generous 5
+6,RB1,rushing_yards,Bhayshul Tuten,HOU,7.083333333333336,19,32,-30.799999999999997,middle
+6,RB1,rushing_yards,Woody Marks,JAX,-21.25,4,32,26.2,toughest 5
+6,RB1,rushing_yards,Omarion Hampton,KC,18.500000000000004,25,32,-36.2,middle
+6,RB1,rushing_yards,Christian McCaffrey,WAS,-17.0,7,32,6.799999999999997,middle
+6,RB1,rushing_yards,Tony Pollard,IND,-3.458333333333334,17,32,21.4,middle
+6,RB1,rushing_yards,Derrick Henry,CLE,21.208333333333332,26,32,-37.2,middle
+6,RB1,rushing_yards,James Cook,LV,35.208333333333336,32,32,-11.400000000000006,most generous 5
+6,RB1,rushing_yards,Rachaad White,SF,-11.0,11,32,-2.5,middle
+6,RB1,rushing_yards,Tyler Allgeier,LA,-17.458333333333332,6,32,14.2,middle
+6,RB1,rushing_yards,Chuba Hubbard,PHI,12.250000000000002,22,32,43.5,middle
+6,RB1,rushing_yards,J.K. Dobbins,SEA,-3.666666666666666,16,32,-4.799999999999997,middle
+6,RB1,rushing_yards,Jonathan Taylor,TEN,-12.916666666666664,10,32,14.400000000000006,middle
+6,RB1,rushing_yards,D'Andre Swift,ATL,-8.75,12,32,-26.799999999999997,middle
+6,RB1,rushing_yards,Jaylen Warren,TB,-26.666666666666668,3,32,-32.0,toughest 5
+6,RB1,rushing_yards,Kenneth Walker III,LAC,24.916666666666668,28,32,-6.25,most generous 5
+6,RB1,rushing_yards,Javonte Williams,GB,11.555555555555555,20,32,-14.200000000000003,middle
+6,RB1,rushing_yards,Kyren Williams,ARI,30.222222222222218,31,32,-18.599999999999994,most generous 5
+6,RB1,rushing_yards,Rhamondre Stevenson,NYJ,3.583333333333333,18,32,-9.399999999999999,middle
+6,RB1,rushing_yards,Najee Harris,NO,11.666666666666666,21,32,-22.25,middle
+6,RB1,rushing_yards,Jaleel McLaughlin,BAL,-4.666666666666667,14,32,30.666666666666664,middle
+6,RB1,rushing_yards,Emanuel Wilson,DEN,-6.583333333333334,13,32,1.7999999999999972,middle
+6,RB1,rushing_yards,Bijan Robinson,CHI,25.708333333333336,29,32,-55.0,most generous 5
+6,RB1,rushing_yards,Kendre Miller,NYG,24.66666666666667,27,32,49.25,middle
+6,RB1,rushing_yards,Bucky Irving,PIT,-3.833333333333334,15,32,-35.2,middle
+6,RB1,receiving_yards,Ashton Jeanty,BUF,-8.749999999999998,5,32,-7.0,toughest 5
+6,RB1,receiving_yards,Braelon Allen,NE,-1.0000000000000004,18,32,22.2,middle
+6,RB1,receiving_yards,MarShawn Lloyd,DAL,-2.083333333333333,15,32,-11.0,middle
+6,RB1,receiving_yards,Bhayshul Tuten,HOU,-13.75,3,32,32.4,toughest 5
+6,RB1,receiving_yards,Woody Marks,JAX,13.25,29,32,14.2,most generous 5
+6,RB1,receiving_yards,Omarion Hampton,KC,29.833333333333332,31,32,14.0,most generous 5
+6,RB1,receiving_yards,Christian McCaffrey,WAS,-11.583333333333332,4,32,25.6,toughest 5
+6,RB1,receiving_yards,Tony Pollard,IND,35.458333333333336,32,32,-4.8,most generous 5
+6,RB1,receiving_yards,Derrick Henry,CLE,-4.333333333333332,11,32,-10.4,middle
+6,RB1,receiving_yards,James Cook,LV,-2.541666666666667,14,32,51.8,middle
+6,RB1,receiving_yards,Rachaad White,SF,2.7777777777777772,25,32,16.75,middle
+6,RB1,receiving_yards,Tyler Allgeier,LA,-0.625,19,32,1.1999999999999993,middle
+6,RB1,receiving_yards,Chuba Hubbard,PHI,1.9166666666666656,23,32,-20.0,middle
+6,RB1,receiving_yards,J.K. Dobbins,SEA,-6.5,10,32,0.5999999999999996,middle
+6,RB1,receiving_yards,Jonathan Taylor,TEN,3.9166666666666665,27,32,35.8,middle
+6,RB1,receiving_yards,D'Andre Swift,ATL,7.416666666666666,28,32,3.1999999999999993,most generous 5
+6,RB1,receiving_yards,Jaylen Warren,TB,15.083333333333334,30,32,-18.0,most generous 5
+6,RB1,receiving_yards,Kenneth Walker III,LAC,-1.7499999999999993,16,32,-10.0,middle
+6,RB1,receiving_yards,Javonte Williams,GB,0.7777777777777771,22,32,-9.8,middle
+6,RB1,receiving_yards,Kyren Williams,ARI,-4.000000000000001,12,32,-23.0,middle
+6,RB1,receiving_yards,Rhamondre Stevenson,NYJ,-7.083333333333333,9,32,-22.2,middle
+6,RB1,receiving_yards,Najee Harris,NO,-8.25,6,32,-1.25,middle
+6,RB1,receiving_yards,Jaleel McLaughlin,BAL,0.6666666666666666,21,32,14.0,middle
+6,RB1,receiving_yards,Emanuel Wilson,DEN,-1.6666666666666674,17,32,-10.0,middle
+6,RB1,receiving_yards,Bijan Robinson,CHI,-7.875,7,32,-38.4,middle
+6,RB1,receiving_yards,Kendre Miller,NYG,-14.249999999999998,2,32,-3.75,toughest 5
+6,RB1,receiving_yards,Bucky Irving,PIT,2.25,24,32,-11.2,middle
+6,QB1,passing_yards,Jayden Daniels,SF,21.291666666666664,19,32,147.0,middle
+6,QB1,passing_yards,Michael Penix Jr.,CHI,-7.111111111111114,14,32,-14.666666666666657,middle
+6,QB1,passing_yards,Drake Maye,NYJ,-92.11111111111113,2,32,-10.599999999999994,toughest 5
+6,QB1,passing_yards,Cam Ward,IND,-10.388888888888877,13,32,-77.19999999999999,middle
+6,QB1,passing_yards,Jacoby Brissett,LA,-55.555555555555564,5,32,-4.0,toughest 5
+6,QB1,passing_yards,Dak Prescott,GB,39.66666666666666,27,32,-18.19999999999999,middle
+6,QB1,passing_yards,Jameis Winston,NO,4.5,16,32,-49.25,middle
+6,QB1,passing_yards,Kirk Cousins,BUF,28.833333333333336,25,32,59.19999999999999,middle
+6,QB1,passing_yards,Matthew Stafford,ARI,9.555555555555552,17,32,-92.39999999999998,middle
+6,QB1,passing_yards,Geno Smith,NE,-42.166666666666664,6,32,35.19999999999999,middle
+6,QB1,passing_yards,Aaron Rodgers,TB,-19.833333333333343,9,32,6.199999999999989,middle
+6,QB1,passing_yards,Patrick Mahomes,LAC,-72.66666666666666,4,32,12.75,toughest 5
+6,QB1,passing_yards,Josh Allen,LV,29.166666666666664,26,32,5.199999999999989,middle
+6,QB1,passing_yards,Sam Darnold,DEN,-32.75,8,32,89.25,middle
+6,QB1,passing_yards,Deshaun Watson,BAL,16.555555555555554,18,32,-38.0,middle
+6,QB1,passing_yards,Justin Herbert,KC,60.77777777777778,30,32,16.599999999999994,most generous 5
+6,QB1,passing_yards,Jordan Love,DAL,22.083333333333343,20,32,-5.600000000000023,middle
+6,QB1,passing_yards,Daniel Jones,TEN,-19.458333333333336,10,32,64.80000000000001,middle
+6,QB1,passing_yards,Trevor Lawrence,HOU,-11.333333333333329,12,32,71.19999999999999,middle
+6,QB1,passing_yards,Bo Nix,SEA,-73.33333333333333,3,32,-81.4,toughest 5
+6,QB1,passing_yards,Brock Purdy,WAS,53.791666666666664,29,32,24.80000000000001,most generous 5
+6,QB1,passing_yards,Tyler Shough,NYG,-34.444444444444436,7,32,-115.80000000000001,middle
+6,QB1,passing_yards,Bryce Young,PHI,24.666666666666657,23,32,-36.0,middle
+6,QB1,passing_yards,C.J. Stroud,JAX,70.16666666666666,31,32,31.600000000000023,most generous 5
+6,QB1,passing_yards,Jalon Daniels,PIT,23.58333333333333,22,32,51.66666666666667,middle
+7,TE1,receiving_yards,Harold Fannin Jr.,TEN,-31.9375,1,32,63.33333333333333,toughest 5
+7,TE1,receiving_yards,Mason Taylor,MIA,22.562499999999996,29,32,43.66666666666667,most generous 5
+7,TE1,receiving_yards,Gunnar Helm,CLE,-8.583333333333334,6,32,12.0,middle
+7,TE1,receiving_yards,Mark Andrews,CIN,43.5625,31,32,-7.166666666666668,most generous 5
+7,TE1,receiving_yards,Mike Gesicki,BAL,-6.116666666666667,14,32,-33.75,middle
+7,TE1,receiving_yards,Dallas Goedert,DAL,-9.45,5,32,3.0,toughest 5
+7,TE1,receiving_yards,Darren Waller,TB,-5.2333333333333325,15,32,20.4,middle
+7,TE1,receiving_yards,Travis Kelce,SEA,-7.85,10,32,-15.799999999999997,middle
+7,TE1,receiving_yards,Juwan Johnson,PIT,4.35,25,32,-34.333333333333336,middle
+7,TE1,receiving_yards,Kyle Pitts,SF,7.125,27,32,-6.166666666666668,middle
+7,TE1,receiving_yards,George Kittle,ATL,4.45,26,32,31.833333333333336,middle
+7,TE1,receiving_yards,Dalton Schultz,NYG,-8.316666666666666,8,32,-1.1666666666666643,middle
+7,TE1,receiving_yards,Evan Engram,ARI,-2.883333333333334,16,32,-20.333333333333332,middle
+7,TE1,receiving_yards,Hunter Henry,CHI,3.7,24,32,33.5,middle
+7,TE1,receiving_yards,Tyler Higbee,LV,-7.9375,9,32,-35.2,middle
+7,TE1,receiving_yards,Cade Otton,CAR,16.666666666666664,28,32,-31.0,most generous 5
+7,TE1,receiving_yards,Trey McBride,DEN,-16.375,3,32,50.833333333333336,toughest 5
+7,TE1,receiving_yards,Isaiah Likely,HOU,-6.625,13,32,-51.833333333333336,middle
+7,TE1,receiving_yards,T.J. Hockenson,IND,-1.6166666666666671,18,32,-5.399999999999999,middle
+7,TE1,receiving_yards,Tucker Kraft,DET,48.375,32,32,6.5,most generous 5
+7,TE1,receiving_yards,Pat Freiermuth,NO,2.35,22,32,-10.0,middle
+7,TE1,receiving_yards,AJ Barner,KC,-2.791666666666666,17,32,19.0,middle
+7,TE1,receiving_yards,Jake Ferguson,PHI,2.4666666666666672,23,32,-19.166666666666668,middle
+7,TE1,receiving_yards,Greg Dulcich,NYJ,-10.283333333333335,4,32,54.25,toughest 5
+7,TE1,receiving_yards,Colston Loveland,NE,-8.45,7,32,39.83333333333333,middle
+7,TE1,receiving_yards,Brock Bowers,LA,-19.633333333333333,2,32,-22.5,toughest 5
+7,TE1,receiving_yards,Sam LaPorta,GB,-6.85,12,32,-45.2,middle
+7,WR1,receiving_yards,Carnell Tate,CLE,2.55,18,32,11.666666666666664,middle
+7,WR1,receiving_yards,Rome Odunze,NE,-31.2,4,32,17.0,toughest 5
+7,WR1,receiving_yards,Malik Washington,NYJ,-28.666666666666664,6,32,-25.4,middle
+7,WR1,receiving_yards,Denzel Boston,TEN,5.583333333333333,21,32,-30.5,middle
+7,WR1,receiving_yards,Matthew Golden,DET,26.375,31,32,-44.5,most generous 5
+7,WR1,receiving_yards,Chris Godwin Jr.,CAR,-26.104166666666668,7,32,-9.0,middle
+7,WR1,receiving_yards,Keenan Allen,MIN,5.229166666666666,20,32,-14.399999999999999,middle
+7,WR1,receiving_yards,CeeDee Lamb,PHI,4.9333333333333345,19,32,-22.16666666666667,middle
+7,WR1,receiving_yards,Tee Higgins,BAL,16.8,26,32,63.400000000000006,middle
+7,WR1,receiving_yards,Brandin Cooks,ATL,16.833333333333336,27,32,6.333333333333333,middle
+7,WR1,receiving_yards,Drake London,SF,0.9166666666666657,14,32,-25.66666666666667,middle
+7,WR1,receiving_yards,Amon-Ra St. Brown,GB,1.85,15,32,78.6,middle
+7,WR1,receiving_yards,DK Metcalf,NO,23.25,30,32,3.0,most generous 5
+7,WR1,receiving_yards,Jordan Addison,IND,-13.533333333333335,12,32,-20.75,middle
+7,WR1,receiving_yards,Nico Collins,NYG,28.78333333333333,32,32,-74.75,most generous 5
+7,WR1,receiving_yards,Jaylen Waddle,ARI,14.316666666666666,24,32,10.0,middle
+7,WR1,receiving_yards,Chris Olave,PIT,2.4833333333333343,17,32,-40.66666666666667,middle
+7,WR1,receiving_yards,Tetairoa McMillan,TB,-37.25,1,32,-54.2,toughest 5
+7,WR1,receiving_yards,Jaxon Smith-Njigba,KC,-14.416666666666668,11,32,30.5,middle
+7,WR1,receiving_yards,Michael Wilson,DEN,14.2,23,32,1.6666666666666643,middle
+7,WR1,receiving_yards,Tre Tucker,LA,-33.05,3,32,41.166666666666664,toughest 5
+7,WR1,receiving_yards,Xavier Worthy,SEA,-2.6,13,32,-30.200000000000003,middle
+7,WR1,receiving_yards,Makai Lemon,DAL,19.883333333333333,29,32,45.83333333333333,most generous 5
+7,WR1,receiving_yards,Malik Nabers,HOU,13.866666666666665,22,32,28.66666666666667,middle
+7,WR1,receiving_yards,Zay Flowers,CIN,-30.895833333333336,5,32,42.8,toughest 5
+7,WR1,receiving_yards,Puka Nacua,LV,1.8999999999999986,16,32,-36.25,middle
+7,WR2,receiving_yards,Darius Cooper,DAL,-5.5166666666666675,13,32,-6.166666666666668,middle
+7,WR2,receiving_yards,Marvin Harrison Jr.,NYG,-1.6000000000000008,16,32,-17.8,middle
+7,WR2,receiving_yards,Ted Hurst III,CAR,-7.1875,11,32,-33.6,middle
+7,WR2,receiving_yards,Malachi Fields,HOU,17.833333333333336,27,32,55.5,middle
+7,WR2,receiving_yards,Konata Mumpfield,LV,8.15,23,32,-10.399999999999999,middle
+7,WR2,receiving_yards,Jalen Royals,SEA,-6.0166666666666675,12,32,-8.2,middle
+7,WR2,receiving_yards,Cooper Kupp,KC,-4.0555555555555545,14,32,-9.833333333333332,middle
+7,WR2,receiving_yards,Courtland Sutton,ARI,-22.06666666666667,3,32,24.5,toughest 5
+7,WR2,receiving_yards,Laquon Treadwell,MIN,-17.8125,7,32,-10.666666666666668,middle
+7,WR2,receiving_yards,Justin Jefferson,IND,-18.0,6,32,-20.5,middle
+7,WR2,receiving_yards,Ja'Marr Chase,BAL,6.75,21,32,4.200000000000003,middle
+7,WR2,receiving_yards,Kendrick Bourne,DEN,30.979166666666668,31,32,-36.0,most generous 5
+7,WR2,receiving_yards,Wan'Dale Robinson,CLE,-25.083333333333332,1,32,-26.0,toughest 5
+7,WR2,receiving_yards,Christian Watson,DET,9.145833333333332,25,32,-32.66666666666667,middle
+7,WR2,receiving_yards,Cody White,LA,-3.266666666666667,15,32,-14.0,middle
+7,WR2,receiving_yards,Garrett Wilson,MIA,-7.458333333333336,10,32,-43.66666666666667,middle
+7,WR2,receiving_yards,Devaughn Vele,PIT,4.666666666666667,20,32,5.0,middle
+7,WR2,receiving_yards,Jalen Coker,TB,35.25,32,32,-70.75,most generous 5
+7,WR2,receiving_yards,Jahan Dotson,SF,-22.604166666666664,2,32,-33.333333333333336,toughest 5
+7,WR2,receiving_yards,Jameson Williams,GB,-18.729166666666664,4,32,35.8,toughest 5
+7,WR2,receiving_yards,George Pickens,PHI,3.0,18,32,-14.333333333333329,middle
+7,WR2,receiving_yards,DeMario Douglas,CHI,25.6,30,32,-15.833333333333336,most generous 5
+7,WR2,receiving_yards,Luther Burden III,NE,11.895833333333334,26,32,69.83333333333334,middle
+7,WR2,receiving_yards,KC Concepcion,TEN,8.75,24,32,98.0,middle
+7,WR2,receiving_yards,Kevin Coleman Jr.,NYJ,-10.083333333333332,9,32,-9.0,middle
+7,WR2,receiving_yards,Germie Bernard,NO,3.4375,19,32,-18.4,middle
+7,RB1,rushing_yards,Derrick Henry,CIN,17.708333333333332,27,32,-44.0,middle
+7,RB1,rushing_yards,Aaron Jones,IND,2.116666666666667,18,32,-56.0,middle
+7,RB1,rushing_yards,D'Andre Swift,NE,-15.55,4,32,11.666666666666671,toughest 5
+7,RB1,rushing_yards,J.K. Dobbins,ARI,15.291666666666668,26,32,-22.0,middle
+7,RB1,rushing_yards,Jonathan Taylor,MIN,-10.0,10,32,13.0,middle
+7,RB1,rushing_yards,Christian McCaffrey,ATL,-10.066666666666666,9,32,-19.333333333333336,middle
+7,RB1,rushing_yards,Kyren Williams,LV,21.45,29,32,33.5,most generous 5
+7,RB1,rushing_yards,Chuba Hubbard,TB,-27.883333333333333,1,32,-52.2,toughest 5
+7,RB1,rushing_yards,Jaylen Warren,NO,9.1,23,32,24.33333333333333,middle
+7,RB1,rushing_yards,Tony Pollard,CLE,11.483333333333334,25,32,70.83333333333334,middle
+7,RB1,rushing_yards,Emanuel Wilson,KC,-0.9166666666666666,17,32,49.5,middle
+7,RB1,rushing_yards,Javonte Williams,PHI,18.766666666666666,28,32,102.16666666666666,most generous 5
+7,RB1,rushing_yards,Rhamondre Stevenson,CHI,7.733333333333334,21,32,-21.833333333333336,middle
+7,RB1,rushing_yards,Kenneth Walker III,SEA,-4.033333333333333,14,32,-97.0,middle
+7,RB1,rushing_yards,Kendre Miller,PIT,-11.95,6,32,-24.6,middle
+7,RB1,rushing_yards,Braelon Allen,MIA,-18.75,3,32,51.666666666666664,toughest 5
+7,RB1,rushing_yards,MarShawn Lloyd,DET,8.194444444444445,22,32,-0.33333333333333215,middle
+7,RB1,rushing_yards,Tyler Allgeier,DEN,-2.6,15,32,-7.166666666666668,middle
+7,RB1,rushing_yards,Ollie Gordon II,NYJ,2.35,19,32,44.0,middle
+7,RB1,rushing_yards,Ashton Jeanty,LA,-7.6,12,32,-37.166666666666664,middle
+7,RB1,rushing_yards,Chase Brown,BAL,7.5,20,32,-10.200000000000003,middle
+7,RB1,rushing_yards,Bijan Robinson,SF,-9.375,11,32,-43.83333333333333,middle
+7,RB1,rushing_yards,Quinshon Judkins,TEN,-5.116666666666666,13,32,51.8,middle
+7,RB1,rushing_yards,Cam Skattebo,HOU,-1.3833333333333329,16,32,65.2,middle
+7,RB1,rushing_yards,Jahmyr Gibbs,GB,11.25,24,32,15.200000000000003,middle
+7,RB1,rushing_yards,Bucky Irving,CAR,-24.5,2,32,30.66666666666667,toughest 5
+7,RB1,rushing_yards,Woody Marks,NYG,30.25,32,32,31.833333333333336,most generous 5
+7,RB1,receiving_yards,Derrick Henry,CIN,-1.0833333333333335,19,32,-6.666666666666666,middle
+7,RB1,receiving_yards,Aaron Jones,IND,27.083333333333332,32,32,-14.4,most generous 5
+7,RB1,receiving_yards,D'Andre Swift,NE,0.6,22,32,-11.333333333333332,middle
+7,RB1,receiving_yards,J.K. Dobbins,ARI,-9.9375,4,32,-4.5,toughest 5
+7,RB1,receiving_yards,Jonathan Taylor,MIN,1.375,23,32,-12.166666666666668,middle
+7,RB1,receiving_yards,Christian McCaffrey,ATL,5.783333333333333,24,32,29.333333333333332,middle
+7,RB1,receiving_yards,Kyren Williams,LV,7.4333333333333345,27,32,-14.166666666666664,middle
+7,RB1,receiving_yards,Chuba Hubbard,TB,8.15,28,32,10.0,most generous 5
+7,RB1,receiving_yards,Jaylen Warren,NO,-4.816666666666667,13,32,-7.0,middle
+7,RB1,receiving_yards,Tony Pollard,CLE,-4.016666666666667,14,32,22.0,middle
+7,RB1,receiving_yards,Emanuel Wilson,KC,20.25,31,32,6.666666666666666,most generous 5
+7,RB1,receiving_yards,Javonte Williams,PHI,-1.4666666666666668,18,32,-17.166666666666668,middle
+7,RB1,receiving_yards,Rhamondre Stevenson,CHI,-11.95,2,32,74.5,toughest 5
+7,RB1,receiving_yards,Kenneth Walker III,SEA,-6.916666666666667,8,32,2.0,middle
+7,RB1,receiving_yards,Kendre Miller,PIT,0.23333333333333356,20,32,19.0,middle
+7,RB1,receiving_yards,Braelon Allen,MIA,-1.770833333333333,17,32,22.5,middle
+7,RB1,receiving_yards,MarShawn Lloyd,DET,-9.861111111111112,5,32,5.833333333333334,toughest 5
+7,RB1,receiving_yards,Tyler Allgeier,DEN,-5.9,9,32,21.0,middle
+7,RB1,receiving_yards,Ollie Gordon II,NYJ,-8.033333333333335,6,32,-3.5,middle
+7,RB1,receiving_yards,Ashton Jeanty,LA,-2.9,16,32,19.166666666666664,middle
+7,RB1,receiving_yards,Chase Brown,BAL,6.25,26,32,-5.800000000000001,middle
+7,RB1,receiving_yards,Bijan Robinson,SF,6.1875,25,32,35.0,middle
+7,RB1,receiving_yards,Quinshon Judkins,TEN,10.9,29,32,-12.399999999999999,most generous 5
+7,RB1,receiving_yards,Cam Skattebo,HOU,-5.066666666666667,11,32,-18.8,middle
+7,RB1,receiving_yards,Jahmyr Gibbs,GB,0.5,21,32,-21.6,middle
+7,RB1,receiving_yards,Bucky Irving,CAR,-16.083333333333332,1,32,-8.333333333333334,toughest 5
+7,RB1,receiving_yards,Woody Marks,NYG,-10.466666666666665,3,32,1.833333333333334,toughest 5
+7,QB1,passing_yards,Michael Penix Jr.,SF,50.15,29,32,-23.0,most generous 5
+7,QB1,passing_yards,Caleb Williams,NE,-31.45,7,32,70.66666666666666,middle
+7,QB1,passing_yards,Drake Maye,CHI,-10.708333333333336,16,32,77.16666666666666,middle
+7,QB1,passing_yards,Baker Mayfield,CAR,30.375,24,32,-141.0,middle
+7,QB1,passing_yards,Sam Darnold,KC,43.645833333333336,28,32,50.400000000000006,most generous 5
+7,QB1,passing_yards,Geno Smith,MIA,-17.29166666666667,11,32,64.33333333333334,middle
+7,QB1,passing_yards,Jameis Winston,HOU,8.85,19,32,-191.4,middle
+7,QB1,passing_yards,Dak Prescott,PHI,21.10416666666667,23,32,-61.166666666666686,middle
+7,QB1,passing_yards,Aaron Rodgers,NO,-16.366666666666667,12,32,-35.83333333333334,middle
+7,QB1,passing_yards,Matthew Stafford,LV,33.0,25,32,-104.0,middle
+7,QB1,passing_yards,Kirk Cousins,LA,-34.145833333333336,5,32,31.333333333333314,toughest 5
+7,QB1,passing_yards,Tyler Huntley,CIN,19.4375,22,32,155.0,middle
+7,QB1,passing_yards,Patrick Mahomes,SEA,-78.5,2,32,-96.80000000000001,toughest 5
+7,QB1,passing_yards,Deshaun Watson,TEN,3.4,18,32,112.33333333333334,middle
+7,QB1,passing_yards,Jared Goff,GB,-14.5,13,32,6.0,middle
+7,QB1,passing_yards,Jacoby Brissett,DEN,-17.416666666666668,10,32,50.66666666666666,middle
+7,QB1,passing_yards,Malik Willis,NYJ,-71.66666666666667,3,32,38.19999999999999,toughest 5
+7,QB1,passing_yards,Daniel Jones,MIN,-117.29166666666667,1,32,-107.0,toughest 5
+7,QB1,passing_yards,Brock Purdy,ATL,50.555555555555564,30,32,44.66666666666666,most generous 5
+7,QB1,passing_yards,Jordan Love,DET,70.85416666666667,32,32,-6.666666666666686,most generous 5
+7,QB1,passing_yards,Kyler Murray,IND,-31.666666666666664,6,32,-15.5,middle
+7,QB1,passing_yards,Joe Burrow,BAL,15.5,20,32,19.80000000000001,middle
+7,QB1,passing_yards,Bo Nix,ARI,-22.104166666666664,9,32,47.16666666666666,middle
+7,QB1,passing_yards,Bryce Young,TB,-12.8,15,32,-146.8,middle
+7,QB1,passing_yards,Tyler Shough,PIT,17.35,21,32,37.5,middle
+7,QB1,passing_yards,Cam Ward,CLE,-1.1666666666666667,17,32,14.666666666666657,middle
+7,QB1,passing_yards,C.J. Stroud,NYG,-24.35,8,32,-132.66666666666669,middle
+8,TE1,receiving_yards,Mason Taylor,LV,-14.060000000000002,3,32,-10.25,toughest 5
+8,TE1,receiving_yards,Harold Fannin Jr.,PIT,-2.5777777777777775,12,32,117.28571428571428,middle
+8,TE1,receiving_yards,Gunnar Helm,CIN,30.29666666666667,31,32,62.0,most generous 5
+8,TE1,receiving_yards,Travis Kelce,DEN,-3.1,11,32,9.833333333333336,middle
+8,TE1,receiving_yards,Hunter Henry,MIA,25.496666666666666,30,32,-12.285714285714285,most generous 5
+8,TE1,receiving_yards,Tyler Higbee,LAC,0.4599999999999994,22,32,-29.333333333333336,middle
+8,TE1,receiving_yards,Darren Waller,GB,-13.0,4,32,-22.0,toughest 5
+8,TE1,receiving_yards,T.J. Hockenson,DET,37.480000000000004,32,32,18.5,most generous 5
+8,TE1,receiving_yards,Mike Gesicki,TEN,-9.466666666666667,8,32,43.0,middle
+8,TE1,receiving_yards,Dallas Goedert,WAS,23.36,29,32,-15.600000000000001,most generous 5
+8,TE1,receiving_yards,Mark Andrews,BUF,3.6466666666666656,24,32,-15.142857142857142,middle
+8,TE1,receiving_yards,Evan Engram,KC,-1.6333333333333315,17,32,-19.428571428571427,middle
+8,TE1,receiving_yards,Greg Dulcich,NE,-0.07222222222222048,21,32,0.3999999999999986,middle
+8,TE1,receiving_yards,Kyle Pitts,TB,-1.9166666666666667,16,32,-21.285714285714285,middle
+8,TE1,receiving_yards,Pat Freiermuth,CLE,-1.416666666666666,18,32,6.428571428571427,middle
+8,TE1,receiving_yards,Trey McBride,DAL,-4.272222222222223,10,32,4.571428571428569,middle
+8,TE1,receiving_yards,Chig Okonkwo,PHI,-0.9944444444444441,19,32,-5.5,middle
+8,TE1,receiving_yards,Ko Kieft,ATL,7.908333333333334,27,32,0.0,middle
+8,TE1,receiving_yards,Sam LaPorta,MIN,3.950000000000001,25,32,-22.666666666666664,middle
+8,TE1,receiving_yards,Tucker Kraft,CAR,5.26,26,32,10.57142857142857,middle
+8,TE1,receiving_yards,Dalton Kincaid,BAL,-9.983333333333333,7,32,33.5,middle
+8,TE1,receiving_yards,Brenton Strange,IND,-2.0916666666666663,15,32,8.5,middle
+8,TE1,receiving_yards,AJ Barner,CHI,9.244444444444445,28,32,-2.7142857142857153,most generous 5
+8,TE1,receiving_yards,Brevyn Spann-Ford,ARI,-0.7333333333333337,20,32,19.714285714285715,middle
+8,TE1,receiving_yards,Brock Bowers,NYJ,-2.405555555555555,14,32,1.0,middle
+8,TE1,receiving_yards,Oronde Gadsden II,LA,-18.33888888888889,1,32,34.83333333333333,toughest 5
+8,TE1,receiving_yards,Colston Loveland,SEA,-10.375,5,32,30.142857142857146,toughest 5
+8,TE1,receiving_yards,Tyler Warren,JAX,-7.866666666666665,9,32,-24.6,middle
+8,WR1,receiving_yards,Denzel Boston,PIT,-5.824999999999999,14,32,-16.142857142857146,middle
+8,WR1,receiving_yards,Luther Burden III,SEA,-6.527777777777778,13,32,-14.142857142857139,middle
+8,WR1,receiving_yards,Matthew Golden,CAR,-22.910000000000004,4,32,1.8571428571428612,toughest 5
+8,WR1,receiving_yards,DeMario Douglas,MIA,-32.0625,3,32,39.42857142857143,toughest 5
+8,WR1,receiving_yards,Germie Bernard,CLE,5.869444444444444,19,32,-12.333333333333336,middle
+8,WR1,receiving_yards,Stefon Diggs,PHI,2.9250000000000007,17,32,-4.799999999999997,middle
+8,WR1,receiving_yards,Keenan Allen,JAX,-11.620000000000001,10,32,24.0,middle
+8,WR1,receiving_yards,Kendrick Bourne,DAL,25.413888888888888,31,32,-10.0,most generous 5
+8,WR1,receiving_yards,Jaylen Waddle,KC,8.01666666666667,20,32,-0.4285714285714306,middle
+8,WR1,receiving_yards,CeeDee Lamb,ARI,10.402777777777779,22,32,-35.0,middle
+8,WR1,receiving_yards,Tee Higgins,TEN,1.6333333333333329,16,32,59.83333333333333,middle
+8,WR1,receiving_yards,Chris Godwin Jr.,ATL,13.636111111111111,25,32,-34.714285714285715,middle
+8,WR1,receiving_yards,Khalil Shakir,BAL,26.833333333333332,32,32,15.666666666666664,most generous 5
+8,WR1,receiving_yards,Drake London,TB,-39.455555555555556,1,32,-80.0,toughest 5
+8,WR1,receiving_yards,Amon-Ra St. Brown,MIN,4.130000000000001,18,32,-41.5,middle
+8,WR1,receiving_yards,Jaxon Smith-Njigba,CHI,-10.533333333333333,12,32,-5.857142857142861,middle
+8,WR1,receiving_yards,Wan'Dale Robinson,CIN,-10.680000000000001,11,32,27.714285714285715,middle
+8,WR1,receiving_yards,Zay Flowers,BUF,8.95,21,32,-101.33333333333333,middle
+8,WR1,receiving_yards,Garrett Wilson,LV,-4.400000000000001,15,32,19.57142857142857,middle
+8,WR1,receiving_yards,Puka Nacua,LAC,-20.96,7,32,-17.0,middle
+8,WR1,receiving_yards,Jordan Addison,DET,15.48,27,32,29.4,middle
+8,WR1,receiving_yards,Tre Tucker,NYJ,-34.425000000000004,2,32,-67.71428571428571,toughest 5
+8,WR1,receiving_yards,Parker Washington,IND,-14.427777777777779,8,32,-53.33333333333333,middle
+8,WR1,receiving_yards,Malik Washington,NE,-22.258333333333336,5,32,-8.166666666666664,toughest 5
+8,WR1,receiving_yards,Xavier Worthy,DEN,11.041666666666666,23,32,-23.166666666666664,middle
+8,WR1,receiving_yards,Tetairoa McMillan,GB,15.491666666666667,28,32,-27.16666666666667,most generous 5
+8,WR1,receiving_yards,Makai Lemon,WAS,18.95,30,32,29.285714285714285,most generous 5
+8,WR2,receiving_yards,Antonio Williams,PHI,0.44444444444444525,17,32,19.833333333333336,middle
+8,WR2,receiving_yards,Ted Hurst III,ATL,11.89,25,32,-28.0,middle
+8,WR2,receiving_yards,Tre Harris,LA,-8.758333333333335,11,32,-14.0,middle
+8,WR2,receiving_yards,Darius Cooper,WAS,-17.0,3,32,-3.2857142857142847,toughest 5
+8,WR2,receiving_yards,Konata Mumpfield,LAC,23.410000000000004,29,32,-23.666666666666668,most generous 5
+8,WR2,receiving_yards,Efton Chism III,MIA,-13.7625,8,32,18.0,middle
+8,WR2,receiving_yards,KC Concepcion,PIT,7.083333333333333,23,32,-8.0,middle
+8,WR2,receiving_yards,Caleb Douglas,NE,24.076666666666668,30,32,-18.0,most generous 5
+8,WR2,receiving_yards,Jakobi Meyers,IND,-15.566666666666668,5,32,-23.5,toughest 5
+8,WR2,receiving_yards,Courtland Sutton,KC,-12.583333333333332,9,32,29.0,middle
+8,WR2,receiving_yards,Cooper Kupp,CHI,22.541666666666668,28,32,-21.428571428571427,most generous 5
+8,WR2,receiving_yards,Jameson Williams,MIN,-18.880000000000003,2,32,8.833333333333336,toughest 5
+8,WR2,receiving_yards,Justin Jefferson,DET,5.289999999999999,22,32,-27.4,middle
+8,WR2,receiving_yards,DK Metcalf,CLE,-19.380555555555556,1,32,-49.42857142857143,toughest 5
+8,WR2,receiving_yards,George Pickens,ARI,-14.358333333333334,7,32,-21.285714285714292,middle
+8,WR2,receiving_yards,Jalen Nailor,NYJ,-7.975000000000001,12,32,23.0,middle
+8,WR2,receiving_yards,Christian Watson,CAR,-16.75,4,32,28.0,toughest 5
+8,WR2,receiving_yards,Jahan Dotson,TB,9.469444444444443,24,32,60.42857142857143,middle
+8,WR2,receiving_yards,Ja'Marr Chase,TEN,24.525000000000002,31,32,82.5,most generous 5
+8,WR2,receiving_yards,Rashee Rice,DEN,19.04,26,32,-10.333333333333336,middle
+8,WR2,receiving_yards,Josh Downs,JAX,19.389999999999997,27,32,-20.857142857142854,middle
+8,WR2,receiving_yards,Michael Wilson,DAL,-3.988888888888889,15,32,57.42857142857143,middle
+8,WR2,receiving_yards,Adonai Mitchell,LV,4.216666666666666,20,32,101.0,middle
+8,WR2,receiving_yards,Jalen Coker,GB,-4.299999999999999,14,32,-29.599999999999994,middle
+8,WR2,receiving_yards,Elic Ayomanor,CIN,-11.3625,10,32,8.714285714285715,middle
+8,WR2,receiving_yards,Rome Odunze,SEA,-7.230555555555557,13,32,32.57142857142857,middle
+8,WR2,receiving_yards,Ja'Kobi Lane,BUF,4.6433333333333335,21,32,-12.333333333333332,middle
+8,WR2,receiving_yards,Keon Coleman,BAL,3.391666666666667,19,32,-43.166666666666664,middle
+8,RB1,rushing_yards,Jeremiyah Love,DAL,22.173333333333336,28,32,-26.0,most generous 5
+8,RB1,rushing_yards,Bhayshul Tuten,IND,-8.686111111111112,11,32,39.33333333333333,middle
+8,RB1,rushing_yards,Omarion Hampton,LA,-13.866666666666667,7,32,-28.166666666666664,middle
+8,RB1,rushing_yards,Bucky Irving,ATL,-7.0666666666666655,13,32,90.28571428571429,middle
+8,RB1,rushing_yards,Derrick Henry,BUF,-14.39,6,32,-29.714285714285708,middle
+8,RB1,rushing_yards,Aaron Jones,DET,10.145833333333334,24,32,-50.66666666666667,middle
+8,RB1,rushing_yards,Tony Pollard,CIN,4.230000000000001,21,32,48.71428571428571,middle
+8,RB1,rushing_yards,Saquon Barkley,WAS,-19.02,2,32,-18.799999999999997,toughest 5
+8,RB1,rushing_yards,Chuba Hubbard,GB,10.479999999999999,25,32,4.5,middle
+8,RB1,rushing_yards,J.K. Dobbins,KC,9.499999999999998,23,32,-28.857142857142854,middle
+8,RB1,rushing_yards,Jonathan Taylor,JAX,-8.843333333333334,10,32,-60.85714285714286,middle
+8,RB1,rushing_yards,D'Andre Swift,SEA,-16.45277777777778,4,32,1.0,toughest 5
+8,RB1,rushing_yards,James Cook,BAL,0.513333333333334,17,32,-24.5,middle
+8,RB1,rushing_yards,Rachaad White,PHI,30.2,32,32,26.0,most generous 5
+8,RB1,rushing_yards,Jaylen Warren,CLE,20.866666666666664,27,32,62.85714285714286,middle
+8,RB1,rushing_yards,Javonte Williams,ARI,-1.2400000000000007,15,32,-11.42857142857143,middle
+8,RB1,rushing_yards,Kyren Williams,LAC,27.560000000000002,30,32,-14.285714285714292,most generous 5
+8,RB1,rushing_yards,Rhamondre Stevenson,MIA,2.22,18,32,41.285714285714285,middle
+8,RB1,rushing_yards,Bijan Robinson,TB,-35.516666666666666,1,32,-24.57142857142857,toughest 5
+8,RB1,rushing_yards,Kenneth Walker III,DEN,-3.9499999999999975,14,32,-47.83333333333333,middle
+8,RB1,rushing_yards,Jahmyr Gibbs,MIN,-7.486666666666666,12,32,49.66666666666667,middle
+8,RB1,rushing_yards,Chase Brown,TEN,0.3916666666666657,16,32,7.5,middle
+8,RB1,rushing_yards,Braelon Allen,LV,27.224999999999998,29,32,87.28571428571428,most generous 5
+8,RB1,rushing_yards,Jadarian Price,CHI,3.0361111111111128,20,32,-10.666666666666664,middle
+8,RB1,rushing_yards,Ollie Gordon II,NE,-10.166666666666666,9,32,1.2000000000000028,middle
+8,RB1,rushing_yards,Quinshon Judkins,PIT,-16.150000000000002,5,32,-27.833333333333336,toughest 5
+8,RB1,rushing_yards,Ashton Jeanty,NYJ,2.836111111111112,19,32,-37.857142857142854,middle
+8,RB1,receiving_yards,Jeremiyah Love,DAL,-3.4933333333333336,14,32,-7.2,middle
+8,RB1,receiving_yards,Bhayshul Tuten,IND,18.258333333333333,32,32,34.0,most generous 5
+8,RB1,receiving_yards,Omarion Hampton,LA,1.0749999999999995,20,32,-2.333333333333334,middle
+8,RB1,receiving_yards,Bucky Irving,ATL,7.25,26,32,-11.142857142857142,middle
+8,RB1,receiving_yards,Derrick Henry,BUF,-5.960000000000001,8,32,-2.7142857142857135,middle
+8,RB1,receiving_yards,Aaron Jones,DET,-7.25,4,32,6.0,toughest 5
+8,RB1,receiving_yards,Tony Pollard,CIN,-1.0200000000000005,18,32,12.857142857142858,middle
+8,RB1,receiving_yards,Saquon Barkley,WAS,-3.72,13,32,20.6,middle
+8,RB1,receiving_yards,Chuba Hubbard,GB,-5.609999999999999,10,32,19.333333333333332,middle
+8,RB1,receiving_yards,J.K. Dobbins,KC,15.6125,31,32,-3.857142857142857,most generous 5
+8,RB1,receiving_yards,Jonathan Taylor,JAX,12.363333333333333,29,32,-1.428571428571427,most generous 5
+8,RB1,receiving_yards,D'Andre Swift,SEA,-6.730555555555555,7,32,-11.714285714285715,middle
+8,RB1,receiving_yards,James Cook,BAL,1.42,21,32,6.166666666666666,middle
+8,RB1,receiving_yards,Rachaad White,PHI,-3.8083333333333336,12,32,-11.600000000000001,middle
+8,RB1,receiving_yards,Jaylen Warren,CLE,-0.5833333333333334,19,32,-42.0,middle
+8,RB1,receiving_yards,Javonte Williams,ARI,-5.360000000000001,11,32,-13.714285714285714,middle
+8,RB1,receiving_yards,Kyren Williams,LAC,-5.96,9,32,-31.142857142857146,middle
+8,RB1,receiving_yards,Rhamondre Stevenson,MIA,4.1899999999999995,25,32,-21.142857142857142,middle
+8,RB1,receiving_yards,Bijan Robinson,TB,10.941666666666668,28,32,-29.0,most generous 5
+8,RB1,receiving_yards,Kenneth Walker III,DEN,-1.9750000000000003,17,32,-4.333333333333332,middle
+8,RB1,receiving_yards,Jahmyr Gibbs,MIN,-2.3733333333333335,16,32,-30.0,middle
+8,RB1,receiving_yards,Chase Brown,TEN,7.425,27,32,22.166666666666668,middle
+8,RB1,receiving_yards,Braelon Allen,LV,1.7333333333333332,22,32,-4.7142857142857135,middle
+8,RB1,receiving_yards,Jadarian Price,CHI,2.0277777777777763,24,32,1.0,middle
+8,RB1,receiving_yards,Ollie Gordon II,NE,-2.966666666666667,15,32,-2.8,middle
+8,RB1,receiving_yards,Quinshon Judkins,PIT,1.8499999999999999,23,32,5.666666666666668,middle
+8,RB1,receiving_yards,Ashton Jeanty,NYJ,-7.861111111111111,3,32,19.42857142857143,toughest 5
+8,QB1,passing_yards,Cam Ward,CIN,42.36,29,32,135.57142857142858,most generous 5
+8,QB1,passing_yards,Dak Prescott,ARI,6.010000000000008,19,32,-69.42857142857144,middle
+8,QB1,passing_yards,Jared Goff,MIN,-88.26,2,32,-122.0,toughest 5
+8,QB1,passing_yards,Jacoby Brissett,DAL,0.7600000000000022,16,32,-109.57142857142858,middle
+8,QB1,passing_yards,Geno Smith,LV,5.099999999999999,18,32,58.14285714285714,middle
+8,QB1,passing_yards,Aaron Rodgers,CLE,-1.2666666666666657,14,32,-70.71428571428572,middle
+8,QB1,passing_yards,Matthew Stafford,LAC,-49.89,4,32,-127.14285714285717,toughest 5
+8,QB1,passing_yards,Kirk Cousins,NYJ,-51.459999999999994,3,32,-21.142857142857167,toughest 5
+8,QB1,passing_yards,Kyler Murray,DET,59.0,31,32,47.599999999999994,most generous 5
+8,QB1,passing_yards,Baker Mayfield,ATL,41.78333333333333,28,32,-169.75,most generous 5
+8,QB1,passing_yards,Josh Allen,BAL,11.852777777777774,21,32,38.33333333333334,middle
+8,QB1,passing_yards,Sam Darnold,CHI,2.3466666666666582,17,32,-27.0,middle
+8,QB1,passing_yards,Deshaun Watson,PIT,32.40277777777777,23,32,112.28571428571428,middle
+8,QB1,passing_yards,Patrick Mahomes,DEN,-1.6666666666666667,13,32,75.33333333333334,middle
+8,QB1,passing_yards,Joe Burrow,TEN,40.22777777777778,27,32,186.5,middle
+8,QB1,passing_yards,Justin Herbert,LA,-29.306666666666665,7,32,66.83333333333334,middle
+8,QB1,passing_yards,Jordan Love,CAR,-32.86666666666667,6,32,8.285714285714278,middle
+8,QB1,passing_yards,Daniel Jones,JAX,65.25,32,32,-55.71428571428572,most generous 5
+8,QB1,passing_yards,Trevor Lawrence,IND,-25.373333333333328,9,32,-36.66666666666666,middle
+8,QB1,passing_yards,Tyler Huntley,BUF,37.870000000000005,26,32,-181.75,middle
+8,QB1,passing_yards,Malik Willis,NE,-12.199999999999998,11,32,34.83333333333334,middle
+8,QB1,passing_yards,Bryce Young,GB,0.6958333333333293,15,32,-76.33333333333331,middle
+8,QB1,passing_yards,Drake Maye,MIA,7.203333333333336,20,32,-55.85714285714286,middle
+8,QB1,passing_yards,Bo Nix,KC,35.49,25,32,40.428571428571416,middle
+8,QB1,passing_yards,Jayden Daniels,PHI,12.620000000000005,22,32,27.25,middle
+8,QB1,passing_yards,Michael Penix Jr.,TB,-28.37777777777778,8,32,-106.4,middle
+8,QB1,passing_yards,Caleb Williams,SEA,-89.0,1,32,-8.0,toughest 5
+9,TE1,receiving_yards,AJ Barner,ARI,4.580952380952381,24,32,-18.375,middle
+9,TE1,receiving_yards,Colston Loveland,TB,-8.4,7,32,15.375,middle
+9,TE1,receiving_yards,Tyler Warren,DAL,-2.2261904761904776,17,32,5.5,middle
+9,TE1,receiving_yards,Travis Kelce,NYJ,-3.5833333333333326,12,32,13.42857142857143,middle
+9,TE1,receiving_yards,Hunter Henry,GB,-13.75,3,32,-5.75,toughest 5
+9,TE1,receiving_yards,Dallas Goedert,NYG,-12.116666666666669,5,32,7.0,toughest 5
+9,TE1,receiving_yards,Dalton Schultz,LAC,-7.2888888888888905,8,32,-4.0,middle
+9,TE1,receiving_yards,Mark Andrews,JAX,-13.02222222222222,4,32,-8.25,toughest 5
+9,TE1,receiving_yards,Evan Engram,CAR,4.916666666666668,25,32,16.0,middle
+9,TE1,receiving_yards,Mike Gesicki,ATL,6.295238095238097,26,32,-29.166666666666664,middle
+9,TE1,receiving_yards,Juwan Johnson,CLE,-1.5190476190476194,21,32,-2.4285714285714306,middle
+9,TE1,receiving_yards,T.J. Hockenson,BUF,1.9083333333333343,22,32,-9.142857142857146,middle
+9,TE1,receiving_yards,Colby Parkinson,WAS,19.538888888888888,30,32,-4.166666666666668,most generous 5
+9,TE1,receiving_yards,George Kittle,LV,-14.988888888888889,2,32,-2.7142857142857153,toughest 5
+9,TE1,receiving_yards,Cade Otton,CHI,7.214285714285714,27,32,-1.571428571428573,middle
+9,TE1,receiving_yards,Kyle Pitts,CIN,36.019444444444446,32,32,-1.625,most generous 5
+9,TE1,receiving_yards,Tommy Tremble,DEN,-1.7888888888888879,19,32,1.8571428571428577,middle
+9,TE1,receiving_yards,Isaiah Likely,PHI,-2.9619047619047625,15,32,-3.4285714285714306,middle
+9,TE1,receiving_yards,Trey McBride,SEA,-6.552380952380951,10,32,-14.0,middle
+9,TE1,receiving_yards,Chig Okonkwo,LA,-11.352380952380953,6,32,20.6,middle
+9,TE1,receiving_yards,Charlie Kolar,HOU,-15.830000000000002,1,32,11.399999999999999,toughest 5
+9,TE1,receiving_yards,Greg Dulcich,DET,31.71111111111111,31,32,-28.666666666666664,most generous 5
+9,TE1,receiving_yards,Dalton Kincaid,MIN,-1.5299999999999998,20,32,-29.285714285714285,middle
+9,TE1,receiving_yards,Brenton Strange,BAL,-7.133333333333333,9,32,-25.714285714285715,middle
+9,TE1,receiving_yards,Tucker Kraft,NE,-3.4666666666666663,13,32,-42.75,middle
+9,TE1,receiving_yards,Brevyn Spann-Ford,IND,-1.9047619047619047,18,32,6.25,middle
+9,TE1,receiving_yards,Brock Bowers,SF,-3.236111111111111,14,32,19.83333333333333,middle
+9,TE1,receiving_yards,Sam LaPorta,MIA,15.552777777777779,29,32,-20.42857142857143,most generous 5
+9,TE1,receiving_yards,Harold Fannin Jr.,NO,2.3749999999999996,23,32,-9.375,middle
+9,TE1,receiving_yards,Mason Taylor,KC,-3.602777777777778,11,32,-16.2,middle
+9,WR1,receiving_yards,Jordan Watkins,LV,-1.26904761904762,16,32,40.0,middle
+9,WR1,receiving_yards,Emeka Egbuka,CHI,-7.166666666666667,11,32,-2.0,middle
+9,WR1,receiving_yards,Stefon Diggs,LA,-21.70277777777778,4,32,9.0,toughest 5
+9,WR1,receiving_yards,Keenan Allen,DAL,23.045238095238094,31,32,-20.42857142857143,most generous 5
+9,WR1,receiving_yards,DJ Moore,MIN,-4.413888888888885,14,32,-27.0,middle
+9,WR1,receiving_yards,Justin Jefferson,BUF,-4.805555555555556,13,32,2.1666666666666643,middle
+9,WR1,receiving_yards,Mack Hollins,GB,12.799999999999999,27,32,-16.25,middle
+9,WR1,receiving_yards,CeeDee Lamb,IND,-17.583333333333332,6,32,106.375,middle
+9,WR1,receiving_yards,Jaylen Waddle,CAR,-12.411111111111111,7,32,-17.375,middle
+9,WR1,receiving_yards,Ja'Marr Chase,ATL,9.17619047619048,23,32,84.71428571428571,middle
+9,WR1,receiving_yards,Drake London,CIN,2.666666666666666,17,32,-10.0,middle
+9,WR1,receiving_yards,Chris Olave,CLE,6.835714285714286,21,32,7.142857142857139,middle
+9,WR1,receiving_yards,Nico Collins,LAC,-21.094444444444445,5,32,-10.799999999999997,toughest 5
+9,WR1,receiving_yards,Parker Washington,BAL,31.657142857142855,32,32,-0.7142857142857153,most generous 5
+9,WR1,receiving_yards,Amon-Ra St. Brown,MIA,-33.30277777777778,3,32,4.428571428571431,toughest 5
+9,WR1,receiving_yards,Rashee Rice,NYJ,-37.221428571428575,2,32,-11.75,toughest 5
+9,WR1,receiving_yards,Puka Nacua,WAS,21.597222222222225,29,32,55.83333333333333,most generous 5
+9,WR1,receiving_yards,Malik Nabers,PHI,4.688095238095238,18,32,-43.42857142857143,middle
+9,WR1,receiving_yards,Jaxon Smith-Njigba,ARI,5.445238095238095,19,32,-72.125,middle
+9,WR1,receiving_yards,Michael Wilson,SEA,-6.264285714285713,12,32,-0.75,middle
+9,WR1,receiving_yards,Tre Tucker,SF,-4.002777777777779,15,32,-4.25,middle
+9,WR1,receiving_yards,Tetairoa McMillan,DEN,6.714285714285714,20,32,-25.285714285714292,middle
+9,WR1,receiving_yards,Malik Washington,DET,11.697222222222218,26,32,-26.0,middle
+9,WR1,receiving_yards,Adonai Mitchell,KC,7.666666666666667,22,32,-66.25,middle
+9,WR1,receiving_yards,Zay Flowers,JAX,-9.16111111111111,9,32,-80.85714285714286,middle
+9,WR1,receiving_yards,Matthew Golden,NE,-10.214285714285714,8,32,86.625,middle
+9,WR1,receiving_yards,Luther Burden III,TB,-41.602380952380955,1,32,28.625,toughest 5
+9,WR1,receiving_yards,Denzel Boston,NO,22.96666666666667,30,32,46.875,most generous 5
+9,WR1,receiving_yards,Makai Lemon,NYG,9.802777777777777,24,32,29.625,middle
+9,WR2,receiving_yards,KC Concepcion,NO,-1.2199999999999995,18,32,41.0,middle
+9,WR2,receiving_yards,Konata Mumpfield,WAS,-13.386666666666667,5,32,-0.2857142857142847,toughest 5
+9,WR2,receiving_yards,Jakobi Meyers,BAL,-12.5,7,32,20.857142857142854,middle
+9,WR2,receiving_yards,Cooper Kupp,ARI,-17.095238095238095,3,32,6.25,toughest 5
+9,WR2,receiving_yards,Chris Godwin Jr.,CHI,12.249999999999998,28,32,-14.375,most generous 5
+9,WR2,receiving_yards,Courtland Sutton,CAR,-7.997222222222223,10,32,17.375,middle
+9,WR2,receiving_yards,Tee Higgins,ATL,5.805555555555556,22,32,-71.71428571428571,middle
+9,WR2,receiving_yards,Jameson Williams,MIA,-6.480555555555554,12,32,-31.42857142857143,middle
+9,WR2,receiving_yards,Jalen Nailor,SF,-27.53888888888889,1,32,-9.833333333333332,toughest 5
+9,WR2,receiving_yards,Christian Watson,NE,9.200000000000001,25,32,82.5,middle
+9,WR2,receiving_yards,Jahan Dotson,CIN,-6.327777777777778,13,32,-26.125,middle
+9,WR2,receiving_yards,Xavier Hutchinson,LAC,11.655555555555557,27,32,-7.857142857142854,middle
+9,WR2,receiving_yards,Jordan Addison,BUF,-3.633333333333333,16,32,-13.5,middle
+9,WR2,receiving_yards,DeMario Douglas,GB,-6.704761904761904,11,32,60.5,middle
+9,WR2,receiving_yards,Khalil Shakir,MIN,-13.166666666666666,6,32,7.428571428571431,middle
+9,WR2,receiving_yards,Josh Downs,DAL,5.547619047619048,21,32,-17.25,middle
+9,WR2,receiving_yards,Devaughn Vele,CLE,-21.58095238095238,2,32,-32.714285714285715,toughest 5
+9,WR2,receiving_yards,Jalen Coker,DEN,11.388888888888888,26,32,-31.666666666666664,middle
+9,WR2,receiving_yards,Ryan Flournoy,IND,-13.45952380952381,4,32,10.25,toughest 5
+9,WR2,receiving_yards,Rome Odunze,TB,16.752380952380953,29,32,1.5,most generous 5
+9,WR2,receiving_yards,Darius Cooper,NYG,-4.1388888888888875,15,32,3.125,middle
+9,WR2,receiving_yards,Xavier Worthy,NYJ,-5.442857142857142,14,32,15.142857142857146,middle
+9,WR2,receiving_yards,Tre Harris,HOU,23.272222222222222,31,32,-36.666666666666664,most generous 5
+9,WR2,receiving_yards,Ja'Kobi Lane,JAX,8.827777777777778,24,32,-22.25,middle
+9,WR2,receiving_yards,Antonio Williams,LA,-9.849999999999998,8,32,-12.0,middle
+9,WR2,receiving_yards,Malachi Fields,PHI,6.411904761904763,23,32,4.571428571428569,middle
+9,WR2,receiving_yards,Omar Cooper Jr.,KC,-9.43888888888889,9,32,-24.66666666666667,middle
+9,WR2,receiving_yards,Caleb Douglas,DET,-0.008333333333334044,19,32,13.5,middle
+9,RB1,rushing_yards,Quinshon Judkins,NO,18.166666666666668,27,32,-5.857142857142854,middle
+9,RB1,rushing_yards,Jonah Coleman,CAR,-17.083333333333336,4,32,23.5,toughest 5
+9,RB1,rushing_yards,Derrick Henry,JAX,-16.26111111111111,5,32,-22.0,toughest 5
+9,RB1,rushing_yards,Aaron Jones,BUF,-14.430555555555555,8,32,-49.42857142857143,middle
+9,RB1,rushing_yards,Saquon Barkley,NYG,28.16388888888889,31,32,-23.666666666666664,most generous 5
+9,RB1,rushing_yards,D'Andre Swift,TB,-31.457142857142856,1,32,-37.125,toughest 5
+9,RB1,rushing_yards,Jonathan Taylor,DAL,11.805555555555555,26,32,-30.25,middle
+9,RB1,rushing_yards,Christian McCaffrey,LV,37.83571428571429,32,32,12.42857142857143,most generous 5
+9,RB1,rushing_yards,Rhamondre Stevenson,GB,4.827777777777778,21,32,-13.875,middle
+9,RB1,rushing_yards,Devin Singletary,PHI,26.988095238095237,30,32,11.0,most generous 5
+9,RB1,rushing_yards,Javonte Williams,IND,-1.2809523809523822,14,32,35.0,middle
+9,RB1,rushing_yards,Rachaad White,LA,-15.976190476190478,6,32,-5.333333333333336,middle
+9,RB1,rushing_yards,Kenneth Walker III,NYJ,-3.18095238095238,13,32,-8.0,middle
+9,RB1,rushing_yards,Chuba Hubbard,DEN,-11.447619047619046,11,32,1.8571428571428612,middle
+9,RB1,rushing_yards,Chase Brown,ATL,6.678571428571431,23,32,8.42857142857143,middle
+9,RB1,rushing_yards,James Cook,MIN,3.352777777777778,18,32,6.0,middle
+9,RB1,rushing_yards,Tyler Allgeier,SEA,-12.5,10,32,5.625,middle
+9,RB1,rushing_yards,Jahmyr Gibbs,MIA,9.505555555555555,25,32,-36.42857142857143,middle
+9,RB1,rushing_yards,Bucky Irving,CHI,1.211904761904761,17,32,6.0,middle
+9,RB1,rushing_yards,Bijan Robinson,CIN,8.719444444444447,24,32,2.5,middle
+9,RB1,rushing_yards,Kyren Williams,WAS,-15.336111111111114,7,32,-23.5,middle
+9,RB1,rushing_yards,Woody Marks,LAC,23.03333333333333,29,32,31.285714285714285,most generous 5
+9,RB1,rushing_yards,Braelon Allen,KC,5.813333333333333,22,32,-37.625,middle
+9,RB1,rushing_yards,Omarion Hampton,HOU,4.008333333333333,19,32,15.857142857142854,middle
+9,RB1,rushing_yards,Bhayshul Tuten,BAL,-5.388888888888887,12,32,-41.28571428571429,middle
+9,RB1,rushing_yards,Mike Washington Jr.,SF,-20.67666666666667,2,32,-37.75,toughest 5
+9,RB1,rushing_yards,Jadarian Price,ARI,0.38333333333333286,16,32,-13.0,middle
+9,RB1,rushing_yards,Ollie Gordon II,DET,-0.31666666666666715,15,32,-13.0,middle
+9,RB1,receiving_yards,Quinshon Judkins,NO,-5.5055555555555555,10,32,-17.142857142857142,middle
+9,RB1,receiving_yards,Jonah Coleman,CAR,-8.766666666666666,3,32,6.75,toughest 5
+9,RB1,receiving_yards,Derrick Henry,JAX,9.030555555555557,29,32,-9.375,most generous 5
+9,RB1,receiving_yards,Aaron Jones,BUF,-3.469444444444443,12,32,-7.857142857142858,middle
+9,RB1,receiving_yards,Saquon Barkley,NYG,-8.561111111111112,4,32,-6.833333333333333,toughest 5
+9,RB1,receiving_yards,D'Andre Swift,TB,6.804761904761905,27,32,-20.25,middle
+9,RB1,receiving_yards,Jonathan Taylor,DAL,-3.7083333333333335,11,32,-7.25,middle
+9,RB1,receiving_yards,Christian McCaffrey,LV,1.2476190476190483,20,32,-16.857142857142854,middle
+9,RB1,receiving_yards,Rhamondre Stevenson,GB,1.8222222222222222,22,32,19.5,middle
+9,RB1,receiving_yards,Devin Singletary,PHI,-5.7666666666666675,8,32,-5.75,middle
+9,RB1,receiving_yards,Javonte Williams,IND,20.995238095238097,32,32,10.0,most generous 5
+9,RB1,receiving_yards,Rachaad White,LA,-1.5928571428571432,17,32,26.333333333333336,middle
+9,RB1,receiving_yards,Kenneth Walker III,NYJ,-2.0047619047619043,16,32,22.285714285714285,middle
+9,RB1,receiving_yards,Chuba Hubbard,DEN,-3.2142857142857153,14,32,-4.428571428571427,middle
+9,RB1,receiving_yards,Chase Brown,ATL,5.245238095238095,26,32,-9.0,middle
+9,RB1,receiving_yards,James Cook,MIN,-6.86111111111111,6,32,-15.714285714285714,middle
+9,RB1,receiving_yards,Tyler Allgeier,SEA,-8.085714285714285,5,32,-16.0,toughest 5
+9,RB1,receiving_yards,Jahmyr Gibbs,MIA,-0.22777777777777786,18,32,-40.714285714285715,middle
+9,RB1,receiving_yards,Bucky Irving,CHI,2.095238095238094,24,32,18.25,middle
+9,RB1,receiving_yards,Bijan Robinson,CIN,1.4111111111111108,21,32,21.625,middle
+9,RB1,receiving_yards,Kyren Williams,WAS,0.5111111111111105,19,32,-14.25,middle
+9,RB1,receiving_yards,Woody Marks,LAC,-10.533333333333333,1,32,-9.428571428571429,toughest 5
+9,RB1,receiving_yards,Braelon Allen,KC,10.819999999999999,30,32,10.875,most generous 5
+9,RB1,receiving_yards,Omarion Hampton,HOU,-8.769444444444444,2,32,-9.0,toughest 5
+9,RB1,receiving_yards,Bhayshul Tuten,BAL,1.944444444444444,23,32,-25.857142857142858,middle
+9,RB1,receiving_yards,Mike Washington Jr.,SF,13.656666666666666,31,32,-1.375,most generous 5
+9,RB1,receiving_yards,Jadarian Price,ARI,-3.4428571428571426,13,32,46.75,middle
+9,RB1,receiving_yards,Ollie Gordon II,DET,-5.523333333333333,9,32,6.666666666666666,middle
+9,QB1,passing_yards,Bo Nix,CAR,0.28333333333333854,16,32,50.375,middle
+9,QB1,passing_yards,Michael Penix Jr.,CIN,69.28333333333335,32,32,-51.66666666666666,most generous 5
+9,QB1,passing_yards,Matthew Stafford,WAS,63.43333333333334,30,32,-40.25,most generous 5
+9,QB1,passing_yards,Geno Smith,KC,35.16111111111111,25,32,-74.125,middle
+9,QB1,passing_yards,Dak Prescott,IND,-31.361111111111114,7,32,79.25,middle
+9,QB1,passing_yards,Kirk Cousins,SF,35.98055555555556,26,32,-49.5,middle
+9,QB1,passing_yards,Patrick Mahomes,NYJ,-46.88333333333335,4,32,-14.428571428571445,toughest 5
+9,QB1,passing_yards,Jared Goff,MIA,-15.74722222222222,9,32,-110.57142857142856,middle
+9,QB1,passing_yards,Baker Mayfield,CHI,-5.691666666666673,11,32,107.19999999999999,middle
+9,QB1,passing_yards,Josh Allen,MIN,-85.33333333333333,1,32,-22.142857142857167,toughest 5
+9,QB1,passing_yards,Jordan Love,NE,-3.838095238095235,13,32,91.25,middle
+9,QB1,passing_yards,Daniel Jones,DAL,-2.5888888888888837,14,32,-12.75,middle
+9,QB1,passing_yards,Jameis Winston,PHI,19.20555555555555,23,32,-88.5,middle
+9,QB1,passing_yards,Justin Herbert,HOU,-26.461111111111112,8,32,-6.714285714285722,middle
+9,QB1,passing_yards,Joe Burrow,ATL,24.414285714285715,24,32,-31.142857142857167,middle
+9,QB1,passing_yards,Trevor Lawrence,BAL,12.390476190476189,21,32,0.5714285714285836,middle
+9,QB1,passing_yards,Brock Purdy,LV,12.128571428571433,20,32,-17.714285714285722,middle
+9,QB1,passing_yards,Malik Willis,DET,50.294444444444444,29,32,-53.14285714285714,most generous 5
+9,QB1,passing_yards,Bryce Young,DEN,14.566666666666672,22,32,1.5714285714285552,middle
+9,QB1,passing_yards,C.J. Stroud,LAC,-66.42222222222223,3,32,117.28571428571428,toughest 5
+9,QB1,passing_yards,Jayden Daniels,LA,-11.28333333333334,10,32,78.80000000000001,middle
+9,QB1,passing_yards,Caleb Williams,TB,-35.68809523809524,6,32,25.599999999999994,middle
+9,QB1,passing_yards,Drake Maye,GB,-4.906666666666664,12,32,51.125,middle
+9,QB1,passing_yards,Tyler Shough,CLE,5.766666666666666,18,32,19.14285714285714,middle
+10,TE1,receiving_yards,Mason Taylor,BUF,1.058503401360543,22,32,-4.5,middle
+10,TE1,receiving_yards,Harold Fannin Jr.,HOU,-11.161111111111111,4,32,40.666666666666664,toughest 5
+10,TE1,receiving_yards,AJ Barner,LV,-12.176870748299319,2,32,-4.333333333333332,toughest 5
+10,TE1,receiving_yards,Brevyn Spann-Ford,SF,1.7979591836734687,23,32,11.555555555555555,middle
+10,TE1,receiving_yards,Juwan Johnson,CAR,8.197278911564625,27,32,-8.125,middle
+10,TE1,receiving_yards,George Kittle,DAL,-1.138095238095238,17,32,13.625,middle
+10,TE1,receiving_yards,Darren Waller,NO,0.5085034013605443,21,32,-13.375,middle
+10,TE1,receiving_yards,Travis Kelce,ATL,3.4577380952380947,25,32,-30.25,middle
+10,TE1,receiving_yards,Dalton Schultz,CLE,-1.649404761904762,15,32,-34.5,middle
+10,TE1,receiving_yards,Mark Andrews,LAC,-5.948979591836734,12,32,55.66666666666667,middle
+10,TE1,receiving_yards,Mike Gesicki,PIT,11.55986394557823,29,32,-27.0,most generous 5
+10,TE1,receiving_yards,Darnell Washington,CIN,26.731292517006803,32,32,-26.75,most generous 5
+10,TE1,receiving_yards,Colby Parkinson,ARI,2.562500000000001,24,32,-5.571428571428573,middle
+10,TE1,receiving_yards,Brock Bowers,SEA,-7.19047619047619,9,32,-76.0,middle
+10,TE1,receiving_yards,Tucker Kraft,MIN,-3.5944444444444437,14,32,-20.0,middle
+10,TE1,receiving_yards,Greg Dulcich,IND,-0.4434523809523816,18,32,-38.57142857142857,middle
+10,TE1,receiving_yards,Kyle Pitts,KC,-5.991836734693878,11,32,25.555555555555557,middle
+10,TE1,receiving_yards,Chig Okonkwo,NYG,-8.354081632653061,7,32,-15.833333333333336,middle
+10,TE1,receiving_yards,Charlie Kolar,BAL,-8.70297619047619,6,32,-5.5,middle
+10,TE1,receiving_yards,Trey McBride,LA,-8.869387755102041,5,32,-29.444444444444443,toughest 5
+10,TE1,receiving_yards,Isaiah Likely,WAS,15.630612244897959,30,32,71.0,most generous 5
+10,TE1,receiving_yards,Sam LaPorta,NE,-7.3464285714285715,8,32,-33.875,middle
+10,TE1,receiving_yards,Dalton Kincaid,NYJ,0.32023809523809454,20,32,4.375,middle
+10,TE1,receiving_yards,Brenton Strange,TEN,-1.5782312925170072,16,32,-35.5,middle
+10,TE1,receiving_yards,Gavin Bartholomew,GB,-14.174107142857142,1,32,18.0,toughest 5
+10,TE1,receiving_yards,Tyler Warren,MIA,11.549319727891158,28,32,-38.285714285714285,most generous 5
+10,TE1,receiving_yards,Eli Raridon,DET,21.461904761904766,31,32,-22.125,most generous 5
+10,TE1,receiving_yards,Gunnar Helm,JAX,-11.4843537414966,3,32,0.14285714285714235,toughest 5
+10,WR1,receiving_yards,Tre Harris,BAL,22.386904761904763,30,32,48.57142857142857,most generous 5
+10,WR1,receiving_yards,Matthew Golden,MIN,-5.521088435374151,11,32,-17.0,middle
+10,WR1,receiving_yards,Laquon Treadwell,MIA,-21.96938775510204,3,32,0.11111111111111072,toughest 5
+10,WR1,receiving_yards,Tutu Atwell,ARI,-4.644047619047619,12,32,11.2,middle
+10,WR1,receiving_yards,Keenan Allen,DAL,15.817559523809523,27,32,17.125,middle
+10,WR1,receiving_yards,A.J. Brown,DET,6.517346938775511,22,32,-6.666666666666664,middle
+10,WR1,receiving_yards,Stefon Diggs,NYG,12.41904761904762,25,32,39.714285714285715,middle
+10,WR1,receiving_yards,Drake London,KC,-2.759523809523808,15,32,32.111111111111114,middle
+10,WR1,receiving_yards,DK Metcalf,CIN,2.238095238095238,19,32,6.75,middle
+10,WR1,receiving_yards,Tre Tucker,SEA,-0.3285714285714283,18,32,-49.77777777777778,middle
+10,WR1,receiving_yards,Ja'Marr Chase,PIT,-9.836054421768708,8,32,150.125,middle
+10,WR1,receiving_yards,Jaxon Smith-Njigba,LV,2.570833333333333,20,32,55.888888888888886,middle
+10,WR1,receiving_yards,Justin Jefferson,GB,7.348809523809522,23,32,17.857142857142854,middle
+10,WR1,receiving_yards,Devin Duvernay,LA,-14.97721088435374,7,32,32.55555555555556,middle
+10,WR1,receiving_yards,CeeDee Lamb,SF,-7.659863945578231,9,32,-28.444444444444443,middle
+10,WR1,receiving_yards,Malik Nabers,WAS,25.96972789115646,31,32,-37.0,most generous 5
+10,WR1,receiving_yards,Garrett Wilson,BUF,-0.8295918367346938,17,32,40.125,middle
+10,WR1,receiving_yards,Khalil Shakir,NYJ,-37.23363095238095,1,32,-25.5,toughest 5
+10,WR1,receiving_yards,Chris Olave,CAR,-20.057823129251698,5,32,-61.75,toughest 5
+10,WR1,receiving_yards,Amon-Ra St. Brown,NE,-3.7529761904761916,14,32,15.875,middle
+10,WR1,receiving_yards,Parker Washington,TEN,15.372448979591836,26,32,90.375,middle
+10,WR1,receiving_yards,Wan'Dale Robinson,JAX,-20.44727891156462,4,32,-22.75,toughest 5
+10,WR1,receiving_yards,Zay Flowers,LAC,-18.608163265306125,6,32,-2.75,middle
+10,WR1,receiving_yards,Rashee Rice,ATL,16.057738095238093,28,32,23.6,most generous 5
+10,WR1,receiving_yards,Tetairoa McMillan,NO,27.1265306122449,32,32,-43.125,most generous 5
+10,WR1,receiving_yards,Denzel Boston,HOU,16.953968253968252,29,32,-40.333333333333336,most generous 5
+10,WR1,receiving_yards,Caleb Douglas,IND,-2.395833333333334,16,32,11.799999999999997,middle
+10,WR2,receiving_yards,Antonio Williams,NYG,-1.1238095238095238,17,32,6.5,middle
+10,WR2,receiving_yards,Konata Mumpfield,ARI,-13.653571428571428,5,32,60.75,toughest 5
+10,WR2,receiving_yards,Malik Washington,IND,-9.61845238095238,8,32,6.25,middle
+10,WR2,receiving_yards,Adonai Mitchell,BUF,-6.2523809523809515,12,32,6.0,middle
+10,WR2,receiving_yards,Jalen Coker,NO,5.720634920634921,23,32,-56.142857142857146,middle
+10,WR2,receiving_yards,Germie Bernard,CIN,-10.108843537414966,7,32,-40.57142857142857,middle
+10,WR2,receiving_yards,Mack Hollins,DET,1.546938775510203,18,32,-1.0,middle
+10,WR2,receiving_yards,Rashid Shaheed,LV,22.56326530612245,30,32,-15.285714285714285,most generous 5
+10,WR2,receiving_yards,Jalen Nailor,SEA,-9.148979591836735,9,32,-18.428571428571427,middle
+10,WR2,receiving_yards,Jakobi Meyers,TEN,30.318027210884356,32,32,-12.75,most generous 5
+10,WR2,receiving_yards,Simi Fehoko,LA,-8.36904761904762,10,32,18.571428571428573,middle
+10,WR2,receiving_yards,Quentin Johnston,BAL,-4.6875,15,32,-31.142857142857146,middle
+10,WR2,receiving_yards,Tee Higgins,PIT,2.22108843537415,20,32,-28.75,middle
+10,WR2,receiving_yards,Rashod Bateman,LAC,8.565986394557823,26,32,9.333333333333336,middle
+10,WR2,receiving_yards,Nico Collins,CLE,-20.38392857142857,1,32,30.0,toughest 5
+10,WR2,receiving_yards,George Pickens,SF,-19.302040816326528,2,32,78.375,toughest 5
+10,WR2,receiving_yards,Jameson Williams,NE,27.099319727891157,31,32,-8.5,most generous 5
+10,WR2,receiving_yards,Keon Coleman,NYJ,-5.379761904761904,13,32,-27.0,middle
+10,WR2,receiving_yards,Christian Watson,MIN,-7.394557823129253,11,32,-60.66666666666667,middle
+10,WR2,receiving_yards,Jahan Dotson,KC,-14.583333333333334,4,32,23.77777777777778,toughest 5
+10,WR2,receiving_yards,Xavier Worthy,ATL,-4.738095238095239,14,32,-34.75,middle
+10,WR2,receiving_yards,KC Concepcion,HOU,11.828571428571427,28,32,-27.555555555555557,most generous 5
+10,WR2,receiving_yards,Tai Felton,GB,6.4625,24,32,22.75,middle
+10,WR2,receiving_yards,Jordan Watkins,DAL,1.9434523809523796,19,32,-7.0,middle
+10,WR2,receiving_yards,Elic Ayomanor,JAX,5.452380952380953,22,32,52.625,middle
+10,WR2,receiving_yards,Malachi Fields,WAS,-16.462585034013607,3,32,26.0,toughest 5
+10,WR2,receiving_yards,Deion Burks,MIA,-11.940476190476188,6,32,-8.571428571428571,middle
+10,RB1,rushing_yards,Quinshon Judkins,HOU,6.396258503401361,24,32,-10.125,middle
+10,RB1,rushing_yards,Mike Washington Jr.,SEA,-9.5625,12,32,-7.555555555555557,middle
+10,RB1,rushing_yards,Omarion Hampton,BAL,-11.343537414965985,8,32,58.875,middle
+10,RB1,rushing_yards,Cam Skattebo,WAS,-16.964625850340134,5,32,8.333333333333329,toughest 5
+10,RB1,rushing_yards,Bhayshul Tuten,TEN,5.938435374149661,22,32,22.875,middle
+10,RB1,rushing_yards,Woody Marks,CLE,20.772108843537417,28,32,7.375,most generous 5
+10,RB1,rushing_yards,Emmett Johnson,ATL,7.227380952380952,25,32,87.125,middle
+10,RB1,rushing_yards,Braelon Allen,BUF,-18.365646258503403,3,32,-26.444444444444443,toughest 5
+10,RB1,rushing_yards,Rhamondre Stevenson,DET,-4.397619047619051,13,32,-40.333333333333336,middle
+10,RB1,rushing_yards,Christian McCaffrey,DAL,6.217687074829931,23,32,4.875,middle
+10,RB1,rushing_yards,Derrick Henry,LAC,24.970748299319727,30,32,-66.55555555555556,most generous 5
+10,RB1,rushing_yards,Jordan Mason,GB,0.32440476190476364,17,32,13.5,middle
+10,RB1,rushing_yards,Jonathan Taylor,MIA,4.996598639455783,21,32,10.111111111111114,middle
+10,RB1,rushing_yards,Tony Pollard,JAX,-15.496598639455781,6,32,-41.375,middle
+10,RB1,rushing_yards,Chuba Hubbard,NO,15.629251700680275,27,32,14.625,middle
+10,RB1,rushing_yards,Tyler Allgeier,LA,-14.153869047619049,7,32,-27.0,middle
+10,RB1,rushing_yards,James Cook,NYJ,-0.14345238095238066,16,32,55.25,middle
+10,RB1,rushing_yards,Rachaad White,NYG,21.452721088435375,29,32,14.42857142857143,most generous 5
+10,RB1,rushing_yards,Javonte Williams,SF,-22.480952380952385,2,32,-6.888888888888886,toughest 5
+10,RB1,rushing_yards,Jaylen Warren,CIN,9.533333333333335,26,32,-73.0,middle
+10,RB1,rushing_yards,Bijan Robinson,KC,-1.174603174603174,14,32,-26.77777777777777,middle
+10,RB1,rushing_yards,Kyren Williams,ARI,-0.7276785714285703,15,32,-42.888888888888886,middle
+10,RB1,rushing_yards,Jahmyr Gibbs,NE,-9.931292517006804,9,32,47.125,middle
+10,RB1,rushing_yards,Ollie Gordon II,IND,4.720238095238096,19,32,9.857142857142861,middle
+10,RB1,rushing_yards,Chase Brown,PIT,-17.78061224489796,4,32,-5.625,toughest 5
+10,RB1,rushing_yards,Kaleb Johnson,MIN,4.8081632653061215,20,32,17.428571428571427,middle
+10,RB1,receiving_yards,Quinshon Judkins,HOU,-8.195578231292517,2,32,16.0,toughest 5
+10,RB1,receiving_yards,Mike Washington Jr.,SEA,-8.193452380952381,3,32,2.7777777777777777,toughest 5
+10,RB1,receiving_yards,Omarion Hampton,BAL,-2.397959183673469,13,32,-7.875,middle
+10,RB1,receiving_yards,Cam Skattebo,WAS,-1.2414965986394562,16,32,31.333333333333336,middle
+10,RB1,receiving_yards,Bhayshul Tuten,TEN,9.655782312925169,29,32,2.375,most generous 5
+10,RB1,receiving_yards,Woody Marks,CLE,-6.894557823129252,6,32,2.75,middle
+10,RB1,receiving_yards,Emmett Johnson,ATL,3.9607142857142854,25,32,40.375,middle
+10,RB1,receiving_yards,Braelon Allen,BUF,-1.5833333333333341,15,32,-5.333333333333334,middle
+10,RB1,receiving_yards,Rhamondre Stevenson,DET,-5.364285714285714,10,32,-27.666666666666668,middle
+10,RB1,receiving_yards,Christian McCaffrey,DAL,-4.57312925170068,12,32,127.25,middle
+10,RB1,receiving_yards,Derrick Henry,LAC,-9.195238095238096,1,32,1.666666666666666,toughest 5
+10,RB1,receiving_yards,Jordan Mason,GB,9.005952380952381,28,32,-1.75,most generous 5
+10,RB1,receiving_yards,Jonathan Taylor,MIA,-6.959183673469387,5,32,-4.444444444444443,toughest 5
+10,RB1,receiving_yards,Tony Pollard,JAX,7.0391156462585025,27,32,57.25,middle
+10,RB1,receiving_yards,Chuba Hubbard,NO,-6.282312925170068,9,32,59.125,middle
+10,RB1,receiving_yards,Tyler Allgeier,LA,3.7455357142857144,24,32,-14.222222222222221,middle
+10,RB1,receiving_yards,James Cook,NYJ,3.0589285714285714,23,32,-13.75,middle
+10,RB1,receiving_yards,Rachaad White,NYG,-7.930612244897959,4,32,-13.428571428571427,toughest 5
+10,RB1,receiving_yards,Javonte Williams,SF,9.685714285714285,30,32,-10.11111111111111,most generous 5
+10,RB1,receiving_yards,Jaylen Warren,CIN,6.308843537414965,26,32,-10.75,middle
+10,RB1,receiving_yards,Bijan Robinson,KC,12.11904761904762,31,32,-21.77777777777778,most generous 5
+10,RB1,receiving_yards,Kyren Williams,ARI,1.791666666666667,19,32,-19.666666666666668,middle
+10,RB1,receiving_yards,Jahmyr Gibbs,NE,-0.7693877551020416,18,32,63.375,middle
+10,RB1,receiving_yards,Ollie Gordon II,IND,20.008928571428573,32,32,35.714285714285715,most generous 5
+10,RB1,receiving_yards,Chase Brown,PIT,2.484693877551021,21,32,13.125,middle
+10,RB1,receiving_yards,Kaleb Johnson,MIN,-6.7578231292517,7,32,-1.4285714285714286,middle
+10,QB1,passing_yards,Tyler Shough,CAR,3.3714285714285723,13,32,-61.25,middle
+10,QB1,passing_yards,Cam Ward,JAX,33.0595238095238,27,32,45.625,middle
+10,QB1,passing_yards,Drake Maye,DET,35.044217687074834,28,32,-205.55555555555554,most generous 5
+10,QB1,passing_yards,Patrick Mahomes,ATL,8.857142857142847,19,32,93.375,middle
+10,QB1,passing_yards,Deshaun Watson,HOU,-19.723809523809518,8,32,86.25,middle
+10,QB1,passing_yards,Daniel Jones,MIA,-27.576530612244902,7,32,-83.33333333333334,middle
+10,QB1,passing_yards,Aaron Rodgers,CIN,51.304761904761904,31,32,-90.875,most generous 5
+10,QB1,passing_yards,Matthew Stafford,ARI,5.302380952380948,14,32,-14.777777777777771,middle
+10,QB1,passing_yards,Drew Lock,LV,8.791666666666664,18,32,41.0,middle
+10,QB1,passing_yards,Jared Goff,NE,12.22767857142857,21,32,36.25,middle
+10,QB1,passing_yards,Jacoby Brissett,LAC,-36.611564625850335,5,32,125.125,toughest 5
+10,QB1,passing_yards,Dak Prescott,SF,19.176870748299326,25,32,78.44444444444446,middle
+10,QB1,passing_yards,Kirk Cousins,GB,6.222222222222226,15,32,-53.0,middle
+10,QB1,passing_yards,Geno Smith,BUF,7.67063492063492,17,32,-82.88888888888889,middle
+10,QB1,passing_yards,Josh Allen,NYJ,-41.06802721088435,4,32,-57.375,toughest 5
+10,QB1,passing_yards,Justin Herbert,BAL,10.398214285714282,20,32,-69.875,middle
+10,QB1,passing_yards,Joe Burrow,PIT,37.71428571428572,29,32,110.75,most generous 5
+10,QB1,passing_yards,Jordan Love,MIN,-74.78911564625851,1,32,-70.88888888888891,toughest 5
+10,QB1,passing_yards,Bryce Young,NO,17.930555555555557,24,32,-74.625,middle
+10,QB1,passing_yards,C.J. Stroud,CLE,7.294642857142858,16,32,-70.375,middle
+10,QB1,passing_yards,Trevor Lawrence,TEN,69.26326530612245,32,32,110.5,most generous 5
+10,QB1,passing_yards,Michael Penix Jr.,KC,20.45850340136054,26,32,79.71428571428572,middle
+10,QB1,passing_yards,J.J. McCarthy,WAS,45.032539682539685,30,32,137.5,most generous 5
+10,QB1,passing_yards,Jayden Daniels,NYG,-45.17261904761904,3,32,40.66666666666666,toughest 5
+10,QB1,passing_yards,Brock Purdy,DAL,-11.265306122448985,10,32,141.5,middle
+11,TE1,receiving_yards,Colston Loveland,NO,-3.933035714285714,13,32,-11.333333333333336,middle
+11,TE1,receiving_yards,Darnell Washington,PHI,-2.992559523809526,16,32,-6.777777777777779,middle
+11,TE1,receiving_yards,Mark Andrews,CAR,6.3132440476190474,26,32,-17.9,middle
+11,TE1,receiving_yards,Greg Dulcich,BUF,1.8293154761904753,22,32,-21.75,middle
+11,TE1,receiving_yards,T.J. Hockenson,SF,5.909375000000001,25,32,14.0,middle
+11,TE1,receiving_yards,Trey McBride,KC,1.5514880952380943,20,32,-9.5,middle
+11,TE1,receiving_yards,Brevyn Spann-Ford,TEN,-8.076041666666665,6,32,-10.6,middle
+11,TE1,receiving_yards,Gunnar Helm,DAL,0.953174603174602,18,32,-8.875,middle
+11,TE1,receiving_yards,Cade Otton,DET,17.20907738095238,30,32,-18.375,most generous 5
+11,TE1,receiving_yards,Brenton Strange,NYG,-7.963244047619049,7,32,-24.555555555555557,middle
+11,TE1,receiving_yards,Mason Taylor,LAC,4.118303571428572,23,32,1.1428571428571423,middle
+11,TE1,receiving_yards,Travis Kelce,ARI,0.9788359788359801,19,32,17.111111111111114,middle
+11,TE1,receiving_yards,George Kittle,MIN,-4.854761904761905,12,32,-27.888888888888886,middle
+11,TE1,receiving_yards,Dalton Schultz,IND,-3.1013227513227513,15,32,-30.666666666666664,middle
+11,TE1,receiving_yards,Dallas Goedert,PIT,7.897321428571429,29,32,-6.0,most generous 5
+11,TE1,receiving_yards,Tyler Warren,HOU,-3.570068027210884,14,32,-12.5,middle
+11,TE1,receiving_yards,Michael Mayer,DEN,1.7474489795918358,21,32,-36.4,middle
+11,TE1,receiving_yards,Sam LaPorta,TB,-6.550595238095239,10,32,15.888888888888886,middle
+11,TE1,receiving_yards,Darren Waller,BAL,-8.534656084656085,4,32,6.111111111111114,toughest 5
+11,TE1,receiving_yards,Juwan Johnson,CHI,7.598958333333332,28,32,-35.22222222222222,most generous 5
+11,TE1,receiving_yards,Isaiah Likely,JAX,-8.383779761904762,5,32,-28.888888888888886,toughest 5
+11,TE1,receiving_yards,Chig Okonkwo,CIN,24.120535714285715,32,32,28.42857142857143,most generous 5
+11,TE1,receiving_yards,Evan Engram,LV,-9.933035714285714,2,32,55.22222222222222,toughest 5
+11,TE1,receiving_yards,Dawson Knox,MIA,6.691815476190477,27,32,21.444444444444443,middle
+11,TE1,receiving_yards,Mike Gesicki,WAS,22.43705357142857,31,32,44.375,most generous 5
+11,WR1,receiving_yards,Tetairoa McMillan,BAL,29.145502645502646,32,32,-2.3333333333333286,most generous 5
+11,WR1,receiving_yards,DJ Moore,MIA,-16.944196428571427,5,32,37.42857142857143,toughest 5
+11,WR1,receiving_yards,DeVonta Smith,PIT,12.195535714285715,24,32,-36.5,middle
+11,WR1,receiving_yards,Ja'Marr Chase,WAS,17.84107142857143,29,32,-66.55555555555556,most generous 5
+11,WR1,receiving_yards,Garrett Wilson,LAC,-15.350744047619049,6,32,-31.33333333333333,middle
+11,WR1,receiving_yards,Justin Jefferson,SF,-11.649553571428571,7,32,27.625,middle
+11,WR1,receiving_yards,Nico Collins,IND,-1.4048941798941808,16,32,-10.285714285714292,middle
+11,WR1,receiving_yards,CeeDee Lamb,TEN,25.675446428571426,31,32,34.400000000000006,most generous 5
+11,WR1,receiving_yards,Parker Washington,NYG,16.597916666666666,28,32,31.33333333333333,most generous 5
+11,WR1,receiving_yards,Caleb Douglas,BUF,5.0907738095238075,22,32,-31.166666666666664,middle
+11,WR1,receiving_yards,Tre Harris,NYJ,-34.65277777777778,1,32,-15.5,toughest 5
+11,WR1,receiving_yards,Luther Burden III,NO,19.036458333333332,30,32,-61.55555555555556,most generous 5
+11,WR1,receiving_yards,Courtland Sutton,LV,4.849107142857143,21,32,-29.555555555555557,middle
+11,WR1,receiving_yards,Elic Ayomanor,DAL,13.778042328042327,26,32,-5.222222222222221,middle
+11,WR1,receiving_yards,Emeka Egbuka,DET,3.142410714285715,20,32,-21.714285714285715,middle
+11,WR1,receiving_yards,Rashee Rice,ARI,-3.625396825396826,15,32,-9.333333333333336,middle
+11,WR1,receiving_yards,Malik Nabers,JAX,-23.35892857142857,3,32,-21.888888888888886,toughest 5
+11,WR1,receiving_yards,Jalen Nailor,DEN,2.7299107142857135,19,32,0.875,middle
+11,WR1,receiving_yards,Zay Flowers,CAR,-19.68080357142857,4,32,20.555555555555557,toughest 5
+11,WR1,receiving_yards,Devin Duvernay,KC,2.1454081632653064,18,32,-5.7,middle
+11,WR1,receiving_yards,Mike Evans,MIN,-7.682142857142856,10,32,39.0,middle
+11,WR1,receiving_yards,Amon-Ra St. Brown,TB,-33.78199404761905,2,32,-46.888888888888886,toughest 5
+11,WR1,receiving_yards,Laquon Treadwell,HOU,-6.366836734693875,11,32,-23.9,middle
+11,WR1,receiving_yards,Stefon Diggs,CIN,0.17857142857142883,17,32,-3.25,middle
+11,WR1,receiving_yards,DK Metcalf,PHI,-3.8764880952380967,14,32,-46.0,middle
+11,WR2,receiving_yards,Tre Tucker,DEN,7.782823129251701,25,32,-3.799999999999997,middle
+11,WR2,receiving_yards,George Pickens,TEN,21.258928571428573,31,32,26.66666666666667,most generous 5
+11,WR2,receiving_yards,Jameson Williams,TB,14.289285714285715,28,32,35.44444444444444,most generous 5
+11,WR2,receiving_yards,Jaylen Waddle,LV,20.72156084656085,30,32,23.555555555555557,most generous 5
+11,WR2,receiving_yards,Tee Higgins,WAS,-12.598958333333332,5,32,-48.55555555555556,toughest 5
+11,WR2,receiving_yards,Jalen Coker,BAL,-13.103174603174603,3,32,-2.125,toughest 5
+11,WR2,receiving_yards,Anthony Gould,HOU,14.72247023809524,29,32,41.714285714285715,most generous 5
+11,WR2,receiving_yards,Antonio Williams,CIN,-15.176339285714285,2,32,85.77777777777777,toughest 5
+11,WR2,receiving_yards,Germie Bernard,PHI,2.76904761904762,22,32,4.5,middle
+11,WR2,receiving_yards,Malachi Fields,JAX,9.551339285714285,27,32,-13.888888888888886,middle
+11,WR2,receiving_yards,Khalil Shakir,MIA,-15.482142857142858,1,32,52.333333333333336,toughest 5
+11,WR2,receiving_yards,Chris Olave,CHI,8.475,26,32,17.111111111111114,middle
+11,WR2,receiving_yards,Quentin Johnston,NYJ,-1.3941798941798937,17,32,-24.25,middle
+11,WR2,receiving_yards,Makai Lemon,PIT,-3.265624999999999,16,32,-31.666666666666664,middle
+11,WR2,receiving_yards,Rome Odunze,NO,-0.054315476190476275,19,32,-13.666666666666664,middle
+11,WR2,receiving_yards,Adonai Mitchell,LAC,6.554464285714286,23,32,-24.0,middle
+11,WR2,receiving_yards,Malik Washington,BUF,-6.401934523809523,11,32,-14.444444444444443,middle
+11,WR2,receiving_yards,Carnell Tate,DAL,1.3134920634920633,20,32,-1.0,middle
+11,WR2,receiving_yards,Keenan Allen,MIN,-12.068452380952381,6,32,-7.777777777777779,middle
+11,WR2,receiving_yards,Tai Felton,SF,-8.446875,9,32,27.2,middle
+11,WR2,receiving_yards,Xavier Hutchinson,IND,-8.480820105820108,8,32,-25.333333333333336,middle
+11,WR2,receiving_yards,Josh Downs,ARI,-6.847222222222222,10,32,18.299999999999997,middle
+11,WR2,receiving_yards,Rashod Bateman,CAR,-4.107142857142857,15,32,33.4,middle
+11,WR2,receiving_yards,Jakobi Meyers,NYG,-1.2857142857142851,18,32,39.666666666666664,middle
+11,WR2,receiving_yards,Chris Godwin Jr.,DET,1.794791666666666,21,32,-15.777777777777779,middle
+11,WR2,receiving_yards,Simi Fehoko,KC,-10.319196428571429,7,32,-2.75,middle
+11,RB1,rushing_yards,Ollie Gordon II,BUF,-19.330357142857142,3,32,1.625,toughest 5
+11,RB1,rushing_yards,Tony Pollard,DAL,7.0230654761904745,24,32,40.22222222222223,middle
+11,RB1,rushing_yards,James Cook,MIA,6.0252976190476195,22,32,-18.888888888888886,middle
+11,RB1,rushing_yards,Jordan Mason,SF,-19.699319727891154,2,32,-10.200000000000003,toughest 5
+11,RB1,rushing_yards,Saquon Barkley,PIT,-15.127232142857144,6,32,32.714285714285715,middle
+11,RB1,rushing_yards,Jonah Coleman,LV,29.783482142857142,32,32,72.8,most generous 5
+11,RB1,rushing_yards,D'Andre Swift,NO,18.172619047619047,28,32,-13.0,most generous 5
+11,RB1,rushing_yards,Chuba Hubbard,BAL,-3.015211640211641,14,32,41.0,middle
+11,RB1,rushing_yards,Jacory Croskey-Merritt,CIN,1.4300595238095237,16,32,6.200000000000003,middle
+11,RB1,rushing_yards,Cam Skattebo,JAX,-18.57440476190476,4,32,-36.85714285714286,toughest 5
+11,RB1,rushing_yards,Breece Hall,LAC,14.303273809523809,26,32,33.0,middle
+11,RB1,rushing_yards,Chase Brown,WAS,-13.101339285714287,7,32,-43.0,middle
+11,RB1,rushing_yards,Bhayshul Tuten,NYG,21.695238095238096,29,32,-34.66666666666667,most generous 5
+11,RB1,rushing_yards,Jahmyr Gibbs,TB,-26.986607142857146,1,32,-13.111111111111114,toughest 5
+11,RB1,rushing_yards,Javonte Williams,TEN,8.637351190476192,25,32,-2.200000000000003,middle
+11,RB1,rushing_yards,Travis Etienne,CHI,3.866369047619047,19,32,40.5,middle
+11,RB1,rushing_yards,Tyler Allgeier,KC,-5.665816326530612,13,32,-15.299999999999997,middle
+11,RB1,rushing_yards,Jaylen Warren,PHI,26.814732142857142,31,32,-51.888888888888886,most generous 5
+11,RB1,rushing_yards,Omarion Hampton,NYJ,5.398809523809524,21,32,36.333333333333336,middle
+11,RB1,rushing_yards,Mike Washington Jr.,DEN,-10.22232142857143,8,32,12.2,middle
+11,RB1,rushing_yards,Bucky Irving,DET,-9.364583333333332,11,32,-23.66666666666667,middle
+11,RB1,rushing_yards,Emmett Johnson,ARI,-6.822222222222223,12,32,81.44444444444444,middle
+11,RB1,rushing_yards,Jonathan Taylor,HOU,2.9258928571428564,18,32,-52.900000000000006,middle
+11,RB1,rushing_yards,Christian McCaffrey,MIN,3.968749999999999,20,32,-8.666666666666664,middle
+11,RB1,rushing_yards,Derrick Henry,CAR,-9.833333333333336,9,32,24.099999999999994,middle
+11,RB1,rushing_yards,David Montgomery,IND,6.144179894179895,23,32,79.4,middle
+11,RB1,receiving_yards,Ollie Gordon II,BUF,-2.9040178571428568,13,32,-9.75,middle
+11,RB1,receiving_yards,Tony Pollard,DAL,11.485863095238095,30,32,-15.11111111111111,most generous 5
+11,RB1,receiving_yards,James Cook,MIA,-7.569940476190476,5,32,-9.222222222222221,toughest 5
+11,RB1,receiving_yards,Jordan Mason,SF,7.872959183673468,28,32,-2.4,most generous 5
+11,RB1,receiving_yards,Saquon Barkley,PIT,3.4062500000000004,22,32,-5.857142857142857,middle
+11,RB1,receiving_yards,Jonah Coleman,LV,0.04092261904761951,16,32,-7.600000000000001,middle
+11,RB1,receiving_yards,D'Andre Swift,NO,2.4211309523809526,20,32,-10.0,middle
+11,RB1,receiving_yards,Chuba Hubbard,BAL,-4.553571428571428,11,32,-27.444444444444443,middle
+11,RB1,receiving_yards,Jacory Croskey-Merritt,CIN,2.534970238095238,21,32,15.0,middle
+11,RB1,receiving_yards,Cam Skattebo,JAX,12.781994047619047,31,32,-3.1428571428571423,most generous 5
+11,RB1,receiving_yards,Breece Hall,LAC,-7.010863095238095,8,32,-25.0,middle
+11,RB1,receiving_yards,Chase Brown,WAS,0.10089285714285667,17,32,2.666666666666668,middle
+11,RB1,receiving_yards,Bhayshul Tuten,NYG,-9.590327380952381,2,32,-2.8888888888888893,toughest 5
+11,RB1,receiving_yards,Jahmyr Gibbs,TB,1.8415178571428572,19,32,-22.666666666666664,middle
+11,RB1,receiving_yards,Javonte Williams,TEN,7.273214285714285,27,32,10.9,middle
+11,RB1,receiving_yards,Travis Etienne,CHI,3.5479166666666666,23,32,-17.75,middle
+11,RB1,receiving_yards,Tyler Allgeier,KC,8.510204081632653,29,32,-12.8,most generous 5
+11,RB1,receiving_yards,Jaylen Warren,PHI,-5.819940476190476,10,32,-34.55555555555556,middle
+11,RB1,receiving_yards,Omarion Hampton,NYJ,-0.6951058201058196,15,32,-3.0,middle
+11,RB1,receiving_yards,Mike Washington Jr.,DEN,-4.293154761904763,12,32,-1.5,middle
+11,RB1,receiving_yards,Bucky Irving,DET,-10.577380952380953,1,32,20.22222222222222,toughest 5
+11,RB1,receiving_yards,Emmett Johnson,ARI,-1.6654761904761903,14,32,3.8888888888888857,middle
+11,RB1,receiving_yards,Jonathan Taylor,HOU,-6.601785714285715,9,32,-18.0,middle
+11,RB1,receiving_yards,Christian McCaffrey,MIN,-7.09375,7,32,-34.888888888888886,middle
+11,RB1,receiving_yards,Derrick Henry,CAR,-8.448809523809524,3,32,8.5,toughest 5
+11,RB1,receiving_yards,David Montgomery,IND,20.988756613756614,32,32,3.5999999999999996,most generous 5
+11,QB1,passing_yards,Josh Allen,MIA,-35.886160714285715,4,32,57.0,toughest 5
+11,QB1,passing_yards,Baker Mayfield,DET,4.9144345238095255,18,32,33.33333333333334,middle
+11,QB1,passing_yards,Justin Herbert,NYJ,-39.10639880952381,3,32,-60.111111111111114,toughest 5
+11,QB1,passing_yards,Tyler Shough,CHI,16.925,24,32,-19.444444444444457,middle
+11,QB1,passing_yards,Cam Ward,DAL,8.293601190476185,19,32,57.55555555555554,middle
+11,QB1,passing_yards,Bo Nix,LV,15.103174603174608,22,32,32.77777777777777,middle
+11,QB1,passing_yards,Jayden Daniels,CIN,31.199404761904766,27,32,74.85714285714286,middle
+11,QB1,passing_yards,Geno Smith,LAC,-13.110267857142855,8,32,-46.599999999999994,middle
+11,QB1,passing_yards,Kirk Cousins,SF,20.514136904761905,26,32,-19.69999999999999,middle
+11,QB1,passing_yards,Caleb Williams,NO,11.104591836734695,20,32,-76.66666666666669,middle
+11,QB1,passing_yards,C.J. Stroud,IND,-21.709183673469386,7,32,-79.55555555555554,middle
+11,QB1,passing_yards,Bryce Young,BAL,-5.183201058201058,11,32,-12.333333333333314,middle
+11,QB1,passing_yards,J.J. McCarthy,JAX,38.410714285714285,29,32,-10.0,most generous 5
+11,QB1,passing_yards,Jared Goff,TB,-29.008184523809522,6,32,8.222222222222229,middle
+11,QB1,passing_yards,Dak Prescott,TEN,76.27752976190476,32,32,52.60000000000002,most generous 5
+11,QB1,passing_yards,Jacoby Brissett,CAR,-5.19345238095238,10,32,47.22222222222223,middle
+11,QB1,passing_yards,Brock Purdy,MIN,-69.54389880952381,2,32,-8.222222222222229,toughest 5
+11,QB1,passing_yards,Joe Burrow,WAS,51.95187074829932,31,32,-10.555555555555543,most generous 5
+11,QB1,passing_yards,Patrick Mahomes,ARI,-3.9966931216931254,12,32,59.0,middle
+11,QB1,passing_yards,Trevor Lawrence,NYG,-34.98316326530612,5,32,47.22222222222223,toughest 5
+11,QB1,passing_yards,Aaron Rodgers,PHI,-1.0040816326530628,13,32,3.2222222222222285,middle
+11,QB1,passing_yards,Daniel Jones,HOU,-6.097470238095244,9,32,-39.0,middle
+12,TE1,receiving_yards,Eli Raridon,LAC,3.2089947089947093,24,32,43.33333333333333,middle
+12,TE1,receiving_yards,Colston Loveland,DET,13.23236331569665,30,32,-34.2,most generous 5
+12,TE1,receiving_yards,Tyler Warren,NYG,-9.785934744268078,3,32,29.888888888888886,toughest 5
+12,TE1,receiving_yards,Gunnar Helm,JAX,-11.013668430335096,2,32,3.1111111111111107,toughest 5
+12,TE1,receiving_yards,Kenyon Sadiq,MIA,7.392857142857143,29,32,-15.363636363636363,most generous 5
+12,TE1,receiving_yards,Harold Fannin Jr.,LV,-1.536375661375661,17,32,-2.3999999999999986,middle
+12,TE1,receiving_yards,Darren Waller,TB,-4.166666666666667,13,32,-22.5,middle
+12,TE1,receiving_yards,Noah Fant,CIN,21.794973544973544,31,32,-3.7777777777777786,most generous 5
+12,TE1,receiving_yards,Evan Engram,PIT,6.353174603174603,27,32,-24.3,middle
+12,TE1,receiving_yards,David Njoku,NE,-6.700837742504409,9,32,-29.333333333333332,middle
+12,TE1,receiving_yards,Colby Parkinson,GB,-8.697178130511464,5,32,-16.875,toughest 5
+12,TE1,receiving_yards,Dallas Goedert,DAL,1.618849206349206,21,32,-34.25,middle
+12,TE1,receiving_yards,Mark Andrews,HOU,-3.3735119047619033,14,32,-10.272727272727273,middle
+12,TE1,receiving_yards,Travis Kelce,BUF,-1.1534391534391542,18,32,12.399999999999999,middle
+12,TE1,receiving_yards,George Kittle,SEA,-13.014991181657848,1,32,-4.100000000000001,toughest 5
+12,TE1,receiving_yards,T.J. Hockenson,ATL,-0.3628747795414458,19,32,30.444444444444443,middle
+12,TE1,receiving_yards,Kyle Pitts,MIN,-7.944345238095238,6,32,-8.0,middle
+12,TE1,receiving_yards,Mike Gesicki,NO,-4.669973544973544,12,32,-26.555555555555557,middle
+12,TE1,receiving_yards,Pat Freiermuth,DEN,-2.34375,16,32,-29.9,middle
+12,TE1,receiving_yards,Greg Dulcich,NYJ,4.970238095238095,26,32,16.666666666666668,middle
+12,TE1,receiving_yards,Trey McBride,WAS,26.90740740740741,32,32,4.363636363636367,most generous 5
+12,TE1,receiving_yards,Chig Okonkwo,ARI,2.620634920634921,22,32,-13.125,middle
+12,TE1,receiving_yards,Isaiah Likely,IND,-5.5605158730158735,10,32,-31.0,middle
+12,TE1,receiving_yards,Brenton Strange,TEN,-7.601190476190475,8,32,19.9,middle
+12,TE1,receiving_yards,Cade Otton,CAR,3.445767195767196,25,32,35.66666666666667,middle
+12,TE1,receiving_yards,Sam LaPorta,CHI,3.1854056437389775,23,32,-3.700000000000003,middle
+12,TE1,receiving_yards,Michael Mayer,CLE,-5.203262786596119,11,32,35.90909090909091,middle
+12,TE1,receiving_yards,Dalton Kincaid,KC,0.6785714285714283,20,32,-41.111111111111114,middle
+12,TE1,receiving_yards,Brevyn Spann-Ford,PHI,-3.3670634920634925,15,32,0.3636363636363633,middle
+12,TE1,receiving_yards,Tucker Kraft,LA,-9.716269841269842,4,32,-13.0,toughest 5
+12,TE1,receiving_yards,AJ Barner,SF,7.154320987654322,28,32,-6.899999999999999,most generous 5
+12,WR1,receiving_yards,Carnell Tate,JAX,-21.65277777777778,3,32,82.125,toughest 5
+12,WR1,receiving_yards,Tetairoa McMillan,TB,-34.65365961199294,1,32,3.9000000000000057,toughest 5
+12,WR1,receiving_yards,Konata Mumpfield,GB,10.511463844797179,27,32,42.0,middle
+12,WR1,receiving_yards,Mike Evans,SEA,-6.195370370370372,11,32,-36.57142857142857,middle
+12,WR1,receiving_yards,Courtland Sutton,PIT,7.131172839506173,25,32,-22.6,middle
+12,WR1,receiving_yards,Stefon Diggs,ARI,-4.552777777777777,12,32,18.111111111111114,middle
+12,WR1,receiving_yards,Mack Hollins,LAC,-18.268915343915346,4,32,-16.833333333333336,toughest 5
+12,WR1,receiving_yards,DJ Moore,KC,2.400992063492064,21,32,-43.25,middle
+12,WR1,receiving_yards,Jakobi Meyers,TEN,27.234567901234566,32,32,10.700000000000003,most generous 5
+12,WR1,receiving_yards,Amon-Ra St. Brown,CHI,-2.364583333333334,15,32,66.8,middle
+12,WR1,receiving_yards,CeeDee Lamb,PHI,-9.047619047619047,6,32,33.272727272727266,middle
+12,WR1,receiving_yards,Ja'Marr Chase,NO,10.41953262786596,26,32,-75.9,middle
+12,WR1,receiving_yards,Justin Jefferson,ATL,16.71785714285714,29,32,12.555555555555557,most generous 5
+12,WR1,receiving_yards,Nico Collins,BAL,24.765079365079366,31,32,35.0,most generous 5
+12,WR1,receiving_yards,Jaxon Smith-Njigba,SF,-7.033509700176367,9,32,17.299999999999997,middle
+12,WR1,receiving_yards,Tre Tucker,CLE,6.246693121693123,23,32,-29.454545454545453,middle
+12,WR1,receiving_yards,Garrett Wilson,MIA,-6.971913580246913,10,32,26.799999999999997,middle
+12,WR1,receiving_yards,DeVonta Smith,DAL,12.178333333333333,28,32,129.8,most generous 5
+12,WR1,receiving_yards,Drake London,MIN,-2.6425925925925933,14,32,27.900000000000006,middle
+12,WR1,receiving_yards,Chris Olave,CIN,0.9087301587301589,18,32,42.400000000000006,middle
+12,WR1,receiving_yards,Zay Flowers,HOU,-8.572916666666668,7,32,31.5,middle
+12,WR1,receiving_yards,Rashee Rice,BUF,2.333906525573193,20,32,-42.0,middle
+12,WR1,receiving_yards,Malik Nabers,IND,-1.5111507936507942,16,32,2.299999999999997,middle
+12,WR1,receiving_yards,Ladd McConkey,NE,-2.9799382716049383,13,32,-8.142857142857146,middle
+12,WR1,receiving_yards,Emeka Egbuka,CAR,-11.981481481481481,5,32,37.0,toughest 5
+12,WR1,receiving_yards,Matthew Golden,LA,-8.430059523809524,8,32,-46.3,middle
+12,WR1,receiving_yards,Luther Burden III,DET,0.5141534391534393,17,32,-21.400000000000006,middle
+12,WR1,receiving_yards,KC Concepcion,LV,4.907500000000001,22,32,16.200000000000003,middle
+12,WR1,receiving_yards,Caleb Douglas,NYJ,-31.33654761904762,2,32,-7.714285714285715,toughest 5
+12,WR2,receiving_yards,Germie Bernard,DEN,6.752331349206349,25,32,22.0,middle
+12,WR2,receiving_yards,Rome Odunze,DET,-0.6908730158730165,19,32,29.700000000000003,middle
+12,WR2,receiving_yards,Malik Washington,NYJ,-3.5832142857142855,16,32,-30.0,middle
+12,WR2,receiving_yards,Malachi Fields,IND,-11.077380952380953,4,32,102.5,toughest 5
+12,WR2,receiving_yards,Jordyn Tyson,CIN,-3.341269841269841,17,32,-0.6666666666666643,middle
+12,WR2,receiving_yards,Antonio Williams,ARI,-4.920396825396826,13,32,-12.799999999999997,middle
+12,WR2,receiving_yards,Keenan Allen,SEA,-7.969345238095238,7,32,-32.0,middle
+12,WR2,receiving_yards,Simi Fehoko,WAS,-15.735670194003527,1,32,44.55555555555556,toughest 5
+12,WR2,receiving_yards,Jerry Jeudy,LV,18.25515873015873,29,32,38.66666666666667,most generous 5
+12,WR2,receiving_yards,Ashton Dulin,NYG,0.10714285714285726,20,32,-20.571428571428573,middle
+12,WR2,receiving_yards,Olamide Zaccheaus,MIN,-12.672398589065256,3,32,-4.777777777777778,toughest 5
+12,WR2,receiving_yards,Jaylen Waddle,PIT,-5.319444444444445,11,32,13.200000000000003,middle
+12,WR2,receiving_yards,Khalil Shakir,KC,-8.235714285714286,6,32,-20.9,middle
+12,WR2,receiving_yards,Rashod Bateman,HOU,18.28747795414462,30,32,-36.63636363636363,most generous 5
+12,WR2,receiving_yards,Jameson Williams,CHI,11.005555555555555,27,32,6.899999999999999,middle
+12,WR2,receiving_yards,George Pickens,PHI,1.9056878306878309,22,32,-11.0,middle
+12,WR2,receiving_yards,Christian Watson,LA,-5.1154761904761905,12,32,-26.599999999999994,middle
+12,WR2,receiving_yards,DeMario Douglas,LAC,2.9227954144620805,23,32,-25.799999999999997,middle
+12,WR2,receiving_yards,Xavier Hutchinson,BAL,-10.189285714285713,5,32,-24.799999999999997,toughest 5
+12,WR2,receiving_yards,Rashid Shaheed,SF,-4.053571428571429,15,32,-21.375,middle
+12,WR2,receiving_yards,Xavier Smith,GB,5.959920634920635,24,32,-6.0,middle
+12,WR2,receiving_yards,Adonai Mitchell,MIA,-7.51031746031746,8,32,14.42857142857143,middle
+12,WR2,receiving_yards,Jalen Coker,TB,15.97936507936508,28,32,113.11111111111111,most generous 5
+12,WR2,receiving_yards,Josh Downs,BUF,-6.824206349206348,9,32,-29.363636363636367,middle
+12,WR2,receiving_yards,Elic Ayomanor,JAX,8.570987654320987,26,32,-3.6999999999999993,middle
+12,WR2,receiving_yards,Tai Felton,ATL,-5.819003527336861,10,32,-19.333333333333332,middle
+12,WR2,receiving_yards,Dohnte Meyers,NO,-2.2638888888888897,18,32,-11.399999999999999,middle
+12,WR2,receiving_yards,Makai Lemon,DAL,1.1857142857142855,21,32,19.5,middle
+12,WR2,receiving_yards,Tre Harris,NE,22.82142857142857,32,32,15.222222222222221,most generous 5
+12,WR2,receiving_yards,Jack Bech,CLE,-12.819223985890652,2,32,-28.0,toughest 5
+12,WR2,receiving_yards,Ted Hurst III,CAR,-4.187830687830688,14,32,21.11111111111111,middle
+12,WR2,receiving_yards,Josh Cameron,TEN,21.665123456790123,31,32,34.6,most generous 5
+12,RB1,rushing_yards,Jonah Coleman,PIT,-6.73236331569665,10,32,-24.333333333333336,middle
+12,RB1,rushing_yards,Woody Marks,BAL,0.17777777777777787,14,32,-30.444444444444443,middle
+12,RB1,rushing_yards,Ollie Gordon II,NYJ,8.313690476190477,24,32,-2.555555555555557,middle
+12,RB1,rushing_yards,Omarion Hampton,NE,0.5434027777777777,15,32,43.7,middle
+12,RB1,rushing_yards,Jacory Croskey-Merritt,ARI,3.5902777777777772,18,32,-34.833333333333336,middle
+12,RB1,rushing_yards,Jonathan Taylor,NYG,14.145502645502646,26,32,63.90909090909091,middle
+12,RB1,rushing_yards,Derrick Henry,HOU,-1.715388007054673,13,32,10.909090909090907,middle
+12,RB1,rushing_yards,Christian McCaffrey,SEA,-9.401234567901234,8,32,-1.7999999999999972,middle
+12,RB1,rushing_yards,Tony Pollard,JAX,-19.186287477954142,2,32,1.2000000000000028,toughest 5
+12,RB1,rushing_yards,D'Andre Swift,DET,-12.402777777777779,7,32,2.299999999999997,middle
+12,RB1,rushing_yards,Saquon Barkley,DAL,8.072751322751323,23,32,-39.375,middle
+12,RB1,rushing_yards,Chuba Hubbard,TB,-23.735229276895943,1,32,114.9,toughest 5
+12,RB1,rushing_yards,Javonte Williams,PHI,17.750970017636682,30,32,32.0,most generous 5
+12,RB1,rushing_yards,Tyler Allgeier,WAS,-14.928086419753088,6,32,46.09090909090909,middle
+12,RB1,rushing_yards,Rhamondre Stevenson,LAC,17.510317460317463,29,32,68.7,most generous 5
+12,RB1,rushing_yards,Travis Etienne,CIN,1.2475749559082883,16,32,3.3999999999999986,middle
+12,RB1,rushing_yards,James Cook,KC,-6.524305555555556,11,32,11.0,middle
+12,RB1,rushing_yards,Jordan Mason,ATL,16.510802469135804,28,32,11.5,most generous 5
+12,RB1,rushing_yards,Bijan Robinson,MIN,4.664021164021165,20,32,55.900000000000006,middle
+12,RB1,rushing_yards,Breece Hall,MIA,4.526234567901236,19,32,-35.5,middle
+12,RB1,rushing_yards,Jaylen Warren,DEN,-7.764197530864196,9,32,-28.700000000000003,middle
+12,RB1,rushing_yards,Jahmyr Gibbs,CHI,8.0679012345679,22,32,95.2,middle
+12,RB1,rushing_yards,Chase Brown,NO,15.0244708994709,27,32,-17.700000000000003,middle
+12,RB1,rushing_yards,Chris Rodriguez Jr.,TEN,5.969135802469136,21,32,11.899999999999999,middle
+12,RB1,rushing_yards,Bucky Irving,CAR,-4.646825396825398,12,32,54.7,middle
+12,RB1,rushing_yards,Kyren Williams,GB,1.614197530864197,17,32,-15.600000000000001,middle
+12,RB1,rushing_yards,Zach Charbonnet,SF,-16.748561507936508,4,32,-6.666666666666671,toughest 5
+12,RB1,rushing_yards,Ashton Jeanty,CLE,23.731894841269842,31,32,0.2727272727272734,most generous 5
+12,RB1,rushing_yards,Kaleb Johnson,LA,-15.711860670194003,5,32,-13.75,toughest 5
+12,RB1,rushing_yards,Emmett Johnson,BUF,-18.766975308641975,3,32,40.3,toughest 5
+12,RB1,rushing_yards,Quinshon Judkins,LV,33.172839506172835,32,32,-5.0,most generous 5
+12,RB1,rushing_yards,Cam Skattebo,IND,13.119444444444445,25,32,-13.25,middle
+12,RB1,receiving_yards,Jonah Coleman,PIT,2.043650793650794,21,32,21.666666666666668,middle
+12,RB1,receiving_yards,Woody Marks,BAL,-5.822222222222222,9,32,22.444444444444443,middle
+12,RB1,receiving_yards,Ollie Gordon II,NYJ,-0.8626984126984123,14,32,41.333333333333336,middle
+12,RB1,receiving_yards,Omarion Hampton,NE,7.645585317460317,28,32,12.3,most generous 5
+12,RB1,receiving_yards,Jacory Croskey-Merritt,ARI,-0.7041666666666664,16,32,-7.5,middle
+12,RB1,receiving_yards,Jonathan Taylor,NYG,-8.342592592592593,3,32,23.636363636363637,toughest 5
+12,RB1,receiving_yards,Derrick Henry,HOU,-7.246913580246915,6,32,-6.272727272727273,middle
+12,RB1,receiving_yards,Christian McCaffrey,SEA,-7.342592592592592,5,32,-18.4,toughest 5
+12,RB1,receiving_yards,Tony Pollard,JAX,11.048280423280424,31,32,3.4000000000000004,most generous 5
+12,RB1,receiving_yards,D'Andre Swift,DET,-4.890873015873016,10,32,80.0,middle
+12,RB1,receiving_yards,Saquon Barkley,DAL,7.944444444444445,29,32,-5.125,most generous 5
+12,RB1,receiving_yards,Chuba Hubbard,TB,-0.20590828924162274,17,32,-2.6999999999999993,middle
+12,RB1,receiving_yards,Javonte Williams,PHI,-7.968562610229276,4,32,7.909090909090908,toughest 5
+12,RB1,receiving_yards,Tyler Allgeier,WAS,1.16358024691358,19,32,1.3636363636363633,middle
+12,RB1,receiving_yards,Rhamondre Stevenson,LAC,-10.129805996472662,1,32,5.100000000000001,toughest 5
+12,RB1,receiving_yards,Travis Etienne,CIN,4.697310405643739,23,32,7.800000000000001,middle
+12,RB1,receiving_yards,James Cook,KC,5.421875,24,32,-3.3000000000000007,middle
+12,RB1,receiving_yards,Jordan Mason,ATL,5.697530864197531,25,32,6.0,middle
+12,RB1,receiving_yards,Bijan Robinson,MIN,-9.453483245149913,2,32,6.399999999999999,toughest 5
+12,RB1,receiving_yards,Breece Hall,MIA,-7.223765432098765,7,32,-34.833333333333336,middle
+12,RB1,receiving_yards,Jaylen Warren,DEN,-2.733024691358025,13,32,-32.1,middle
+12,RB1,receiving_yards,Jahmyr Gibbs,CHI,1.5617283950617287,20,32,6.600000000000001,middle
+12,RB1,receiving_yards,Chase Brown,NO,0.9662698412698411,18,32,-24.6,middle
+12,RB1,receiving_yards,Chris Rodriguez Jr.,TEN,8.05842151675485,30,32,-4.9,most generous 5
+12,RB1,receiving_yards,Bucky Irving,CAR,-4.7936507936507935,11,32,-0.8000000000000007,middle
+12,RB1,receiving_yards,Kyren Williams,GB,5.9413580246913575,26,32,-7.699999999999999,middle
+12,RB1,receiving_yards,Zach Charbonnet,SF,6.930753968253969,27,32,7.0,middle
+12,RB1,receiving_yards,Ashton Jeanty,CLE,-6.035714285714286,8,32,19.909090909090907,middle
+12,RB1,receiving_yards,Kaleb Johnson,LA,2.1942239858906527,22,32,17.75,middle
+12,RB1,receiving_yards,Emmett Johnson,BUF,-4.0659171075837754,12,32,-10.5,middle
+12,RB1,receiving_yards,Quinshon Judkins,LV,-0.8101851851851849,15,32,5.222222222222221,middle
+12,RB1,receiving_yards,Cam Skattebo,IND,19.290277777777778,32,32,-6.75,most generous 5
+12,QB1,passing_yards,Fernando Mendoza,CLE,3.2432098765432107,17,32,21.333333333333343,middle
+12,QB1,passing_yards,J.J. McCarthy,IND,-30.404513888888886,4,32,86.66666666666666,toughest 5
+12,QB1,passing_yards,Geno Smith,MIA,-22.97222222222222,7,32,24.636363636363626,middle
+12,QB1,passing_yards,Patrick Mahomes,BUF,1.3350694444444464,13,32,-96.89999999999998,middle
+12,QB1,passing_yards,Matthew Stafford,GB,1.5932539682539695,15,32,-122.30000000000001,middle
+12,QB1,passing_yards,Kirk Cousins,ATL,16.06574074074074,24,32,-66.9090909090909,middle
+12,QB1,passing_yards,Jacoby Brissett,HOU,-7.846340388007052,9,32,17.5,middle
+12,QB1,passing_yards,Dak Prescott,PHI,-1.532490079365079,12,32,13.818181818181813,middle
+12,QB1,passing_yards,Jared Goff,CHI,22.285802469135803,26,32,41.39999999999998,middle
+12,QB1,passing_yards,Deshaun Watson,LV,16.03472222222222,23,32,34.66666666666666,middle
+12,QB1,passing_yards,Mason Rudolph,DEN,10.403125,20,32,141.33333333333334,middle
+12,QB1,passing_yards,Baker Mayfield,CAR,1.569387755102038,14,32,164.57142857142858,middle
+12,QB1,passing_yards,Josh Allen,KC,35.675000000000004,29,32,-171.7,most generous 5
+12,QB1,passing_yards,Sam Darnold,SF,11.96913580246914,21,32,-0.1428571428571388,middle
+12,QB1,passing_yards,Jordan Love,LA,-2.662698412698412,11,32,-85.80000000000001,middle
+12,QB1,passing_yards,Trevor Lawrence,TEN,75.18694885361552,32,32,-0.5,most generous 5
+12,QB1,passing_yards,Mac Jones,SEA,-77.59583333333333,1,32,223.33333333333334,toughest 5
+12,QB1,passing_yards,Joe Burrow,NO,3.2545634920634914,18,32,-168.5,middle
+12,QB1,passing_yards,Tommy DeVito,LAC,-18.368518518518517,8,32,144.0,middle
+12,QB1,passing_yards,Bryce Young,TB,-24.72402998236332,6,32,38.89999999999998,middle
+12,QB1,passing_yards,C.J. Stroud,BAL,-6.331547619047621,10,32,80.39999999999998,middle
+12,QB1,passing_yards,Caleb Williams,DET,7.908333333333335,19,32,98.28571428571428,middle
+12,QB1,passing_yards,Jayden Daniels,ARI,2.3422619047619038,16,32,-63.5,middle
+12,QB1,passing_yards,Michael Penix Jr.,MIN,-62.5608024691358,2,32,-41.25,toughest 5
+12,QB1,passing_yards,Bo Nix,PIT,46.77430555555556,31,32,-26.5,most generous 5
+12,QB1,passing_yards,Cam Ward,JAX,26.99826388888889,27,32,56.80000000000001,middle
+12,QB1,passing_yards,Tyler Shough,CIN,34.50462962962963,28,32,-1.5,most generous 5
