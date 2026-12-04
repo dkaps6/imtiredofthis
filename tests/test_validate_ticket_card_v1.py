@@ -280,3 +280,25 @@ def test_rule28_unanswered_red_flag_refuses_the_card():
     e = r28([leg("A", "SAFE", "KELCE", -180)])
     assert e and "toughest on TE1s" in e[0]
     assert not r28([leg("A", "SAFE", "KELCE", -180, red_flag_answer="they doubled McBride and he still got 53; KC has no WR1")])
+
+
+# ---- rule 29 (operator, 2026-12-04): the safer ticket holds the safer number
+
+def r29(rows): return [e for e in errs(rows) if "rule 29" in e]
+
+
+def test_rule29_kelce_week13_was_backwards():
+    # SAFE had Kelce 40+ while MODERATE had Kelce 30+
+    rows = [leg("S", "SAFE", "KELCE", -194, threshold=39.5), leg("M", "MODERATE", "KELCE", -380, threshold=29.5)]
+    assert r29(rows)
+    fixed = [leg("S", "SAFE", "KELCE", -380, threshold=29.5), leg("M", "MODERATE", "KELCE", -194, threshold=39.5)]
+    assert not r29(fixed)
+
+
+def test_rule29_unders_run_the_other_way_and_same_number_is_fine():
+    u = [leg("S", "SAFE", "P1", -300, side="UNDER", threshold=24.5, main_line=29.5, model_proj=20.0),
+         leg("H", "HIGH", "P1", -113, side="UNDER", threshold=29.5, main_line=29.5, model_proj=20.0)]
+    assert r29(u)          # SAFE under 24.5 is riskier than HIGH under 29.5
+    same = [leg("M", "MODERATE", "P1", -113, side="UNDER", threshold=29.5, main_line=29.5, model_proj=20.0),
+            leg("H", "HIGH", "P1", -113, side="UNDER", threshold=29.5, main_line=29.5, model_proj=20.0)]
+    assert not r29(same)

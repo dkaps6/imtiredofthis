@@ -46,6 +46,10 @@ needs `dossier` = the path of the game's dossier file from scripts/research/play
 Every RED flag that file raised for the player must be answered in the leg's `red_flag_answer`
 (how the football read gets past it); an unanswered RED flag refuses the card.
 
+Rule 29 (operator, 2026-12-04): tiers are ordered SAFE < MODERATE < MEDIUM < HIGH < LOTTERY. When
+the same player, market and side appear on two tiers, the safer tier must hold the safer number:
+an OVER's threshold on the safer tier may not be higher, an UNDER's may not be lower.
+
 Two-ticket limit: a PLAYER may be on at most two tickets; the LOTTERY does not count (operator's
 waiver, 2026-11-26, rule 14). A GAME is not capped (operator, 2026-12-02): another validated
 player from the same game may be used.
@@ -227,6 +231,19 @@ def validate(df: pd.DataFrame, safe_floor: float = SAFE_FLOOR_AMERICAN) -> list[
                     W(t, msg + "; played on the operator's recorded override")
                 else:
                     E(t, msg)
+    order = {"SAFE": 0, "MODERATE": 1, "MEDIUM": 2, "HIGH": 3, "LOTTERY": 4, "MOONSHOT": 5}
+    d["_o"] = d.tier.map(order)
+    for (pl, mk, sd), g in d[d._o.notna()].groupby(["player", "market", "side"]):
+        g = g.sort_values("_o")
+        for i in range(len(g)):
+            for j in range(i + 1, len(g)):
+                a, b = g.iloc[i], g.iloc[j]
+                if a._o == b._o:
+                    continue
+                bad = float(a.threshold) > float(b.threshold) if sd == "OVER" else float(a.threshold) < float(b.threshold)
+                if bad:
+                    E("-", f"{pl} {mk} {sd}: {a.tier} has {a.threshold:g} but the riskier {b.tier} has {b.threshold:g}; "
+                           "the safer ticket must hold the safer number (rule 29)")
     reg = d[d.tier.isin(CAP_TIERS)]
     cnt = reg.groupby("player").ticket.nunique()
     for p, n in cnt[cnt > MAX_REGULAR_TICKETS_PER_PLAYER].items():

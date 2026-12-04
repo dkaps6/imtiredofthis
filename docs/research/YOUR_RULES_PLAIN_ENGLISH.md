@@ -303,6 +303,16 @@
 >     - The dossier is information; the football read still decides (rule 24). It
 >       exists so the read starts from everything, not from one fact.
 >
+> 29. **The safer ticket holds the safer number.** (Dec 4) "why the fuck did we have
+>     kelce at 40 yards in the safe one but had his 30 yards in the moderate one?
+>     That's ass backwards." The week-13 Thursday card put Kelce 40+ (-194) on SAFE to
+>     push SAFE over +150, and the deeper 30+ (-380) on MODERATE.
+>     - When the same player, market and side are on two tickets, the safer tier
+>       (SAFE < MODERATE < MEDIUM < HIGH < LOTTERY) must hold the safer number: a
+>       lower OVER, a higher UNDER. Payout floors are met by adding or changing legs,
+>       never by moving a safe ticket onto a riskier rung.
+>     - Enforced by `validate_ticket_card_v1.py`.
+>
 > ### Rules a session invented that are NOT his (do not reapply)
 > * one leg per game per ticket (removed Nov 9; reapplied by mistake Nov 15);
 > * "model probability must beat the price" as a hard filter (Nov 15) — it
