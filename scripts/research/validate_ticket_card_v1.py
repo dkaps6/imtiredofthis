@@ -41,6 +41,11 @@ new QB) skips the floor and snap-role parts and is always flagged as a ROLE CHAN
 Rule 27 (operator, 2026-12-03): no QB rushing yards legs, over or under, on any tier. An
 `operator_override` naming "rule 27" records his own call as a warning.
 
+Rule 28 (operator, 2026-12-04): a deep-dive dossier for every player before any play. Every leg
+needs `dossier` = the path of the game's dossier file from scripts/research/player_dossier_v1.py.
+Every RED flag that file raised for the player must be answered in the leg's `red_flag_answer`
+(how the football read gets past it); an unanswered RED flag refuses the card.
+
 Two-ticket limit: a PLAYER may be on at most two tickets; the LOTTERY does not count (operator's
 waiver, 2026-11-26, rule 14). A GAME is not capped (operator, 2026-12-02): another validated
 player from the same game may be used.
@@ -48,7 +53,7 @@ player from the same game may be used.
 Exit code 1 if any ERROR is raised. WARNINGs never fail the run but are printed.
 """
 from __future__ import annotations
-import argparse, sys
+import argparse, os, sys
 import pandas as pd
 
 from scripts.research.leg_checks_v1 import check as leg_check
@@ -106,6 +111,25 @@ def rule26(t, tier, r, E, W) -> None:
         E(t, msg)
 
 
+def rule28(t, r, E, cache) -> None:
+    """Dossier on file, and every RED flag for this player answered (operator, 2026-12-04)."""
+    path = str(getattr(r, "dossier", "") or "").strip()
+    if _blank(path):
+        E(t, f"{r.player}: no dossier (rule 28: deep-dive research on every player before any play)")
+        return
+    flags_path = path.replace("_dossier_v1.md", "_flags_v1.csv")
+    if not os.path.exists(path) or not os.path.exists(flags_path):
+        E(t, f"{r.player}: dossier {path} or its flags file is missing (rule 28)")
+        return
+    if flags_path not in cache:
+        cache[flags_path] = pd.read_csv(flags_path)
+    f = cache[flags_path]
+    red = f[(f.player == r.player) & (f.flag == "RED")] if len(f) else f
+    if len(red) and _blank(getattr(r, "red_flag_answer", None)):
+        E(t, f"{r.player}: {len(red)} RED flag(s) in his dossier not answered (rule 28): "
+             + " | ".join(red.detail.astype(str)))
+
+
 def dec(a: float) -> float:
     a = float(a)
     return 1 + a / 100 if a > 0 else 1 + 100 / -a
@@ -133,6 +157,7 @@ def validate(df: pd.DataFrame, safe_floor: float = SAFE_FLOOR_AMERICAN) -> list[
     if miss26:
         E("-", f"rule 26 leg checks cannot run: the card has no {miss26} column(s); "
                "fill them with scripts/research/leg_checks_v1.py")
+    cache: dict = {}
     for t, g in d.groupby("ticket", sort=False):
         tier = g.tier.iloc[0]
         if g.tier.nunique() > 1:
@@ -195,6 +220,7 @@ def validate(df: pd.DataFrame, safe_floor: float = SAFE_FLOOR_AMERICAN) -> list[
                 rule25(t, tier, r, E, W)
             if not miss26:
                 rule26(t, tier, r, E, W)
+            rule28(t, r, E, cache)
             if str(getattr(r, "pos", "")).strip().upper() == "QB" and r.market == "rush_yards":
                 msg = f"{r.player} rush_yards {r.side}: no QB rushing yards legs, over or under (rule 27)"
                 if "rule 27" in str(getattr(r, "operator_override", "") or "").lower():

@@ -4,12 +4,12 @@ from scripts.research.validate_ticket_card_v1 import validate, amer, dec
 def leg(ticket, tier, player, price, book="fanduel", market="rec_yards", side="OVER",
         reason="named role and usage", state="HEALTHY_FULL", basis="quote", main_line=14.5,
         model_proj=17.0, pos="RB", own_n=8, own_rate=0.9, own_last5=5, role_ok=True,
-        threshold=10.5, **x):
+        threshold=10.5, dossier="tests/fixtures/dossier_test_dossier_v1.md", **x):
     # Defaults satisfy rule 25 (model over the main line) and rule 26 (floor, role, cushion).
     return dict(ticket=ticket, tier=tier, player=player, market=market, side=side, threshold=threshold,
                 price_american=price, book=book, football_reason=reason, state_label=state,
                 price_basis=basis, main_line=main_line, model_proj=model_proj, pos=pos, own_n=own_n,
-                own_rate=own_rate, own_last5=own_last5, role_ok=role_ok, **x)
+                own_rate=own_rate, own_last5=own_last5, role_ok=role_ok, dossier=dossier, **x)
 
 def errs(rows, **kw): return [m for s, _, m in validate(pd.DataFrame(rows), **kw) if s == "ERROR"]
 def warns(rows): return [m for s, _, m in validate(pd.DataFrame(rows)) if s == "WARNING"]
@@ -262,3 +262,21 @@ def test_rule27_operator_override_is_a_warning():
     rows = [leg("A", "HIGH", "MAHOMES", -113, market="rush_yards", side="UNDER", pos="QB", main_line=11.5,
                 model_proj=3.5, threshold=11.5, operator_override="rule 27: his call")]
     assert not r27(rows) and any("rule 27" in m for m in warns(rows))
+
+
+# ---- rule 28 (operator, 2026-12-04): a dossier for every player; RED flags must be answered
+
+def r28(rows): return [e for e in errs(rows) if "rule 28" in e]
+
+
+def test_rule28_needs_a_dossier():
+    assert r28([leg("A", "SAFE", "P1", 200, dossier="")])
+    assert r28([leg("A", "SAFE", "P1", 200, dossier="tests/fixtures/missing_dossier_v1.md")])
+    assert not r28([leg("A", "SAFE", "P1", 200)])          # fixture has no flags for P1
+
+
+def test_rule28_unanswered_red_flag_refuses_the_card():
+    # Kelce, week 13: the Rams were the toughest defense on TE1s and the card never said why that was fine
+    e = r28([leg("A", "SAFE", "KELCE", -180)])
+    assert e and "toughest on TE1s" in e[0]
+    assert not r28([leg("A", "SAFE", "KELCE", -180, red_flag_answer="they doubled McBride and he still got 53; KC has no WR1")])

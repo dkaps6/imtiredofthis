@@ -17,6 +17,8 @@
 > 5. Rule 26's check for the leg's price (rule 25 lives inside it for plus money),
 >    with the flagged role-change exception.
 > 6. **No QB rushing yards, over or under** (rule 27, added at his request Dec 3).
+> 7. **A deep-dive dossier on every player before any play, and every RED flag in it
+>    answered on the card** (rule 28, Dec 4).
 >
 > **Information only, shown on every leg, never a block:** rule 23's leg-type record,
 > the model's lean, matchup ranks, the player's floor, the nine G-gates.
@@ -275,6 +277,31 @@
 >       main lines had been the steadiest model pick (+15.5%, 7 of 9 weeks), and QB
 >       rushing alt overs the best rule-23 record. QB rushing lines keep being graded
 >       (never bet) so he can see whether this rule costs or saves money (rule 22).
+>
+> 28. **Massive deep-dive research on every player before making plays.** (Dec 4, after
+>     Kelce went for 6 yards on SAFE and MODERATE) "From here on out you need to do
+>     massive deep dive research before making plays. Unacceptable. This isn't some pony
+>     show. This is real. You need to look at everything for every player no matter how
+>     long it takes to do and evaluate. You're surface level right now."
+>     - **What was missed:** the card used yards allowed to ALL tight ends (Rams 9th
+>       stingiest) and let a story (KC's line is hurt, so Kelce is the outlet) override
+>       it. Measured against each top TE's own average, the Rams were the toughest
+>       defense in the league on TE1s: Kittle 12 (avg 59), Kincaid 7 (50), Likely 33
+>       (58), McBride 53 and 37 (63), Bowers 73 (85). And with two KC linemen out,
+>       tight ends often stay in to block. Both were knowable before kickoff.
+>     - **The dossier** (`scripts/research/player_dossier_v1.py`, one file per game,
+>       `--all` for a whole week) covers, for every expected player: role now (recent
+>       usage, a returning starter re-ranks his position), snaps, target / carry and
+>       red-zone share, Next Gen separation and air yards, practice and game status,
+>       games missed, teammates out or back, linemen out, how THIS defense treats THIS
+>       role against each player's own average (ranked 1-32 with named examples), the
+>       defense's blitz and box rates, his history against this opponent, his numbers
+>       by game script, and the market line vs the model. It ends in RED / GREEN flags.
+>     - **Enforced** by `validate_ticket_card_v1.py`: every leg names its `dossier`,
+>       and every RED flag for that player must be answered in `red_flag_answer`
+>       (how the read gets past it). An unanswered RED flag refuses the card.
+>     - The dossier is information; the football read still decides (rule 24). It
+>       exists so the read starts from everything, not from one fact.
 >
 > ### Rules a session invented that are NOT his (do not reapply)
 > * one leg per game per ticket (removed Nov 9; reapplied by mistake Nov 15);

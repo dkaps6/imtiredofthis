@@ -239,6 +239,16 @@
     - **RULE 27 (operator, Dec 3, in-game):** no QB rushing yards legs, over or under, any tier.
       Added at his request to the short list (hard block 6) and to `validate_ticket_card_v1.py`.
       Keep grading QB rushing lines (never bet) so the rule's cost or saving is visible.
+    - **RULE 28 (operator, Dec 4, after Kelce went for 6): deep-dive dossier on every player
+      before any play.** `scripts/research/player_dossier_v1.py --away X --home Y --week N --board
+      <board>` (or `--all`) writes `data/research/dossiers/wkNN_2026_<away>_at_<home>_dossier_v1.md`
+      + `_flags_v1.csv`. Covers role now (recent usage; a returning starter re-ranks the position),
+      snaps, shares, red zone, Next Gen, injury/practice, missed games, teammates out/back, OL out,
+      defense vs THIS role against each player's own average (rank 1-32, named examples), FTN blitz
+      and box rates, history vs opponent (2024-26), script splits, market vs model; RED/GREEN flags.
+      The validator requires `dossier` on every leg and refuses any RED flag left without a
+      `red_flag_answer`. Replayed on the Thursday card it refuses Kelce (Rams #2 on TE1s; 2 OL out).
+      Lesson: use defense vs the player's ROLE, not vs the whole position group.
     - **+500 alt hits study** (`PLUS500_ALT_HITS_WK09_12_V1.md`, descriptive): +500 rungs hit 7.1%
       vs 10.5% needed (-36%). 104 of 301 players hit one (89 once, 13 twice, Hill and Perine 3x).
       The model never projected a hit; its main-line side made no difference (10.2% vs 9.6%). By
