@@ -236,6 +236,9 @@
         Corum rush 71.5 -> 69.5 (his 50+ -360 -> -330); Kelce yards 48.5 -> 47.5 (40+ -194 -> -180);
         Rice receptions 4.5 -> 3.5; Walker 30+ -800 -> -1000; Stafford 150+ -750 -> -1100.
         Card: SAFE +167 -> +165, MODERATE +404 -> +374, HIGH about +811 with Mahomes U11.5.
+    - **RULE 27 (operator, Dec 3, in-game):** no QB rushing yards legs, over or under, any tier.
+      Added at his request to the short list (hard block 6) and to `validate_ticket_card_v1.py`.
+      Keep grading QB rushing lines (never bet) so the rule's cost or saving is visible.
     - **+500 alt hits study** (`PLUS500_ALT_HITS_WK09_12_V1.md`, descriptive): +500 rungs hit 7.1%
       vs 10.5% needed (-36%). 104 of 301 players hit one (89 once, 13 twice, Hill and Perine 3x).
       The model never projected a hit; its main-line side made no difference (10.2% vs 9.6%). By

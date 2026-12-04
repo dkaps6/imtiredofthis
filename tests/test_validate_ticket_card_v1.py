@@ -238,3 +238,27 @@ def test_role_change_does_not_open_catch_counts_or_long_shots():
 
 def test_blank_role_change_changes_nothing():
     assert r26([leg("A", "MODERATE", "P1", -300, own_rate=0.5, role_change="  ")])
+
+
+# ---- rule 27 (operator, 2026-12-03): no QB rushing yards, over or under
+
+def r27(rows): return [e for e in errs(rows) if "rule 27" in e]
+
+
+def test_rule27_refuses_qb_rushing_on_every_tier_and_side():
+    for tier in ("SAFE", "MODERATE", "MEDIUM", "HIGH", "LOTTERY"):
+        for side in ("OVER", "UNDER"):
+            rows = [leg("A", tier, "MAHOMES", -113, market="rush_yards", side=side, pos="QB", main_line=11.5,
+                        model_proj=3.5 if side == "UNDER" else 14.0, threshold=11.5)]
+            assert r27(rows), (tier, side)
+
+
+def test_rule27_leaves_qb_passing_and_rb_rushing_alone():
+    assert not r27([leg("A", "SAFE", "STAFFORD", -300, market="pass_yards", pos="QB")])
+    assert not r27([leg("A", "SAFE", "CORUM", -300, market="rush_yards", pos="RB")])
+
+
+def test_rule27_operator_override_is_a_warning():
+    rows = [leg("A", "HIGH", "MAHOMES", -113, market="rush_yards", side="UNDER", pos="QB", main_line=11.5,
+                model_proj=3.5, threshold=11.5, operator_override="rule 27: his call")]
+    assert not r27(rows) and any("rule 27" in m for m in warns(rows))

@@ -38,6 +38,9 @@ measured check yet and are warned. The football read is still required on top (r
 A leg whose `role_change` column names a real role change (starter ahead of him out, promoted,
 new QB) skips the floor and snap-role parts and is always flagged as a ROLE CHANGE warning.
 
+Rule 27 (operator, 2026-12-03): no QB rushing yards legs, over or under, on any tier. An
+`operator_override` naming "rule 27" records his own call as a warning.
+
 Two-ticket limit: a PLAYER may be on at most two tickets; the LOTTERY does not count (operator's
 waiver, 2026-11-26, rule 14). A GAME is not capped (operator, 2026-12-02): another validated
 player from the same game may be used.
@@ -192,6 +195,12 @@ def validate(df: pd.DataFrame, safe_floor: float = SAFE_FLOOR_AMERICAN) -> list[
                 rule25(t, tier, r, E, W)
             if not miss26:
                 rule26(t, tier, r, E, W)
+            if str(getattr(r, "pos", "")).strip().upper() == "QB" and r.market == "rush_yards":
+                msg = f"{r.player} rush_yards {r.side}: no QB rushing yards legs, over or under (rule 27)"
+                if "rule 27" in str(getattr(r, "operator_override", "") or "").lower():
+                    W(t, msg + "; played on the operator's recorded override")
+                else:
+                    E(t, msg)
     reg = d[d.tier.isin(CAP_TIERS)]
     cnt = reg.groupby("player").ticket.nunique()
     for p, n in cnt[cnt > MAX_REGULAR_TICKETS_PER_PLAYER].items():

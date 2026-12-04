@@ -16,6 +16,7 @@
 > 4. Every leg has a written football reason (rule 24).
 > 5. Rule 26's check for the leg's price (rule 25 lives inside it for plus money),
 >    with the flagged role-change exception.
+> 6. **No QB rushing yards, over or under** (rule 27, added at his request Dec 3).
 >
 > **Information only, shown on every leg, never a block:** rule 23's leg-type record,
 > the model's lean, matchup ranks, the player's floor, the nine G-gates.
@@ -263,6 +264,17 @@
 >     - **Enforced** by `validate_ticket_card_v1.py` on every tier. An
 >       `operator_override` naming "rule 26" records his own call as a warning.
 >       UNDER legs have no measured check yet and are warned.
+>
+> 27. **No QB rushing yards legs, over or under.** (Dec 3, during KC @ LA, as
+>     Mahomes passed his 11.5 rushing line before halftime) "New rule. We have to
+>     stay away from rush yards for qbs... We have to stop playing qb rush yards."
+>     - Enforced by `validate_ticket_card_v1.py`: any leg with `pos` QB and market
+>       `rush_yards` is refused on every tier. His own `operator_override` naming
+>       "rule 27" is recorded as a warning, never silent.
+>     - Context, not a reason to bend it: across weeks 1-12 QB rushing unders on
+>       main lines had been the steadiest model pick (+15.5%, 7 of 9 weeks), and QB
+>       rushing alt overs the best rule-23 record. QB rushing lines keep being graded
+>       (never bet) so he can see whether this rule costs or saves money (rule 22).
 >
 > ### Rules a session invented that are NOT his (do not reapply)
 > * one leg per game per ticket (removed Nov 9; reapplied by mistake Nov 15);
