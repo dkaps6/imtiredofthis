@@ -179,6 +179,7 @@ Shipped this season: RB carry-share recency, RB receptions opponent adjustment (
 | Dec 3 | Higbee under played despite the written risk (KC allows TE yards) | a written risk must be answered, not noted | rule 28 (role/availability flags) |
 | Dec 4 | told him the dossier "would have caught Kelce"; the defense-vs-role flag tested walk-forward is not predictive | test a new signal before trusting it; one game is not evidence | dossier demoted it to information |
 | Dec 4 | never told him the chat is compressed and lessons fade | build the memory in files, not in the chat | this ledger + AGENTS.md pointer |
+| Dec 6 | Thursday final (nflverse): SAFE 3/5, MODERATE 1/4, HIGH 2/4. Kelce 14 yds on 7 targets (Josh Downs took 10 for 86). **Stafford 126 pass yds also missed SAFE 149.5**: his attempts had fallen to 23 and 22 since Nacua and Adams went on IR (140 yds in wk 12), and his season floor (10 of 12 over) hid that. Mahomes rushed for 26 (HIGH under 9.5 lost). Higbee 33 (under 29.5 lost) | a floor must come from the games since the role or teammate change, not the whole season | Sunday wk 13 floors read from post-change games; dossier snap/volume trend |
 
 ---
 
