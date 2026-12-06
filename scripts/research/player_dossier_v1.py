@@ -231,9 +231,12 @@ def dossier(p, D, R, H, opp: str, week: int, board: pd.DataFrame | None) -> tupl
         lines.append(f"- **Missed recently:** weeks {', '.join(map(str, missed))} (those weeks are not his form).")
         if team_weeks and team_weeks[-1] in missed:
             if pos == "QB" and len(mi):
-                starter = R[(R.team == team) & (R.position == "QB") & (R["rank"] == 1)].player_display_name
-                flags.append(("RED", f"starting QB unresolved: {', '.join(starter)} started the team's recent games and {name} "
-                                     "is back on the practice report; confirm the starter from news"))
+                starter = [x for x in R[(R.team == team) & (R.position == "QB") & (R["rank"] == 1)].player_display_name if x != name]
+                if starter:
+                    flags.append(("RED", f"starting QB unresolved: {', '.join(starter)} started the team's recent games and {name} "
+                                         "is back on the practice report; confirm the starter from news"))
+                else:
+                    flags.append(("RED", "first game back at QB: he started before missing the last game; confirm he plays from news"))
             elif len(mi):
                 flags.append(("RED", "first game back: his recent team's numbers were without him, workload unknown"))
             else:
