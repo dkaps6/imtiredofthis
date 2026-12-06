@@ -1,0 +1,39 @@
+name: Research live box scores (ESPN) v1
+
+# Fetches ESPN's public scoreboard and per-game box scores for a date so card legs can be graded
+# while games are live (nflverse posts weekly stats only overnight). Research only. Runs when the
+# trigger file is pushed; commits the JSON next to it.
+
+on:
+  push:
+    paths:
+      - "data/research/live/trigger.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch scoreboard and box scores
+        run: |
+          set -e
+          D=$(head -1 data/research/live/trigger.txt | tr -d '[:space:]')
+          mkdir -p data/research/live/$D
+          curl -sf "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=$D" -o data/research/live/$D/scoreboard.json
+          for id in $(python3 -c "import json;print(' '.join(e['id'] for e in json.load(open('data/research/live/$D/scoreboard.json'))['events']))"); do
+            curl -sf "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=$id" -o data/research/live/$D/summary_$id.json || echo "failed $id"
+          done
+          ls -la data/research/live/$D
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/research/live
+          git commit -m "Live box scores (run ${{ github.run_id }})" || exit 0
+          for i in 1 2 3; do git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; git pull --no-rebase --no-edit origin "${GITHUB_REF_NAME}"; done
+          exit 1
