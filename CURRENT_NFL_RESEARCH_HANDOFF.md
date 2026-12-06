@@ -262,7 +262,25 @@
       position RB 11.5%, QB 10.4%, WR 9.8%, TE 8.0% vs about 13% needed. 63% of hits were same-day
       usage spikes. No before-kickoff signal (teammate out, QB change, rising role, spread) reached
       the price; game total 46+ came closest (11.8% vs 8.7%). Supports rule 26's +500 cut.
-    - **Week 13:** Thu KC @ LA Dec 3 20:15 ET. No week-13 board yet; a paid pull needs his OK.
+    - **Week 13 Thursday graded (Dec 6, nflverse):** SAFE 3/5 (Kelce 14 and Stafford 126 missed),
+      MODERATE 1/4, HIGH 2/4. Stafford's attempts had fallen to 22-23 since Nacua/Adams went on IR.
+    - **Week 13 Sunday (Dec 5-6):** paid pull run 47586885533 (150 credits, **334 left**) failed the
+      identity gate on Eli Stowers (PHI TE) and Jonathon Brooks (CAR RB, off reserve); both verified
+      and added to `data/manual_roster_overrides.csv`; re-gate run 47587456987 (no OddsAPI call)
+      passed; archived to main e43e9d0 (`boards/2026_wk13.csv` now holds the Sunday board; the
+      Thursday board is in git history at 5b64a0df; alt lines `alt_props/2026_wk13_part3.csv`).
+      NWS kickoff forecasts: `data/research/weather/wk13_2026_sun_nws.csv`.
+      - Dossier fixes found this week (tests in `tests/test_player_dossier_qb_role_v1.py`): QB1 from
+        the team's last 3 games (McKee had been shown as PHI QB1), current weekly roster (Brissett
+        traded), suffix-free names (Joe Milton III), long-IR returners expected (Doubs flags NE WRs).
+        Validator rule 28 matches RED flags across name suffixes.
+      - Card: `data/research/cards/wk13_2026_sun_card_v1.csv` + `_broadcast.pdf` (validator 0
+        errors). SAFE +175 (McBride 30+, Cook 70+ rush, J. Williams 30+, Douglas 25+; four games),
+        MODERATE ~+323, MEDIUM ~+556, HIGH ~+1,001, LOTTERY ~+73,250. Yardage legs only; no QB
+        rushing, no catch counts. Flagged NEW QB: McBride (Slovis first start), Olave (Rattler).
+      - Passed on: Bryce Young (MIN blitzes 72%, he averages 173 in big losses), Hollins (Doubs
+        back), Likely (3 and 2 targets last two), SF/LAC/CIN@CLE (QB or weather unresolved).
+      - Open: inactives check-ins; grade after the games; his proposals 1-2 still his call.
     - **Still the operator's to decide:** "SAFE shares no player" and "last week's misses stay off"
       (held since Nov 29).
 
