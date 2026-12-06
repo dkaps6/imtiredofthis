@@ -44,6 +44,13 @@ LABEL = {"receiving_yards": "rec yds", "receptions": "catches", "rushing_yards":
 CANON = {"LAR": "LA"}
 
 
+def nk(name) -> str:
+    """Name key across sources: snap counts write "Joe Milton", player stats "Joe Milton III"."""
+    import re
+    s = re.sub(r"[^a-z ]", "", str(name).lower().replace("-", " "))
+    return " ".join(w for w in s.split() if w not in {"jr", "sr", "ii", "iii", "iv", "v"})
+
+
 def _pd(x):
     return x.to_pandas() if hasattr(x, "to_pandas") else x
 
@@ -55,7 +62,8 @@ def load(week: int) -> dict:
         st[c] = st[c].fillna(0)
     cur = st[(st.season == SEASON) & (st.week < week)].copy()
     sn = _pd(nfl.load_snap_counts(seasons=[SEASON]))
-    sn = sn[(sn.game_type == "REG") & (sn.week < week)]
+    sn = sn[(sn.game_type == "REG") & (sn.week < week)].copy()
+    sn["k"] = sn.player.map(nk)
     inj = _pd(nfl.load_injuries(seasons=[SEASON]))
     inj = inj[inj.week == week]
     sch = _pd(nfl.load_schedules(seasons=[2025, SEASON]))
@@ -67,12 +75,17 @@ def load(week: int) -> dict:
         ngs = ngs[(ngs.week > 0) & (ngs.week < week)]
     except Exception:
         ngs = pd.DataFrame()
+    try:  # this week's official roster: a traded or released player is not on his old team
+        rw = _pd(nfl.load_rosters_weekly(seasons=[SEASON]))
+        rw = rw[rw.week <= week].sort_values("week").drop_duplicates("gsis_id", keep="last")
+    except Exception:
+        rw = pd.DataFrame()
     try:
         ftn = _pd(nfl.load_ftn_charting(seasons=[SEASON]))
         ftn = ftn[ftn.week < week]
     except Exception:
         ftn = pd.DataFrame()
-    return dict(st=st, cur=cur, sn=sn, inj=inj, sch=sch, pbp=pbp, ngs=ngs, ftn=ftn)
+    return dict(st=st, cur=cur, sn=sn, inj=inj, sch=sch, pbp=pbp, ngs=ngs, ftn=ftn, rw=rw)
 
 
 def _use(df: pd.DataFrame) -> pd.Series:
@@ -96,14 +109,21 @@ def roles(cur: pd.DataFrame, expected: set, returning: set = frozenset()) -> pd.
 
     Anomaly rule: when an expected player at a position missed the team's last game (a starter
     returning), his teammates' recent games without him do not describe this week. Then everyone at
-    that position is ranked on the last 3 games the returning player played."""
+    that position is ranked on the last 3 games the returning player played.
+
+    Quarterbacks are different (Dec 6, Tanner McKee): one man plays, and a returning QB does not
+    get his job back by being healthy. QBs are ranked on the TEAM's last 3 games, so the man who
+    has been starting is QB1; a returning QB is flagged "starting QB unresolved" for the news check."""
     d = cur.sort_values("week").copy()
     d["use"] = _use(d)
     rows = []
     for (team, pos), g in d[d.player_id.isin(expected)].groupby(["team", "position"]):
         last = d[d.team == team].week.max()
         back = [pid for pid in g.player_id.unique() if pid in returning and not ((g.player_id == pid) & (g.week == last)).any()]
-        if back:
+        if pos == "QB":
+            wk = sorted(set(d[d.team == team].week))[-3:]
+            u = g[g.week.isin(wk)].groupby("player_id").use.sum() / max(len(wk), 1)
+        elif back:
             wk = sorted(set(g[g.player_id.isin(back)].week))[-3:]
             u = g[g.week.isin(wk)].groupby("player_id").use.sum() / max(len(wk), 1)
         else:
@@ -121,7 +141,7 @@ def roles(cur: pd.DataFrame, expected: set, returning: set = frozenset()) -> pd.
 def expected_players(D: dict, teams: list, board_names: set = frozenset()) -> tuple[set, dict]:
     """Expected to play: not listed Out/Doubtful, and either played the team's last game, is on this
     week's practice report, or has a live sportsbook line (rule 7). Otherwise likely IR or released."""
-    cur, sn, inj = D["cur"], D["sn"], D["inj"]
+    cur, sn, inj, rw = D["cur"], D["sn"], D["inj"], D.get("rw", pd.DataFrame())
     exp, why_not = set(), {}
     for t in teams:
         tw = sorted(set(cur[cur.team == t].week))
@@ -131,7 +151,11 @@ def expected_players(D: dict, teams: list, board_names: set = frozenset()) -> tu
             xi = ti[ti.full_name == r.player_display_name]
             status = str(xi.iloc[0].report_status) if len(xi) else ""
             played_last = ((cur.player_id == r.player_id) & (cur.week == last)).any()
-            if status in ("Out", "Doubtful"):
+            ro = rw[rw.gsis_id == r.player_id] if len(rw) else rw
+            if len(ro) and not ((ro.team == t) & (ro.status == "ACT")).any():
+                x = ro.iloc[0]
+                why_not[r.player_display_name] = f"this week's roster has him {x.team} {x.status} (traded, released or reserve)"
+            elif status in ("Out", "Doubtful"):
                 why_not[r.player_display_name] = f"listed {status}"
             elif played_last or len(xi) or r.player_display_name in board_names:
                 exp.add(r.player_id)
@@ -167,7 +191,7 @@ def dossier(p, D, R, H, opp: str, week: int, board: pd.DataFrame | None) -> tupl
     lines = [f"### {name} ({team} {role})"]
 
     # 1. ROLE
-    snaps = sn[(sn.team == team) & (sn.player == name)].set_index("week").offense_pct.sort_index()
+    snaps = sn[(sn.team == team) & (sn.k == nk(name))].set_index("week").offense_pct.sort_index()
     use = USE[pos]
     team_use = tm.groupby("week")[use].sum()
     share = (me.set_index("week")[use] / team_use).dropna()
@@ -206,7 +230,11 @@ def dossier(p, D, R, H, opp: str, week: int, board: pd.DataFrame | None) -> tupl
     if missed:
         lines.append(f"- **Missed recently:** weeks {', '.join(map(str, missed))} (those weeks are not his form).")
         if team_weeks and team_weeks[-1] in missed:
-            if len(mi):
+            if pos == "QB" and len(mi):
+                starter = R[(R.team == team) & (R.position == "QB") & (R["rank"] == 1)].player_display_name
+                flags.append(("RED", f"starting QB unresolved: {', '.join(starter)} started the team's recent games and {name} "
+                                     "is back on the practice report; confirm the starter from news"))
+            elif len(mi):
                 flags.append(("RED", "first game back: his recent team's numbers were without him, workload unknown"))
             else:
                 flags.append(("RED", "missed the last game and is not on the injury report (healthy scratch?): role unresolved"))
@@ -215,14 +243,18 @@ def dossier(p, D, R, H, opp: str, week: int, board: pd.DataFrame | None) -> tupl
     same = [x for x in R[(R.team == team) & (R.position == pos) & (R.player_id != pid)].itertuples()]
     ti = inj[inj.team == team]
     for x in same:
-        xs = sn[(sn.team == team) & (sn.player == x.player_display_name)].set_index("week").offense_pct.sort_index()
+        xs = sn[(sn.team == team) & (sn.k == nk(x.player_display_name))].set_index("week").offense_pct.sort_index()
         xi = ti[ti.full_name == x.player_display_name]
         out = len(xi) and str(xi.iloc[0].report_status) in ("Out", "Doubtful")
         if len(xs) and xs.tail(3).mean() >= 0.5 and out:
             flags.append(("GREEN", f"teammate {x.player_display_name} ({x.role}) is {xi.iloc[0].report_status}: more work available"))
         practicing = len(xi) and "Participation" in str(xi.iloc[0].practice_status) and not out
         if len(xs) and team_weeks and team_weeks[-1] not in set(xs[xs > 0].index) and xs[xs > 0].mean() >= 0.5 and practicing:
-            flags.append(("RED", f"teammate {x.player_display_name} ({x.role}) is back from missed games: less work"))
+            if pos == "QB":
+                flags.append(("RED", f"starting QB unresolved: {x.player_display_name} is back on the practice report; "
+                                     "confirm the starter from news"))
+            else:
+                flags.append(("RED", f"teammate {x.player_display_name} ({x.role}) is back from missed games: less work"))
     ol_out = ti[ti.position.isin(OL) & (ti.report_status == "Out")].full_name.tolist()
     if len(ol_out) >= 2:
         msg = f"{len(ol_out)} offensive linemen out ({', '.join(ol_out)})"
@@ -326,7 +358,7 @@ def run_game(a, D) -> None:
         last = cur[cur.team == t].week.max()
         for r in cur[(cur.team == t) & cur.player_id.isin(exp)].drop_duplicates("player_id").itertuples():
             on = inj[(inj.team == t) & (inj.full_name == r.player_display_name) & inj.practice_status.astype(str).str.contains("Participation")]
-            snp = sn[(sn.team == t) & (sn.player == r.player_display_name) & (sn.offense_pct > 0)].offense_pct
+            snp = sn[(sn.team == t) & (sn.k == nk(r.player_display_name)) & (sn.offense_pct > 0)].offense_pct
             if len(on) and not ((cur.player_id == r.player_id) & (cur.week == last)).any() and len(snp) and snp.mean() >= 0.5:
                 ret.add(r.player_id)
     R = roles(D["cur"], exp, ret)
@@ -337,8 +369,8 @@ def run_game(a, D) -> None:
     for team, opp in ((a.away, a.home), (a.home, a.away)):
         md.append(f"## {team} (vs {opp})")
         sn = D["sn"]
-        recent = sn[(sn.team == team) & (sn.week >= D["cur"].week.max() - 4)].groupby("player").offense_pct.mean()
-        keep = R[(R.team == team) & (R.player_display_name.isin(recent[recent >= a.min_snap].index) | (R.position == "QB") & (R["rank"] == 1))]
+        recent = sn[(sn.team == team) & (sn.week >= D["cur"].week.max() - 4)].groupby("k").offense_pct.mean()
+        keep = R[(R.team == team) & (R.player_display_name.map(nk).isin(recent[recent >= a.min_snap].index) | (R.position == "QB") & (R["rank"] == 1))]
         keep = keep.sort_values(["position", "rank"])
         for p in keep.itertuples():
             text, fl = dossier(p, D, R, H, opp, a.week, board)
