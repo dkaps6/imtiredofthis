@@ -149,7 +149,6 @@ Allen 175+ and Mack Hollins 20+ (Doubs flag answered). Every leg now passes all 
 - **Last five:** 33 32 16 62 44; season own record and teammate-context record per rung below.
 - **Model:** projection 42.8 vs FanDuel main line 42.5 (information only).
 - **HIGH 30+ receiving yards at -270** (needs 73%): own 9/11, today's teammate context 9/11, model 70%, matchup percentile 0.75 (0 = toughest), snaps 89%. Type record (minus TE receiving yards): 81% hit, -2.4% ROI, n=119. Information gates: no model edge. Rule 26: PASS.
-- **LOTTERY 50+ receiving yards at +128** (needs 44%): own 4/11, today's teammate context 4/11, model 32%, matchup percentile 0.75 (0 = toughest), snaps 89%. Type record (plus TE receiving yards): 45% hit, +3.1% ROI, n=153. Information gates: G4 alt, G6 own, no model edge, context history. Rule 26: PASS.
 - **Read:** Detroit's TE1 on 79-94% of snaps (16-17% of targets), indoors in the slate's highest total. Cleared 30 in 9 of 11 (33, 32, 16, 62, 44 in the last five); when Detroit wins by 8+ he averages 46.
 - **Risk, answered:** His two misses (18 on 2 targets, 16 on 4) were both healthy games; the 16 came in a 25-point win. A Detroit blowout is the risk.
 
@@ -162,25 +161,33 @@ Allen 175+ and Mack Hollins 20+ (Doubs flag answered). Every leg now passes all 
 - **Read:** If Detroit's offense runs as it should in a dome with a 53.5 total, Goff throws for 291 a game when the score stays within 7. Model 258.
 - **Risk, answered:** Detroit leading big turns this into a Gibbs day.
 
-## Kyle McCord (MIA QB) - MIA @ DEN
-- **Game:** DEN -16.5, total 36.5, 33F, wind 3 mph, 53% light snow.
-- **State (anomaly gate):** Three starts (wks 10-12): 209, 102 (vs BUF), 218 on 32-40 attempts. Malik Washington (24% of targets with Douglas) inactive.
-- **Last five:** 209 102 218; season own record and teammate-context record per rung below.
-- **Teammates today:** receivers out today held 24% of targets; Malik Washington inactive.
-- **Model:** projection 195.3 vs FanDuel main line 137.5 (information only).
-- **LOTTERY 175+ passing yards at +235** (needs 30%): own 2/3, today's teammate context 2/3, model 63%, matchup percentile 0.70 (0 = toughest), snaps 100%. Type record (plus QB passing yards): 35% hit, -8.6% ROI, n=256. Information gates: G6 own, G9 price, context history. Rule 26: PASS.
-- **Read:** Miami trails Denver by 16.5 on paper and has to throw all day: McCord threw 32, 33 and 40 times in his three starts (209, 102, 218 yds). Model 195.
-- **Risk, answered:** The 102-yard game was against Buffalo; a fast Denver lead and a stalled offense sinks it.
+## C.J. Stroud (HOU QB) - HOU @ PIT
+- **Game:** HOU -2.5, total 37.5, rain 88% at kickoff, wind 16 mph (gusts 30). PIT QB: Mason Rudolph.
+- **State (anomaly gate):** All 11 HEALTHY_FULL (89-100% snaps), full practice this week. Over 225 in 7 of 11; misses 167, 153, 211, 194, all healthy.
+- **Last five:** 153 384 211 194 346; season own record and teammate-context record per rung below.
+- **Model:** projection 248.6 vs FanDuel main line 215.5 (information only).
+- **LOTTERY 225+ passing yards at +112** (needs 47%): own 7/11, today's teammate context 7/11, model 63%, matchup percentile 0.63 (0 = toughest), snaps 99%. Type record (plus QB passing yards): 35% hit, -8.6% ROI, n=256. Information gates: G4 alt. Rule 26: PASS.
+- **Read:** Houston's passing game carries its offense against a Rudolph-led Pittsburgh team (total 37.5); Stroud cleared 225 in 7 of 11 (353, 347, 312, 384, 346 among them). Pittsburgh's wind fell to 13 mph this morning. Model 248.6 vs main line 215.5.
+- **Risk, answered:** Rain (82% at kickoff); his four misses (167, 153, 211, 194) were all healthy games.
 
-## Greg Dulcich (MIA TE) - MIA @ DEN
+## Pat Bryant (DEN WR) - MIA @ DEN
 - **Game:** DEN -16.5, total 36.5, 33F, wind 3 mph, 53% light snow.
-- **State (anomaly gate):** All HEALTHY_FULL (60-77% snaps). With McCord: 0 on 2, 12 on 7, 48 on 8 targets (rising).
-- **Last five:** 43 14 0 12 48; season own record and teammate-context record per rung below.
-- **Teammates today:** Caleb Douglas back (absent 2/10); Malik Washington inactive.
-- **Model:** projection 32.7 vs FanDuel main line 22.5 (information only).
-- **LOTTERY 30+ receiving yards at +158** (needs 39%): own 5/10, today's teammate context 3/8, model 50%, matchup percentile 0.29 (0 = toughest), snaps 66%. Type record (plus TE receiving yards): 45% hit, +3.1% ROI, n=153. Information gates: G6 own, G9 price, context history. Rule 26: PASS.
-- **Read:** Miami's TE1 (16% of targets, 6-8 targets in two of the last three). Chasing points in Denver, the tight end gets the underneath work. Model 32.7.
-- **Risk, answered:** Volatile: 43, 14, 0, 12, 48 in his last five.
+- **State (anomaly gate):** Weeks 5-8 and 10 absent; HEALTHY_FULL in his 7 games (36-70% snaps). Over 30 in 6 of 7 (42, 44, 47, 56, 32, 42); the miss (0) was 1 target in week 2. Not on the injury report.
+- **Last five:** 44 47 56 32 42; season own record and teammate-context record per rung below.
+- **Model:** projection 25.8 vs FanDuel main line 25.5 (information only).
+- **LOTTERY 30+ receiving yards at +114** (needs 47%): own 6/7, today's teammate context 6/7, model 33%, matchup percentile 0.17 (0 = toughest), snaps 59%. Type record (plus WR receiving yards): 47% hit, +0.4% ROI, n=218. Information gates: G4 alt, G7 matchup, no model edge. Rule 26: PASS.
+- **Read:** Denver's WR2 (15% of targets over the last three, 55-70% of snaps) cleared 30 in 6 of 7 (42, 44, 47, 56, 32, 42); the miss was 1 target in week 2. If Denver builds its lead through the air, he gets his.
+- **Risk, answered:** In Denver's big wins his volume can shrink as they run the clock.
+
+## Mitchell Evans (CAR TE) - CAR @ MIN
+- **Game:** MIN -7, total 44.5, dome. MIN blitzes 72% of dropbacks (most in the league).
+- **State (anomaly gate):** All 11 HEALTHY_FULL (27-61% snaps), full practice. Over 15 in 6 of 11; targets 1-5, rising (5 and 4 in the last two). Jalen Coker back (absent 1 of 11).
+- **Last five:** 22 20 0 44 19; season own record and teammate-context record per rung below.
+- **Teammates today:** Jalen Coker back (absent 1/11).
+- **Model:** projection 18.2 vs FanDuel main line 10.5 (information only).
+- **LOTTERY 15+ receiving yards at +138** (needs 42%): own 6/11, today's teammate context 6/10, model 51%, matchup percentile 0.04 (0 = toughest), snaps 47%. Type record (plus TE receiving yards): 45% hit, +3.1% ROI, n=153. Information gates: G2 role, G6 own, G7 matchup, G9 price. Rule 26: PASS.
+- **Read:** Carolina's TE2, with targets rising (5 and 4 in the last two: 44 and 19 yards). Minnesota blitzes 72%, which forces quick throws to the tight ends. Model 18.2 vs main line 10.5.
+- **Risk, answered:** 6 of 11 over 15 for the season; low-volume role (1-5 targets).
 
 ## Chuba Hubbard (CAR RB) - CAR @ MIN
 - **Game:** MIN -7, total 44.5, dome. MIN blitzes 72% of dropbacks (most in the league).
@@ -193,10 +200,13 @@ Allen 175+ and Mack Hollins 20+ (Doubs flag answered). Every leg now passes all 
 
 ## Every other line on today's board (Sunday 10 AM ET sweep)
 
-All 488 FanDuel alt rungs that pass rule 26 (QB rushing excluded) were run through the same per-leg audit
-(`wk13_2026_sun_board_audit_v1.csv`). Legs with BOTH a model edge and a teammate-context record at least
+Every FanDuel line was screened: 3,097 alt overs, 372 main overs, 372 main unders
+(`wk13_2026_sun_full_board_checklist_v1.csv`; 393 alt legs also through the per-leg audit). Legs with a model edge and a teammate-context record at least
 5 points over the price, not in a windy game, that are NOT on the card:
-- (Josh Allen 175+ and Mack Hollins 20+ were found here and are now on the card.)
+- (Josh Allen 175+, Mack Hollins 20+, and lottery legs Stroud 225+, Pat Bryant 30+ and Mitchell Evans 15+ were found
+  by the full-board sweep and are now on the card. LaPorta 50+, McCord 175+ and Dulcich 30+ came off the lottery:
+  their records with today's teammates did not clear their prices. Charlie Kolar 15+ (model 72%) was rejected:
+  1 target in each of his last two games.)
 - **Bryce Young 200+ passing yards (-235):** 10 of 11 in 2026 (blowout losses 361, 163, 209). Off because
   Minnesota is the toughest pass defense on QBs (toughest-5 bucket ran -11 yards walk-forward) and blitzes 72%:
   about a fair price, not an edge. (The earlier '173 in big losses' figure mixed in 2025 and is withdrawn.)

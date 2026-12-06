@@ -106,6 +106,19 @@ R = {  # football reasons (rule 24), one per player-market; the number is filled
         "week 4 and 36 in his first game back from IR; with DeVito 48 and 32.",
         "Romeo Doubs returns from IR, but he averaged 4 targets a game; with Doubs playing (weeks 1-4) Hollins "
         "had 51, 18, 87, 53. His one healthy miss (18, week 2) came on 2 targets."),
+    ("C.J. Stroud", "pass_yards"): (
+        "Houston's passing game carries its offense against a Rudolph-led Pittsburgh team (total 37.5); Stroud "
+        "cleared 225 in 7 of 11 (353, 347, 312, 384, 346 among them). Pittsburgh's wind fell to 13 mph this "
+        "morning. Model 248.6 vs main line 215.5.",
+        "Rain (82% at kickoff); his four misses (167, 153, 211, 194) were all healthy games."),
+    ("Pat Bryant", "rec_yards"): (
+        "Denver's WR2 (15% of targets over the last three, 55-70% of snaps) cleared 30 in 6 of 7 (42, 44, 47, "
+        "56, 32, 42); the miss was 1 target in week 2. If Denver builds its lead through the air, he gets his.",
+        "In Denver's big wins his volume can shrink as they run the clock."),
+    ("Mitchell Evans", "rec_yards"): (
+        "Carolina's TE2, with targets rising (5 and 4 in the last two: 44 and 19 yards). Minnesota blitzes 72%, "
+        "which forces quick throws to the tight ends. Model 18.2 vs main line 10.5.",
+        "6 of 11 over 15 for the season; low-volume role (1-5 targets)."),
     ("Jared Goff", "pass_yards"): (
         "If Detroit's offense runs as it should in a dome with a 53.5 total, Goff throws for 291 a game when the "
         "score stays within 7. Model 258.",
@@ -146,9 +159,9 @@ T = [  # ticket, player, market, threshold, role_change   (v2: after the full pe
     ("LOTTERY", "Khalil Shakir", "rec_yards", 49.5, ""),
     ("LOTTERY", "Caleb Douglas", "rec_yards", 49.5, ""),
     ("LOTTERY", "Jared Goff", "pass_yards", 274.5, ""),
-    ("LOTTERY", "Sam LaPorta", "rec_yards", 49.5, ""),
-    ("LOTTERY", "Kyle McCord", "pass_yards", 174.5, ""),
-    ("LOTTERY", "Greg Dulcich", "rec_yards", 29.5, ""),
+    ("LOTTERY", "C.J. Stroud", "pass_yards", 224.5, ""),
+    ("LOTTERY", "Pat Bryant", "rec_yards", 29.5, ""),
+    ("LOTTERY", "Mitchell Evans", "rec_yards", 14.5, ""),
     ("LOTTERY", "Chuba Hubbard", "rush_yards", 79.5, ""),
 ]
 

@@ -142,9 +142,8 @@ def lot_reason(r):
 lot_tele = '<div class="tele">' + ''.join(
     f'<div class="tc"><h4>{e(r.player)}</h4><div class="c">{rung(r)} · {amer(r.price_american)}</div><p>{e(lot_reason(r))}</p>'
     f'<div class="f">LAST 5 · {last5(r)}</div></div>' for r in lot.itertuples()) + '</div>'
-lot_intro = ('<p class="intro">Hits only if four games go to plan: Buffalo controls New England, Miami chases Denver, '
-             'Chicago and Jacksonville trade throws, Detroit\'s offense runs in the dome. Every leg is plus money with our '
-             'projection above the main line; none over +500.</p>')
+lot_intro = ('<p class="intro">Hits if the scripts play out. Every leg is plus money, with our projection above the '
+             'main line and a record with today\'s teammates that clears the price.</p>')
 pages.append(f'<section class="page tight">{run(6)}<div style="height:4px"></div>{ticket("LOTTERY")}{lot_intro}{lot_tele}'
              f'{foot(6, " · BET ONLY WHAT YOU&#39;RE FINE LOSING")}</section>')
 

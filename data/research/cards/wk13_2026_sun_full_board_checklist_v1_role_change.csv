@@ -1,0 +1,48 @@
+player,team,market,threshold,price,breakeven,teammate_out,games_without,hits_without,values
+Tyler Allgeier,ARI,rush_yards,24.5,-1450,0.935,"Bam Knight, Jeremiyah Love",1,1,46
+Tyler Allgeier,ARI,rush_yards,29.5,-850,0.895,"Bam Knight, Jeremiyah Love",1,1,46
+Tyler Allgeier,ARI,rush_yards,39.5,-400,0.8,"Bam Knight, Jeremiyah Love",1,1,46
+Tyler Allgeier,ARI,rush_yards,49.5,-230,0.697,"Bam Knight, Jeremiyah Love",1,0,46
+Bijan Robinson,ATL,rec_yards,9.5,-1100,0.917,Jahan Dotson,1,1,32
+Bijan Robinson,ATL,rec_yards,14.5,-500,0.833,Jahan Dotson,1,1,32
+Bijan Robinson,ATL,rec_yards,19.5,-300,0.75,Jahan Dotson,1,1,32
+Bijan Robinson,ATL,rec_yards,24.5,-198,0.664,Jahan Dotson,1,1,32
+Bijan Robinson,ATL,receptions,2.5,-400,0.8,Jahan Dotson,1,0,2
+Bijan Robinson,ATL,receptions,3.5,-162,0.618,Jahan Dotson,1,0,2
+Bijan Robinson,ATL,receptions,3.5,-158,0.612,Jahan Dotson,1,0,2
+Drake London,ATL,rec_yards,59.5,-225,0.692,Jahan Dotson,1,1,108
+Kyle Pitts,ATL,rec_yards,9.5,-1200,0.923,Jahan Dotson,1,1,19
+Kyle Pitts,ATL,rec_yards,14.5,-580,0.853,Jahan Dotson,1,1,19
+Kyle Pitts,ATL,rec_yards,19.5,-320,0.762,Jahan Dotson,1,0,19
+Kyle Pitts,ATL,rec_yards,24.5,-210,0.677,Jahan Dotson,1,0,19
+Sam Roush,CHI,rec_yards,4.5,-900,0.9,Colston Loveland,0,0,
+Sam Roush,CHI,rec_yards,9.5,-380,0.792,Colston Loveland,0,0,
+Sam Roush,CHI,rec_yards,14.5,-210,0.677,Colston Loveland,0,0,
+Brian Thomas Jr,JAX,rec_yards,4.5,-550,0.846,"Brenton Strange, Parker Washington",0,0,
+Brian Thomas Jr,JAX,rec_yards,9.5,-280,0.737,"Brenton Strange, Parker Washington",0,0,
+Josh Cameron,JAX,rec_yards,9.5,-1600,0.941,"Brenton Strange, Parker Washington",0,0,
+Josh Cameron,JAX,rec_yards,14.5,-750,0.882,"Brenton Strange, Parker Washington",0,0,
+Josh Cameron,JAX,rec_yards,19.5,-470,0.825,"Brenton Strange, Parker Washington",0,0,
+Josh Cameron,JAX,rec_yards,24.5,-320,0.762,"Brenton Strange, Parker Washington",0,0,
+Josh Cameron,JAX,rec_yards,29.5,-240,0.706,"Brenton Strange, Parker Washington",0,0,
+Nate Boerkircher,JAX,rec_yards,4.5,-580,0.853,"Brenton Strange, Parker Washington",0,0,
+Nate Boerkircher,JAX,rec_yards,9.5,-300,0.75,"Brenton Strange, Parker Washington",0,0,
+Nate Boerkircher,JAX,rec_yards,14.5,-188,0.653,"Brenton Strange, Parker Washington",0,0,
+Darius Cooper,PHI,rec_yards,9.5,-400,0.8,Dallas Goedert,2,1,0 33
+Darius Cooper,PHI,rec_yards,14.5,-245,0.71,Dallas Goedert,2,1,0 33
+Darius Cooper,PHI,rec_yards,19.5,-162,0.618,Dallas Goedert,2,1,0 33
+Makai Lemon,PHI,rec_yards,14.5,-700,0.875,Dallas Goedert,2,2,29 27
+Makai Lemon,PHI,rec_yards,19.5,-420,0.808,Dallas Goedert,2,2,29 27
+Makai Lemon,PHI,rec_yards,24.5,-275,0.733,Dallas Goedert,2,2,29 27
+Makai Lemon,PHI,rec_yards,29.5,-194,0.66,Dallas Goedert,2,0,29 27
+Will Shipley,PHI,receptions,0.5,-270,0.73,Dallas Goedert,2,1,1 0
+Will Shipley,PHI,rush_yards,4.5,-900,0.9,Tank Bigsby,3,3,6 9 46
+Will Shipley,PHI,rush_yards,9.5,-340,0.773,Tank Bigsby,3,1,6 9 46
+Will Shipley,PHI,rush_yards,14.5,-192,0.658,Tank Bigsby,3,1,6 9 46
+Christian McCaffrey,SF,rec_yards,19.5,-310,0.756,Deebo Samuel Sr.,3,2,53 61 19
+Christian McCaffrey,SF,rec_yards,24.5,-205,0.672,Deebo Samuel Sr.,3,2,53 61 19
+Christian McCaffrey,SF,receptions,2.5,-420,0.808,Deebo Samuel Sr.,3,2,9 6 2
+Christian McCaffrey,SF,receptions,3.5,-178,0.64,Deebo Samuel Sr.,3,2,9 6 2
+George Kittle,SF,rec_yards,39.5,-210,0.677,Deebo Samuel Sr.,3,3,69 88 58
+Treylon Burks,WAS,rec_yards,14.5,-235,0.701,Antonio Williams,0,0,
+Treylon Burks,WAS,rec_yards,19.5,-154,0.606,Antonio Williams,0,0,

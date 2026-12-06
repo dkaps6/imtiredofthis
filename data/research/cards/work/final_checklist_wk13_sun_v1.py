@@ -29,7 +29,7 @@ ALT = "data/market_track_record/alt_props/2026_wk13_part3.csv"
 AUDIT = "data/research/cards/wk13_2026_sun_card_v2_leg_audit.csv"
 DIAG = "data/research/cards/wk13_2026_sun_leg_diagnosis_v2.md"
 ODDS = "data/market_track_record/game_odds/2026_wk13_part3.csv"
-WIND = {"JAX @ CHI": 15, "HOU @ PIT": 16, "WAS @ TEN": 15}
+WIND = {"JAX @ CHI": 15, "WAS @ TEN": 15}  # NWS 2026-12-06 13:36Z update: HOU @ PIT fell to 13 mph (was 16)
 KO = {"DET @ ATL": "18:00", "JAX @ CHI": "18:00", "GB @ NO": "18:00", "WAS @ TEN": "18:00", "PHI @ ARI": "21:05",
       "MIA @ DEN": "21:05", "BUF @ NE": "21:25", "CAR @ MIN": "21:25", "HOU @ PIT": "01:20"}
 STAT = {"rec_yards": "receiving_yards", "rush_yards": "rushing_yards", "pass_yards": "passing_yards"}

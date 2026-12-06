@@ -42,6 +42,9 @@ STATE = {  # player -> anomaly-gate labelling of his season (what counts as his 
     "Greg Dulcich": "All HEALTHY_FULL (60-77% snaps). With McCord: 0 on 2, 12 on 7, 48 on 8 targets (rising).",
     "Josh Allen": "All 11 HEALTHY_FULL (95-100% snaps). Over 175 in 10 of 11; the miss (81, week 12 vs KC, 3-point game) was a run-first plan, not an injury: Cook 32 carries. Buffalo wins by 8+: 248, 204, 289, 234, 196, 304. Not on the injury report.",
     "Mack Hollins": "Week 4 PARTIAL_GAME (41% snaps, calf); weeks 5-8 DNP_INACTIVE (IR, calf); week 9 RETURN_FROM_INJURY (68% snaps, 36 yds); HEALTHY_FULL weeks 1-3 and 10-12 (51, 18, 87, 48, 32). Romeo Doubs activated from IR Saturday (4 targets a game in his 6 games). A.J. Brown on IR.",
+    "C.J. Stroud": "All 11 HEALTHY_FULL (89-100% snaps), full practice this week. Over 225 in 7 of 11; misses 167, 153, 211, 194, all healthy.",
+    "Pat Bryant": "Weeks 5-8 and 10 absent; HEALTHY_FULL in his 7 games (36-70% snaps). Over 30 in 6 of 7 (42, 44, 47, 56, 32, 42); the miss (0) was 1 target in week 2. Not on the injury report.",
+    "Mitchell Evans": "All 11 HEALTHY_FULL (27-61% snaps), full practice. Over 15 in 6 of 11; targets 1-5, rising (5 and 4 in the last two). Jalen Coker back (absent 1 of 11).",
     "Chuba Hubbard": "All HEALTHY_FULL. 79+ in every game since week 8 (81, 79, 92, 120, 198); misses only in blowout losses (49 at -22, 33 at -30). Jonathon Brooks back from reserve (19-30% snaps in weeks 1-2).",
 }
 
@@ -93,10 +96,13 @@ for p, g in d.groupby("player", sort=False):
     md.append(f"- **Risk, answered:** {r0.watch}")
     md.append("")
 md += ["## Every other line on today's board (Sunday 10 AM ET sweep)", "",
-       "All 488 FanDuel alt rungs that pass rule 26 (QB rushing excluded) were run through the same per-leg audit",
-       "(`wk13_2026_sun_board_audit_v1.csv`). Legs with BOTH a model edge and a teammate-context record at least",
+       "Every FanDuel line was screened: 3,097 alt overs, 372 main overs, 372 main unders",
+       "(`wk13_2026_sun_full_board_checklist_v1.csv`; 393 alt legs also through the per-leg audit). Legs with a model edge and a teammate-context record at least",
        "5 points over the price, not in a windy game, that are NOT on the card:",
-       "- (Josh Allen 175+ and Mack Hollins 20+ were found here and are now on the card.)",
+       "- (Josh Allen 175+, Mack Hollins 20+, and lottery legs Stroud 225+, Pat Bryant 30+ and Mitchell Evans 15+ were found",
+       "  by the full-board sweep and are now on the card. LaPorta 50+, McCord 175+ and Dulcich 30+ came off the lottery:",
+       "  their records with today's teammates did not clear their prices. Charlie Kolar 15+ (model 72%) was rejected:",
+       "  1 target in each of his last two games.)",
        "- **Bryce Young 200+ passing yards (-235):** 10 of 11 in 2026 (blowout losses 361, 163, 209). Off because",
        "  Minnesota is the toughest pass defense on QBs (toughest-5 bucket ran -11 yards walk-forward) and blitzes 72%:",
        "  about a fair price, not an edge. (The earlier '173 in big losses' figure mixed in 2025 and is withdrawn.)",
