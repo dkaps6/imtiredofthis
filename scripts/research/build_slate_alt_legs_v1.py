@@ -57,7 +57,10 @@ def def_group(market: str, position: str) -> str:
 
 NFL_TEAM = {"LAR": "LA"}
 NEW_TEAM_MIN_GAMES = 3
-nm = lambda s: s.astype(str).str.lower().str.replace(r"[^a-z]", "", regex=True)
+# Suffix-free key (Dec 6): "Ollie Gordon II" in stats and books is "Ollie Gordon" in snap counts, so
+# the old letters-only key left his snap share blank and failed G1 for a 72-84% lead back.
+from scripts.research.grade_week11_2026_v1 import key as _name_key  # noqa: E402
+nm = lambda s: s.astype(str).map(_name_key)
 
 
 def ip(x):

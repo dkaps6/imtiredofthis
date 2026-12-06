@@ -280,6 +280,12 @@
         rushing, no catch counts. Flagged NEW QB: McBride (Slovis first start), Olave (Rattler).
       - Passed on: Bryce Young (MIN blitzes 72%, he averages 173 in big losses), Hollins (Doubs
         back), Likely (3 and 2 targets last two), SF/LAC/CIN@CLE (QB or weather unresolved).
+      - **v2 supersedes v1 (same night, after he asked whether every check had run):** per-leg audit
+        `wk13_2026_sun_card_v2_leg_audit.csv`, diagnosis `wk13_2026_sun_leg_diagnosis_v2.md`, PDF
+        `print/wk13_2026_sun_card_v2_broadcast.pdf`. Removed Lawrence (31% of JAX targets out),
+        Hockenson, Olave, the wind-hurt rungs (measured: receivers 77% of normal at 15-19 mph);
+        added Gordon 40+ rush and McMillan 40+. SAFE unchanged +175; MOD ~+387, MED ~+606, HIGH ~+836,
+        LOT ~+68,533. `build_slate_alt_legs_v1.py` name key fixed (suffixes blanked 41 rungs' snaps).
       - Open: inactives check-ins; grade after the games; his proposals 1-2 still his call.
     - **Still the operator's to decide:** "SAFE shares no player" and "last week's misses stay off"
       (held since Nov 29).

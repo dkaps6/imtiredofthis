@@ -1,0 +1,189 @@
+# Week 13 Sunday card v2: per-leg diagnosis
+
+Every leg on `wk13_2026_sun_card_v2.csv`. Hard blocks (the short list) all pass: validator 0 errors.
+Everything below the hard blocks is information for the read, shown for every leg as he asked:
+the model's lean, its probability vs the price, matchup rank, the nine G-gates, the rule-23 type record
+(weeks 9-12 legs that passed the rule-26 check), teammate context and the anomaly-gate state labels.
+
+Measured this week for the weather legs (nflverse 2022-25, players' yards vs their own average):
+receivers in 15-19 mph wind ran a median 77% of normal (n=180), QBs 85%; running backs were unchanged.
+
+Removed after this audit (v1 -> v2): Trevor Lawrence (receivers holding 31% of JAX targets out: the
+Stafford lesson), T.J. Hockenson (Addison/Jefferson back: 5 of 6), Chris Olave (new QB plus Jordyn Tyson
+back: 3 of 4 with Tyson), Odunze 40+/60+ and Collins 50+ (do not survive the measured wind effect),
+Mack Hollins (Romeo Doubs back), Isaiah Likely (3 and 2 targets last two), Bryce Young (MIN blitz 72%;
+173 avg in big losses).
+
+## Trey McBride (ARI TE) - PHI @ ARI
+- **Game:** PHI -3.5, total 38.5, dome. Arizona's QB: Kedon Slovis, first NFL start (Beck out).
+- **State (anomaly gate):** All 12 games HEALTHY_FULL (80-97% snaps) with four QBs. Under 40: wk4 31 on 12 targets (healthy), wk10 37 on 5 targets (Beck's first start, lost by 28) = the comparable game for today.
+- **Last five:** 72 54 37 54 67; season own record and teammate-context record per rung below.
+- **Teammates today:** Kendrick Bourne inactive; Michael Wilson inactive.
+- **Model:** projection 46.4 vs FanDuel main line 54.5 (information only).
+- **SAFE 30+ rec yds at -500** (needs 83%): own 12/12, today's teammate context 12/12, model 79%, matchup percentile 0.92 (0 = toughest), snaps 89%. Type record (minus TE rec yds): 81% hit, -2.4% ROI, n=119. Information gates: no model edge. Rule 26: PASS; **NEW QB flag:** Kedon Slovis's first NFL start (Arizona's 5th QB).
+- **MEDIUM 40+ rec yds at -270** (needs 73%): own 10/12, today's teammate context 10/12, model 58%, matchup percentile 0.92 (0 = toughest), snaps 89%. Type record (minus TE rec yds): 81% hit, -2.4% ROI, n=119. Information gates: no model edge. Rule 26: PASS; **NEW QB flag:** Kedon Slovis's first NFL start (Arizona's 5th QB).
+- **Read:** Arizona starts its fifth QB, Kedon Slovis, in his first NFL start. A first-start QB throws short, and McBride (6-yard average depth, 30-36% of Arizona's targets) is the short option. He has cleared 30 in all 12 games this season with four different QBs, 40 in 10 of 12. Indoors.
+- **Risk, answered:** The comparable game is Carson Beck's first start (week 10): 5 targets, 37 yards, a 28-point loss. That still clears 30 and misses 40, which is why 30+ is on SAFE and 40+ only on Medium. Kendrick Bourne and Michael Wilson are inactive, so fewer receivers compete for Slovis's throws.
+
+## James Cook (BUF RB) - BUF @ NE
+- **Game:** BUF -9.5, total 43.5, 44F, wind 5 mph, dry. NE QB: Tommy DeVito (Maye out).
+- **State (anomaly gate):** All 11 HEALTHY_FULL (53-74% snaps; 71% of carries last 3). Miss at 70: wk1 57 on 13 carries (5-point game). At 80 also wk4 75 on 12 carries vs NE (lost by 3). Buffalo wins by 8+: 135, 154, 80, 107, 157, 89.
+- **Last five:** 80 107 157 89 117; season own record and teammate-context record per rung below.
+- **Model:** projection 79.2 vs FanDuel main line 89.5 (information only).
+- **SAFE 70+ rush yds at -280** (needs 74%): own 10/11, today's teammate context 10/11, model 61%, matchup percentile 0.50 (0 = toughest), snaps 63%. Type record (minus RB rush yds): 91% hit, +5.8% ROI, n=85. Information gates: G3 cushion, no model edge. Rule 26: PASS.
+- **HIGH 80+ rush yds at -180** (needs 64%): own 9/11, today's teammate context 9/11, model 45%, matchup percentile 0.50 (0 = toughest), snaps 63%. Type record (minus RB rush yds): 91% hit, +5.8% ROI, n=85. Information gates: G4 alt, no model edge. Rule 26: PASS.
+- **Read:** Buffalo is a 9.5-point favorite in a dry, calm game; New England starts backup Tommy DeVito (Maye out). When Buffalo wins by 8+, Cook averages 116 rushing yards (13 games). He has 71% of Buffalo's carries over the last three and 80, 107, 157, 89, 117 in his last five.
+- **Risk, answered:** Blowouts help him: in Buffalo wins by 17+ he ran for 80, 107, 157, 89. His one miss (57, week 1) came on 13 carries in a 5-point game.
+
+## Jameson Williams (DET WR) - DET @ ATL
+- **Game:** DET -6.5, total 53.5 (highest), dome. Penix (back) game-time decision.
+- **State (anomaly gate):** All 11 HEALTHY_FULL (78-99% snaps). Under 40: wk2 33 on 4 targets, wk9 31 on 2 targets. Detroit wins by 10+: 47, 31, 50, 93.
+- **Last five:** 70 31 50 93 68; season own record and teammate-context record per rung below.
+- **Model:** projection 53.6 vs FanDuel main line 54.5 (information only).
+- **SAFE 30+ rec yds at -420** (needs 81%): own 11/11, today's teammate context 11/11, model 83%, matchup percentile 0.75 (0 = toughest), snaps 86%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: PASS. Rule 26: PASS.
+- **MEDIUM 40+ rec yds at -240** (needs 71%): own 9/11, today's teammate context 9/11, model 67%, matchup percentile 0.75 (0 = toughest), snaps 86%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: no model edge. Rule 26: PASS.
+- **Read:** Detroit is a 6.5-point favorite indoors in the slate's highest total (53.5). Williams takes 42% of Detroit's air yards on 78-93% of snaps; he has cleared 30 in all 11 games, 40 in 9.
+- **Risk, answered:** In Detroit wins by 10+ he had 47, 31, 50, 93: all over 30, three of four over 40. His two sub-40 games came on 2 and 4 targets.
+
+## Caleb Douglas (MIA WR) - MIA @ DEN
+- **Game:** DEN -16.5, total 36.5, 33F, wind 3 mph, 53% light snow.
+- **State (anomaly gate):** Weeks 3-5 DNP_INACTIVE (ankle, Out), week 6 bye; HEALTHY_FULL since week 7 (68-86% snaps): 70, 43, 70, 71, 30, 49. Week 2 miss (19 on 3 targets) was with Willis. McCord starts: 8, 10, 9 targets. Malik Washington (WR2) inactive.
+- **Last five:** 43 70 71 30 49; season own record and teammate-context record per rung below.
+- **Teammates today:** Malik Washington inactive.
+- **Model:** projection 42 vs FanDuel main line 38.5 (information only).
+- **SAFE 25+ rec yds at -275** (needs 73%): own 7/8, today's teammate context 7/8, model 78%, matchup percentile 0.29 (0 = toughest), snaps 81%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: PASS. Rule 26: PASS.
+- **HIGH 40+ rec yds at -108** (needs 52%): own 6/8, today's teammate context 6/8, model 48%, matchup percentile 0.29 (0 = toughest), snaps 81%. Type record (plus WR rec yds): 47% hit, +0.4% ROI, n=218. Information gates: G4 alt, no model edge. Rule 26: PASS.
+- **LOTTERY 50+ rec yds at +148** (needs 40%): own 4/8, today's teammate context 4/8, model 31%, matchup percentile 0.29 (0 = toughest), snaps 81%. Type record (plus WR rec yds): 47% hit, +0.4% ROI, n=218. Information gates: G6 own, G9 price, no model edge. Rule 26: PASS.
+- **Read:** Miami is a 16.5-point underdog in Denver, so Kyle McCord has to throw; Douglas is his top target (8, 10 and 9 targets in McCord's three starts: 71, 30, 49 yds). Cleared 25 in 7 of 8 games. Light snow possible at 33F, wind about 3 mph.
+- **Risk, answered:** He missed weeks 3-5 with an ankle injury and has been healthy for six straight games since (70, 43, 70, 71, 30, 49). In Miami losses by 10+ he went over 25 four times in five; the miss (19, week 2) was on 3 targets with Willis at QB.
+
+## Jahmyr Gibbs (DET RB) - DET @ ATL
+- **Game:** DET -6.5, total 53.5 (highest), dome. Penix (back) game-time decision.
+- **State (anomaly gate):** All 11 HEALTHY_FULL (68-90% snaps). Misses wk2 52 (16 carries, lost by 10) and wk4 46 (15 carries, lost by 6); 7 of 7 since week 5. Backup Isiah Pacheco is Out today.
+- **Last five:** 153 74 153 98 205; season own record and teammate-context record per rung below.
+- **Model:** projection 67.3 vs FanDuel main line 103.5 (information only).
+- **MODERATE 70+ rush yds at -500** (needs 83%): own 9/11, today's teammate context 9/11, model 42%, matchup percentile 0.92 (0 = toughest), snaps 76%. Type record (minus RB rush yds): 91% hit, +5.8% ROI, n=85. Information gates: no model edge, context history. Rule 26: PASS.
+- **HIGH 70+ rush yds at -500** (needs 83%): own 9/11, today's teammate context 9/11, model 42%, matchup percentile 0.92 (0 = toughest), snaps 76%. Type record (minus RB rush yds): 91% hit, +5.8% ROI, n=85. Information gates: no model edge, context history. Rule 26: PASS.
+- **Read:** Detroit is favored by 6.5 in a dome. Gibbs gets 20-23 carries a week (77% of Detroit's carries) and ran for 153, 74, 153, 98, 205 in his last five; he averages 96-100 when Detroit wins or stays close.
+- **Risk, answered:** Both misses (52, 46) came in losses in weeks 2 and 4; he has cleared 70 in all 7 games since, and backup Isiah Pacheco is out.
+
+## Bijan Robinson (ATL RB) - DET @ ATL
+- **Game:** DET -6.5, total 53.5 (highest), dome. Penix (back) game-time decision.
+- **State (anomaly gate):** All 11 HEALTHY_FULL (51-82% snaps). Over 60 in all 11: with Cooper Rush at QB (83, 72) and in all five losses by 8+ (72, 76, 100, 71, 151). Under 70: wk6 61 on 9 carries, wk7 63 on 20.
+- **Last five:** 63 76 100 71 151; season own record and teammate-context record per rung below.
+- **Model:** projection 62.7 vs FanDuel main line 86.5 (information only).
+- **MODERATE 60+ rush yds at -420** (needs 81%): own 11/11, today's teammate context 11/11, model 50%, matchup percentile 0.17 (0 = toughest), snaps 74%. Type record (minus RB rush yds): 91% hit, +5.8% ROI, n=85. Information gates: G7 matchup, no model edge. Rule 26: PASS.
+- **MEDIUM 70+ rush yds at -245** (needs 71%): own 9/11, today's teammate context 9/11, model 35%, matchup percentile 0.17 (0 = toughest), snaps 74%. Type record (minus RB rush yds): 91% hit, +5.8% ROI, n=85. Information gates: G7 matchup, no model edge. Rule 26: PASS.
+- **Read:** Bijan has cleared 60 in all 11 games on 16-27 carries (77% of Atlanta's carries over the last three); even in losses by 8+ he averages 75. Penix (back) is a game-time decision; if Tua Tagovailoa starts, Atlanta leans on the run.
+- **Risk, answered:** Detroit's run defense ranks among the toughest on lead backs (information: not shown to predict). He still cleared 60 in all five Atlanta losses by 8+ (72, 76, 100, 71, 151) and with Cooper Rush at QB (83, 72).
+
+## Khalil Shakir (BUF WR) - BUF @ NE
+- **Game:** BUF -9.5, total 43.5, 44F, wind 5 mph, dry. NE QB: Tommy DeVito (Maye out).
+- **State (anomaly gate):** All 11 HEALTHY_FULL (49-81% snaps, a rotation WR2). Miss at 25: wk3 6 on 3 targets. With DJ Moore playing: 8 of 9 over 25, 7 of 9 over 30. Buffalo wins by 17+: 64, 58, 26, 101.
+- **Last five:** 64 58 26 101 33; season own record and teammate-context record per rung below.
+- **Teammates today:** DJ Moore back (absent 2/11).
+- **Model:** projection 47.3 vs FanDuel main line 39.5 (information only).
+- **MODERATE 25+ rec yds at -310** (needs 76%): own 10/11, today's teammate context 8/9, model 84%, matchup percentile 0.79 (0 = toughest), snaps 64%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: PASS. Rule 26: PASS.
+- **MEDIUM 30+ rec yds at -215** (needs 68%): own 9/11, today's teammate context 7/9, model 76%, matchup percentile 0.79 (0 = toughest), snaps 64%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: PASS. Rule 26: PASS.
+- **LOTTERY 50+ rec yds at +148** (needs 40%): own 6/11, today's teammate context 5/9, model 40%, matchup percentile 0.79 (0 = toughest), snaps 64%. Type record (plus WR rec yds): 47% hit, +0.4% ROI, n=218. Information gates: G6 own, G9 price, no model edge. Rule 26: PASS.
+- **Read:** Buffalo's WR2 (22% of targets over the last three) works the short middle (6-yard depth). Cleared 25 in 10 of 11 and 30 in 9 of 11 (64, 58, 26, 101, 33 in the last five). Dry, calm weather.
+- **Risk, answered:** His one miss (6, week 3) came on 3 targets; with DJ Moore playing he is 8 of 9 over 25 and 7 of 9 over 30. In Buffalo wins by 17+: 64, 58, 26, 101, so the 30+ rung carries the blowout risk.
+
+## Rome Odunze (CHI WR) - JAX @ CHI
+- **Game:** CHI -3, total 43.5, rain 95%, wind 15 mph (gusts 21). JAX: Parker Washington and Brenton Strange out.
+- **State (anomaly gate):** All 11 HEALTHY_FULL except wk1 (48% snaps, Questionable/limited: still 52). Over 30 in all 11 with three QBs. Colston Loveland (CHI TE) Out today.
+- **Last five:** 69 87 60 45 87; season own record and teammate-context record per rung below.
+- **Teammates today:** Colston Loveland out today.
+- **Model:** projection 50.1 vs FanDuel main line 49.5 (information only).
+- **MODERATE 30+ rec yds at -330** (needs 77%): own 11/11, today's teammate context 11/11, model 79%, matchup percentile 0.42 (0 = toughest), snaps 87%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: PASS. Rule 26: PASS.
+- **Read:** Chicago's WR1 on 84-99% of snaps; cleared 30 in all 11 games and 40 in 10 (69, 87, 60, 45, 87 in the last five). Jacksonville is a 3-point dog, so the game should stay close, where he averages 52.
+- **Risk, answered:** Wind 15 mph: receivers in 15-19 mph wind ran a median 77% of normal (2022-25). His worst game (39) scaled that way is 30, so 30+ holds and 40+ is off the card. TE Colston Loveland is out: more targets for him.
+
+## Nico Collins (HOU WR) - HOU @ PIT
+- **Game:** HOU -2.5, total 37.5, rain 88% at kickoff, wind 16 mph (gusts 30). PIT QB: Mason Rudolph.
+- **State (anomaly gate):** Week 7 INJURY_LIMITED (limited practice wks 5-7; 6 yds on 5 targets) excluded as evidence. Missed wks 2-3 and 8. HEALTHY_FULL since week 9 with snaps rising 73-91%: 55, 94, 58, 102.
+- **Last five:** 6 55 94 58 102; season own record and teammate-context record per rung below.
+- **Model:** projection 54.4 vs FanDuel main line 58.5 (information only).
+- **MODERATE 40+ rec yds at -300** (needs 75%): own 8/9, today's teammate context 8/9, model 68%, matchup percentile 0.33 (0 = toughest), snaps 77%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: no model edge. Rule 26: PASS.
+- **Read:** Houston's WR1: 28% of targets over the last three on 85-91% of snaps. Cleared 40 in 8 of 9; the one miss (6 yds, week 7) came in a week he was limited in practice. Pittsburgh starts Mason Rudolph and the total is 37.5, so Houston's passing game carries its offense.
+- **Risk, answered:** Wind 16 mph, gusts 30. Scaled by the measured wind effect, his healthy games since week 9 (55, 94, 58, 102) become 42-79: all over 40. 50+ did not survive that. Moderate only.
+
+## Ollie Gordon II (MIA RB) - MIA @ DEN
+- **Game:** DEN -16.5, total 36.5, 33F, wind 3 mph, 53% light snow.
+- **State (anomaly gate):** Week 2 pre-role (19% snaps, 3 carries) excluded. Lead back since week 3 (56-84% snaps): over 40 in all 9, including every loss by 10+ (41, 55, 69, 65). De'Von Achane on reserve since week 7.
+- **Last five:** 69 55 76 69 65; season own record and teammate-context record per rung below.
+- **Teammates today:** De'Von Achane inactive.
+- **Model:** projection 45.2 vs FanDuel main line 49.5 (information only).
+- **MODERATE 40+ rush yds at -235** (needs 70%): own 9/10, today's teammate context 9/10, model 55%, matchup percentile 0.62 (0 = toughest), snaps 63%. Type record (minus RB rush yds): 91% hit, +5.8% ROI, n=85. Information gates: no model edge. Rule 26: PASS.
+- **HIGH 40+ rush yds at -235** (needs 70%): own 9/10, today's teammate context 9/10, model 55%, matchup percentile 0.62 (0 = toughest), snaps 63%. Type record (minus RB rush yds): 91% hit, +5.8% ROI, n=85. Information gates: no model edge. Rule 26: PASS.
+- **Read:** Miami's lead back since week 3 (72-84% of snaps, 69% of carries over the last three). He cleared 40 in all 9 games since taking the job, including every loss by 10 or more (41, 55, 69, 65): Miami keeps handing it to him even while trailing. Denver is calm (3 mph wind); weather does not move rushing yards.
+- **Risk, answered:** Week 2 (7 yards) was before he had the job (19% of snaps). A 16.5-point spread can still mean a short day.
+
+## Stefon Diggs (WAS WR) - WAS @ TEN
+- **Game:** WAS -3.5, total 42.5, thunderstorms, wind 15 mph (gusts 29).
+- **State (anomaly gate):** All 10 HEALTHY_FULL (51-66% snaps) with three QBs; over 30 in all 10. Friday DNP before weeks 9, 11, 12 (51, 45, 66) = rest pattern, not injury. Terry McLaurin inactive.
+- **Last five:** 38 51 83 45 66; season own record and teammate-context record per rung below.
+- **Teammates today:** Antonio Williams out today; Chig Okonkwo back (absent 2/10); Terry McLaurin inactive.
+- **Model:** projection 45.7 vs FanDuel main line 46.5 (information only).
+- **MEDIUM 30+ rec yds at -310** (needs 76%): own 10/10, today's teammate context 8/8, model 74%, matchup percentile 1.00 (0 = toughest), snaps 61%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: no model edge. Rule 26: PASS.
+- **Read:** Washington's WR1 (24% of targets over the last three) works short (8-yard depth), which holds up best in bad weather. Cleared 30 in all 10 games (38, 51, 83, 45, 66 in the last five).
+- **Risk, answered:** He also skipped Friday practice before weeks 9, 11 and 12 and went 51, 45, 66: it is a rest pattern, not an injury. The storm (15 mph, gusts 29) is the real risk: scaled by the measured wind effect his average (50) becomes about 38, roughly even with the price. Medium only.
+
+## Tetairoa McMillan (CAR WR) - CAR @ MIN
+- **Game:** MIN -7, total 44.5, dome. MIN blitzes 72% of dropbacks (most in the league).
+- **State (anomaly gate):** All 11 HEALTHY_FULL (68-95% snaps). Under 40: wk3 17 on 5 targets, wk10 35 on 7. Carolina blowout losses: 75 (-22), 40 (-30). Jalen Coker back (absent 1 of 11).
+- **Last five:** 58 56 35 71 77; season own record and teammate-context record per rung below.
+- **Teammates today:** Jalen Coker back (absent 1/11).
+- **Model:** projection 55.7 vs FanDuel main line 58.5 (information only).
+- **MEDIUM 40+ rec yds at -300** (needs 75%): own 9/11, today's teammate context 8/10, model 72%, matchup percentile 0.04 (0 = toughest), snaps 83%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: G7 matchup, no model edge. Rule 26: PASS.
+- **HIGH 40+ rec yds at -300** (needs 75%): own 9/11, today's teammate context 8/10, model 72%, matchup percentile 0.04 (0 = toughest), snaps 83%. Type record (minus WR rec yds): 84% hit, +1.5% ROI, n=335. Information gates: G7 matchup, no model edge. Rule 26: PASS.
+- **Read:** Carolina's WR1 (25% of targets) in a dome. Minnesota blitzes on 72% of dropbacks, the most in the league, which forces quick throws to the top receiver. Cleared 40 in 9 of 11, and even in Carolina's two blowout losses he had 75 and 40.
+- **Risk, answered:** The two misses were 17 (week 3) and 35 (week 10), both healthy games; Young's passing falls off in blowouts.
+
+## Sam LaPorta (DET TE) - DET @ ATL
+- **Game:** DET -6.5, total 53.5 (highest), dome. Penix (back) game-time decision.
+- **State (anomaly gate):** All 11 HEALTHY_FULL (79-98% snaps). Under 30: wk7 18 on 2 targets, wk10 16 on 4 (won by 25).
+- **Last five:** 33 32 16 62 44; season own record and teammate-context record per rung below.
+- **Model:** projection 42.8 vs FanDuel main line 42.5 (information only).
+- **HIGH 30+ rec yds at -270** (needs 73%): own 9/11, today's teammate context 9/11, model 70%, matchup percentile 0.75 (0 = toughest), snaps 89%. Type record (minus TE rec yds): 81% hit, -2.4% ROI, n=119. Information gates: no model edge. Rule 26: PASS.
+- **LOTTERY 50+ rec yds at +128** (needs 44%): own 4/11, today's teammate context 4/11, model 32%, matchup percentile 0.75 (0 = toughest), snaps 89%. Type record (plus TE rec yds): 45% hit, +3.1% ROI, n=153. Information gates: G4 alt, G6 own, no model edge, context history. Rule 26: PASS.
+- **Read:** Detroit's TE1 on 79-94% of snaps (16-17% of targets), indoors in the slate's highest total. Cleared 30 in 9 of 11 (33, 32, 16, 62, 44 in the last five); when Detroit wins by 8+ he averages 46.
+- **Risk, answered:** His two misses (18 on 2 targets, 16 on 4) were both healthy games; the 16 came in a 25-point win. A Detroit blowout is the risk.
+
+## Jared Goff (DET QB) - DET @ ATL
+- **Game:** DET -6.5, total 53.5 (highest), dome. Penix (back) game-time decision.
+- **State (anomaly gate):** All 11 HEALTHY_FULL. Over 275 in 6 of 11; in Detroit wins by 24+ he threw 271 and 303.
+- **Last five:** 176 170 303 279 313; season own record and teammate-context record per rung below.
+- **Model:** projection 258 vs FanDuel main line 256.5 (information only).
+- **LOTTERY 275+ pass yds at +134** (needs 43%): own 6/11, today's teammate context 6/11, model 34%, matchup percentile 0.83 (0 = toughest), snaps 98%. Type record (plus QB pass yds): 35% hit, -8.6% ROI, n=256. Information gates: G4 alt, G6 own, G9 price, no model edge. Rule 26: PASS.
+- **Read:** If Detroit's offense runs as it should in a dome with a 53.5 total, Goff throws for 291 a game when the score stays within 7. Model 258.
+- **Risk, answered:** Detroit leading big turns this into a Gibbs day.
+
+## Kyle McCord (MIA QB) - MIA @ DEN
+- **Game:** DEN -16.5, total 36.5, 33F, wind 3 mph, 53% light snow.
+- **State (anomaly gate):** Three starts (wks 10-12): 209, 102 (vs BUF), 218 on 32-40 attempts. Malik Washington (24% of targets with Douglas) inactive.
+- **Last five:** 209 102 218; season own record and teammate-context record per rung below.
+- **Teammates today:** receivers out today held 24% of targets; Malik Washington inactive.
+- **Model:** projection 195.3 vs FanDuel main line 137.5 (information only).
+- **LOTTERY 175+ pass yds at +235** (needs 30%): own 2/3, today's teammate context 2/3, model 63%, matchup percentile 0.70 (0 = toughest), snaps 100%. Type record (plus QB pass yds): 35% hit, -8.6% ROI, n=256. Information gates: G6 own, G9 price, context history. Rule 26: PASS.
+- **Read:** Miami trails Denver by 16.5 on paper and has to throw all day: McCord threw 32, 33 and 40 times in his three starts (209, 102, 218 yds). Model 195.
+- **Risk, answered:** The 102-yard game was against Buffalo; a fast Denver lead and a stalled offense sinks it.
+
+## Greg Dulcich (MIA TE) - MIA @ DEN
+- **Game:** DEN -16.5, total 36.5, 33F, wind 3 mph, 53% light snow.
+- **State (anomaly gate):** All HEALTHY_FULL (60-77% snaps). With McCord: 0 on 2, 12 on 7, 48 on 8 targets (rising).
+- **Last five:** 43 14 0 12 48; season own record and teammate-context record per rung below.
+- **Teammates today:** Caleb Douglas back (absent 2/10); Malik Washington inactive.
+- **Model:** projection 32.7 vs FanDuel main line 22.5 (information only).
+- **LOTTERY 30+ rec yds at +158** (needs 39%): own 5/10, today's teammate context 3/8, model 50%, matchup percentile 0.29 (0 = toughest), snaps 66%. Type record (plus TE rec yds): 45% hit, +3.1% ROI, n=153. Information gates: G6 own, G9 price, context history. Rule 26: PASS.
+- **Read:** Miami's TE1 (16% of targets, 6-8 targets in two of the last three). Chasing points in Denver, the tight end gets the underneath work. Model 32.7.
+- **Risk, answered:** Volatile: 43, 14, 0, 12, 48 in his last five.
+
+## Chuba Hubbard (CAR RB) - CAR @ MIN
+- **Game:** MIN -7, total 44.5, dome. MIN blitzes 72% of dropbacks (most in the league).
+- **State (anomaly gate):** All HEALTHY_FULL. 79+ in every game since week 8 (81, 79, 92, 120, 198); misses only in blowout losses (49 at -22, 33 at -30). Jonathon Brooks back from reserve (19-30% snaps in weeks 1-2).
+- **Last five:** 81 79 92 120 198; season own record and teammate-context record per rung below.
+- **Model:** projection 72.3 vs FanDuel main line 68.5 (information only).
+- **LOTTERY 80+ rush yds at +142** (needs 41%): own 7/11, today's teammate context 7/11, model 35%, matchup percentile 0.58 (0 = toughest), snaps 81%. Type record (plus RB rush yds): 43% hit, +2.7% ROI, n=35. Information gates: G4 alt, G9 price, no model edge. Rule 26: PASS.
+- **Read:** If Carolina keeps it close, Hubbard carries the offense: 79+ in every game since week 8 (81, 79, 92, 120, 198) on 85% of the carries over the last three. Model 72.3 is above the main line 68.5.
+- **Risk, answered:** Both of his misses (49, 33) came in Carolina blowout losses.
