@@ -161,6 +161,19 @@ def expected_players(D: dict, teams: list, board_names: set = frozenset()) -> tu
                 exp.add(r.player_id)
             else:
                 why_not[r.player_display_name] = "missed the last game, not on this week's report, no sportsbook line (likely IR or released)"
+        # A starter back from a long IR stint has no game in the last five, so the loop above never
+        # sees him (Romeo Doubs, NE week 13: last played week 6, practicing in full, Questionable).
+        # Anyone on this week's report and practicing, who has played for this team this season, is
+        # expected; the return logic below then flags his teammates.
+        back = ti[ti.practice_status.astype(str).str.contains("Participation")
+                  & ~ti.report_status.astype(str).isin(["Out", "Doubtful"])].full_name
+        for r in cur[(cur.team == t) & cur.player_display_name.isin(set(back))].drop_duplicates("player_id").itertuples():
+            ro = rw[rw.gsis_id == r.player_id] if len(rw) else rw
+            # on reserve this week is expected for an IR return (activated the day before the game);
+            # only a different team (traded, claimed) rules him out
+            if not (len(ro) and not (ro.team == t).any()):
+                exp.add(r.player_id)
+                why_not.pop(r.player_display_name, None)
     return exp, why_not
 
 

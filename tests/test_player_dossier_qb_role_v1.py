@@ -32,3 +32,20 @@ def test_name_key_matches_snap_count_spelling():
     assert nk("Joe Milton III") == nk("Joe Milton")
     assert nk("Michael Penix Jr.") == nk("Michael Penix")
     assert nk("Amon-Ra St. Brown") == "amon ra st brown"
+
+
+def test_long_ir_return_is_expected_and_reserve_status_does_not_exclude_him():
+    # Romeo Doubs, NE week 13: last played week 6, Questionable with full practice, roster still RES.
+    from scripts.research.player_dossier_v1 import expected_players
+    cur = pd.DataFrame([_row("doubs", "Romeo Doubs", "NE", "WR", w, tgt=4) for w in range(1, 7)]
+                       + [_row("hol", "Mack Hollins", "NE", "WR", w, tgt=5) for w in range(1, 13)])
+    inj = pd.DataFrame([dict(team="NE", full_name="Romeo Doubs", report_status="Questionable",
+                             practice_status="Full Participation in Practice")])
+    rw = pd.DataFrame([dict(gsis_id="doubs", team="NE", status="RES", week=13),
+                       dict(gsis_id="hol", team="NE", status="ACT", week=13)])
+    exp, _ = expected_players(dict(cur=cur, sn=pd.DataFrame(), inj=inj, rw=rw), ["NE"])
+    assert {"doubs", "hol"} <= exp
+    # a player now on another team is not expected
+    rw2 = rw.assign(team=["BAL", "NE"])
+    exp2, why = expected_players(dict(cur=cur, sn=pd.DataFrame(), inj=inj, rw=rw2), ["NE"])
+    assert "doubs" not in exp2
