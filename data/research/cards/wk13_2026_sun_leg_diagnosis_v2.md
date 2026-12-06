@@ -11,8 +11,11 @@ receivers in 15-19 mph wind ran a median 77% of normal (n=180), QBs 85%; running
 Removed after this audit (v1 -> v2): Trevor Lawrence (receivers holding 31% of JAX targets out: the
 Stafford lesson), T.J. Hockenson (Addison/Jefferson back: 5 of 6), Chris Olave (new QB plus Jordyn Tyson
 back: 3 of 4 with Tyson), Odunze 40+/60+ and Collins 50+ (do not survive the measured wind effect),
-Mack Hollins (Romeo Doubs back), Isaiah Likely (3 and 2 targets last two), Bryce Young (MIN blitz 72%;
-173 avg in big losses).
+Isaiah Likely (3 and 2 targets last two), Bryce Young (toughest pass defense on QBs; a fair price, not an edge).
+Removed by the final 14-point checklist (Sunday 10 AM): Jahmyr Gibbs 70+ at -500 (9 of 11 = 82% vs 83% needed:
+fair at best), Stefon Diggs 30+ (his low games scaled by the measured storm-wind effect fall to 27). Added: Josh
+Allen 175+ and Mack Hollins 20+ (Doubs flag answered). Every leg now passes all 14 checks
+(`wk13_2026_sun_card_v2_final_checklist.csv`).
 
 ## Trey McBride (ARI TE) - PHI @ ARI
 - **Game:** PHI -3.5, total 38.5, dome. Arizona's QB: Kedon Slovis, first NFL start (Beck out).
@@ -57,15 +60,14 @@ Mack Hollins (Romeo Doubs back), Isaiah Likely (3 and 2 targets last two), Bryce
 - **Read:** Miami is a 16.5-point underdog in Denver, so Kyle McCord has to throw; Douglas is his top target (8, 10 and 9 targets in McCord's three starts: 71, 30, 49 yds). Cleared 25 in 7 of 8 games. Light snow possible at 33F, wind about 3 mph.
 - **Risk, answered:** He missed weeks 3-5 with an ankle injury and has been healthy for six straight games since (70, 43, 70, 71, 30, 49). In Miami losses by 10+ he went over 25 four times in five; the miss (19, week 2) was on 3 targets with Willis at QB.
 
-## Jahmyr Gibbs (DET RB) - DET @ ATL
-- **Game:** DET -6.5, total 53.5 (highest), dome. Penix (back) game-time decision.
-- **State (anomaly gate):** All 11 HEALTHY_FULL (68-90% snaps). Misses wk2 52 (16 carries, lost by 10) and wk4 46 (15 carries, lost by 6); 7 of 7 since week 5. Backup Isiah Pacheco is Out today.
-- **Last five:** 153 74 153 98 205; season own record and teammate-context record per rung below.
-- **Model:** projection 67.3 vs FanDuel main line 103.5 (information only).
-- **MODERATE 70+ rushing yards at -500** (needs 83%): own 9/11, today's teammate context 9/11, model 42%, matchup percentile 0.92 (0 = toughest), snaps 76%. Type record (minus RB rushing yards): 91% hit, +5.8% ROI, n=85. Information gates: no model edge, context history. Rule 26: PASS.
-- **HIGH 70+ rushing yards at -500** (needs 83%): own 9/11, today's teammate context 9/11, model 42%, matchup percentile 0.92 (0 = toughest), snaps 76%. Type record (minus RB rushing yards): 91% hit, +5.8% ROI, n=85. Information gates: no model edge, context history. Rule 26: PASS.
-- **Read:** Detroit is favored by 6.5 in a dome. Gibbs gets 20-23 carries a week (77% of Detroit's carries) and ran for 153, 74, 153, 98, 205 in his last five; he averages 96-100 when Detroit wins or stays close.
-- **Risk, answered:** Both misses (52, 46) came in losses in weeks 2 and 4; he has cleared 70 in all 7 games since, and backup Isiah Pacheco is out.
+## Josh Allen (BUF QB) - BUF @ NE
+- **Game:** BUF -9.5, total 43.5, 44F, wind 5 mph, dry. NE QB: Tommy DeVito (Maye out).
+- **State (anomaly gate):** All 11 HEALTHY_FULL (95-100% snaps). Over 175 in 10 of 11; the miss (81, week 12 vs KC, 3-point game) was a run-first plan, not an injury: Cook 32 carries. Buffalo wins by 8+: 248, 204, 289, 234, 196, 304. Not on the injury report.
+- **Last five:** 289 234 196 304 81; season own record and teammate-context record per rung below.
+- **Model:** projection 249.5 vs FanDuel main line 227.5 (information only).
+- **MODERATE 175+ passing yards at -500** (needs 83%): own 10/11, today's teammate context 10/11, model 91%, matchup percentile 0.87 (0 = toughest), snaps 99%. Type record (minus QB passing yards): 81% hit, -7.2% ROI, n=129. Information gates: PASS. Rule 26: PASS.
+- **Read:** Buffalo is a 9.5-point favorite in a dry, calm game against backup Tommy DeVito; New England is without CB Carlton Davis and DT Christian Barmore. Allen cleared 175 in 10 of 11, and in Buffalo wins by 8+ he threw for 248, 204, 289, 234, 196, 304.
+- **Risk, answered:** His one miss (81, week 12) was a run-first plan (Cook 32 carries), so Allen and Cook never share a ticket.
 
 ## Bijan Robinson (ATL RB) - DET @ ATL
 - **Game:** DET -6.5, total 53.5 (highest), dome. Penix (back) game-time decision.
@@ -119,15 +121,16 @@ Mack Hollins (Romeo Doubs back), Isaiah Likely (3 and 2 targets last two), Bryce
 - **Read:** Miami's lead back since week 3 (72-84% of snaps, 69% of carries over the last three). He cleared 40 in all 9 games since taking the job, including every loss by 10 or more (41, 55, 69, 65). Under McCord, Miami keeps the same 64% pass / 36% run mix even when down 10+, and Denver faces 65 plays a game. Denver is calm (3 mph wind); weather does not move rushing yards.
 - **Risk, answered:** Week 2 (7 yards) came before he had the job (19% of snaps).
 
-## Stefon Diggs (WAS WR) - WAS @ TEN
-- **Game:** WAS -3.5, total 42.5, thunderstorms, wind 15 mph (gusts 29).
-- **State (anomaly gate):** All 10 HEALTHY_FULL (51-66% snaps) with three QBs; over 30 in all 10. Friday DNP before weeks 9, 11, 12 (51, 45, 66) = rest pattern, not injury. Terry McLaurin inactive.
-- **Last five:** 38 51 83 45 66; season own record and teammate-context record per rung below.
-- **Teammates today:** Antonio Williams out today; Chig Okonkwo back (absent 2/10); Terry McLaurin inactive.
-- **Model:** projection 45.7 vs FanDuel main line 46.5 (information only).
-- **MEDIUM 30+ receiving yards at -310** (needs 76%): own 10/10, today's teammate context 8/8, model 74%, matchup percentile 1.00 (0 = toughest), snaps 61%. Type record (minus WR receiving yards): 84% hit, +1.5% ROI, n=335. Information gates: no model edge. Rule 26: PASS.
-- **Read:** Washington's WR1 (24% of targets over the last three) works short (8-yard depth), which holds up best in bad weather. Cleared 30 in all 10 games (38, 51, 83, 45, 66 in the last five).
-- **Risk, answered:** He also skipped Friday practice before weeks 9, 11 and 12 and went 51, 45, 66: it is a rest pattern, not an injury. The storm (15 mph, gusts 29) is the real risk: scaled by the measured wind effect his average (50) becomes about 38, roughly even with the price. Medium only.
+## Mack Hollins (NE WR) - BUF @ NE
+- **Game:** BUF -9.5, total 43.5, 44F, wind 5 mph, dry. NE QB: Tommy DeVito (Maye out).
+- **State (anomaly gate):** Week 4 PARTIAL_GAME (41% snaps, calf); weeks 5-8 DNP_INACTIVE (IR, calf); week 9 RETURN_FROM_INJURY (68% snaps, 36 yds); HEALTHY_FULL weeks 1-3 and 10-12 (51, 18, 87, 48, 32). Romeo Doubs activated from IR Saturday (4 targets a game in his 6 games). A.J. Brown on IR.
+- **Last five:** 87 53 36 48 32; season own record and teammate-context record per rung below.
+- **Teammates today:** A.J. Brown inactive.
+- **Model:** projection 33.9 vs FanDuel main line 25.5 (information only).
+- **MEDIUM 20+ receiving yards at -178** (needs 64%): own 6/7, today's teammate context 6/7, model 72%, matchup percentile 0.25 (0 = toughest), snaps 71%. Type record (minus WR receiving yards): 84% hit, +1.5% ROI, n=335. Information gates: PASS. Rule 26: PASS.
+- **HIGH 20+ receiving yards at -178** (needs 64%): own 6/7, today's teammate context 6/7, model 72%, matchup percentile 0.25 (0 = toughest), snaps 71%. Type record (minus WR receiving yards): 84% hit, +1.5% ROI, n=335. Information gates: PASS. Rule 26: PASS.
+- **Read:** New England's lead receiver by snaps (77-92% since his return) and air yards (28%), trailing Buffalo by 9.5 with DeVito throwing. Healthy games: 51, 18, 87, 48, 32 (4 of 5 over 20), plus 53 in a partial week 4 and 36 in his first game back from IR; with DeVito 48 and 32.
+- **Risk, answered:** Romeo Doubs returns from IR, but he averaged 4 targets a game; with Doubs playing (weeks 1-4) Hollins had 51, 18, 87, 53. His one healthy miss (18, week 2) came on 2 targets.
 
 ## Tetairoa McMillan (CAR WR) - CAR @ MIN
 - **Game:** MIN -7, total 44.5, dome. MIN blitzes 72% of dropbacks (most in the league).
@@ -193,10 +196,7 @@ Mack Hollins (Romeo Doubs back), Isaiah Likely (3 and 2 targets last two), Bryce
 All 488 FanDuel alt rungs that pass rule 26 (QB rushing excluded) were run through the same per-leg audit
 (`wk13_2026_sun_board_audit_v1.csv`). Legs with BOTH a model edge and a teammate-context record at least
 5 points over the price, not in a windy game, that are NOT on the card:
-- **Josh Allen 175+ passing yards (-500):** 10 of 11; the miss (81, week 12) was a run-first plan (Cook 32
-  carries in a 3-point game). In Buffalo wins by 8+: 248, 204, 289, 234, 196, 304. Equal to the card's legs.
-- **Mack Hollins 15+ / 20+ receiving yards (-275 / -178):** 7 of 7 and 6 of 7. Doubs was activated, but he
-  averaged 4 targets; with Doubs playing (weeks 1-4) Hollins had 51, 18, 87, 53. Answerable; left off.
+- (Josh Allen 175+ and Mack Hollins 20+ were found here and are now on the card.)
 - **Bryce Young 200+ passing yards (-235):** 10 of 11 in 2026 (blowout losses 361, 163, 209). Off because
   Minnesota is the toughest pass defense on QBs (toughest-5 bucket ran -11 yards walk-forward) and blitzes 72%:
   about a fair price, not an edge. (The earlier '173 in big losses' figure mixed in 2025 and is withdrawn.)

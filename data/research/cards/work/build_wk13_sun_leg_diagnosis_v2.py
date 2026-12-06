@@ -40,6 +40,8 @@ STATE = {  # player -> anomaly-gate labelling of his season (what counts as his 
     "Jared Goff": "All 11 HEALTHY_FULL. Over 275 in 6 of 11; in Detroit wins by 24+ he threw 271 and 303.",
     "Kyle McCord": "Three starts (wks 10-12): 209, 102 (vs BUF), 218 on 32-40 attempts. Malik Washington (24% of targets with Douglas) inactive.",
     "Greg Dulcich": "All HEALTHY_FULL (60-77% snaps). With McCord: 0 on 2, 12 on 7, 48 on 8 targets (rising).",
+    "Josh Allen": "All 11 HEALTHY_FULL (95-100% snaps). Over 175 in 10 of 11; the miss (81, week 12 vs KC, 3-point game) was a run-first plan, not an injury: Cook 32 carries. Buffalo wins by 8+: 248, 204, 289, 234, 196, 304. Not on the injury report.",
+    "Mack Hollins": "Week 4 PARTIAL_GAME (41% snaps, calf); weeks 5-8 DNP_INACTIVE (IR, calf); week 9 RETURN_FROM_INJURY (68% snaps, 36 yds); HEALTHY_FULL weeks 1-3 and 10-12 (51, 18, 87, 48, 32). Romeo Doubs activated from IR Saturday (4 targets a game in his 6 games). A.J. Brown on IR.",
     "Chuba Hubbard": "All HEALTHY_FULL. 79+ in every game since week 8 (81, 79, 92, 120, 198); misses only in blowout losses (49 at -22, 33 at -30). Jonathon Brooks back from reserve (19-30% snaps in weeks 1-2).",
 }
 
@@ -66,8 +68,10 @@ md = ["# Week 13 Sunday card v2: per-leg diagnosis", "",
       "", "Removed after this audit (v1 -> v2): Trevor Lawrence (receivers holding 31% of JAX targets out: the",
       "Stafford lesson), T.J. Hockenson (Addison/Jefferson back: 5 of 6), Chris Olave (new QB plus Jordyn Tyson",
       "back: 3 of 4 with Tyson), Odunze 40+/60+ and Collins 50+ (do not survive the measured wind effect),",
-      "Mack Hollins (Romeo Doubs back), Isaiah Likely (3 and 2 targets last two), Bryce Young (MIN blitz 72%;",
-      "173 avg in big losses).", ""]
+      "Isaiah Likely (3 and 2 targets last two), Bryce Young (toughest pass defense on QBs; a fair price, not an edge).",
+      "Removed by the final 14-point checklist (Sunday 10 AM): Jahmyr Gibbs 70+ at -500 (9 of 11 = 82% vs 83% needed:",
+      "fair at best), Stefon Diggs 30+ (his low games scaled by the measured storm-wind effect fall to 27). Added: Josh",
+      "Allen 175+ and Mack Hollins 20+ (Doubs flag answered). Every leg now passes all 14 checks", "(`wk13_2026_sun_card_v2_final_checklist.csv`).", ""]
 for p, g in d.groupby("player", sort=False):
     r0 = g.iloc[0]
     md.append(f"## {p} ({r0.team} {r0.pos}) - {r0.game}")
@@ -92,10 +96,7 @@ md += ["## Every other line on today's board (Sunday 10 AM ET sweep)", "",
        "All 488 FanDuel alt rungs that pass rule 26 (QB rushing excluded) were run through the same per-leg audit",
        "(`wk13_2026_sun_board_audit_v1.csv`). Legs with BOTH a model edge and a teammate-context record at least",
        "5 points over the price, not in a windy game, that are NOT on the card:",
-       "- **Josh Allen 175+ passing yards (-500):** 10 of 11; the miss (81, week 12) was a run-first plan (Cook 32",
-       "  carries in a 3-point game). In Buffalo wins by 8+: 248, 204, 289, 234, 196, 304. Equal to the card's legs.",
-       "- **Mack Hollins 15+ / 20+ receiving yards (-275 / -178):** 7 of 7 and 6 of 7. Doubs was activated, but he",
-       "  averaged 4 targets; with Doubs playing (weeks 1-4) Hollins had 51, 18, 87, 53. Answerable; left off.",
+       "- (Josh Allen 175+ and Mack Hollins 20+ were found here and are now on the card.)",
        "- **Bryce Young 200+ passing yards (-235):** 10 of 11 in 2026 (blowout losses 361, 163, 209). Off because",
        "  Minnesota is the toughest pass defense on QBs (toughest-5 bucket ran -11 yards walk-forward) and blitzes 72%:",
        "  about a fair price, not an edge. (The earlier '173 in big losses' figure mixed in 2025 and is withdrawn.)",

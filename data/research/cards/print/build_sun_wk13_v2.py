@@ -15,13 +15,13 @@ KO = {'DET @ ATL': '1:00', 'JAX @ CHI': '1:00', 'GB @ NO': '1:00', 'WAS @ TEN': 
       'MIA @ DEN': '4:05', 'BUF @ NE': '4:25', 'CAR @ MIN': '4:25', 'HOU @ PIT': '8:20'}
 WORD = {'rec_yards': 'RECEIVING YARDS', 'rush_yards': 'RUSHING YARDS', 'pass_yards': 'PASSING YARDS'}  # L20: never 'rec'
 BUGS = [  # away, home, fav line, total, kickoff, conditions, read
-    ('DET', 'ATL', 'DET −6.5', '53.5', '1:00 PM ET', 'DOME', "Highest total of the day, in a dome. Gibbs carries Detroit and Williams is the deep threat. Penix (back, MRI) is a game-time call; Andy Dalton backs up."),
+    ('DET', 'ATL', 'DET −6.5', '53.5', '1:00 PM ET', 'DOME', "Highest total of the day, in a dome. Williams is the deep threat and LaPorta works underneath. Penix (back, MRI) is a game-time call; Andy Dalton backs up."),
     ('JAX', 'CHI', 'CHI −3', '43.5', '1:00 PM ET', 'RAIN · WIND 15', "Jacksonville is without Parker Washington and Brenton Strange (31% of its targets): no Lawrence. Odunze 30+ only; the measured wind effect rules out higher."),
     ('GB', 'NO', 'GB −6.5', '43.5', '1:00 PM ET', 'DOME', "No legs: Rattler replaces Shough and rookie Jordyn Tyson is back, two changes to Olave's role; Green Bay's top receivers and Jacobs are questionable."),
-    ('WAS', 'TEN', 'WAS −3.5', '42.5', '1:00 PM ET', 'THUNDERSTORMS', "Storms, gusts to 29. Diggs works short and has cleared 30 in all 10; his Friday rest days are a pattern. Medium only."),
+    ('WAS', 'TEN', 'WAS −3.5', '42.5', '1:00 PM ET', 'THUNDERSTORMS', "No legs: storms with gusts to 29. Diggs's low games, scaled by the measured wind effect, fall under 30."),
     ('PHI', 'ARI', 'PHI −3.5', '38.5', '4:05 PM ET', 'DOME', "Arizona's fifth QB, Kedon Slovis, makes his first start; McBride is the safety valve. Milton starts for Philadelphia."),
     ('MIA', 'DEN', 'DEN −16.5', '36.5', '4:05 PM ET', '33°F · LIGHT SNOW?', "Miami chases from behind: McCord throws to Douglas, and Gordon keeps his carries even in losses (over 40 in all 9 as the starter). Little wind."),
-    ('BUF', 'NE', 'BUF −9.5', '43.5', '4:25 PM ET', '44°F · DRY', "Maye is out; DeVito starts. Buffalo should lead and feed Cook. Romeo Doubs returns for New England, crowding its receivers."),
+    ('BUF', 'NE', 'BUF −9.5', '43.5', '4:25 PM ET', '44°F · DRY', "Maye is out; DeVito starts. Buffalo should lead: Cook runs, Allen throws (never on the same ticket), and New England chases with Hollins."),
     ('CAR', 'MIN', 'MIN −7', '44.5', '4:25 PM ET', 'DOME', "Minnesota is the toughest pass defense on QBs and blitzes 72%, so Young's throws come out fast to McMillan (40+ in 9 of 11). Young's 200+ is only about a fair price here."),
     ('HOU', 'PIT', 'HOU −2.5', '37.5', '8:20 PM ET', 'RAIN · GUSTS 30', "Pittsburgh starts Mason Rudolph. Collins carries Houston's passing game; in this wind only 40+ holds, Moderate only."),
     ('CIN', 'CLE', 'CIN −7', '40.5', '1:00 PM ET', 'RAIN · GUSTS 36', "No legs: Burrow is questionable (ankle), Higgins returns, and this is the windiest game of the day."),

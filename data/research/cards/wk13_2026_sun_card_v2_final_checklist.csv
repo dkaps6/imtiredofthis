@@ -1,0 +1,30 @@
+ticket,player,rung,price,C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14
+SAFE,Trey McBride,30+ rec_yards,-500,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+SAFE,James Cook,70+ rush_yards,-280,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+SAFE,Jameson Williams,30+ rec_yards,-420,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+SAFE,Caleb Douglas,25+ rec_yards,-275,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MODERATE,Josh Allen,175+ pass_yards,-500,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MODERATE,Bijan Robinson,60+ rush_yards,-420,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MODERATE,Khalil Shakir,25+ rec_yards,-310,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MODERATE,Rome Odunze,30+ rec_yards,-330,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MODERATE,Nico Collins,40+ rec_yards,-300,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MODERATE,Ollie Gordon II,40+ rush_yards,-235,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MEDIUM,Trey McBride,40+ rec_yards,-270,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MEDIUM,Jameson Williams,40+ rec_yards,-240,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MEDIUM,Bijan Robinson,70+ rush_yards,-245,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MEDIUM,Khalil Shakir,30+ rec_yards,-215,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MEDIUM,Mack Hollins,20+ rec_yards,-178,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+MEDIUM,Tetairoa McMillan,40+ rec_yards,-300,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+HIGH,James Cook,80+ rush_yards,-180,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+HIGH,Caleb Douglas,40+ rec_yards,-108,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+HIGH,Mack Hollins,20+ rec_yards,-178,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+HIGH,Sam LaPorta,30+ rec_yards,-270,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+HIGH,Tetairoa McMillan,40+ rec_yards,-300,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+HIGH,Ollie Gordon II,40+ rush_yards,-235,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+LOTTERY,Khalil Shakir,50+ rec_yards,148,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+LOTTERY,Caleb Douglas,50+ rec_yards,148,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+LOTTERY,Jared Goff,275+ pass_yards,134,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+LOTTERY,Sam LaPorta,50+ rec_yards,128,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+LOTTERY,Kyle McCord,175+ pass_yards,235,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+LOTTERY,Greg Dulcich,30+ rec_yards,158,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+LOTTERY,Chuba Hubbard,80+ rush_yards,142,True,True,True,True,True,True,True,True,True,True,True,True,True,True

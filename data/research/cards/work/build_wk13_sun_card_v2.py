@@ -95,6 +95,17 @@ R = {  # football reasons (rule 24), one per player-market; the number is filled
         "If Carolina keeps it close, Hubbard carries the offense: 79+ in every game since week 8 (81, 79, 92, 120, "
         "198) on 85% of the carries over the last three. Model 72.3 is above the main line 68.5.",
         "Both of his misses (49, 33) came in Carolina blowout losses."),
+    ("Josh Allen", "pass_yards"): (
+        "Buffalo is a 9.5-point favorite in a dry, calm game against backup Tommy DeVito; New England is "
+        "without CB Carlton Davis and DT Christian Barmore. Allen cleared 175 in 10 of 11, and in Buffalo wins "
+        "by 8+ he threw for 248, 204, 289, 234, 196, 304.",
+        "His one miss (81, week 12) was a run-first plan (Cook 32 carries), so Allen and Cook never share a ticket."),
+    ("Mack Hollins", "rec_yards"): (
+        "New England's lead receiver by snaps (77-92% since his return) and air yards (28%), trailing Buffalo "
+        "by 9.5 with DeVito throwing. Healthy games: 51, 18, 87, 48, 32 (4 of 5 over 20), plus 53 in a partial "
+        "week 4 and 36 in his first game back from IR; with DeVito 48 and 32.",
+        "Romeo Doubs returns from IR, but he averaged 4 targets a game; with Doubs playing (weeks 1-4) Hollins "
+        "had 51, 18, 87, 53. His one healthy miss (18, week 2) came on 2 targets."),
     ("Jared Goff", "pass_yards"): (
         "If Detroit's offense runs as it should in a dome with a 53.5 total, Goff throws for 291 a game when the "
         "score stays within 7. Model 258.",
@@ -114,7 +125,7 @@ T = [  # ticket, player, market, threshold, role_change   (v2: after the full pe
     ("SAFE", "James Cook", "rush_yards", 69.5, ""),
     ("SAFE", "Jameson Williams", "rec_yards", 29.5, ""),
     ("SAFE", "Caleb Douglas", "rec_yards", 24.5, ""),
-    ("MODERATE", "Jahmyr Gibbs", "rush_yards", 69.5, ""),
+    ("MODERATE", "Josh Allen", "pass_yards", 174.5, ""),
     ("MODERATE", "Bijan Robinson", "rush_yards", 59.5, ""),
     ("MODERATE", "Khalil Shakir", "rec_yards", 24.5, ""),
     ("MODERATE", "Rome Odunze", "rec_yards", 29.5, ""),
@@ -124,11 +135,11 @@ T = [  # ticket, player, market, threshold, role_change   (v2: after the full pe
     ("MEDIUM", "Jameson Williams", "rec_yards", 39.5, ""),
     ("MEDIUM", "Bijan Robinson", "rush_yards", 69.5, ""),
     ("MEDIUM", "Khalil Shakir", "rec_yards", 29.5, ""),
-    ("MEDIUM", "Stefon Diggs", "rec_yards", 29.5, ""),
+    ("MEDIUM", "Mack Hollins", "rec_yards", 19.5, ""),
     ("MEDIUM", "Tetairoa McMillan", "rec_yards", 39.5, ""),
     ("HIGH", "James Cook", "rush_yards", 79.5, ""),
     ("HIGH", "Caleb Douglas", "rec_yards", 39.5, ""),
-    ("HIGH", "Jahmyr Gibbs", "rush_yards", 69.5, ""),
+    ("HIGH", "Mack Hollins", "rec_yards", 19.5, ""),
     ("HIGH", "Sam LaPorta", "rec_yards", 29.5, ""),
     ("HIGH", "Tetairoa McMillan", "rec_yards", 39.5, ""),
     ("HIGH", "Ollie Gordon II", "rush_yards", 39.5, ""),
@@ -141,6 +152,7 @@ T = [  # ticket, player, market, threshold, role_change   (v2: after the full pe
     ("LOTTERY", "Chuba Hubbard", "rush_yards", 79.5, ""),
 ]
 
+RFA = {"Mack Hollins": "Doubs averaged 4 targets a game (not a key competitor by the audit); with Doubs playing in weeks 1-4 Hollins had 51, 18, 87, 53, over 20 in 3 of 4, and A.J. Brown is on IR."}
 rows = []
 for tier, p, m, th, rc in T:
     x = C[(C.player == p) & (C.market == m) & (C.threshold == th) & (C.line_type == "alt")]
@@ -153,7 +165,7 @@ for tier, p, m, th, rc in T:
         main_line=x.main_line, model_proj=round(float(x.model_proj), 1), own_n=int(x.own_n), own_rate=round(float(x.own_rate), 3),
         own_last5=int(x.own_last5), role_ok=bool(x.role_ok), role_change=rc, leg_check=x.leg_check,
         football_reason=reason, watch=watch, state_label="HEALTHY_FULL", event_id=x.event_id, captured_at=CAP,
-        dossier=f"data/research/dossiers/wk13_2026_{DOS[x.team]}_dossier_v1.md", red_flag_answer="",
+        dossier=f"data/research/dossiers/wk13_2026_{DOS[x.team]}_dossier_v1.md", red_flag_answer=RFA.get(p, ""),
         last5=x.last5))
 d = pd.DataFrame(rows)
 
