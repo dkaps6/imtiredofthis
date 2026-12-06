@@ -210,9 +210,10 @@ Shipped this season: RB carry-share recency, RB receptions opponent adjustment (
    football read. Fewer rushing and catch-count legs.
 2. **Price discipline:** prefer the rung where the hit rate is high enough at a fair price over
    the deepest rung; the deep rungs hit as often as the shallow ones relative to their price.
-3. **SAFE tension:** "SAFE over +150" means SAFE is a 40%-or-less ticket by construction. The
-   October contract said never call ~41% "Safe". He decides whether SAFE stays a label or becomes
-   a smaller-payout, higher-probability ticket.
+3. **SAFE tension: DECIDED Dec 5, SAFE stays strictly over +150 (rule 13 unchanged).** His words:
+   "Not sacrificing the safe odds. At that point I would just play a straight line. The point of
+   the parlay is to get + juice on great easy plays." Proposals 1 and 2 are still with him ("Let me
+   tank manny the 1 and 2"); until he decides, they are not rules.
 
 ---
 
