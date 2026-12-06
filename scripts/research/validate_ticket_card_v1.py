@@ -78,6 +78,14 @@ RULE26_NEED = ["pos", "own_n", "own_rate", "own_last5", "role_ok"]
 CAP_TIERS = REGULAR - {"LOTTERY"}
 
 
+def _nk(name) -> str:
+    """Name key across sources (board "Joe Milton", dossier "Joe Milton III"): a RED flag must
+    never be missed because of a suffix or punctuation."""
+    import re
+    s = re.sub(r"[^a-z ]", "", str(name).lower().replace("-", " "))
+    return " ".join(w for w in s.split() if w not in {"jr", "sr", "ii", "iii", "iv", "v"})
+
+
 def _blank(v) -> bool:
     return v is None or (isinstance(v, float) and pd.isna(v)) or str(v).strip().lower() in {"", "nan", "none"}
 
@@ -128,7 +136,7 @@ def rule28(t, r, E, cache) -> None:
     if flags_path not in cache:
         cache[flags_path] = pd.read_csv(flags_path)
     f = cache[flags_path]
-    red = f[(f.player == r.player) & (f.flag == "RED")] if len(f) else f
+    red = f[(f.player.map(_nk) == _nk(r.player)) & (f.flag == "RED")] if len(f) else f
     if len(red) and _blank(getattr(r, "red_flag_answer", None)):
         E(t, f"{r.player}: {len(red)} RED flag(s) in his dossier not answered (rule 28): "
              + " | ".join(red.detail.astype(str)))

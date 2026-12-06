@@ -284,6 +284,12 @@ def test_rule28_unanswered_red_flag_refuses_the_card():
     assert not r28([leg("A", "SAFE", "KELCE", -180)])     # no RED flags for this player
 
 
+def test_rule28_matches_names_across_suffixes():
+    # the dossier writes "Joe Milton III" where the sportsbook writes "Joe Milton" (week 13)
+    e = r28([leg("A", "SAFE", "Johnson Jr.", -180, market="rush_yards")])
+    assert e and "back from missed games" in e[0]
+
+
 # ---- rule 29 (operator, 2026-12-04): the safer ticket holds the safer number
 
 def r29(rows): return [e for e in errs(rows) if "rule 29" in e]
