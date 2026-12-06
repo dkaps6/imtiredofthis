@@ -1,0 +1,394 @@
+ticket,player,team,opp,market,rung,price,breakeven,model_proj,model_prob,main_line,model_vs_main,cushion,snap,own,ctx_own,matchup_pct,total,injury,context,fails
+BOARD,Elijah Higgins,ARI,PHI,rec_yards,9.5,102,0.495,14.1,0.566,9.3,1.51,1.48,0.47,7/10,7/10,0.92,38.0,,Kendrick Bourne inactive; Michael Wilson inactive,"G2 role, G4 alt"
+BOARD,Elijah Higgins,ARI,PHI,rec_yards,14.5,178,0.36,14.1,0.378,9.3,1.51,0.97,0.47,5/10,5/10,0.92,38.0,,Kendrick Bourne inactive; Michael Wilson inactive,"G2 role, G4 alt, G6 own, G9 price"
+BOARD,Kedon Slovis,ARI,PHI,pass_yards,174.5,-125,0.556,192.8,0.622,177.2,1.09,1.1,0.24,0/1,0/1,0.78,38.0,,receivers out today held 47% of targets; Kendrick Bourne inactive; Michael Wilson inactive,"G1 snaps, G4 alt, G6 own, context history"
+BOARD,Kedon Slovis,ARI,PHI,pass_yards,199.5,144,0.41,192.8,0.416,177.2,1.09,0.97,0.24,0/1,0/1,0.78,38.0,,receivers out today held 47% of targets; Kendrick Bourne inactive; Michael Wilson inactive,"G1 snaps, G4 alt, G6 own, G9 price, context history"
+BOARD,Kedon Slovis,ARI,PHI,pass_yards,224.5,235,0.299,192.8,0.242,177.2,1.09,0.86,0.24,0/1,0/1,0.78,38.0,,receivers out today held 47% of targets; Kendrick Bourne inactive; Michael Wilson inactive,"G1 snaps, G6 own, G9 price, no model edge, context history"
+BOARD,Trey McBride,ARI,PHI,rec_yards,19.5,-1450,0.935,46.4,0.939,53.7,0.87,2.38,0.89,12/12,12/12,0.92,38.0,,Kendrick Bourne inactive; Michael Wilson inactive,PASS
+BOARD,Trey McBride,ARI,PHI,rec_yards,24.5,-800,0.889,46.4,0.875,53.7,0.87,1.9,0.89,12/12,12/12,0.92,38.0,,Kendrick Bourne inactive; Michael Wilson inactive,no model edge
+BOARD,Trey McBride,ARI,PHI,rec_yards,29.5,-500,0.833,46.4,0.788,53.7,0.87,1.57,0.89,12/12,12/12,0.92,38.0,,Kendrick Bourne inactive; Michael Wilson inactive,no model edge
+BOARD,Trey McBride,ARI,PHI,rec_yards,39.5,-270,0.73,46.4,0.58,53.7,0.87,1.18,0.89,10/12,10/12,0.92,38.0,,Kendrick Bourne inactive; Michael Wilson inactive,no model edge
+BOARD,Tyler Allgeier,ARI,PHI,rec_yards,9.5,100,0.5,10.3,0.403,9.4,1.09,1.08,0.58,5/12,5/12,0.04,38.0,,Kendrick Bourne inactive; Michael Wilson inactive,"G2 role, G4 alt, G6 own, G7 matchup, no model edge, context history"
+BOARD,Bijan Robinson,ATL,DET,receptions,1.5,-1450,0.935,2.9,0.75,4.0,0.73,1.96,0.74,9/11,9/11,0.92,53.5,none,,"no model edge, context history"
+BOARD,Bijan Robinson,ATL,DET,rush_yards,49.5,-750,0.882,62.7,0.657,87.5,0.72,1.27,0.74,11/11,11/11,0.17,53.5,none,,"G7 matchup, no model edge"
+BOARD,Bijan Robinson,ATL,DET,rush_yards,59.5,-420,0.808,62.7,0.496,87.5,0.72,1.05,0.74,11/11,11/11,0.17,53.5,none,,"G7 matchup, no model edge"
+BOARD,Bijan Robinson,ATL,DET,rush_yards,69.5,-245,0.71,62.7,0.35,87.5,0.72,0.9,0.74,9/11,9/11,0.17,53.5,none,,"G7 matchup, no model edge"
+BOARD,Drake London,ATL,DET,rec_yards,29.5,-1450,0.935,60.2,0.883,77.7,0.77,2.04,0.9,9/11,9/11,0.96,53.5,,,"no model edge, context history"
+BOARD,Drake London,ATL,DET,rec_yards,39.5,-650,0.867,60.2,0.751,77.7,0.77,1.53,0.9,9/11,9/11,0.96,53.5,,,"no model edge, context history"
+BOARD,Drake London,ATL,DET,rec_yards,49.5,-350,0.778,60.2,0.595,77.7,0.77,1.22,0.9,9/11,9/11,0.96,53.5,,,no model edge
+BOARD,Dawson Knox,BUF,NE,rec_yards,4.5,-270,0.73,18.5,0.923,10.7,1.73,4.12,0.69,9/11,8/9,0.79,44.0,,DJ Moore back (absent 2/11),G2 role
+BOARD,Dawson Knox,BUF,NE,rec_yards,9.5,-130,0.565,18.5,0.738,10.7,1.73,1.95,0.69,3/11,3/9,0.79,44.0,,DJ Moore back (absent 2/11),"G2 role, G4 alt, G6 own, context history"
+BOARD,Dawson Knox,BUF,NE,rec_yards,14.5,140,0.417,18.5,0.542,10.7,1.73,1.28,0.69,2/11,2/9,0.79,44.0,,DJ Moore back (absent 2/11),"G2 role, G6 own, G9 price, context history"
+BOARD,Dawson Knox,BUF,NE,rec_yards,19.5,225,0.308,18.5,0.378,10.7,1.73,0.95,0.69,2/11,2/9,0.79,44.0,,DJ Moore back (absent 2/11),"G2 role, G4 alt, G6 own, G9 price, context history"
+BOARD,James Cook,BUF,NE,rec_yards,9.5,144,0.41,11.4,0.473,6.9,1.65,1.2,0.63,3/11,2/9,0.79,44.0,none,DJ Moore back (absent 2/11),"G2 role, G6 own, G9 price, context history"
+BOARD,James Cook,BUF,NE,rush_yards,49.5,-1100,0.917,79.2,0.885,89.7,0.88,1.6,0.63,11/11,11/11,0.5,44.0,none,,no model edge
+BOARD,James Cook,BUF,NE,rush_yards,59.5,-500,0.833,79.2,0.761,89.7,0.88,1.33,0.63,10/11,10/11,0.5,44.0,none,,no model edge
+BOARD,James Cook,BUF,NE,rush_yards,69.5,-280,0.737,79.2,0.607,89.7,0.88,1.14,0.63,10/11,10/11,0.5,44.0,none,,no model edge
+BOARD,James Cook,BUF,NE,rush_yards,79.5,-180,0.643,79.2,0.449,89.7,0.88,1.0,0.63,9/11,9/11,0.5,44.0,none,,"G4 alt, no model edge"
+BOARD,Josh Allen,BUF,NE,pass_yards,149.5,-1450,0.935,249.5,0.97,232.2,1.07,1.67,0.99,10/11,10/11,0.87,44.0,,,context history
+BOARD,Josh Allen,BUF,NE,pass_yards,174.5,-500,0.833,249.5,0.907,232.2,1.07,1.43,0.99,10/11,10/11,0.87,44.0,,,PASS
+BOARD,Josh Allen,BUF,NE,pass_yards,224.5,-125,0.556,249.5,0.635,232.2,1.07,1.11,0.99,7/11,7/11,0.87,44.0,,,G4 alt
+BOARD,Josh Allen,BUF,NE,pass_yards,249.5,154,0.394,249.5,0.466,232.2,1.07,1.0,0.99,5/11,5/11,0.87,44.0,,,"G4 alt, G6 own, G9 price"
+BOARD,Josh Allen,BUF,NE,pass_yards,274.5,270,0.27,249.5,0.312,232.2,1.07,0.91,0.99,3/11,3/11,0.87,44.0,,,"G6 own, G9 price"
+BOARD,Josh Allen,BUF,NE,pass_yards,299.5,470,0.175,249.5,0.192,232.2,1.07,0.83,0.99,2/11,2/11,0.87,44.0,,,"G6 own, G9 price"
+BOARD,Khalil Shakir,BUF,NE,rec_yards,9.5,-1800,0.947,47.3,0.99,39.5,1.2,4.98,0.64,10/11,8/9,0.79,44.0,,DJ Moore back (absent 2/11),context history
+BOARD,Khalil Shakir,BUF,NE,rec_yards,14.5,-800,0.889,47.3,0.963,39.5,1.2,3.26,0.64,10/11,8/9,0.79,44.0,,DJ Moore back (absent 2/11),context history
+BOARD,Khalil Shakir,BUF,NE,rec_yards,19.5,-470,0.825,47.3,0.914,39.5,1.2,2.43,0.64,10/11,8/9,0.79,44.0,,DJ Moore back (absent 2/11),PASS
+BOARD,Khalil Shakir,BUF,NE,rec_yards,24.5,-310,0.756,47.3,0.842,39.5,1.2,1.93,0.64,10/11,8/9,0.79,44.0,,DJ Moore back (absent 2/11),PASS
+BOARD,Khalil Shakir,BUF,NE,rec_yards,29.5,-215,0.683,47.3,0.758,39.5,1.2,1.6,0.64,9/11,7/9,0.79,44.0,,DJ Moore back (absent 2/11),PASS
+BOARD,Khalil Shakir,BUF,NE,rec_yards,39.5,-114,0.533,47.3,0.571,39.5,1.2,1.2,0.64,6/11,5/9,0.79,44.0,,DJ Moore back (absent 2/11),"G4 alt, G6 own"
+BOARD,Khalil Shakir,BUF,NE,rec_yards,49.5,148,0.403,47.3,0.397,39.5,1.2,0.96,0.64,6/11,5/9,0.79,44.0,,DJ Moore back (absent 2/11),"G6 own, G9 price, no model edge"
+BOARD,Bryce Young,CAR,MIN,pass_yards,149.5,-1200,0.923,241.0,0.963,226.5,1.06,1.61,0.96,11/11,11/11,0.04,44.5,none,,G7 matchup
+BOARD,Bryce Young,CAR,MIN,pass_yards,174.5,-470,0.825,241.0,0.886,226.5,1.06,1.38,0.96,10/11,10/11,0.04,44.5,none,,G7 matchup
+BOARD,Bryce Young,CAR,MIN,pass_yards,199.5,-235,0.701,241.0,0.756,226.5,1.06,1.21,0.96,10/11,10/11,0.04,44.5,none,,"G4 alt, G7 matchup"
+BOARD,Bryce Young,CAR,MIN,pass_yards,224.5,-120,0.545,241.0,0.586,226.5,1.06,1.07,0.96,8/11,8/11,0.04,44.5,none,,"G4 alt, G7 matchup"
+BOARD,Bryce Young,CAR,MIN,pass_yards,249.5,154,0.394,241.0,0.413,226.5,1.06,0.97,0.96,8/11,8/11,0.04,44.5,none,,"G4 alt, G7 matchup, G9 price"
+BOARD,Bryce Young,CAR,MIN,pass_yards,274.5,270,0.27,241.0,0.264,226.5,1.06,0.88,0.96,7/11,7/11,0.04,44.5,none,,"G7 matchup, G9 price, no model edge"
+BOARD,Bryce Young,CAR,MIN,pass_yards,299.5,450,0.182,241.0,0.153,226.5,1.06,0.8,0.96,3/11,3/11,0.04,44.5,none,,"G6 own, G7 matchup, G9 price, no model edge"
+BOARD,Chuba Hubbard,CAR,MIN,rec_yards,4.5,-650,0.867,17.8,0.909,16.4,1.08,3.96,0.81,9/11,8/10,0.12,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G7 matchup, context history"
+BOARD,Chuba Hubbard,CAR,MIN,rec_yards,14.5,-146,0.593,17.8,0.519,16.4,1.08,1.23,0.81,7/11,7/10,0.12,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G4 alt, G7 matchup, no model edge"
+BOARD,Chuba Hubbard,CAR,MIN,rec_yards,19.5,118,0.459,17.8,0.359,16.4,1.08,0.91,0.81,6/11,6/10,0.12,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G6 own, G7 matchup, no model edge"
+BOARD,Chuba Hubbard,CAR,MIN,rush_yards,39.5,-650,0.867,72.3,0.909,69.5,1.04,1.83,0.81,10/11,10/11,0.58,44.5,none,,PASS
+BOARD,Chuba Hubbard,CAR,MIN,rush_yards,49.5,-320,0.762,72.3,0.795,69.5,1.04,1.46,0.81,9/11,9/11,0.58,44.5,none,,PASS
+BOARD,Chuba Hubbard,CAR,MIN,rush_yards,69.5,-110,0.524,72.3,0.491,69.5,1.04,1.04,0.81,8/11,8/11,0.58,44.5,none,,"G4 alt, no model edge"
+BOARD,Chuba Hubbard,CAR,MIN,rush_yards,79.5,142,0.413,72.3,0.352,69.5,1.04,0.91,0.81,7/11,7/11,0.58,44.5,none,,"G4 alt, G9 price, no model edge"
+BOARD,Chuba Hubbard,CAR,MIN,rush_yards,89.5,210,0.323,72.3,0.238,69.5,1.04,0.81,0.81,5/11,5/11,0.58,44.5,none,,"G6 own, G9 price, no model edge"
+BOARD,Darren Waller,CAR,MIN,rec_yards,4.5,-800,0.889,30.4,0.986,22.0,1.38,6.76,0.5,10/11,9/10,0.04,44.5,none,Jalen Coker back (absent 1/11),G7 matchup
+BOARD,Darren Waller,CAR,MIN,rec_yards,9.5,-390,0.796,30.4,0.919,22.0,1.38,3.2,0.5,10/11,9/10,0.04,44.5,none,Jalen Coker back (absent 1/11),G7 matchup
+BOARD,Darren Waller,CAR,MIN,rec_yards,19.5,-148,0.597,30.4,0.684,22.0,1.38,1.56,0.5,8/11,7/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G4 alt, G7 matchup"
+BOARD,Darren Waller,CAR,MIN,rec_yards,24.5,100,0.5,30.4,0.555,22.0,1.38,1.24,0.5,7/11,6/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G4 alt, G7 matchup"
+BOARD,Darren Waller,CAR,MIN,rec_yards,29.5,142,0.413,30.4,0.439,22.0,1.38,1.03,0.5,6/11,5/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G6 own, G7 matchup, G9 price"
+BOARD,Jalen Coker,CAR,MIN,rec_yards,14.5,-1200,0.923,52.3,0.975,47.5,1.1,3.6,0.74,8/10,8/10,0.04,44.5,,,"G7 matchup, context history"
+BOARD,Jalen Coker,CAR,MIN,rec_yards,49.5,-102,0.505,52.3,0.477,47.5,1.1,1.06,0.74,4/10,4/10,0.04,44.5,,,"G4 alt, G6 own, G7 matchup, no model edge, context history"
+BOARD,Jalen Coker,CAR,MIN,rec_yards,59.5,154,0.394,52.3,0.332,47.5,1.1,0.88,0.74,4/10,4/10,0.04,44.5,,,"G6 own, G7 matchup, G9 price, no model edge"
+BOARD,Mitchell Evans,CAR,MIN,rec_yards,4.5,-270,0.73,18.2,0.886,11.8,1.55,4.05,0.47,9/11,8/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G7 matchup"
+BOARD,Mitchell Evans,CAR,MIN,rec_yards,9.5,-130,0.565,18.2,0.689,11.8,1.55,1.92,0.47,7/11,7/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G7 matchup"
+BOARD,Mitchell Evans,CAR,MIN,rec_yards,14.5,138,0.42,18.2,0.509,11.8,1.55,1.26,0.47,6/11,6/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G6 own, G7 matchup, G9 price"
+BOARD,Mitchell Evans,CAR,MIN,rec_yards,19.5,220,0.312,18.2,0.364,11.8,1.55,0.93,0.47,5/11,5/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G4 alt, G6 own, G7 matchup, G9 price"
+BOARD,Tetairoa McMillan,CAR,MIN,rec_yards,19.5,-1450,0.935,55.7,0.969,58.5,0.95,2.85,0.83,10/11,9/10,0.04,44.5,,Jalen Coker back (absent 1/11),"G7 matchup, context history"
+BOARD,Tetairoa McMillan,CAR,MIN,rec_yards,24.5,-850,0.895,55.7,0.931,58.5,0.95,2.27,0.83,10/11,9/10,0.04,44.5,,Jalen Coker back (absent 1/11),G7 matchup
+BOARD,Tetairoa McMillan,CAR,MIN,rec_yards,29.5,-580,0.853,55.7,0.873,58.5,0.95,1.89,0.83,10/11,9/10,0.04,44.5,,Jalen Coker back (absent 1/11),G7 matchup
+BOARD,Tetairoa McMillan,CAR,MIN,rec_yards,39.5,-300,0.75,55.7,0.718,58.5,0.95,1.41,0.83,9/11,8/10,0.04,44.5,,Jalen Coker back (absent 1/11),"G7 matchup, no model edge"
+BOARD,Tommy Tremble,CAR,MIN,rec_yards,4.5,-580,0.853,22.1,0.96,17.7,1.25,4.91,0.62,10/11,9/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G7 matchup"
+BOARD,Tommy Tremble,CAR,MIN,rec_yards,14.5,-144,0.59,22.1,0.657,17.7,1.25,1.52,0.62,7/11,7/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G7 matchup"
+BOARD,Tommy Tremble,CAR,MIN,rec_yards,19.5,118,0.459,22.1,0.493,17.7,1.25,1.13,0.62,5/11,5/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G4 alt, G6 own, G7 matchup"
+BOARD,Tommy Tremble,CAR,MIN,rec_yards,24.5,182,0.355,22.1,0.358,17.7,1.25,0.9,0.62,4/11,4/10,0.04,44.5,none,Jalen Coker back (absent 1/11),"G2 role, G6 own, G7 matchup, G9 price"
+BOARD,Caleb Williams,CHI,JAX,pass_yards,149.5,-850,0.895,245.0,0.972,216.3,1.13,1.64,0.98,7/8,7/8,0.3,43.5,none,receivers out today held 21% of targets; Colston Loveland out today,context history
+BOARD,Caleb Williams,CHI,JAX,pass_yards,174.5,-400,0.8,245.0,0.906,216.3,1.13,1.4,0.98,7/8,7/8,0.3,43.5,none,receivers out today held 21% of targets; Colston Loveland out today,PASS
+BOARD,Caleb Williams,CHI,JAX,pass_yards,224.5,-106,0.515,245.0,0.614,216.3,1.13,1.09,0.98,6/8,6/8,0.3,43.5,none,receivers out today held 21% of targets; Colston Loveland out today,G4 alt
+BOARD,Caleb Williams,CHI,JAX,pass_yards,249.5,164,0.379,245.0,0.437,216.3,1.13,0.98,0.98,5/8,5/8,0.3,43.5,none,receivers out today held 21% of targets; Colston Loveland out today,G9 price
+BOARD,Caleb Williams,CHI,JAX,pass_yards,274.5,280,0.263,245.0,0.281,216.3,1.13,0.89,0.98,4/8,4/8,0.3,43.5,none,receivers out today held 21% of targets; Colston Loveland out today,"G6 own, G9 price"
+BOARD,Caleb Williams,CHI,JAX,pass_yards,299.5,470,0.175,245.0,0.164,216.3,1.13,0.82,0.98,3/8,3/8,0.3,43.5,none,receivers out today held 21% of targets; Colston Loveland out today,"G6 own, G9 price, no model edge"
+BOARD,Luther Burden III,CHI,JAX,rec_yards,24.5,-1100,0.917,47.6,0.819,59.9,0.79,1.94,0.61,10/11,10/11,0.42,43.5,,Colston Loveland out today,"no model edge, context history"
+BOARD,Luther Burden III,CHI,JAX,rec_yards,29.5,-670,0.87,47.6,0.735,59.9,0.79,1.61,0.61,10/11,10/11,0.42,43.5,,Colston Loveland out today,no model edge
+BOARD,Luther Burden III,CHI,JAX,rec_yards,39.5,-320,0.762,47.6,0.559,59.9,0.79,1.21,0.61,9/11,9/11,0.42,43.5,,Colston Loveland out today,no model edge
+BOARD,Rome Odunze,CHI,JAX,rec_yards,14.5,-1200,0.923,50.1,0.973,51.5,0.97,3.46,0.87,11/11,11/11,0.42,43.5,,Colston Loveland out today,PASS
+BOARD,Rome Odunze,CHI,JAX,rec_yards,19.5,-700,0.875,50.1,0.932,51.5,0.97,2.57,0.87,11/11,11/11,0.42,43.5,,Colston Loveland out today,PASS
+BOARD,Rome Odunze,CHI,JAX,rec_yards,24.5,-450,0.818,50.1,0.871,51.5,0.97,2.05,0.87,11/11,11/11,0.42,43.5,,Colston Loveland out today,PASS
+BOARD,Rome Odunze,CHI,JAX,rec_yards,29.5,-330,0.767,50.1,0.794,51.5,0.97,1.7,0.87,11/11,11/11,0.42,43.5,,Colston Loveland out today,PASS
+BOARD,Rome Odunze,CHI,JAX,rec_yards,39.5,-188,0.653,50.1,0.616,51.5,0.97,1.27,0.87,10/11,10/11,0.42,43.5,,Colston Loveland out today,no model edge
+BOARD,Rome Odunze,CHI,JAX,rec_yards,49.5,-112,0.528,50.1,0.443,51.5,0.97,1.01,0.87,6/11,6/11,0.42,43.5,,Colston Loveland out today,"G4 alt, G6 own, no model edge"
+BOARD,Rome Odunze,CHI,JAX,rec_yards,59.5,134,0.427,50.1,0.3,51.5,0.97,0.84,0.87,5/11,5/11,0.42,43.5,,Colston Loveland out today,"G6 own, G9 price, no model edge"
+BOARD,Sam Roush,CHI,JAX,rec_yards,19.5,-128,0.561,20.6,0.442,20.7,1.0,1.06,0.35,2/8,2/8,0.42,43.5,,Colston Loveland out today,"G4 alt, G6 own, no model edge, context history"
+BOARD,Sam Roush,CHI,JAX,rec_yards,24.5,124,0.446,20.6,0.315,20.7,1.0,0.84,0.35,1/8,1/8,0.42,43.5,,Colston Loveland out today,"G6 own, no model edge, context history"
+BOARD,Andrei Iosivas,CIN,CLE,rec_yards,9.5,-138,0.58,21.3,0.747,12.2,1.75,2.24,0.58,2/3,1/2,0.21,40.5,,Tee Higgins back (absent 1/3),"G2 role, G6 own, G7 matchup, context history"
+BOARD,Andrei Iosivas,CIN,CLE,rec_yards,14.5,116,0.463,21.3,0.585,12.2,1.75,1.47,0.58,1/3,0/2,0.21,40.5,,Tee Higgins back (absent 1/3),"G2 role, G6 own, G7 matchup, context history"
+BOARD,Andrei Iosivas,CIN,CLE,rec_yards,19.5,174,0.365,21.3,0.444,12.2,1.75,1.09,0.58,1/3,0/2,0.21,40.5,,Tee Higgins back (absent 1/3),"G2 role, G4 alt, G6 own, G7 matchup, G9 price, context history"
+BOARD,Andrei Iosivas,CIN,CLE,rec_yards,24.5,235,0.299,21.3,0.331,12.2,1.75,0.87,0.58,1/3,0/2,0.21,40.5,,Tee Higgins back (absent 1/3),"G2 role, G4 alt, G6 own, G7 matchup, G9 price, context history"
+BOARD,Joe Burrow,CIN,CLE,pass_yards,149.5,-1450,0.935,246.0,0.966,235.9,1.04,1.65,0.99,10/11,10/11,0.13,40.5,questionable,,"G7 matchup, G8 injury, context history"
+BOARD,Joe Burrow,CIN,CLE,pass_yards,174.5,-650,0.867,246.0,0.895,235.9,1.04,1.41,0.99,10/11,10/11,0.13,40.5,questionable,,"G7 matchup, G8 injury"
+BOARD,Joe Burrow,CIN,CLE,pass_yards,199.5,-310,0.756,246.0,0.772,235.9,1.04,1.23,0.99,9/11,9/11,0.13,40.5,questionable,,"G7 matchup, G8 injury"
+BOARD,Joe Burrow,CIN,CLE,pass_yards,249.5,118,0.459,246.0,0.444,235.9,1.04,0.99,0.99,8/11,8/11,0.13,40.5,questionable,,"G4 alt, G7 matchup, G8 injury, no model edge"
+BOARD,Joe Burrow,CIN,CLE,pass_yards,274.5,220,0.312,246.0,0.295,235.9,1.04,0.9,0.99,6/11,6/11,0.13,40.5,questionable,,"G6 own, G7 matchup, G8 injury, G9 price, no model edge"
+BOARD,Joe Burrow,CIN,CLE,pass_yards,299.5,370,0.213,246.0,0.179,235.9,1.04,0.82,0.99,4/11,4/11,0.13,40.5,questionable,,"G6 own, G7 matchup, G8 injury, G9 price, no model edge"
+BOARD,Tee Higgins,CIN,CLE,rec_yards,14.5,-1450,0.935,46.5,0.929,49.5,0.94,3.21,0.8,10/10,10/10,0.21,40.5,questionable,,"G7 matchup, G8 injury, no model edge"
+BOARD,Tee Higgins,CIN,CLE,rec_yards,19.5,-750,0.882,46.5,0.864,49.5,0.94,2.38,0.8,10/10,10/10,0.21,40.5,questionable,,"G7 matchup, G8 injury, no model edge"
+BOARD,Tee Higgins,CIN,CLE,rec_yards,24.5,-490,0.831,46.5,0.786,49.5,0.94,1.9,0.8,9/10,9/10,0.21,40.5,questionable,,"G7 matchup, G8 injury, no model edge"
+BOARD,Tee Higgins,CIN,CLE,rec_yards,29.5,-340,0.773,46.5,0.7,49.5,0.94,1.58,0.8,9/10,9/10,0.21,40.5,questionable,,"G7 matchup, G8 injury, no model edge"
+BOARD,Tee Higgins,CIN,CLE,rec_yards,39.5,-188,0.653,46.5,0.53,49.5,0.94,1.18,0.8,8/10,8/10,0.21,40.5,questionable,,"G7 matchup, G8 injury, no model edge"
+BOARD,Dylan Sampson,CLE,CIN,rec_yards,4.5,-800,0.889,18.8,0.901,21.3,0.89,4.18,0.46,5/5,4/4,0.42,40.5,,Denzel Boston back (absent 1/5),context history
+BOARD,Dylan Sampson,CLE,CIN,rec_yards,9.5,-340,0.773,18.8,0.715,21.3,0.89,1.98,0.46,5/5,4/4,0.42,40.5,,Denzel Boston back (absent 1/5),"no model edge, context history"
+BOARD,Dylan Sampson,CLE,CIN,rec_yards,14.5,-200,0.667,18.8,0.533,21.3,0.89,1.3,0.46,5/5,4/4,0.42,40.5,,Denzel Boston back (absent 1/5),"no model edge, context history"
+BOARD,Dylan Sampson,CLE,CIN,receptions,1.5,-500,0.833,2.6,0.676,3.1,0.83,1.71,0.46,5/5,4/4,0.42,40.5,,Denzel Boston back (absent 1/5),"no model edge, context history"
+BOARD,Dylan Sampson,CLE,CIN,receptions,2.5,-180,0.643,2.6,0.45,3.1,0.83,1.03,0.46,5/5,4/4,0.42,40.5,,Denzel Boston back (absent 1/5),"no model edge, context history"
+BOARD,Dylan Sampson,CLE,CIN,rush_yards,4.5,-650,0.867,15.7,0.932,15.2,1.04,3.49,0.46,5/5,5/5,0.33,40.5,,,PASS
+BOARD,Dylan Sampson,CLE,CIN,rush_yards,14.5,-114,0.533,15.7,0.472,15.2,1.04,1.08,0.46,2/5,2/5,0.33,40.5,,,"G4 alt, G6 own, no model edge, context history"
+BOARD,Dylan Sampson,CLE,CIN,rush_yards,19.5,154,0.394,15.7,0.286,15.2,1.04,0.81,0.46,2/5,2/5,0.33,40.5,,,"G6 own, G9 price, no model edge"
+BOARD,Harold Fannin Jr.,CLE,CIN,rec_yards,14.5,-1200,0.923,43.3,0.95,42.5,1.02,2.99,0.86,9/11,8/10,0.67,40.5,none,Denzel Boston back (absent 1/11),context history
+BOARD,Harold Fannin Jr.,CLE,CIN,rec_yards,19.5,-650,0.867,43.3,0.887,42.5,1.02,2.22,0.86,9/11,8/10,0.67,40.5,none,Denzel Boston back (absent 1/11),context history
+BOARD,Jerry Jeudy,CLE,CIN,rec_yards,19.5,-144,0.59,24.2,0.518,22.0,1.1,1.24,0.6,7/10,6/9,0.67,40.5,none,Denzel Boston back (absent 1/10),"G4 alt, no model edge"
+BOARD,Jerry Jeudy,CLE,CIN,rec_yards,24.5,100,0.5,24.2,0.396,22.0,1.1,0.99,0.6,6/10,5/9,0.67,40.5,none,Denzel Boston back (absent 1/10),"G4 alt, no model edge"
+BOARD,Jerry Jeudy,CLE,CIN,rec_yards,29.5,140,0.417,24.2,0.298,22.0,1.1,0.82,0.6,5/10,4/9,0.67,40.5,none,Denzel Boston back (absent 1/10),"G6 own, G9 price, no model edge"
+BOARD,KC Concepcion,CLE,CIN,rec_yards,9.5,-1800,0.947,46.1,0.987,40.7,1.13,4.85,0.75,9/11,8/10,0.67,40.5,none,Denzel Boston back (absent 1/11),context history
+BOARD,KC Concepcion,CLE,CIN,rec_yards,14.5,-850,0.895,46.1,0.952,40.7,1.13,3.18,0.75,9/11,8/10,0.67,40.5,none,Denzel Boston back (absent 1/11),context history
+BOARD,KC Concepcion,CLE,CIN,rec_yards,19.5,-490,0.831,46.1,0.896,40.7,1.13,2.36,0.75,9/11,8/10,0.67,40.5,none,Denzel Boston back (absent 1/11),context history
+BOARD,KC Concepcion,CLE,CIN,rec_yards,39.5,-114,0.533,46.1,0.547,40.7,1.13,1.17,0.75,5/11,4/10,0.67,40.5,none,Denzel Boston back (absent 1/11),"G4 alt, G6 own, context history"
+BOARD,KC Concepcion,CLE,CIN,rec_yards,49.5,152,0.397,46.1,0.38,40.7,1.13,0.93,0.75,4/11,3/10,0.67,40.5,none,Denzel Boston back (absent 1/11),"G6 own, G9 price, no model edge, context history"
+BOARD,Shedeur Sanders,CLE,CIN,pass_yards,174.5,-148,0.597,208.5,0.736,182.9,1.14,1.19,0.27,1/4,1/4,0.74,40.5,,,"G1 snaps, G4 alt, G6 own, context history"
+BOARD,Shedeur Sanders,CLE,CIN,pass_yards,199.5,126,0.442,208.5,0.544,182.9,1.14,1.05,0.27,1/4,1/4,0.74,40.5,,,"G1 snaps, G4 alt, G6 own, context history"
+BOARD,Shedeur Sanders,CLE,CIN,pass_yards,224.5,225,0.308,208.5,0.352,182.9,1.14,0.93,0.27,1/4,1/4,0.74,40.5,,,"G1 snaps, G6 own, G9 price, context history"
+BOARD,Shedeur Sanders,CLE,CIN,pass_yards,249.5,390,0.204,208.5,0.201,182.9,1.14,0.84,0.27,1/4,1/4,0.74,40.5,,,"G1 snaps, G6 own, G9 price, no model edge, context history"
+BOARD,Bo Nix,DEN,MIA,pass_yards,124.5,-1450,0.935,228.4,0.985,201.5,1.13,1.83,1.0,9/11,9/11,0.22,36.5,,,"G7 matchup, context history"
+BOARD,Bo Nix,DEN,MIA,pass_yards,199.5,-114,0.533,228.4,0.678,201.5,1.13,1.15,1.0,6/11,6/11,0.22,36.5,,,"G4 alt, G6 own, G7 matchup"
+BOARD,Bo Nix,DEN,MIA,pass_yards,224.5,172,0.368,228.4,0.496,201.5,1.13,1.02,1.0,3/11,3/11,0.22,36.5,,,"G4 alt, G6 own, G7 matchup, G9 price, context history"
+BOARD,Bo Nix,DEN,MIA,pass_yards,249.5,310,0.244,228.4,0.327,201.5,1.13,0.92,1.0,1/11,1/11,0.22,36.5,,,"G6 own, G7 matchup, G9 price, context history"
+BOARD,Courtland Sutton,DEN,MIA,rec_yards,19.5,-146,0.593,26.2,0.599,24.5,1.07,1.34,0.76,5/11,5/11,0.17,36.5,none,,"G6 own, G7 matchup, context history"
+BOARD,Courtland Sutton,DEN,MIA,rec_yards,24.5,102,0.495,26.2,0.459,24.5,1.07,1.07,0.76,5/11,5/11,0.17,36.5,none,,"G4 alt, G6 own, G7 matchup, no model edge, context history"
+BOARD,Courtland Sutton,DEN,MIA,rec_yards,29.5,148,0.403,26.2,0.342,24.5,1.07,0.89,0.76,4/11,4/11,0.17,36.5,none,,"G6 own, G7 matchup, G9 price, no model edge, context history"
+BOARD,Evan Engram,DEN,MIA,rec_yards,14.5,-138,0.58,22.1,0.638,17.6,1.25,1.52,0.53,5/11,5/11,0.17,36.5,,,"G2 role, G6 own, G7 matchup, context history"
+BOARD,Evan Engram,DEN,MIA,rec_yards,19.5,116,0.463,22.1,0.48,17.6,1.25,1.13,0.53,4/11,4/11,0.17,36.5,,,"G2 role, G4 alt, G6 own, G7 matchup, context history"
+BOARD,Evan Engram,DEN,MIA,rec_yards,24.5,178,0.36,22.1,0.349,17.6,1.25,0.9,0.53,4/11,4/11,0.17,36.5,,,"G2 role, G6 own, G7 matchup, G9 price, no model edge"
+BOARD,Jonah Coleman,DEN,MIA,rec_yards,4.5,-600,0.857,20.6,0.948,16.7,1.23,4.58,0.56,6/7,6/7,0.67,36.5,,,"G2 role, context history"
+BOARD,Jonah Coleman,DEN,MIA,rec_yards,9.5,-250,0.714,20.6,0.795,16.7,1.23,2.17,0.56,6/7,6/7,0.67,36.5,,,G2 role
+BOARD,Jonah Coleman,DEN,MIA,rec_yards,14.5,-140,0.583,20.6,0.611,16.7,1.23,1.42,0.56,6/7,6/7,0.67,36.5,,,"G2 role, G4 alt"
+BOARD,Jonah Coleman,DEN,MIA,rec_yards,19.5,116,0.463,20.6,0.444,16.7,1.23,1.06,0.56,3/7,3/7,0.67,36.5,,,"G2 role, G6 own, no model edge, context history"
+BOARD,Jonah Coleman,DEN,MIA,rec_yards,24.5,174,0.365,20.6,0.31,16.7,1.23,0.84,0.56,3/7,3/7,0.67,36.5,,,"G2 role, G6 own, G9 price, no model edge"
+BOARD,Jonah Coleman,DEN,MIA,receptions,1.5,-360,0.783,2.9,0.732,2.5,1.14,1.91,0.56,6/7,6/7,0.67,36.5,,,no model edge
+BOARD,Jonah Coleman,DEN,MIA,receptions,2.5,-130,0.565,2.9,0.517,2.5,1.14,1.15,0.56,5/7,5/7,0.67,36.5,,,"G4 alt, no model edge"
+BOARD,Jonah Coleman,DEN,MIA,receptions,3.5,178,0.36,2.9,0.327,2.5,1.14,0.82,0.56,4/7,4/7,0.67,36.5,,,"G6 own, G9 price, no model edge"
+BOARD,Pat Bryant,DEN,MIA,rec_yards,4.5,-1100,0.917,25.8,0.947,25.7,1.0,5.72,0.59,6/7,6/7,0.17,36.5,,,"G7 matchup, context history"
+BOARD,Pat Bryant,DEN,MIA,rec_yards,9.5,-470,0.825,25.8,0.823,25.7,1.0,2.71,0.59,6/7,6/7,0.17,36.5,,,"G7 matchup, no model edge"
+BOARD,Pat Bryant,DEN,MIA,rec_yards,14.5,-280,0.737,25.8,0.683,25.7,1.0,1.78,0.59,6/7,6/7,0.17,36.5,,,"G7 matchup, no model edge"
+BOARD,Pat Bryant,DEN,MIA,rec_yards,19.5,-180,0.643,25.8,0.547,25.7,1.0,1.32,0.59,6/7,6/7,0.17,36.5,,,"G7 matchup, no model edge"
+BOARD,Pat Bryant,DEN,MIA,rec_yards,24.5,-122,0.55,25.8,0.43,25.7,1.0,1.05,0.59,6/7,6/7,0.17,36.5,,,"G4 alt, G7 matchup, no model edge"
+BOARD,Pat Bryant,DEN,MIA,rec_yards,29.5,114,0.467,25.8,0.332,25.7,1.0,0.87,0.59,6/7,6/7,0.17,36.5,,,"G4 alt, G7 matchup, no model edge"
+BOARD,Amon-Ra St. Brown,DET,ATL,rec_yards,39.5,-750,0.882,69.3,0.862,77.9,0.89,1.75,0.82,9/11,9/11,0.75,53.5,,,"no model edge, context history"
+BOARD,Isaac TeSlaa,DET,ATL,rec_yards,14.5,-104,0.51,18.0,0.505,14.5,1.24,1.24,0.56,4/10,4/10,0.75,53.5,,,"G2 role, G4 alt, G6 own, no model edge, context history"
+BOARD,Isaac TeSlaa,DET,ATL,rec_yards,19.5,140,0.417,18.0,0.359,14.5,1.24,0.92,0.56,3/10,3/10,0.75,53.5,,,"G2 role, G6 own, G9 price, no model edge, context history"
+BOARD,Jahmyr Gibbs,DET,ATL,rec_yards,9.5,-1100,0.917,25.3,0.894,34.5,0.73,2.67,0.76,10/11,10/11,0.58,53.5,,,"no model edge, context history"
+BOARD,Jahmyr Gibbs,DET,ATL,rec_yards,14.5,-500,0.833,25.3,0.75,34.5,0.73,1.75,0.76,10/11,10/11,0.58,53.5,,,no model edge
+BOARD,Jahmyr Gibbs,DET,ATL,receptions,1.5,-1600,0.941,3.2,0.804,4.1,0.78,2.12,0.76,10/11,10/11,0.58,53.5,,,"no model edge, context history"
+BOARD,Jahmyr Gibbs,DET,ATL,rush_yards,59.5,-1000,0.909,67.3,0.596,105.8,0.64,1.13,0.76,9/11,9/11,0.92,53.5,,,"no model edge, context history"
+BOARD,Jahmyr Gibbs,DET,ATL,rush_yards,69.5,-500,0.833,67.3,0.419,105.8,0.64,0.97,0.76,9/11,9/11,0.92,53.5,,,"no model edge, context history"
+BOARD,Jameson Williams,DET,ATL,rec_yards,14.5,-1800,0.947,53.6,0.98,57.2,0.94,3.7,0.86,11/11,11/11,0.75,53.5,,,PASS
+BOARD,Jameson Williams,DET,ATL,rec_yards,19.5,-1000,0.909,53.6,0.947,57.2,0.94,2.75,0.86,11/11,11/11,0.75,53.5,,,PASS
+BOARD,Jameson Williams,DET,ATL,rec_yards,24.5,-600,0.857,53.6,0.898,57.2,0.94,2.19,0.86,11/11,11/11,0.75,53.5,,,PASS
+BOARD,Jameson Williams,DET,ATL,rec_yards,29.5,-420,0.808,53.6,0.832,57.2,0.94,1.82,0.86,11/11,11/11,0.75,53.5,,,PASS
+BOARD,Jameson Williams,DET,ATL,rec_yards,39.5,-240,0.706,53.6,0.669,57.2,0.94,1.36,0.86,9/11,9/11,0.75,53.5,,,no model edge
+BOARD,Jared Goff,DET,ATL,pass_yards,174.5,-1100,0.917,258.0,0.975,257.1,1.0,1.48,0.98,10/11,10/11,0.83,53.5,,,context history
+BOARD,Jared Goff,DET,ATL,pass_yards,249.5,-138,0.58,258.0,0.546,257.1,1.0,1.03,0.98,8/11,8/11,0.83,53.5,,,"G4 alt, no model edge"
+BOARD,Jared Goff,DET,ATL,pass_yards,274.5,134,0.427,258.0,0.343,257.1,1.0,0.94,0.98,6/11,6/11,0.83,53.5,,,"G4 alt, G6 own, G9 price, no model edge"
+BOARD,Jared Goff,DET,ATL,pass_yards,299.5,230,0.303,258.0,0.184,257.1,1.0,0.86,0.98,5/11,5/11,0.83,53.5,,,"G6 own, G9 price, no model edge"
+BOARD,Sam LaPorta,DET,ATL,rec_yards,14.5,-1100,0.917,42.8,0.946,44.9,0.95,2.95,0.89,11/11,11/11,0.75,53.5,,,PASS
+BOARD,Sam LaPorta,DET,ATL,rec_yards,19.5,-600,0.857,42.8,0.881,44.9,0.95,2.19,0.89,9/11,9/11,0.75,53.5,,,context history
+BOARD,Sam LaPorta,DET,ATL,rec_yards,24.5,-400,0.8,42.8,0.796,44.9,0.95,1.75,0.89,9/11,9/11,0.75,53.5,,,no model edge
+BOARD,Sam LaPorta,DET,ATL,rec_yards,29.5,-270,0.73,42.8,0.697,44.9,0.95,1.45,0.89,9/11,9/11,0.75,53.5,,,no model edge
+BOARD,Sam LaPorta,DET,ATL,rec_yards,39.5,-138,0.58,42.8,0.495,44.9,0.95,1.08,0.89,7/11,7/11,0.75,53.5,,,"G4 alt, no model edge"
+BOARD,Sam LaPorta,DET,ATL,rec_yards,49.5,128,0.439,42.8,0.322,44.9,0.95,0.86,0.89,4/11,4/11,0.75,53.5,,,"G4 alt, G6 own, no model edge, context history"
+BOARD,Jordan Love,GB,NO,pass_yards,174.5,-1400,0.933,270.6,0.941,262.3,1.03,1.55,0.98,10/11,10/11,0.39,43.5,,,context history
+BOARD,Jordan Love,GB,NO,pass_yards,274.5,116,0.463,270.6,0.443,262.3,1.03,0.99,0.98,6/11,6/11,0.39,43.5,,,"G4 alt, G6 own, no model edge"
+BOARD,Jordan Love,GB,NO,pass_yards,299.5,194,0.34,270.6,0.309,262.3,1.03,0.9,0.98,4/11,4/11,0.39,43.5,,,"G4 alt, G6 own, G9 price, no model edge"
+BOARD,Jordan Love,GB,NO,pass_yards,324.5,320,0.238,270.6,0.201,262.3,1.03,0.83,0.98,3/11,3/11,0.39,43.5,,,"G6 own, G9 price, no model edge"
+BOARD,Matthew Golden,GB,NO,rec_yards,29.5,-1400,0.933,47.5,0.756,76.1,0.62,1.61,0.83,10/11,10/11,0.38,43.5,questionable,,"G8 injury, no model edge, context history"
+BOARD,Savion Williams,GB,NO,rec_yards,4.5,-700,0.875,18.4,0.88,20.1,0.91,4.08,0.55,5/6,5/6,0.38,43.5,,,context history
+BOARD,Tucker Kraft,GB,NO,rec_yards,9.5,-1400,0.933,35.6,0.965,35.4,1.01,3.75,0.85,10/11,10/11,0.38,43.5,,,context history
+BOARD,Tucker Kraft,GB,NO,rec_yards,14.5,-650,0.867,35.6,0.897,35.4,1.01,2.46,0.85,10/11,10/11,0.38,43.5,,,PASS
+BOARD,Tucker Kraft,GB,NO,rec_yards,39.5,120,0.455,35.6,0.354,35.4,1.01,0.9,0.85,5/11,5/11,0.38,43.5,,,"G4 alt, G6 own, no model edge"
+BOARD,C.J. Stroud,HOU,PIT,pass_yards,149.5,-800,0.889,248.6,0.965,214.9,1.16,1.66,0.99,11/11,11/11,0.63,36.5,none,,PASS
+BOARD,C.J. Stroud,HOU,PIT,pass_yards,174.5,-350,0.778,248.6,0.897,214.9,1.16,1.42,0.99,9/11,9/11,0.63,36.5,none,,PASS
+BOARD,C.J. Stroud,HOU,PIT,pass_yards,224.5,112,0.472,248.6,0.627,214.9,1.16,1.11,0.99,7/11,7/11,0.63,36.5,none,,G4 alt
+BOARD,C.J. Stroud,HOU,PIT,pass_yards,249.5,205,0.328,248.6,0.462,214.9,1.16,1.0,0.99,7/11,7/11,0.63,36.5,none,,G9 price
+BOARD,C.J. Stroud,HOU,PIT,pass_yards,274.5,360,0.217,248.6,0.312,214.9,1.16,0.91,0.99,5/11,5/11,0.63,36.5,none,,"G6 own, G9 price"
+BOARD,Dalton Schultz,HOU,PIT,rec_yards,4.5,-1200,0.923,31.2,0.995,23.9,1.3,6.93,0.58,11/11,9/9,0.33,36.5,,Nico Collins back (absent 2/11),PASS
+BOARD,Dalton Schultz,HOU,PIT,rec_yards,9.5,-470,0.825,31.2,0.951,23.9,1.3,3.28,0.58,10/11,8/9,0.33,36.5,,Nico Collins back (absent 2/11),PASS
+BOARD,Dalton Schultz,HOU,PIT,rec_yards,24.5,-104,0.51,31.2,0.599,23.9,1.3,1.27,0.58,8/11,6/9,0.33,36.5,,Nico Collins back (absent 2/11),G4 alt
+BOARD,Dalton Schultz,HOU,PIT,rec_yards,29.5,140,0.417,31.2,0.468,23.9,1.3,1.06,0.58,7/11,5/9,0.33,36.5,,Nico Collins back (absent 2/11),G9 price
+BOARD,Nico Collins,HOU,PIT,rec_yards,19.5,-1450,0.935,54.4,0.948,58.5,0.93,2.79,0.77,8/9,8/9,0.33,36.5,,,context history
+BOARD,Nico Collins,HOU,PIT,rec_yards,24.5,-900,0.9,54.4,0.899,58.5,0.93,2.22,0.77,8/9,8/9,0.33,36.5,,,"no model edge, context history"
+BOARD,Nico Collins,HOU,PIT,rec_yards,29.5,-580,0.853,54.4,0.834,58.5,0.93,1.84,0.77,8/9,8/9,0.33,36.5,,,no model edge
+BOARD,Nico Collins,HOU,PIT,rec_yards,39.5,-300,0.75,54.4,0.677,58.5,0.93,1.38,0.77,8/9,8/9,0.33,36.5,,,no model edge
+BOARD,Nico Collins,HOU,PIT,rec_yards,49.5,-180,0.643,54.4,0.51,58.5,0.93,1.1,0.77,8/9,8/9,0.33,36.5,,,no model edge
+BOARD,Xavier Hutchinson,HOU,PIT,rec_yards,4.5,-900,0.9,25.7,0.972,22.9,1.12,5.71,0.63,11/11,9/9,0.33,36.5,,Nico Collins back (absent 2/11),PASS
+BOARD,Xavier Hutchinson,HOU,PIT,rec_yards,9.5,-380,0.792,25.7,0.871,22.9,1.12,2.71,0.63,11/11,9/9,0.33,36.5,,Nico Collins back (absent 2/11),PASS
+BOARD,Xavier Hutchinson,HOU,PIT,rec_yards,19.5,-136,0.576,25.7,0.582,22.9,1.12,1.32,0.63,7/11,5/9,0.33,36.5,,Nico Collins back (absent 2/11),"G4 alt, context history"
+BOARD,Xavier Hutchinson,HOU,PIT,rec_yards,24.5,112,0.472,25.7,0.449,22.9,1.12,1.05,0.63,7/11,5/9,0.33,36.5,,Nico Collins back (absent 2/11),"G4 alt, no model edge"
+BOARD,Xavier Hutchinson,HOU,PIT,rec_yards,29.5,162,0.382,25.7,0.336,22.9,1.12,0.87,0.63,6/11,4/9,0.33,36.5,,Nico Collins back (absent 2/11),"G6 own, G9 price, no model edge"
+BOARD,Brian Thomas Jr,JAX,CHI,rec_yards,19.5,-114,0.533,30.1,0.731,19.1,1.58,1.55,0.47,3/10,0/0,0.58,43.5,,Parker Washington out today,"G4 alt, G6 own, context history"
+BOARD,Brian Thomas Jr,JAX,CHI,rec_yards,24.5,128,0.439,30.1,0.586,19.1,1.58,1.23,0.47,3/10,0/0,0.58,43.5,,Parker Washington out today,"G6 own, context history"
+BOARD,Brian Thomas Jr,JAX,CHI,rec_yards,29.5,174,0.365,30.1,0.449,19.1,1.58,1.02,0.47,2/10,0/0,0.58,43.5,,Parker Washington out today,"G4 alt, G6 own, G9 price, context history"
+BOARD,Jakobi Meyers,JAX,CHI,rec_yards,19.5,-1200,0.923,58.7,0.98,54.5,1.08,3.01,0.77,11/11,11/11,0.58,43.5,none,Parker Washington out today,PASS
+BOARD,Jakobi Meyers,JAX,CHI,rec_yards,24.5,-700,0.875,58.7,0.949,54.5,1.08,2.4,0.77,10/11,10/11,0.58,43.5,none,Parker Washington out today,PASS
+BOARD,Jakobi Meyers,JAX,CHI,rec_yards,29.5,-490,0.831,58.7,0.903,54.5,1.08,1.99,0.77,9/11,9/11,0.58,43.5,none,Parker Washington out today,context history
+BOARD,Jakobi Meyers,JAX,CHI,rec_yards,59.5,100,0.5,58.7,0.43,54.5,1.08,0.99,0.77,5/11,5/11,0.58,43.5,none,Parker Washington out today,"G4 alt, G6 own, no model edge, context history"
+BOARD,Jakobi Meyers,JAX,CHI,rec_yards,69.5,152,0.397,58.7,0.291,54.5,1.08,0.84,0.77,2/11,2/11,0.58,43.5,none,Parker Washington out today,"G6 own, G9 price, no model edge, context history"
+BOARD,Trevor Lawrence,JAX,CHI,pass_yards,149.5,-1000,0.909,270.8,0.984,225.9,1.2,1.81,0.97,11/11,1/1,0.63,43.5,,receivers out today held 31% of targets; Parker Washington out today,context history
+BOARD,Trevor Lawrence,JAX,CHI,pass_yards,174.5,-420,0.808,270.8,0.947,225.9,1.2,1.55,0.97,11/11,1/1,0.63,43.5,,receivers out today held 31% of targets; Parker Washington out today,context history
+BOARD,Trevor Lawrence,JAX,CHI,pass_yards,199.5,-220,0.688,270.8,0.869,225.9,1.2,1.36,0.97,9/11,1/1,0.63,43.5,,receivers out today held 31% of targets; Parker Washington out today,"G4 alt, context history"
+BOARD,Trevor Lawrence,JAX,CHI,pass_yards,224.5,-118,0.541,270.8,0.748,225.9,1.2,1.21,0.97,8/11,1/1,0.63,43.5,,receivers out today held 31% of targets; Parker Washington out today,"G4 alt, context history"
+BOARD,Trevor Lawrence,JAX,CHI,pass_yards,249.5,152,0.397,270.8,0.599,225.9,1.2,1.09,0.97,5/11,1/1,0.63,43.5,,receivers out today held 31% of targets; Parker Washington out today,"G4 alt, G6 own, G9 price, context history"
+BOARD,Trevor Lawrence,JAX,CHI,pass_yards,274.5,255,0.282,270.8,0.444,225.9,1.2,0.99,0.97,4/11,0/1,0.63,43.5,,receivers out today held 31% of targets; Parker Washington out today,"G6 own, G9 price, context history"
+BOARD,Trevor Lawrence,JAX,CHI,pass_yards,299.5,410,0.196,270.8,0.307,225.9,1.2,0.9,0.97,4/11,0/1,0.63,43.5,,receivers out today held 31% of targets; Parker Washington out today,"G6 own, G9 price, context history"
+BOARD,Charlie Kolar,LAC,TB,rec_yards,9.5,-132,0.569,23.5,0.839,10.4,2.27,2.47,0.64,6/9,5/8,0.71,41.5,,Tre Harris back (absent 1/9),"G2 role, G4 alt"
+BOARD,Charlie Kolar,LAC,TB,rec_yards,14.5,140,0.417,23.5,0.68,10.4,2.27,1.62,0.64,6/9,5/8,0.71,41.5,,Tre Harris back (absent 1/9),"G2 role, G9 price"
+BOARD,Charlie Kolar,LAC,TB,rec_yards,19.5,225,0.308,23.5,0.525,10.4,2.27,1.21,0.64,5/9,4/8,0.71,41.5,,Tre Harris back (absent 1/9),"G2 role, G4 alt, G6 own, G9 price"
+BOARD,Charlie Kolar,LAC,TB,rec_yards,24.5,360,0.217,23.5,0.39,10.4,2.27,0.96,0.64,2/9,2/8,0.71,41.5,,Tre Harris back (absent 1/9),"G2 role, G4 alt, G6 own, G9 price"
+BOARD,Justin Herbert,LAC,TB,pass_yards,124.5,-750,0.882,198.2,0.948,184.3,1.08,1.59,0.98,9/10,9/10,0.57,41.5,questionable,,G8 injury
+BOARD,Justin Herbert,LAC,TB,pass_yards,199.5,128,0.439,198.2,0.455,184.3,1.08,0.99,0.98,4/10,4/10,0.57,41.5,questionable,,"G4 alt, G6 own, G8 injury, context history"
+BOARD,Justin Herbert,LAC,TB,pass_yards,224.5,225,0.308,198.2,0.275,184.3,1.08,0.88,0.98,2/10,2/10,0.57,41.5,questionable,,"G6 own, G8 injury, G9 price, no model edge, context history"
+BOARD,Ladd McConkey,LAC,TB,rec_yards,14.5,-900,0.9,40.7,0.942,42.0,0.97,2.81,0.59,7/8,6/7,0.71,41.5,,Tre Harris back (absent 1/8),context history
+BOARD,Omarion Hampton,LAC,TB,rec_yards,9.5,-114,0.533,13.1,0.555,11.1,1.19,1.38,0.49,3/11,2/10,0.29,41.5,,Tre Harris back (absent 1/11),"G2 role, G4 alt, G6 own, context history"
+BOARD,Omarion Hampton,LAC,TB,rec_yards,14.5,154,0.394,13.1,0.351,11.1,1.19,0.91,0.49,3/11,2/10,0.29,41.5,,Tre Harris back (absent 1/11),"G2 role, G6 own, G9 price, no model edge, context history"
+BOARD,Omarion Hampton,LAC,TB,receptions,1.5,-146,0.593,1.9,0.545,1.9,1.04,1.29,0.49,5/11,4/10,0.29,41.5,,Tre Harris back (absent 1/11),"G2 role, G6 own, no model edge, context history"
+BOARD,Omarion Hampton,LAC,TB,rush_yards,29.5,-1450,0.935,52.1,0.89,65.8,0.79,1.77,0.49,9/11,9/11,0.29,41.5,,,"no model edge, context history"
+BOARD,Quentin Johnston,LAC,TB,rec_yards,4.5,-440,0.815,29.0,0.986,19.5,1.49,6.45,0.79,10/10,9/9,0.71,41.5,,Tre Harris back (absent 1/10),PASS
+BOARD,Quentin Johnston,LAC,TB,rec_yards,19.5,-114,0.533,29.0,0.663,19.5,1.49,1.49,0.79,6/10,5/9,0.71,41.5,,Tre Harris back (absent 1/10),G4 alt
+BOARD,Quentin Johnston,LAC,TB,rec_yards,24.5,120,0.455,29.0,0.53,19.5,1.49,1.19,0.79,5/10,4/9,0.71,41.5,,Tre Harris back (absent 1/10),"G6 own, context history"
+BOARD,Quentin Johnston,LAC,TB,rec_yards,29.5,162,0.382,29.0,0.409,19.5,1.49,0.98,0.79,5/10,4/9,0.71,41.5,,Tre Harris back (absent 1/10),"G4 alt, G6 own, G9 price"
+BOARD,Caleb Douglas,MIA,DEN,rec_yards,9.5,-1400,0.933,42.0,0.982,37.5,1.12,4.42,0.81,8/8,8/8,0.29,36.5,,Malik Washington inactive,PASS
+BOARD,Caleb Douglas,MIA,DEN,rec_yards,14.5,-650,0.867,42.0,0.94,37.5,1.12,2.9,0.81,8/8,8/8,0.29,36.5,,Malik Washington inactive,PASS
+BOARD,Caleb Douglas,MIA,DEN,rec_yards,19.5,-400,0.8,42.0,0.872,37.5,1.12,2.15,0.81,7/8,7/8,0.29,36.5,,Malik Washington inactive,PASS
+BOARD,Caleb Douglas,MIA,DEN,rec_yards,24.5,-275,0.733,42.0,0.78,37.5,1.12,1.71,0.81,7/8,7/8,0.29,36.5,,Malik Washington inactive,PASS
+BOARD,Caleb Douglas,MIA,DEN,rec_yards,29.5,-198,0.664,42.0,0.679,37.5,1.12,1.42,0.81,7/8,7/8,0.29,36.5,,Malik Washington inactive,PASS
+BOARD,Caleb Douglas,MIA,DEN,rec_yards,39.5,-108,0.519,42.0,0.477,37.5,1.12,1.06,0.81,6/8,6/8,0.29,36.5,,Malik Washington inactive,"G4 alt, no model edge"
+BOARD,Caleb Douglas,MIA,DEN,rec_yards,49.5,148,0.403,42.0,0.312,37.5,1.12,0.85,0.81,4/8,4/8,0.29,36.5,,Malik Washington inactive,"G6 own, G9 price, no model edge"
+BOARD,Chris Bell,MIA,DEN,rec_yards,19.5,104,0.49,21.6,0.465,18.4,1.17,1.11,0.63,5/10,4/7,0.29,36.5,,Caleb Douglas back (absent 3/10); Malik Washington inactive,"G4 alt, G6 own, no model edge"
+BOARD,Chris Bell,MIA,DEN,rec_yards,24.5,158,0.388,21.6,0.338,18.4,1.17,0.88,0.63,4/10,3/7,0.29,36.5,,Caleb Douglas back (absent 3/10); Malik Washington inactive,"G6 own, G9 price, no model edge"
+BOARD,Greg Dulcich,MIA,DEN,rec_yards,4.5,-1400,0.933,32.7,0.993,22.9,1.42,7.26,0.66,9/10,7/8,0.29,36.5,none,Caleb Douglas back (absent 2/10); Malik Washington inactive,context history
+BOARD,Greg Dulcich,MIA,DEN,rec_yards,9.5,-490,0.831,32.7,0.948,22.9,1.42,3.44,0.66,9/10,7/8,0.29,36.5,none,Caleb Douglas back (absent 2/10); Malik Washington inactive,PASS
+BOARD,Greg Dulcich,MIA,DEN,rec_yards,24.5,104,0.49,32.7,0.618,22.9,1.42,1.33,0.66,5/10,3/8,0.29,36.5,none,Caleb Douglas back (absent 2/10); Malik Washington inactive,"G4 alt, G6 own, context history"
+BOARD,Greg Dulcich,MIA,DEN,rec_yards,29.5,158,0.388,32.7,0.496,22.9,1.42,1.11,0.66,5/10,3/8,0.29,36.5,none,Caleb Douglas back (absent 2/10); Malik Washington inactive,"G6 own, G9 price, context history"
+BOARD,Greg Dulcich,MIA,DEN,rec_yards,39.5,310,0.244,32.7,0.297,22.9,1.42,0.83,0.66,4/10,3/8,0.29,36.5,none,Caleb Douglas back (absent 2/10); Malik Washington inactive,"G4 alt, G6 own, G9 price"
+BOARD,Kyle McCord,MIA,DEN,pass_yards,149.5,124,0.446,195.3,0.815,139.8,1.4,1.31,1.0,2/3,2/3,0.7,36.5,,receivers out today held 24% of targets; Malik Washington inactive,"G4 alt, G6 own, context history"
+BOARD,Kyle McCord,MIA,DEN,pass_yards,174.5,235,0.299,195.3,0.633,139.8,1.4,1.12,1.0,2/3,2/3,0.7,36.5,,receivers out today held 24% of targets; Malik Washington inactive,"G6 own, G9 price, context history"
+BOARD,Kyle McCord,MIA,DEN,pass_yards,199.5,470,0.175,195.3,0.435,139.8,1.4,0.98,1.0,2/3,2/3,0.7,36.5,,receivers out today held 24% of targets; Malik Washington inactive,"G6 own, G9 price, context history"
+BOARD,Ollie Gordon II,MIA,DEN,rush_yards,24.5,-1100,0.917,45.2,0.854,50.5,0.9,1.85,0.63,9/10,9/10,0.62,36.5,none,De'Von Achane inactive,"no model edge, context history"
+BOARD,Ollie Gordon II,MIA,DEN,rush_yards,29.5,-550,0.846,45.2,0.764,50.5,0.9,1.53,0.63,9/10,9/10,0.62,36.5,none,De'Von Achane inactive,no model edge
+BOARD,Ollie Gordon II,MIA,DEN,rush_yards,39.5,-235,0.701,45.2,0.554,50.5,0.9,1.15,0.63,9/10,9/10,0.62,36.5,none,De'Von Achane inactive,no model edge
+BOARD,Jordan Addison,MIN,CAR,rec_yards,14.5,-1100,0.917,38.3,0.904,47.5,0.81,2.64,0.92,6/7,5/6,0.5,44.5,questionable,Justin Jefferson back (absent 1/7),"G8 injury, no model edge, context history"
+BOARD,Jordan Addison,MIN,CAR,rec_yards,19.5,-600,0.857,38.3,0.815,47.5,0.81,1.96,0.92,6/7,5/6,0.5,44.5,questionable,Justin Jefferson back (absent 1/7),"G8 injury, no model edge, context history"
+BOARD,Justin Jefferson,MIN,CAR,rec_yards,39.5,-1100,0.917,65.6,0.812,86.0,0.76,1.66,0.65,8/12,4/6,0.5,44.5,none,Jordan Addison back (absent 4/10); T.J. Hockenson back (absent 1/10),"no model edge, context history"
+BOARD,Kirk Cousins,MIN,CAR,pass_yards,149.5,-1600,0.941,254.2,0.968,238.2,1.07,1.7,0.98,12/12,3/3,0.35,44.5,,,context history
+BOARD,Kirk Cousins,MIN,CAR,pass_yards,174.5,-650,0.867,254.2,0.908,238.2,1.07,1.46,0.98,11/12,3/3,0.35,44.5,,,context history
+BOARD,Kirk Cousins,MIN,CAR,pass_yards,199.5,-310,0.756,254.2,0.803,238.2,1.07,1.27,0.98,10/12,2/3,0.35,44.5,,,context history
+BOARD,Kirk Cousins,MIN,CAR,pass_yards,249.5,118,0.459,254.2,0.497,238.2,1.07,1.02,0.98,4/12,0/3,0.35,44.5,,,"G4 alt, G6 own, context history"
+BOARD,Kirk Cousins,MIN,CAR,pass_yards,274.5,205,0.328,254.2,0.346,238.2,1.07,0.93,0.98,3/12,0/3,0.35,44.5,,,"G6 own, G9 price, context history"
+BOARD,Kirk Cousins,MIN,CAR,pass_yards,299.5,360,0.217,254.2,0.224,238.2,1.07,0.85,0.98,2/12,0/3,0.35,44.5,,,"G6 own, G9 price, context history"
+BOARD,T.J. Hockenson,MIN,CAR,rec_yards,14.5,-1800,0.947,35.8,0.885,47.6,0.75,2.47,0.66,8/10,5/6,0.5,44.5,,Jordan Addison back (absent 3/10); Justin Jefferson back (absent 1/10),"no model edge, context history"
+BOARD,T.J. Hockenson,MIN,CAR,rec_yards,19.5,-850,0.895,35.8,0.784,47.6,0.75,1.84,0.66,8/10,5/6,0.5,44.5,,Jordan Addison back (absent 3/10); Justin Jefferson back (absent 1/10),"no model edge, context history"
+BOARD,T.J. Hockenson,MIN,CAR,rec_yards,24.5,-500,0.833,35.8,0.67,47.6,0.75,1.46,0.66,8/10,5/6,0.5,44.5,,Jordan Addison back (absent 3/10); Justin Jefferson back (absent 1/10),"no model edge, context history"
+BOARD,DeMario Douglas,NE,BUF,rec_yards,4.5,-900,0.9,26.1,0.938,23.9,1.09,5.79,0.58,10/11,6/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),context history
+BOARD,DeMario Douglas,NE,BUF,rec_yards,9.5,-420,0.808,26.1,0.81,23.9,1.09,2.74,0.58,9/11,5/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),context history
+BOARD,DeMario Douglas,NE,BUF,rec_yards,14.5,-240,0.706,26.1,0.672,23.9,1.09,1.8,0.58,9/11,5/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),no model edge
+BOARD,DeMario Douglas,NE,BUF,rec_yards,24.5,-102,0.505,26.1,0.429,23.9,1.09,1.06,0.58,5/11,2/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),"G4 alt, G6 own, no model edge, context history"
+BOARD,DeMario Douglas,NE,BUF,rec_yards,29.5,138,0.42,26.1,0.336,23.9,1.09,0.88,0.58,5/11,2/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),"G6 own, G9 price, no model edge, context history"
+BOARD,Eli Raridon,NE,BUF,rec_yards,4.5,-670,0.87,26.8,0.955,19.5,1.38,5.97,0.57,9/10,5/6,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/10),context history
+BOARD,Eli Raridon,NE,BUF,rec_yards,19.5,-110,0.524,26.8,0.574,19.5,1.38,1.38,0.57,5/10,3/6,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/10),"G4 alt, G6 own, context history"
+BOARD,Eli Raridon,NE,BUF,rec_yards,24.5,136,0.424,26.8,0.456,19.5,1.38,1.1,0.57,5/10,3/6,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/10),"G6 own, G9 price"
+BOARD,Eli Raridon,NE,BUF,rec_yards,29.5,194,0.34,26.8,0.356,19.5,1.38,0.91,0.57,5/10,3/6,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/10),"G4 alt, G6 own, G9 price"
+BOARD,Hunter Henry,NE,BUF,rec_yards,4.5,-1450,0.935,31.0,0.986,27.5,1.13,6.89,0.63,11/11,7/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),PASS
+BOARD,Hunter Henry,NE,BUF,rec_yards,9.5,-600,0.857,31.0,0.92,27.5,1.13,3.26,0.63,10/11,6/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),context history
+BOARD,Hunter Henry,NE,BUF,rec_yards,14.5,-330,0.767,31.0,0.814,27.5,1.13,2.14,0.63,10/11,6/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),PASS
+BOARD,Hunter Henry,NE,BUF,rec_yards,19.5,-210,0.677,31.0,0.692,27.5,1.13,1.59,0.63,10/11,6/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),PASS
+BOARD,Hunter Henry,NE,BUF,rec_yards,24.5,-138,0.58,31.0,0.568,27.5,1.13,1.27,0.63,9/11,5/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),"G4 alt, no model edge"
+BOARD,Hunter Henry,NE,BUF,rec_yards,29.5,104,0.49,31.0,0.452,27.5,1.13,1.05,0.63,8/11,4/7,0.25,44.0,,A.J. Brown inactive; Mack Hollins back (absent 4/11),"G4 alt, no model edge"
+BOARD,Mack Hollins,NE,BUF,rec_yards,4.5,-1200,0.923,33.9,0.984,26.9,1.26,7.53,0.71,7/7,7/7,0.25,44.0,none,A.J. Brown inactive,PASS
+BOARD,Mack Hollins,NE,BUF,rec_yards,9.5,-470,0.825,33.9,0.924,26.9,1.26,3.57,0.71,7/7,7/7,0.25,44.0,none,A.J. Brown inactive,PASS
+BOARD,Mack Hollins,NE,BUF,rec_yards,14.5,-275,0.733,33.9,0.829,26.9,1.26,2.34,0.71,7/7,7/7,0.25,44.0,none,A.J. Brown inactive,PASS
+BOARD,Mack Hollins,NE,BUF,rec_yards,19.5,-178,0.64,33.9,0.717,26.9,1.26,1.74,0.71,6/7,6/7,0.25,44.0,none,A.J. Brown inactive,PASS
+BOARD,Mack Hollins,NE,BUF,rec_yards,24.5,-118,0.541,33.9,0.605,26.9,1.26,1.38,0.71,6/7,6/7,0.25,44.0,none,A.J. Brown inactive,G4 alt
+BOARD,Mack Hollins,NE,BUF,rec_yards,29.5,120,0.455,33.9,0.501,26.9,1.26,1.15,0.71,6/7,6/7,0.25,44.0,none,A.J. Brown inactive,G4 alt
+BOARD,Mack Hollins,NE,BUF,rec_yards,39.5,220,0.312,33.9,0.325,26.9,1.26,0.86,0.71,4/7,4/7,0.25,44.0,none,A.J. Brown inactive,"G6 own, G9 price"
+BOARD,Tommy DeVito,NE,BUF,pass_yards,174.5,106,0.485,214.6,0.768,168.7,1.27,1.23,0.54,1/4,1/4,0.48,44.0,,receivers out today held 27% of targets; A.J. Brown inactive,"G4 alt, G6 own, context history"
+BOARD,Tommy DeVito,NE,BUF,pass_yards,199.5,198,0.336,214.6,0.584,168.7,1.27,1.08,0.54,0/4,0/4,0.48,44.0,,receivers out today held 27% of targets; A.J. Brown inactive,"G6 own, G9 price, context history"
+BOARD,Tommy DeVito,NE,BUF,pass_yards,224.5,370,0.213,214.6,0.395,168.7,1.27,0.96,0.54,0/4,0/4,0.48,44.0,,receivers out today held 27% of targets; A.J. Brown inactive,"G6 own, G9 price, context history"
+BOARD,Chris Olave,NO,GB,rec_yards,24.5,-1450,0.935,59.5,0.948,65.4,0.91,2.43,0.83,11/11,4/4,0.12,43.5,,Jordyn Tyson back (absent 7/11),"G7 matchup, context history"
+BOARD,Chris Olave,NO,GB,rec_yards,29.5,-900,0.9,59.5,0.903,65.4,0.91,2.02,0.83,11/11,4/4,0.12,43.5,,Jordyn Tyson back (absent 7/11),"G7 matchup, context history"
+BOARD,Chris Olave,NO,GB,rec_yards,39.5,-420,0.808,59.5,0.768,65.4,0.91,1.51,0.83,10/11,3/4,0.12,43.5,,Jordyn Tyson back (absent 7/11),"G7 matchup, no model edge, context history"
+BOARD,Devaughn Vele,NO,GB,rec_yards,4.5,-1400,0.933,28.9,0.983,25.0,1.15,6.42,0.91,11/11,4/4,0.12,43.5,,Jordyn Tyson back (absent 7/11),"G7 matchup, context history"
+BOARD,Devaughn Vele,NO,GB,rec_yards,9.5,-500,0.833,28.9,0.907,25.0,1.15,3.04,0.91,11/11,4/4,0.12,43.5,,Jordyn Tyson back (absent 7/11),"G7 matchup, context history"
+BOARD,Devaughn Vele,NO,GB,rec_yards,14.5,-280,0.737,28.9,0.789,25.0,1.15,1.99,0.91,10/11,3/4,0.12,43.5,,Jordyn Tyson back (absent 7/11),"G7 matchup, context history"
+BOARD,Devaughn Vele,NO,GB,rec_yards,24.5,-114,0.533,28.9,0.523,25.0,1.15,1.18,0.91,9/11,2/4,0.12,43.5,,Jordyn Tyson back (absent 7/11),"G4 alt, G7 matchup, no model edge, context history"
+BOARD,Devaughn Vele,NO,GB,rec_yards,29.5,128,0.439,28.9,0.405,25.0,1.15,0.98,0.91,7/11,1/4,0.12,43.5,,Jordyn Tyson back (absent 7/11),"G7 matchup, no model edge, context history"
+BOARD,Noah Fant,NO,GB,rec_yards,9.5,126,0.442,17.1,0.711,6.4,2.67,1.8,0.55,5/10,2/4,0.12,43.5,none,Jordyn Tyson back (absent 6/10),"G2 role, G6 own, G7 matchup, context history"
+BOARD,Noah Fant,NO,GB,rec_yards,14.5,220,0.312,17.1,0.505,6.4,2.67,1.18,0.55,3/10,1/4,0.12,43.5,none,Jordyn Tyson back (absent 6/10),"G2 role, G4 alt, G6 own, G7 matchup, G9 price, context history"
+BOARD,Noah Fant,NO,GB,rec_yards,19.5,350,0.222,17.1,0.339,6.4,2.67,0.88,0.55,2/10,0/4,0.12,43.5,none,Jordyn Tyson back (absent 6/10),"G2 role, G4 alt, G6 own, G7 matchup, G9 price, context history"
+BOARD,Spencer Rattler,NO,GB,pass_yards,199.5,-128,0.561,211.2,0.562,201.9,1.05,1.06,0.07,0/1,0/1,0.17,43.5,,,"G1 snaps, G4 alt, G6 own, G7 matchup, context history"
+BOARD,Spencer Rattler,NO,GB,pass_yards,224.5,152,0.397,211.2,0.367,201.9,1.05,0.94,0.07,0/1,0/1,0.17,43.5,,,"G1 snaps, G4 alt, G6 own, G7 matchup, G9 price, no model edge, context history"
+BOARD,Spencer Rattler,NO,GB,pass_yards,249.5,270,0.27,211.2,0.212,201.9,1.05,0.85,0.07,0/1,0/1,0.17,43.5,,,"G1 snaps, G6 own, G7 matchup, G9 price, no model edge, context history"
+BOARD,Isaiah Likely,NYG,SF,rec_yards,19.5,-1000,0.909,44.3,0.91,50.3,0.88,2.27,0.77,9/11,9/11,0.46,46.5,,,context history
+BOARD,Isaiah Likely,NYG,SF,rec_yards,24.5,-600,0.857,44.3,0.832,50.3,0.88,1.81,0.77,9/11,9/11,0.46,46.5,,,"no model edge, context history"
+BOARD,Isaiah Likely,NYG,SF,rec_yards,29.5,-420,0.808,44.3,0.737,50.3,0.88,1.5,0.77,9/11,9/11,0.46,46.5,,,no model edge
+BOARD,J.J. McCarthy,NYG,SF,pass_yards,224.5,-112,0.528,234.7,0.538,225.0,1.04,1.05,0.71,4/7,4/7,0.52,46.5,,,"G4 alt, G6 own"
+BOARD,J.J. McCarthy,NYG,SF,pass_yards,249.5,164,0.379,234.7,0.372,225.0,1.04,0.94,0.71,3/7,3/7,0.52,46.5,,,"G4 alt, G6 own, G9 price, no model edge"
+BOARD,J.J. McCarthy,NYG,SF,pass_yards,274.5,280,0.263,234.7,0.236,225.0,1.04,0.85,0.71,1/7,1/7,0.52,46.5,,,"G6 own, G9 price, no model edge, context history"
+BOARD,Darius Cooper,PHI,ARI,rec_yards,4.5,-750,0.882,24.3,0.951,24.5,0.99,5.4,0.69,9/11,4/6,0.54,38.0,,DeVonta Smith back (absent 5/11); Dontayvion Wicks inactive,context history
+BOARD,DeVonta Smith,PHI,ARI,rec_yards,29.5,-1200,0.923,74.9,0.962,73.5,1.02,2.54,0.84,6/6,6/6,0.54,38.0,questionable,Dontayvion Wicks inactive,G8 injury
+BOARD,DeVonta Smith,PHI,ARI,rec_yards,39.5,-550,0.846,74.9,0.891,73.5,1.02,1.9,0.84,6/6,6/6,0.54,38.0,questionable,Dontayvion Wicks inactive,G8 injury
+BOARD,DeVonta Smith,PHI,ARI,rec_yards,49.5,-310,0.756,74.9,0.783,73.5,1.02,1.51,0.84,5/6,5/6,0.54,38.0,questionable,Dontayvion Wicks inactive,G8 injury
+BOARD,DeVonta Smith,PHI,ARI,rec_yards,69.5,-128,0.561,74.9,0.512,73.5,1.02,1.08,0.84,3/6,3/6,0.54,38.0,questionable,Dontayvion Wicks inactive,"G4 alt, G6 own, G8 injury, no model edge, context history"
+BOARD,DeVonta Smith,PHI,ARI,rec_yards,79.5,118,0.459,74.9,0.386,73.5,1.02,0.94,0.84,2/6,2/6,0.54,38.0,questionable,Dontayvion Wicks inactive,"G4 alt, G6 own, G8 injury, no model edge, context history"
+BOARD,DeVonta Smith,PHI,ARI,rec_yards,89.5,172,0.368,74.9,0.281,73.5,1.02,0.84,0.84,2/6,2/6,0.54,38.0,questionable,Dontayvion Wicks inactive,"G6 own, G8 injury, G9 price, no model edge, context history"
+BOARD,Makai Lemon,PHI,ARI,rec_yards,9.5,-1450,0.935,32.7,0.943,37.3,0.88,3.44,0.8,9/11,4/6,0.54,38.0,,DeVonta Smith back (absent 5/11); Dontayvion Wicks inactive,context history
+BOARD,DK Metcalf,PIT,HOU,rec_yards,29.5,-112,0.528,40.0,0.647,31.2,1.28,1.36,0.89,7/11,7/11,0.88,36.5,none,,G4 alt
+BOARD,DK Metcalf,PIT,HOU,rec_yards,39.5,158,0.388,40.0,0.441,31.2,1.28,1.01,0.89,5/11,5/11,0.88,36.5,none,,"G6 own, G9 price"
+BOARD,DK Metcalf,PIT,HOU,rec_yards,49.5,250,0.286,40.0,0.278,31.2,1.28,0.81,0.89,4/11,4/11,0.88,36.5,none,,"G4 alt, G6 own, G9 price, no model edge"
+BOARD,Darnell Washington,PIT,HOU,rec_yards,14.5,-102,0.505,22.2,0.61,12.1,1.84,1.53,0.64,6/10,6/10,0.88,36.5,none,,G2 role
+BOARD,Darnell Washington,PIT,HOU,rec_yards,19.5,152,0.397,22.2,0.467,12.1,1.84,1.14,0.64,5/10,5/10,0.88,36.5,none,,"G2 role, G4 alt, G6 own, G9 price"
+BOARD,Darnell Washington,PIT,HOU,rec_yards,24.5,225,0.308,22.2,0.352,12.1,1.84,0.91,0.64,4/10,4/10,0.88,36.5,none,,"G2 role, G4 alt, G6 own, G9 price"
+BOARD,Jaylen Warren,PIT,HOU,rec_yards,14.5,-130,0.565,16.8,0.47,15.4,1.09,1.16,0.68,8/11,8/11,0.25,36.5,none,,"G2 role, G4 alt, no model edge"
+BOARD,Jaylen Warren,PIT,HOU,rec_yards,19.5,128,0.439,16.8,0.323,15.4,1.09,0.86,0.68,8/11,8/11,0.25,36.5,none,,"G2 role, no model edge"
+BOARD,Mason Rudolph,PIT,HOU,pass_yards,174.5,136,0.424,197.3,0.654,158.8,1.24,1.13,0.26,0/4,0/4,0.91,36.5,,,"G1 snaps, G4 alt, G6 own, G9 price, context history"
+BOARD,Mason Rudolph,PIT,HOU,pass_yards,199.5,255,0.282,197.3,0.449,158.8,1.24,0.99,0.26,0/4,0/4,0.91,36.5,,,"G1 snaps, G6 own, G9 price, context history"
+BOARD,Mason Rudolph,PIT,HOU,pass_yards,224.5,450,0.182,197.3,0.268,158.8,1.24,0.88,0.26,0/4,0/4,0.91,36.5,,,"G1 snaps, G6 own, G9 price, context history"
+BOARD,Pat Freiermuth,PIT,HOU,rec_yards,4.5,-450,0.818,21.3,0.936,15.6,1.36,4.73,0.64,10/11,10/11,0.88,36.5,questionable,,"G2 role, G8 injury"
+BOARD,Pat Freiermuth,PIT,HOU,rec_yards,9.5,-225,0.692,21.3,0.78,15.6,1.36,2.24,0.64,10/11,10/11,0.88,36.5,questionable,,"G2 role, G8 injury"
+BOARD,Pat Freiermuth,PIT,HOU,rec_yards,14.5,-125,0.556,21.3,0.608,15.6,1.36,1.47,0.64,9/11,9/11,0.88,36.5,questionable,,"G2 role, G4 alt, G8 injury"
+BOARD,Pat Freiermuth,PIT,HOU,rec_yards,19.5,128,0.439,21.3,0.454,15.6,1.36,1.09,0.64,8/11,8/11,0.88,36.5,questionable,,"G2 role, G8 injury"
+BOARD,Pat Freiermuth,PIT,HOU,rec_yards,24.5,194,0.34,21.3,0.33,15.6,1.36,0.87,0.64,7/11,7/11,0.88,36.5,questionable,,"G2 role, G4 alt, G8 injury, G9 price, no model edge"
+BOARD,Brock Purdy,SF,NYG,pass_yards,174.5,-900,0.9,251.0,0.906,257.6,0.97,1.44,0.97,10/10,10/10,0.09,46.5,none,,G7 matchup
+BOARD,Brock Purdy,SF,NYG,pass_yards,199.5,-420,0.808,251.0,0.794,257.6,0.97,1.26,0.97,9/10,9/10,0.09,46.5,none,,"G7 matchup, no model edge"
+BOARD,Brock Purdy,SF,NYG,pass_yards,249.5,-114,0.533,251.0,0.476,257.6,0.97,1.01,0.97,6/10,6/10,0.09,46.5,none,,"G4 alt, G7 matchup, no model edge"
+BOARD,Brock Purdy,SF,NYG,pass_yards,274.5,154,0.394,251.0,0.324,257.6,0.97,0.91,0.97,4/10,4/10,0.09,46.5,none,,"G4 alt, G6 own, G7 matchup, G9 price, no model edge"
+BOARD,Brock Purdy,SF,NYG,pass_yards,299.5,260,0.278,251.0,0.205,257.6,0.97,0.84,0.97,1/10,1/10,0.09,46.5,none,,"G6 own, G7 matchup, G9 price, no model edge, context history"
+BOARD,Christian McCaffrey,SF,NYG,rec_yards,9.5,-1100,0.917,26.6,0.899,35.1,0.76,2.8,0.69,11/11,8/8,0.21,46.5,none,Mike Evans back (absent 3/11),"G7 matchup, no model edge"
+BOARD,Christian McCaffrey,SF,NYG,rec_yards,14.5,-500,0.833,26.6,0.765,35.1,0.76,1.83,0.69,10/11,7/8,0.21,46.5,none,Mike Evans back (absent 3/11),"G7 matchup, no model edge"
+BOARD,Christian McCaffrey,SF,NYG,receptions,1.5,-1600,0.941,2.9,0.789,4.1,0.7,1.94,0.69,11/11,8/8,0.21,46.5,none,Mike Evans back (absent 3/11),"G7 matchup, no model edge"
+BOARD,Christian McCaffrey,SF,NYG,rush_yards,29.5,-1400,0.933,50.0,0.849,65.8,0.76,1.7,0.69,10/11,10/11,0.46,46.5,none,,"no model edge, context history"
+BOARD,Christian McCaffrey,SF,NYG,rush_yards,39.5,-470,0.825,50.0,0.659,65.8,0.76,1.27,0.69,9/11,9/11,0.46,46.5,none,,"no model edge, context history"
+BOARD,George Kittle,SF,NYG,rec_yards,19.5,-1100,0.917,49.0,0.929,53.1,0.92,2.51,0.8,10/11,7/8,0.08,46.5,,Mike Evans back (absent 3/11),"G7 matchup, context history"
+BOARD,George Kittle,SF,NYG,rec_yards,24.5,-600,0.857,49.0,0.866,53.1,0.92,2.0,0.8,9/11,6/8,0.08,46.5,,Mike Evans back (absent 3/11),"G7 matchup, context history"
+BOARD,George Kittle,SF,NYG,rec_yards,29.5,-420,0.808,49.0,0.785,53.1,0.92,1.66,0.8,9/11,6/8,0.08,46.5,,Mike Evans back (absent 3/11),"G7 matchup, no model edge, context history"
+BOARD,Keenan Allen,SF,NYG,rec_yards,9.5,-800,0.889,27.9,0.876,31.7,0.88,2.94,0.57,10/11,2/2,0.08,46.5,none,Mike Evans back (absent 1/3),"G7 matchup, no model edge, context history"
+BOARD,Keenan Allen,SF,NYG,rec_yards,14.5,-440,0.815,27.9,0.747,31.7,0.88,1.92,0.57,9/11,1/2,0.08,46.5,none,Mike Evans back (absent 1/3),"G7 matchup, no model edge, context history"
+BOARD,Keenan Allen,SF,NYG,rec_yards,19.5,-275,0.733,27.9,0.614,31.7,0.88,1.43,0.57,9/11,1/2,0.08,46.5,none,Mike Evans back (absent 1/3),"G7 matchup, no model edge, context history"
+BOARD,Keenan Allen,SF,NYG,rec_yards,24.5,-188,0.653,27.9,0.489,31.7,0.88,1.14,0.57,9/11,1/2,0.08,46.5,none,Mike Evans back (absent 1/3),"G7 matchup, no model edge, context history"
+BOARD,Mike Evans,SF,NYG,rec_yards,19.5,-1600,0.941,45.5,0.898,61.4,0.74,2.33,0.54,8/8,8/8,0.08,46.5,questionable,,"G7 matchup, G8 injury, no model edge"
+BOARD,Mike Evans,SF,NYG,rec_yards,24.5,-900,0.9,45.5,0.818,61.4,0.74,1.86,0.54,8/8,8/8,0.08,46.5,questionable,,"G7 matchup, G8 injury, no model edge"
+BOARD,Mike Evans,SF,NYG,rec_yards,29.5,-600,0.857,45.5,0.728,61.4,0.74,1.54,0.54,8/8,8/8,0.08,46.5,questionable,,"G7 matchup, G8 injury, no model edge"
+BOARD,Baker Mayfield,TB,LAC,pass_yards,199.5,104,0.49,204.7,0.507,194.3,1.05,1.03,0.98,4/8,4/8,0.26,41.5,,,"G4 alt, G6 own"
+BOARD,Baker Mayfield,TB,LAC,pass_yards,224.5,198,0.336,204.7,0.321,194.3,1.05,0.91,0.98,2/8,2/8,0.26,41.5,,,"G6 own, G9 price, no model edge, context history"
+BOARD,Baker Mayfield,TB,LAC,pass_yards,249.5,360,0.217,204.7,0.181,194.3,1.05,0.82,0.98,1/8,1/8,0.26,41.5,,,"G6 own, G9 price, no model edge, context history"
+BOARD,Cade Otton,TB,LAC,rec_yards,24.5,-114,0.533,32.4,0.637,25.6,1.26,1.32,0.94,7/10,7/9,0.62,41.5,none,Emeka Egbuka back (absent 1/10),G4 alt
+BOARD,Cade Otton,TB,LAC,rec_yards,29.5,128,0.439,32.4,0.501,25.6,1.26,1.1,0.94,4/10,4/9,0.62,41.5,none,Emeka Egbuka back (absent 1/10),G6 own
+BOARD,Cade Otton,TB,LAC,rec_yards,39.5,240,0.294,32.4,0.282,25.6,1.26,0.82,0.94,2/10,2/9,0.62,41.5,none,Emeka Egbuka back (absent 1/10),"G4 alt, G6 own, G9 price, no model edge, context history"
+BOARD,Emeka Egbuka,TB,LAC,rec_yards,14.5,-1000,0.909,41.9,0.955,43.5,0.96,2.89,0.84,8/9,8/9,0.62,41.5,,,context history
+BOARD,Emeka Egbuka,TB,LAC,rec_yards,39.5,-130,0.565,41.9,0.483,43.5,0.96,1.06,0.84,4/9,4/9,0.62,41.5,,,"G4 alt, G6 own, no model edge, context history"
+BOARD,Emeka Egbuka,TB,LAC,rec_yards,49.5,134,0.427,41.9,0.304,43.5,0.96,0.85,0.84,3/9,3/9,0.62,41.5,,,"G4 alt, G6 own, G9 price, no model edge, context history"
+BOARD,Cam Ward,TEN,WAS,pass_yards,99.5,-1400,0.933,222.5,0.997,179.5,1.24,2.24,1.0,11/11,11/11,0.96,42.5,,receivers out today held 24% of targets; Wan'Dale Robinson inactive,PASS
+BOARD,Cam Ward,TEN,WAS,pass_yards,124.5,-500,0.833,222.5,0.98,179.5,1.24,1.79,1.0,10/11,10/11,0.96,42.5,,receivers out today held 24% of targets; Wan'Dale Robinson inactive,PASS
+BOARD,Cam Ward,TEN,WAS,pass_yards,149.5,-250,0.714,222.5,0.922,179.5,1.24,1.49,1.0,9/11,9/11,0.96,42.5,,receivers out today held 24% of targets; Wan'Dale Robinson inactive,PASS
+BOARD,Cam Ward,TEN,WAS,pass_yards,174.5,-130,0.565,222.5,0.803,179.5,1.24,1.27,1.0,8/11,8/11,0.96,42.5,,receivers out today held 24% of targets; Wan'Dale Robinson inactive,G4 alt
+BOARD,Cam Ward,TEN,WAS,pass_yards,199.5,148,0.403,222.5,0.634,179.5,1.24,1.12,1.0,5/11,5/11,0.96,42.5,,receivers out today held 24% of targets; Wan'Dale Robinson inactive,"G4 alt, G6 own, G9 price"
+BOARD,Cam Ward,TEN,WAS,pass_yards,224.5,265,0.274,222.5,0.451,179.5,1.24,0.99,1.0,4/11,4/11,0.96,42.5,,receivers out today held 24% of targets; Wan'Dale Robinson inactive,"G6 own, G9 price"
+BOARD,Cam Ward,TEN,WAS,pass_yards,249.5,450,0.182,222.5,0.288,179.5,1.24,0.89,1.0,2/11,2/11,0.96,42.5,,receivers out today held 24% of targets; Wan'Dale Robinson inactive,"G6 own, G9 price"
+BOARD,Gunnar Helm,TEN,WAS,rec_yards,4.5,-750,0.882,26.6,0.984,21.0,1.27,5.92,0.77,9/10,7/8,0.83,42.5,,Carnell Tate back (absent 2/10); Wan'Dale Robinson inactive,context history
+BOARD,Gunnar Helm,TEN,WAS,rec_yards,19.5,-112,0.528,26.6,0.623,21.0,1.27,1.37,0.77,5/10,3/8,0.83,42.5,,Carnell Tate back (absent 2/10); Wan'Dale Robinson inactive,"G4 alt, G6 own, context history"
+BOARD,Gunnar Helm,TEN,WAS,rec_yards,24.5,140,0.417,26.6,0.477,21.0,1.27,1.09,0.77,3/10,2/8,0.83,42.5,,Carnell Tate back (absent 2/10); Wan'Dale Robinson inactive,"G6 own, G9 price, context history"
+BOARD,Gunnar Helm,TEN,WAS,rec_yards,29.5,200,0.333,26.6,0.352,21.0,1.27,0.9,0.77,1/10,0/8,0.83,42.5,,Carnell Tate back (absent 2/10); Wan'Dale Robinson inactive,"G6 own, G9 price, context history"
+BOARD,Tony Pollard,TEN,WAS,rush_yards,39.5,-900,0.9,73.9,0.925,81.4,0.91,1.87,0.67,9/11,9/11,0.25,42.5,none,,context history
+BOARD,Jayden Daniels,WAS,TEN,pass_yards,99.5,-1800,0.947,241.5,0.999,190.5,1.27,2.43,0.94,8/9,0/0,1.0,42.5,none,receivers out today held 41% of targets; Antonio Williams out today; Terry McLaurin inactive,context history
+BOARD,Jayden Daniels,WAS,TEN,pass_yards,124.5,-670,0.87,241.5,0.991,190.5,1.27,1.94,0.94,8/9,0/0,1.0,42.5,none,receivers out today held 41% of targets; Antonio Williams out today; Terry McLaurin inactive,context history
+BOARD,Jayden Daniels,WAS,TEN,pass_yards,149.5,-310,0.756,241.5,0.957,190.5,1.27,1.62,0.94,8/9,0/0,1.0,42.5,none,receivers out today held 41% of targets; Antonio Williams out today; Terry McLaurin inactive,context history
+BOARD,Jayden Daniels,WAS,TEN,pass_yards,199.5,116,0.463,241.5,0.744,190.5,1.27,1.21,0.94,5/9,0/0,1.0,42.5,none,receivers out today held 41% of targets; Antonio Williams out today; Terry McLaurin inactive,"G4 alt, G6 own, context history"
+BOARD,Jayden Daniels,WAS,TEN,pass_yards,224.5,210,0.323,241.5,0.579,190.5,1.27,1.08,0.94,4/9,0/0,1.0,42.5,none,receivers out today held 41% of targets; Antonio Williams out today; Terry McLaurin inactive,"G6 own, G9 price, context history"
+BOARD,Jayden Daniels,WAS,TEN,pass_yards,249.5,370,0.213,241.5,0.413,190.5,1.27,0.97,0.94,3/9,0/0,1.0,42.5,none,receivers out today held 41% of targets; Antonio Williams out today; Terry McLaurin inactive,"G6 own, G9 price, context history"
+BOARD,Stefon Diggs,WAS,TEN,rec_yards,14.5,-1400,0.933,45.7,0.96,47.3,0.97,3.15,0.61,10/10,8/8,1.0,42.5,none,Antonio Williams out today; Chig Okonkwo back (absent 2/10); Terry McLaurin inactive,PASS
+BOARD,Stefon Diggs,WAS,TEN,rec_yards,19.5,-700,0.875,45.7,0.906,47.3,0.97,2.34,0.61,10/10,8/8,1.0,42.5,none,Antonio Williams out today; Chig Okonkwo back (absent 2/10); Terry McLaurin inactive,PASS
+BOARD,Stefon Diggs,WAS,TEN,rec_yards,24.5,-450,0.818,45.7,0.83,47.3,0.97,1.86,0.61,10/10,8/8,1.0,42.5,none,Antonio Williams out today; Chig Okonkwo back (absent 2/10); Terry McLaurin inactive,PASS
+BOARD,Stefon Diggs,WAS,TEN,rec_yards,29.5,-310,0.756,45.7,0.738,47.3,0.97,1.55,0.61,10/10,8/8,1.0,42.5,none,Antonio Williams out today; Chig Okonkwo back (absent 2/10); Terry McLaurin inactive,no model edge
+BOARD,Treylon Burks,WAS,TEN,rec_yards,4.5,-750,0.882,26.2,0.956,24.4,1.08,5.83,0.57,8/9,6/6,1.0,42.5,none,Antonio Williams out today; Chig Okonkwo back (absent 2/9); Stefon Diggs back (absent 1/9); Terry McLaurin inactive,PASS
+BOARD,Treylon Burks,WAS,TEN,rec_yards,9.5,-360,0.783,26.2,0.841,24.4,1.08,2.76,0.57,8/9,6/6,1.0,42.5,none,Antonio Williams out today; Chig Okonkwo back (absent 2/9); Stefon Diggs back (absent 1/9); Terry McLaurin inactive,PASS
+BOARD,Treylon Burks,WAS,TEN,rec_yards,24.5,-106,0.515,26.2,0.442,24.4,1.08,1.07,0.57,6/9,5/6,1.0,42.5,none,Antonio Williams out today; Chig Okonkwo back (absent 2/9); Stefon Diggs back (absent 1/9); Terry McLaurin inactive,"G4 alt, no model edge"
+BOARD,Treylon Burks,WAS,TEN,rec_yards,29.5,130,0.435,26.2,0.341,24.4,1.08,0.89,0.57,4/9,4/6,1.0,42.5,none,Antonio Williams out today; Chig Okonkwo back (absent 2/9); Stefon Diggs back (absent 1/9); Terry McLaurin inactive,"G6 own, no model edge"
+BOARD,Chris Godwin,,LAC,rec_yards,4.5,-1100,0.917,31.2,0.991,22.3,1.4,6.93,0.84,10/11,0/0,0.62,41.5,,,context history
+BOARD,Chris Godwin,,LAC,rec_yards,9.5,-420,0.808,31.2,0.937,22.3,1.4,3.28,0.84,10/11,0/0,0.62,41.5,,,context history

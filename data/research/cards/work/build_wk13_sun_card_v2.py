@@ -20,7 +20,8 @@ R = {  # football reasons (rule 24), one per player-market; the number is filled
     ("Trey McBride", "rec_yards"): (
         "Arizona starts its fifth QB, Kedon Slovis, in his first NFL start. A first-start QB throws short, and "
         "McBride (6-yard average depth, 30-36% of Arizona's targets) is the short option. He has cleared 30 in "
-        "all 12 games this season with four different QBs, 40 in 10 of 12. Indoors.",
+        "all 12 games this season with four different QBs, 40 in 10 of 12. Philadelphia's defense faces 66 "
+        "plays a game, the most of any defense on the card. Indoors.",
         "The comparable game is Carson Beck's first start (week 10): 5 targets, 37 yards, a 28-point loss. That still clears 30 and misses 40, which is why 30+ is on SAFE and 40+ only on Medium. Kendrick Bourne and Michael Wilson are inactive, so fewer receivers compete for Slovis's throws."),
     ("James Cook", "rush_yards"): (
         "Buffalo is a 9.5-point favorite in a dry, calm game; New England starts backup Tommy DeVito (Maye out). "
@@ -42,9 +43,9 @@ R = {  # football reasons (rule 24), one per player-market; the number is filled
         "Both misses (52, 46) came in losses in weeks 2 and 4; he has cleared 70 in all 7 games since, and backup Isiah Pacheco is out."),
     ("Bijan Robinson", "rush_yards"): (
         "Bijan has cleared 60 in all 11 games on 16-27 carries (77% of Atlanta's carries over the last three); "
-        "even in losses by 8+ he averages 75. Penix (back) is a game-time decision; if Tua Tagovailoa starts, "
-        "Atlanta leans on the run.",
-        "Detroit's run defense ranks among the toughest on lead backs (information: not shown to predict). He still cleared 60 in all five Atlanta losses by 8+ (72, 76, 100, 71, 151) and with Cooper Rush at QB (83, 72)."),
+        "even in losses by 8+ he averages 75. Penix (back, MRI) is a game-time call; backup "
+        "Andy Dalton would lean on the run.",
+        "Detroit's run defense is among the toughest (information only). He still cleared 60 in all five losses by 8+ (72, 76, 100, 71, 151) and with a backup QB (83, 72)."),
     ("Khalil Shakir", "rec_yards"): (
         "Buffalo's WR2 (22% of targets over the last three) works the short middle (6-yard depth). Cleared 25 in "
         "10 of 11 and 30 in 9 of 11 (64, 58, 26, 101, 33 in the last five). Dry, calm weather.",
@@ -82,9 +83,9 @@ R = {  # football reasons (rule 24), one per player-market; the number is filled
         "His snaps were 51% and 64% in the last two games."),
     ("Ollie Gordon II", "rush_yards"): (
         "Miami's lead back since week 3 (72-84% of snaps, 69% of carries over the last three). He cleared 40 in "
-        "all 9 games since taking the job, including every loss by 10 or more (41, 55, 69, 65): Miami keeps "
-        "handing it to him even while trailing. Denver is calm (3 mph wind); weather does not move rushing yards.",
-        "Week 2 (7 yards) was before he had the job (19% of snaps). A 16.5-point spread can still mean a short day."),
+        "all 9 games since taking the job, including every loss by 10 or more (41, 55, 69, 65). Under McCord, "
+        "Miami keeps the same 64% pass / 36% run mix even when down 10+, and Denver faces 65 plays a game. Denver is calm (3 mph wind); weather does not move rushing yards.",
+        "Week 2 (7 yards) came before he had the job (19% of snaps)."),
     ("Tetairoa McMillan", "rec_yards"): (
         "Carolina's WR1 (25% of targets) in a dome. Minnesota blitzes on 72% of dropbacks, the most in the league, "
         "which forces quick throws to the top receiver. Cleared 40 in 9 of 11, and even in Carolina's two blowout "

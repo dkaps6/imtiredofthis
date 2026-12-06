@@ -160,6 +160,15 @@ def main() -> int:
     ij = nfl.load_injuries(seasons=[a.season]).to_pandas(); ij = ij[ij.week == a.week]
     status = ij.set_index("full_name").report_status.astype(str).str.lower().to_dict()
     inj_out = {p for p, s in status.items() if s in OUT_STATES}
+    # A player back from IR is still "RES" on this week's roster until he is activated the day before
+    # the game (Romeo Doubs, NE week 13), so the roster alone called him inactive and his teammates'
+    # history looked untouched. On this week's report, practicing, not Out/Doubtful = expected to play.
+    back = ij[ij.practice_status.astype(str).str.contains("Participation")
+              & ~ij.report_status.astype(str).str.lower().isin(OUT_STATES)]
+    res = ro[ro.status == "RES"].drop_duplicates("full_name").set_index("full_name").team.to_dict()
+    for p_, t_ in zip(back.full_name, back.team):
+        if p_ not in team_now and res.get(p_) == NFL_TEAM.get(t_, t_):
+            team_now[p_] = res[p_]
     env = {}
     if a.game_odds:
         g = pd.read_csv(a.game_odds)

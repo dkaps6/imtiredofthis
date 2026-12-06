@@ -29,7 +29,7 @@ STATE = {  # player -> anomaly-gate labelling of his season (what counts as his 
     "Jameson Williams": "All 11 HEALTHY_FULL (78-99% snaps). Under 40: wk2 33 on 4 targets, wk9 31 on 2 targets. Detroit wins by 10+: 47, 31, 50, 93.",
     "Caleb Douglas": "Weeks 3-5 DNP_INACTIVE (ankle, Out), week 6 bye; HEALTHY_FULL since week 7 (68-86% snaps): 70, 43, 70, 71, 30, 49. Week 2 miss (19 on 3 targets) was with Willis. McCord starts: 8, 10, 9 targets. Malik Washington (WR2) inactive.",
     "Jahmyr Gibbs": "All 11 HEALTHY_FULL (68-90% snaps). Misses wk2 52 (16 carries, lost by 10) and wk4 46 (15 carries, lost by 6); 7 of 7 since week 5. Backup Isiah Pacheco is Out today.",
-    "Bijan Robinson": "All 11 HEALTHY_FULL (51-82% snaps). Over 60 in all 11: with Cooper Rush at QB (83, 72) and in all five losses by 8+ (72, 76, 100, 71, 151). Under 70: wk6 61 on 9 carries, wk7 63 on 20.",
+    "Bijan Robinson": "All 11 HEALTHY_FULL (51-82% snaps). Over 60 in all 11: with Cooper Rush at QB (83, 72) and in all five losses by 8+ (72, 76, 100, 71, 151). Under 70: wk6 61 on 9 carries, wk7 63 on 20. Today's backup QB if Penix (MRI) sits: Andy Dalton (Tua Tagovailoa cut week 12).",
     "Khalil Shakir": "All 11 HEALTHY_FULL (49-81% snaps, a rotation WR2). Miss at 25: wk3 6 on 3 targets. With DJ Moore playing: 8 of 9 over 25, 7 of 9 over 30. Buffalo wins by 17+: 64, 58, 26, 101.",
     "Rome Odunze": "All 11 HEALTHY_FULL except wk1 (48% snaps, Questionable/limited: still 52). Over 30 in all 11 with three QBs. Colston Loveland (CHI TE) Out today.",
     "Nico Collins": "Week 7 INJURY_LIMITED (limited practice wks 5-7; 6 yds on 5 targets) excluded as evidence. Missed wks 2-3 and 8. HEALTHY_FULL since week 9 with snaps rising 73-91%: 55, 94, 58, 102.",
@@ -55,7 +55,7 @@ d = c.merge(a[["ticket", "player", "market", "threshold", "breakeven", "model_pr
 d["band"] = np.where(d.price_american <= -150, "minus", "plus")
 d = d.join(T, on=["band", "pos", "market"])
 
-WORD = {"rec_yards": "rec yds", "rush_yards": "rush yds", "pass_yards": "pass yds"}
+WORD = {"rec_yards": "receiving yards", "rush_yards": "rushing yards", "pass_yards": "passing yards"}
 md = ["# Week 13 Sunday card v2: per-leg diagnosis", "",
       "Every leg on `wk13_2026_sun_card_v2.csv`. Hard blocks (the short list) all pass: validator 0 errors.",
       "Everything below the hard blocks is information for the read, shown for every leg as he asked:",
@@ -88,5 +88,23 @@ for p, g in d.groupby("player", sort=False):
     md.append(f"- **Read:** {r0.football_reason}")
     md.append(f"- **Risk, answered:** {r0.watch}")
     md.append("")
+md += ["## Every other line on today's board (Sunday 10 AM ET sweep)", "",
+       "All 488 FanDuel alt rungs that pass rule 26 (QB rushing excluded) were run through the same per-leg audit",
+       "(`wk13_2026_sun_board_audit_v1.csv`). Legs with BOTH a model edge and a teammate-context record at least",
+       "5 points over the price, not in a windy game, that are NOT on the card:",
+       "- **Josh Allen 175+ passing yards (-500):** 10 of 11; the miss (81, week 12) was a run-first plan (Cook 32",
+       "  carries in a 3-point game). In Buffalo wins by 8+: 248, 204, 289, 234, 196, 304. Equal to the card's legs.",
+       "- **Mack Hollins 15+ / 20+ receiving yards (-275 / -178):** 7 of 7 and 6 of 7. Doubs was activated, but he",
+       "  averaged 4 targets; with Doubs playing (weeks 1-4) Hollins had 51, 18, 87, 53. Answerable; left off.",
+       "- **Bryce Young 200+ passing yards (-235):** 10 of 11 in 2026 (blowout losses 361, 163, 209). Off because",
+       "  Minnesota is the toughest pass defense on QBs (toughest-5 bucket ran -11 yards walk-forward) and blitzes 72%:",
+       "  about a fair price, not an edge. (The earlier '173 in big losses' figure mixed in 2025 and is withdrawn.)",
+       "- Trivial rungs (Johnston 5+, Waller 10+, low Hollins/Henry/Douglas rungs) pay too little to matter.",
+       "", "Checked and rejected: San Francisco (Purdy expected to start, but Evans and Watkins return and every",
+       "receiver fails the teammate check; Purdy 200+ model under the price), LAC/TB (only trivial rungs pass),",
+       "Lawrence (31% of targets out), Hockenson (Addison back), Olave (new QB plus Tyson back), Likely (3 and 2",
+       "targets), Hubbard 50+ (both misses in blowout losses), McCaffrey 40+ (context record under the price).",
+       "", "Volume check: Denver's defense faces 65.5 plays a game and Philadelphia's 66.1 (league 61.4), so Miami",
+       "and Arizona get snaps; under McCord, Miami keeps a 64/36 pass-run mix even when down 10+.", ""]
 open(OUT, "w").write("\n".join(md))
 print("wrote", OUT)
