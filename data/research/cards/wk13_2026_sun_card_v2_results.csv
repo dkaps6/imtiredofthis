@@ -1,0 +1,30 @@
+ticket,player,leg,price,actual,result
+SAFE,Trey McBride,30+ rec yards,-500,64.0,HIT
+SAFE,James Cook,70+ rush yards,-280,53.0,MISS
+SAFE,Jameson Williams,30+ rec yards,-420,28.0,MISS
+SAFE,Caleb Douglas,25+ rec yards,-275,70.0,HIT
+MODERATE,Josh Allen,175+ pass yards,-500,217.0,HIT
+MODERATE,Bijan Robinson,60+ rush yards,-420,18.0,MISS
+MODERATE,Khalil Shakir,25+ rec yards,-310,90.0,HIT
+MODERATE,Rome Odunze,30+ rec yards,-330,129.0,HIT
+MODERATE,Nico Collins,40+ rec yards,-300,,PENDING (SNF)
+MODERATE,Ollie Gordon II,40+ rush yards,-235,32.0,MISS
+MEDIUM,Trey McBride,40+ rec yards,-270,64.0,HIT
+MEDIUM,Jameson Williams,40+ rec yards,-240,28.0,MISS
+MEDIUM,Bijan Robinson,70+ rush yards,-245,18.0,MISS
+MEDIUM,Khalil Shakir,30+ rec yards,-215,90.0,HIT
+MEDIUM,Mack Hollins,20+ rec yards,-178,42.0,HIT
+MEDIUM,Tetairoa McMillan,40+ rec yards,-300,94.0,HIT
+HIGH,James Cook,80+ rush yards,-180,53.0,MISS
+HIGH,Caleb Douglas,40+ rec yards,-108,70.0,HIT
+HIGH,Mack Hollins,20+ rec yards,-178,42.0,HIT
+HIGH,Sam LaPorta,30+ rec yards,-270,23.0,MISS
+HIGH,Tetairoa McMillan,40+ rec yards,-300,94.0,HIT
+HIGH,Ollie Gordon II,40+ rush yards,-235,32.0,MISS
+LOTTERY,Khalil Shakir,50+ rec yards,148,90.0,HIT
+LOTTERY,Caleb Douglas,50+ rec yards,148,70.0,HIT
+LOTTERY,Jared Goff,275+ pass yards,134,258.0,MISS
+LOTTERY,C.J. Stroud,225+ pass yards,112,,PENDING (SNF)
+LOTTERY,Pat Bryant,30+ rec yards,114,115.0,HIT
+LOTTERY,Mitchell Evans,15+ rec yards,138,27.0,HIT
+LOTTERY,Chuba Hubbard,80+ rush yards,142,51.0,MISS
