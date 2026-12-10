@@ -1,0 +1,97 @@
+{
+  "complete": true,
+  "files": {
+    "data/injuries.csv": {
+      "archived_as": "injuries.csv.gz",
+      "bytes_gz": 3171,
+      "bytes_raw": 22279,
+      "sha256_raw": "0689ec30c068675f7ecc0ca21ed243b1848ed4af930c2e0699394b0c824eb9ef"
+    },
+    "data/injuries_source_status.json": {
+      "archived_as": "injuries_source_status.json.gz",
+      "bytes_gz": 339,
+      "bytes_raw": 583,
+      "sha256_raw": "f6be5e3e42126b9fa48bb8250b7358acd59b19ecad7aba8608a12eed04c9c4e7"
+    },
+    "data/metrics_ready.csv": {
+      "archived_as": "metrics_ready.csv.gz",
+      "bytes_gz": 10274,
+      "bytes_raw": 261203,
+      "sha256_raw": "30caf0146f01d0aa00d5f9401785320d5da297375c27ef5d0e9050dcbb4045e9"
+    },
+    "data/model_ensemble_diagnostics.csv": {
+      "archived_as": "model_ensemble_diagnostics.csv.gz",
+      "bytes_gz": 393,
+      "bytes_raw": 774,
+      "sha256_raw": "e3cf299079287c825a0b72ca07aa7f2f009e472288da64fa9f33bb1de003a857"
+    },
+    "data/model_ensemble_weights.csv": {
+      "archived_as": "model_ensemble_weights.csv.gz",
+      "bytes_gz": 664,
+      "bytes_raw": 1375,
+      "sha256_raw": "ceef91a0369e2ae82055f7fe949e4ad3e61e46c4b666504c7135709f1cb38f7d"
+    },
+    "data/model_ml_diagnostics.csv": {
+      "archived_as": "model_ml_diagnostics.csv.gz",
+      "bytes_gz": 36677,
+      "bytes_raw": 158774,
+      "sha256_raw": "788961ba53a2ece7291dd2f219c96b7eb0e685443cb22579f4defe1bb5bfd8ae"
+    },
+    "data/model_rule_simulation_inputs.csv": {
+      "archived_as": "model_rule_simulation_inputs.csv.gz",
+      "bytes_gz": 16564,
+      "bytes_raw": 330712,
+      "sha256_raw": "adbbd2b649bb3cd9a5165d493814bd0d0cdb0eb43e2085cbe335ae6be0167cd1"
+    },
+    "data/model_state_diagnostics.csv": {
+      "archived_as": "model_state_diagnostics.csv.gz",
+      "bytes_gz": 14651,
+      "bytes_raw": 230710,
+      "sha256_raw": "2bf59cb75f81dc649869510dbf48310a37c122494cda16ee51f9cb2621bd524d"
+    },
+    "data/player_form_consensus.csv": {
+      "archived_as": "player_form_consensus.csv.gz",
+      "bytes_gz": 76731,
+      "bytes_raw": 326695,
+      "sha256_raw": "975c872dc56cb6b86c2601331a1c7e78205ce31223ba009416a0103fae922038"
+    },
+    "data/qb_promoted_team_context.csv": {
+      "archived_as": "qb_promoted_team_context.csv.gz",
+      "bytes_gz": 4674,
+      "bytes_raw": 12249,
+      "sha256_raw": "59218b5689825e60d1e49cfb775801b1e8b8d305588c3ecc7ad788c7f2a7ee09"
+    },
+    "data/rb_receptions_opponent_context.csv": {
+      "archived_as": "rb_receptions_opponent_context.csv.gz",
+      "bytes_gz": 652,
+      "bytes_raw": 3187,
+      "sha256_raw": "3f498339622a6f99167ac27651ee5e907236d75a4e6959188191d129daa63a31"
+    },
+    "data/rb_rush_synthesis_context.csv": {
+      "archived_as": "rb_rush_synthesis_context.csv.gz",
+      "bytes_gz": 143,
+      "bytes_raw": 157,
+      "sha256_raw": "4a07c70be06434c6cb44e7e77416e7881519c95ce64a448f19e0def102b3785d"
+    },
+    "data/team_week_map.csv": {
+      "archived_as": "team_week_map.csv.gz",
+      "bytes_gz": 5913,
+      "bytes_raw": 39326,
+      "sha256_raw": "c64d51441908d7c5009e39a82e4ae97ca5521626ea0dc76c0c360990b27d5c6e"
+    },
+    "data/weather_week.csv": {
+      "archived_as": "weather_week.csv.gz",
+      "bytes_gz": 1313,
+      "bytes_raw": 4291,
+      "sha256_raw": "e2faca50a84285a1345e318b79edaada8a36fdab2cbaa5c0ac6012b30e5997c2"
+    }
+  },
+  "required_column_stripped": {},
+  "required_missing": [],
+  "source_git_sha": "e43e9d0bc73b8e3242e367d4c563a3b3233567fb",
+  "source_run_id": "48620139184",
+  "stem": "2026_wk14",
+  "version": "REPLAY_INPUT_SET_V1",
+  "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
+  "week": "14"
+}
