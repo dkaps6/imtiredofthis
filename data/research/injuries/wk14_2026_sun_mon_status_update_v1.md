@@ -111,33 +111,46 @@ Cold with calm wind showed no effect.
   `raw_props/2026_wk14_part2.csv`. OddsAPI credits left: 342.
 - Every team's passing-yards line is on the starter listed above.
 
-## Game-day inactives, 1:00 PM games (sweep at 11:35 AM ET)
+## Game-day inactives, 1:00 PM games (final sweep 11:50 AM ET)
 
-Official lists posted at 11:30 AM ET; search indexes lag them, so most are not yet readable.
-Labels: OFFICIAL = team inactive list; INSIDER = named national reporter citing a source;
-REPORTED = one outlet, no official list seen; FRIDAY OUT = ruled out on the final injury report
-(these players are inactive unless something unusual happens). Skill players in bold.
+Labels: OFFICIAL = team's inactive list, or a site publishing it; INSIDER = named national
+reporter; REPORTED = one outlet; NOT ON LIST = absent from a published official list, so active.
+Skill players in bold. This supersedes the 11:35 sweep (which carried an unconfirmed IND list that
+turned out wrong on several names).
 
-| Game | Team | Inactive / out | Questionable players: game-day word | Label |
-|---|---|---|---|---|
-| ATL @ CLE | ATL | DB Billy Bowman Jr., **WR Beaux Collins**, DL LaCale London (list partial) | **TE Kyle Pitts: expected to play** (Rapoport) | OFFICIAL partial; Pitts INSIDER |
-| | CLE | **RB Quinshon Judkins** (concussion); RB Hassan Haskins and LB Krys Barnes elevated | | OFFICIAL / FRIDAY OUT |
-| TB @ BAL | TB | S Antoine Winfield Jr., OT Justin Skule | **WR Chris Godwin Jr.: questionable**; one report says TB may "play it safe" after late soreness | FRIDAY OUT; Godwin UNRESOLVED |
-| | BAL | OLB Trey Hendrickson | **WR Rashod Bateman: doubtful, unlikely** (illness, no practice) | FRIDAY OUT; Bateman REPORTED |
-| NO @ CAR | NO | **QB Tyler Shough**, **RB CJ Donaldson** (IR), **WR Barion Brown**, CB Martin Emerson; **Taysom Hill** reported inactive | | FRIDAY OUT; Hill REPORTED (SI) |
-| | CAR | OT Ikem Ekwonu, OLB Patrick Jones II | **TE Darren Waller** (no practice Wed or Fri), **TE Feleipe Franks**: no word | FRIDAY OUT; Waller UNRESOLVED |
-| CHI @ MIA | CHI | **TE Colston Loveland**; **RB D'Andre Swift expected inactive** (Kyle Monangai to start) | | FRIDAY OUT; Swift INSIDER (Schefter, Rapoport) |
-| | MIA | **QB Malik Willis** (backup), **WR Jared Wayne** | **RB Ollie Gordon II: doubtful**, Miami to use several backs; OT Austin Jackson doubtful | Dolphins report; Gordon REPORTED |
-| KC @ CIN | KC | CB L'Jarius Sneed, DT Omarr Norman-Lott | | FRIDAY OUT |
-| | CIN | nobody on the injury report; **Burrow and Tee Higgins play** | | REPORTED |
-| DEN @ NYJ | NYJ | OT Blake Freeland, OL Anez Cooper, LB Marcelino McCrary-Ball | | FRIDAY OUT |
-| | DEN | | DL Eyioma Uwazurike: questionable | |
-| TEN @ DET | TEN | DE Truman Jones, OT Dan Moore Jr. (James Hudson III at LT) | | FRIDAY OUT |
-| | DET | **RB Jahmyr Gibbs INACTIVE**; RT Penei Sewell, DL Tyler Lacy, LB Joe Bachie | **RB Isiah Pacheco: available**; Sione Vaki expected lead back | Gibbs INSIDER (Pelissero); others FRIDAY OUT |
-| HOU @ WAS | HOU | **WR Kayshon Boutte**, OT Trent Brown, LB Jake Hansen | **WR Tank Dell: reported to play**; **RB Jawhar Jordan elevated** | FRIDAY OUT; Dell REPORTED |
-| | WAS | **WR Luke McCaffrey**, **WR Antonio Williams**, DL Charles Omenihu | **QB Jayden Daniels: plays** (full practice, ankle) | FRIDAY OUT |
-| IND @ PHI | IND | One outlet lists: **RB Seth McGowan**, **TE Will Mallory**, **QB Riley Leonard**, **QB Shane Buechele**, DL Jerry Tillery, CB Charvarius Ward, OT Jalen Travis, Trey Washington, OT Wanya Morris | **TE Andrew Ogletree: no word** | REPORTED (Legion Report; page may be a template, unconfirmed) |
-| | PHI | **TE Dallas Goedert**, CB Riq Woolen, CB Jonathan Jones, CB Kelee Ringo, LB Jeremiah Trotter Jr. | **WR DeVonta Smith off the report, plays**; **RB Tank Bigsby: no word** | FRIDAY OUT |
+### Skill-position changes from the questionable list
+| Team | Player | Game day | Label |
+|---|---|---|---|
+| DET | **RB Jahmyr Gibbs** | **INACTIVE**. Sione Vaki expected lead back; RB Isiah Pacheco active | OFFICIAL (Lions list via Pride of Detroit; theScore) |
+| CHI | **RB D'Andre Swift** | **INACTIVE**. Kyle Monangai expected to start | OFFICIAL (Bears list: Swift, TE Loveland, QB Keenum, LB Elliott, OT McFadden) |
+| TB | **WR Chris Godwin Jr.** | **INACTIVE** (shoulder) | OFFICIAL (Bucs list: Godwin, DL Capehart, DL Roberts, OT Skule, QB Stick, S Winfield) |
+| BAL | **WR Rashod Bateman** | **INACTIVE** (illness) | OFFICIAL (Ravens list: Bateman, OL Vega Ioane) |
+| CAR | **TE Darren Waller** | **INACTIVE** (knee); TE Ja'Tavion Sanders active | OFFICIAL (Panthers list: QB Haynes King (3rd QB), C Sam Hecht, Waller, OLB Pat Jones, DT TeRah Edwards) |
+| CAR | **TE Feleipe Franks** | active | NOT ON LIST |
+| IND | **RB Seth McGowan** | **INACTIVE** (hamstring) | OFFICIAL (Colts list: DB Kapena Gushiken, DL Arden Key, TE Will Mallory, McGowan, OG Easton Kilty, QB Shane Buechele) |
+| IND | **TE Andrew Ogletree** | active | NOT ON LIST |
+| MIA | **RB Ollie Gordon II** | **INACTIVE**. Jaylen Wright and Kaytron Allen expected to share | INSIDER (Schefter, relayed by one outlet; Dolphins list not seen) |
+| PHI | **RB Tank Bigsby** | active | NOT ON LIST (Eagles list: TE Goedert, LB Trotter Jr., CB Woolen, CB J. Jones, CB Ringo, OT Cornelius) |
+| ATL | **TE Kyle Pitts** | expected to play | INSIDER (Rapoport); ATL list seen (QB Jack Strand, DB Bowman Jr., DB Longerbeam, LB Jamal Hill, ...) does not include him |
+| HOU | **WR Tank Dell** | active | REPORTED (theScore active list) |
+| HOU | **RB Jawhar Jordan** | active (elevated) | OFFICIAL (Texans elevation) |
+| WAS | **QB Jayden Daniels** | active; emergency QB Athan Kaliakmanis inactive | OFFICIAL (Commanders list: WR Antonio Williams, QB Kaliakmanis, CB Moreau, RB Robert Henry Jr., G Togiai, T Pole, DE Omenihu) |
+| CIN | Burrow, Tee Higgins | active | nobody on CIN's injury report |
+
+### Out on the Friday report (inactive unless something unusual happened)
+CLE **RB Quinshon Judkins**; ATL **WR Beaux Collins**; NO **QB Tyler Shough**, **RB CJ Donaldson** (IR),
+**WR Barion Brown**, CB Martin Emerson, and **Taysom Hill** (reported); MIA **WR Jared Wayne**, **QB Malik Willis**
+(backup); HOU **WR Kayshon Boutte**, OT Trent Brown, OT Aireontae Ersery, LB Jake Hansen; WAS **WR Luke
+McCaffrey**; KC CB L'Jarius Sneed, DT Omarr Norman-Lott; NYJ OT Blake Freeland, OL Anez Cooper, LB McCrary-Ball;
+TEN DE Truman Jones, OT Dan Moore Jr.; DET RT Penei Sewell, DL Tyler Lacy, LB Joe Bachie.
+
+### QB starters (1:00 games)
+ATL Dalton, NO Rattler, CLE Sanders, IND Richardson, MIA McCord, WAS Daniels; all other 1:00 teams unchanged.
+No list seen showed a starter inactive.
+
+### Lists not found in full
+KC, CIN, DEN, NYJ, TEN, CLE, MIA, HOU full lists were not readable; none of those teams had a
+questionable skill player left unresolved except as noted above.
 
 Late games (LAC @ LV, LAR @ SF, NYG @ SEA: lists about 2:35-2:55 PM ET), Sunday night
 (BUF @ GB, about 6:50 PM ET) and Monday (PIT @ JAX) are not out yet. Reported so far:
