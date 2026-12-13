@@ -16,7 +16,7 @@ Files: `wk14_2026_sun_mon_official_report_v1.csv` (every listed player, all posi
 | ATL | Andy Dalton | Penix moved to injured reserve this week; Dalton started week 13 (40 attempts) | confirmed by roster |
 | NO | Spencer Rattler | Shough OUT (shoulder), second straight week; Rattler started week 13 (24 attempts) | confirmed by report |
 | CLE | Shedeur Sanders | Watson on injured reserve since week 13; Sanders played 100% of week 13 | confirmed by roster |
-| WAS | Jayden Daniels? | Daniels played only 17% of snaps in week 13 (4 attempts), Mariota 83% (24 attempts). Daniels had no injury designation in week 13 or 14 and practiced fully | **UNRESOLVED: why he left week 13** |
+| WAS | Jayden Daniels | Week 13 at TEN was a PARTIAL_GAME: he hurt his left ankle in the first quarter, played 17% of snaps (4 attempts) and was held out after halftime; Mariota threw 24 passes for 240 yards and ran for 59. He was seen in a walking boot after the game. This week: no designation, full practice, and FanDuel's passing line is on Daniels (234.5) | RETURN_FROM_INJURY (ankle); news reports via thefantasyfootballers.com |
 | PIT (Mon) | Mason Rudolph | Rodgers was cut in week 12; Rudolph started weeks 12-13 | confirmed by roster |
 | IND | Anthony Richardson | Daniel Jones was cut and is on the practice squad; Richardson started week 12 (IND bye week 13) | confirmed by roster |
 | MIA | Kyle McCord | Malik Willis is listed Questionable but is on reserve | confirmed by roster |
@@ -99,5 +99,14 @@ Cold with calm wind showed no effect.
 
 ## Not yet checked
 - Game-day inactives for every game (not posted yet).
-- Why Jayden Daniels played 17% in week 13.
-- Sunday-morning line moves: the paid pull for these games has not run yet.
+
+## Board (added 9:10 AM ET)
+- Paid pull run 49117244431 (lines fetched 8:50 AM ET) failed closed at the live-prop identity
+  gate on two Houston players the Ourlads scrape had not placed: Jawhar Jordan (RB, practice
+  squad, elevated for this game per the Texans' announcement after Montgomery went to IR) and
+  Marlin Klein (TE, active roster all season). Both verified and added to
+  `data/manual_roster_overrides.csv`; re-gate run 49117896197 (no new OddsAPI call) passed.
+- Archived on main (754c7a71): `boards/2026_wk14.csv` (2,004 rows for 14 events: 13 Sunday games
+  plus PIT @ JAX), `alt_props/2026_wk14_part2.csv`, `game_odds/2026_wk14_part2.csv`,
+  `raw_props/2026_wk14_part2.csv`. OddsAPI credits left: 342.
+- Every team's passing-yards line is on the starter listed above.
