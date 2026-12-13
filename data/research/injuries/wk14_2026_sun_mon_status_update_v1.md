@@ -111,29 +111,34 @@ Cold with calm wind showed no effect.
   `raw_props/2026_wk14_part2.csv`. OddsAPI credits left: 342.
 - Every team's passing-yards line is on the starter listed above.
 
-## Game-day status, 1:00 PM games (11:30 AM ET, as official lists start posting)
+## Game-day inactives, 1:00 PM games (sweep at 11:35 AM ET)
 
-Source labels: OFFICIAL = team inactive list; INSIDER = named national reporter citing a source;
-REPORTED = news report without a final list; NOT FOUND = no game-day news yet.
+Official lists posted at 11:30 AM ET; search indexes lag them, so most are not yet readable.
+Labels: OFFICIAL = team inactive list; INSIDER = named national reporter citing a source;
+REPORTED = one outlet, no official list seen; FRIDAY OUT = ruled out on the final injury report
+(these players are inactive unless something unusual happens). Skill players in bold.
 
-| Team | Player | Friday status | Game day | Label |
+| Game | Team | Inactive / out | Questionable players: game-day word | Label |
 |---|---|---|---|---|
-| DET | Jahmyr Gibbs (RB) | Q, ankle | **INACTIVE** | INSIDER (Pelissero: "will be inactive, per source"); Sione Vaki expected lead back, Isiah Pacheco available |
-| CHI | D'Andre Swift (RB) | Q, knee | expected **INACTIVE** | INSIDER (Schefter, Rapoport); Kyle Monangai expected to start |
-| CLE | Quinshon Judkins (RB) | Out, concussion | inactive | OFFICIAL (Browns list) |
-| ATL | Beaux Collins (WR) | Out | inactive | OFFICIAL (Falcons partial list) |
-| ATL | Kyle Pitts (TE) | Q, foot | expected to play | INSIDER (Rapoport) |
-| BAL | Rashod Bateman (WR) | Doubtful, illness | unlikely to play | REPORTED (missed every practice) |
-| MIA | Ollie Gordon II (RB) | Doubtful, ankle | unlikely to play | REPORTED (Miami to use several backs) |
-| TB | Chris Godwin Jr. (WR) | Q | trending to play | REPORTED (full practice Friday) |
-| HOU | Tank Dell (WR) | Q, shoulder | trending to play | REPORTED (full practice Friday) |
-| WAS | Jayden Daniels (QB) | none | expected to play | REPORTED (full practice; ankle may limit his running) |
-| CIN | Tee Higgins (WR) | none | to play | REPORTED |
-| IND | Seth McGowan (RB) | Q, hamstring | undecided | NOT FOUND |
-| IND | Andrew Ogletree (TE) | Q, knee | undecided | NOT FOUND |
-| CAR | Darren Waller (TE) | Q, knee | undecided | NOT FOUND |
-| PHI | Tank Bigsby (RB) | Q, abdomen | undecided | NOT FOUND |
-| HOU | Jawhar Jordan (RB) | elevated | elevated for this game | OFFICIAL (Texans, Dec 12); not yet on a list |
+| ATL @ CLE | ATL | DB Billy Bowman Jr., **WR Beaux Collins**, DL LaCale London (list partial) | **TE Kyle Pitts: expected to play** (Rapoport) | OFFICIAL partial; Pitts INSIDER |
+| | CLE | **RB Quinshon Judkins** (concussion); RB Hassan Haskins and LB Krys Barnes elevated | | OFFICIAL / FRIDAY OUT |
+| TB @ BAL | TB | S Antoine Winfield Jr., OT Justin Skule | **WR Chris Godwin Jr.: questionable**; one report says TB may "play it safe" after late soreness | FRIDAY OUT; Godwin UNRESOLVED |
+| | BAL | OLB Trey Hendrickson | **WR Rashod Bateman: doubtful, unlikely** (illness, no practice) | FRIDAY OUT; Bateman REPORTED |
+| NO @ CAR | NO | **QB Tyler Shough**, **RB CJ Donaldson** (IR), **WR Barion Brown**, CB Martin Emerson; **Taysom Hill** reported inactive | | FRIDAY OUT; Hill REPORTED (SI) |
+| | CAR | OT Ikem Ekwonu, OLB Patrick Jones II | **TE Darren Waller** (no practice Wed or Fri), **TE Feleipe Franks**: no word | FRIDAY OUT; Waller UNRESOLVED |
+| CHI @ MIA | CHI | **TE Colston Loveland**; **RB D'Andre Swift expected inactive** (Kyle Monangai to start) | | FRIDAY OUT; Swift INSIDER (Schefter, Rapoport) |
+| | MIA | **QB Malik Willis** (backup), **WR Jared Wayne** | **RB Ollie Gordon II: doubtful**, Miami to use several backs; OT Austin Jackson doubtful | Dolphins report; Gordon REPORTED |
+| KC @ CIN | KC | CB L'Jarius Sneed, DT Omarr Norman-Lott | | FRIDAY OUT |
+| | CIN | nobody on the injury report; **Burrow and Tee Higgins play** | | REPORTED |
+| DEN @ NYJ | NYJ | OT Blake Freeland, OL Anez Cooper, LB Marcelino McCrary-Ball | | FRIDAY OUT |
+| | DEN | | DL Eyioma Uwazurike: questionable | |
+| TEN @ DET | TEN | DE Truman Jones, OT Dan Moore Jr. (James Hudson III at LT) | | FRIDAY OUT |
+| | DET | **RB Jahmyr Gibbs INACTIVE**; RT Penei Sewell, DL Tyler Lacy, LB Joe Bachie | **RB Isiah Pacheco: available**; Sione Vaki expected lead back | Gibbs INSIDER (Pelissero); others FRIDAY OUT |
+| HOU @ WAS | HOU | **WR Kayshon Boutte**, OT Trent Brown, LB Jake Hansen | **WR Tank Dell: reported to play**; **RB Jawhar Jordan elevated** | FRIDAY OUT; Dell REPORTED |
+| | WAS | **WR Luke McCaffrey**, **WR Antonio Williams**, DL Charles Omenihu | **QB Jayden Daniels: plays** (full practice, ankle) | FRIDAY OUT |
+| IND @ PHI | IND | One outlet lists: **RB Seth McGowan**, **TE Will Mallory**, **QB Riley Leonard**, **QB Shane Buechele**, DL Jerry Tillery, CB Charvarius Ward, OT Jalen Travis, Trey Washington, OT Wanya Morris | **TE Andrew Ogletree: no word** | REPORTED (Legion Report; page may be a template, unconfirmed) |
+| | PHI | **TE Dallas Goedert**, CB Riq Woolen, CB Jonathan Jones, CB Kelee Ringo, LB Jeremiah Trotter Jr. | **WR DeVonta Smith off the report, plays**; **RB Tank Bigsby: no word** | FRIDAY OUT |
 
-Also out: BAL OLB Trey Hendrickson, TB S Antoine Winfield Jr., HOU both starting tackles
-(per Texans reports), NYJ OT Blake Freeland. Late-game and Sunday-night lists are not out yet.
+Late games (LAC @ LV, LAR @ SF, NYG @ SEA: lists about 2:35-2:55 PM ET), Sunday night
+(BUF @ GB, about 6:50 PM ET) and Monday (PIT @ JAX) are not out yet. Reported so far:
+NYG RB Cam Skattebo expected to play.
