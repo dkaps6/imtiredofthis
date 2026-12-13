@@ -170,4 +170,18 @@ questionable skill player left unresolved except as noted above.
 QB starters, late games: Herbert (LAC; Browning inactive as the emergency QB), Mendoza (LV),
 Stafford (LAR), Purdy (SF), McCarthy (NYG), Darnold (SEA). No report has any of them out.
 
-Sunday night (BUF @ GB, about 6:50 PM ET) and Monday (PIT @ JAX) are not out yet.
+## Game-day inactives, Sunday night BUF @ GB (sweep 6:55 PM ET)
+
+| Team | Player | Game day | Label |
+|---|---|---|---|
+| GB | **RB Josh Jacobs** (finger, ankle; questionable) | **ACTIVE** | INSIDER (Pelissero: "good to go"); one inactives post also lists him active |
+| GB | WR Skyy Moore | out (rib) | Friday report |
+| GB | G Aaron Banks, C Sean Rhyan, DT Jonathan Ford, OL Jacob Monk (questionable) | Rhyan and Ford reported active | REPORTED (one inactives post) |
+| BUF | **WR Khalil Shakir** | not on the injury report; no report of him out | Bills list not seen |
+| BUF | **WR Keon Coleman** | returns this week (game-day inactive in week 13), team says he plays | REPORTED: a returning WR in Shakir's room |
+| BUF | DE Greg Rousseau | out (knee) | Friday report |
+
+QBs: Josh Allen (BUF) and Jordan Love (GB); no report has either out.
+Kickoff weather (NWS, this morning): 28 F, wind 3 mph, gusts 10, no rain.
+
+Monday (PIT @ JAX) is not out yet.
