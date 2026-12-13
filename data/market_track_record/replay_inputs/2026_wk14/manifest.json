@@ -3,21 +3,21 @@
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
-      "bytes_gz": 3171,
-      "bytes_raw": 22279,
-      "sha256_raw": "0689ec30c068675f7ecc0ca21ed243b1848ed4af930c2e0699394b0c824eb9ef"
+      "bytes_gz": 4400,
+      "bytes_raw": 29747,
+      "sha256_raw": "c15eed49ff2bcca6d0dc56e2024bc25efc00a69340fceee9a23d7862aa4ed641"
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
-      "bytes_gz": 339,
-      "bytes_raw": 583,
-      "sha256_raw": "f6be5e3e42126b9fa48bb8250b7358acd59b19ecad7aba8608a12eed04c9c4e7"
+      "bytes_gz": 340,
+      "bytes_raw": 585,
+      "sha256_raw": "24a22058817dadf655296131f038f5e38976d210a27a156b406e7357d48e7abe"
     },
     "data/metrics_ready.csv": {
       "archived_as": "metrics_ready.csv.gz",
-      "bytes_gz": 10274,
-      "bytes_raw": 261203,
-      "sha256_raw": "30caf0146f01d0aa00d5f9401785320d5da297375c27ef5d0e9050dcbb4045e9"
+      "bytes_gz": 104142,
+      "bytes_raw": 3338587,
+      "sha256_raw": "e208c4bdcf73c5d54283da961ba4c15ff0a2458474c3eb8676a39e3e748f8420"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -33,33 +33,33 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 36677,
-      "bytes_raw": 158774,
-      "sha256_raw": "788961ba53a2ece7291dd2f219c96b7eb0e685443cb22579f4defe1bb5bfd8ae"
+      "bytes_gz": 33979,
+      "bytes_raw": 147199,
+      "sha256_raw": "9b877f0acadd5f653c7c4c3f5e0bc8eaeefdec6ffb522aef75d350fd07e71b0b"
     },
     "data/model_rule_simulation_inputs.csv": {
       "archived_as": "model_rule_simulation_inputs.csv.gz",
-      "bytes_gz": 16564,
-      "bytes_raw": 330712,
-      "sha256_raw": "adbbd2b649bb3cd9a5165d493814bd0d0cdb0eb43e2085cbe335ae6be0167cd1"
+      "bytes_gz": 176407,
+      "bytes_raw": 4216799,
+      "sha256_raw": "e9bcd3961903b6b3a0bf8331a97252982a119cf466b474eb255b93dd4812fa08"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 14651,
-      "bytes_raw": 230710,
-      "sha256_raw": "2bf59cb75f81dc649869510dbf48310a37c122494cda16ee51f9cb2621bd524d"
+      "bytes_gz": 13725,
+      "bytes_raw": 212667,
+      "sha256_raw": "83992014f5fd75b314e54a4b586b3fb0cb1a920c9c7f34a8b808f859bc9c3887"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 76731,
-      "bytes_raw": 326695,
-      "sha256_raw": "975c872dc56cb6b86c2601331a1c7e78205ce31223ba009416a0103fae922038"
+      "bytes_gz": 70491,
+      "bytes_raw": 300959,
+      "sha256_raw": "1da78c02e98296900e5135a2ecd9cc040e0a1d7a92f0423e2c6cf1def21b82ab"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
-      "bytes_gz": 4674,
-      "bytes_raw": 12249,
-      "sha256_raw": "59218b5689825e60d1e49cfb775801b1e8b8d305588c3ecc7ad788c7f2a7ee09"
+      "bytes_gz": 4676,
+      "bytes_raw": 12248,
+      "sha256_raw": "543b76d6b54b283662d0bf84ea7e2cf949f752e00177a0e003a941302150f43a"
     },
     "data/rb_receptions_opponent_context.csv": {
       "archived_as": "rb_receptions_opponent_context.csv.gz",
@@ -81,15 +81,15 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1313,
-      "bytes_raw": 4291,
-      "sha256_raw": "e2faca50a84285a1345e318b79edaada8a36fdab2cbaa5c0ac6012b30e5997c2"
+      "bytes_gz": 910,
+      "bytes_raw": 3050,
+      "sha256_raw": "5c5c6718aa3d8b77b5daa0e95d2b7f99b924df9d18f3e02ea3266414011e1960"
     }
   },
   "required_column_stripped": {},
   "required_missing": [],
-  "source_git_sha": "e43e9d0bc73b8e3242e367d4c563a3b3233567fb",
-  "source_run_id": "48620139184",
+  "source_git_sha": "1ff94afa4968a3b3d86c773e6912e21094f5c07e",
+  "source_run_id": "49117896197",
   "stem": "2026_wk14",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
