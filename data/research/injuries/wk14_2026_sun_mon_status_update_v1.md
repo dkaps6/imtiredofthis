@@ -18,7 +18,7 @@ Files: `wk14_2026_sun_mon_official_report_v1.csv` (every listed player, all posi
 | CLE | Shedeur Sanders | Watson on injured reserve since week 13; Sanders played 100% of week 13 | confirmed by roster |
 | WAS | Jayden Daniels | Week 13 at TEN was a PARTIAL_GAME: he hurt his left ankle in the first quarter, played 17% of snaps (4 attempts) and was held out after halftime; Mariota threw 24 passes for 240 yards and ran for 59. He was seen in a walking boot after the game. This week: no designation, full practice, and FanDuel's passing line is on Daniels (234.5) | RETURN_FROM_INJURY (ankle); news reports via thefantasyfootballers.com |
 | PIT (Mon) | Mason Rudolph | Rodgers was cut in week 12; Rudolph started weeks 12-13 | confirmed by roster |
-| IND | Anthony Richardson | Daniel Jones was cut and is on the practice squad; Richardson started week 12 (IND bye week 13) | confirmed by roster |
+| IND | Anthony Richardson | Daniel Jones was cut by IND in week 12 (he is now on ATL's practice squad); Richardson started week 12 (IND bye week 13) | confirmed by roster |
 | MIA | Kyle McCord | Malik Willis is listed Questionable but is on reserve | confirmed by roster |
 | SEA | Sam Darnold | 100% of snaps in week 13, but only 14 attempts; Drew Lock on reserve | confirmed by roster |
 | LAC, SF | Herbert, Purdy | both back as starters in week 13; no designation this week | |
@@ -110,3 +110,30 @@ Cold with calm wind showed no effect.
   plus PIT @ JAX), `alt_props/2026_wk14_part2.csv`, `game_odds/2026_wk14_part2.csv`,
   `raw_props/2026_wk14_part2.csv`. OddsAPI credits left: 342.
 - Every team's passing-yards line is on the starter listed above.
+
+## Game-day status, 1:00 PM games (11:30 AM ET, as official lists start posting)
+
+Source labels: OFFICIAL = team inactive list; INSIDER = named national reporter citing a source;
+REPORTED = news report without a final list; NOT FOUND = no game-day news yet.
+
+| Team | Player | Friday status | Game day | Label |
+|---|---|---|---|---|
+| DET | Jahmyr Gibbs (RB) | Q, ankle | **INACTIVE** | INSIDER (Pelissero: "will be inactive, per source"); Sione Vaki expected lead back, Isiah Pacheco available |
+| CHI | D'Andre Swift (RB) | Q, knee | expected **INACTIVE** | INSIDER (Schefter, Rapoport); Kyle Monangai expected to start |
+| CLE | Quinshon Judkins (RB) | Out, concussion | inactive | OFFICIAL (Browns list) |
+| ATL | Beaux Collins (WR) | Out | inactive | OFFICIAL (Falcons partial list) |
+| ATL | Kyle Pitts (TE) | Q, foot | expected to play | INSIDER (Rapoport) |
+| BAL | Rashod Bateman (WR) | Doubtful, illness | unlikely to play | REPORTED (missed every practice) |
+| MIA | Ollie Gordon II (RB) | Doubtful, ankle | unlikely to play | REPORTED (Miami to use several backs) |
+| TB | Chris Godwin Jr. (WR) | Q | trending to play | REPORTED (full practice Friday) |
+| HOU | Tank Dell (WR) | Q, shoulder | trending to play | REPORTED (full practice Friday) |
+| WAS | Jayden Daniels (QB) | none | expected to play | REPORTED (full practice; ankle may limit his running) |
+| CIN | Tee Higgins (WR) | none | to play | REPORTED |
+| IND | Seth McGowan (RB) | Q, hamstring | undecided | NOT FOUND |
+| IND | Andrew Ogletree (TE) | Q, knee | undecided | NOT FOUND |
+| CAR | Darren Waller (TE) | Q, knee | undecided | NOT FOUND |
+| PHI | Tank Bigsby (RB) | Q, abdomen | undecided | NOT FOUND |
+| HOU | Jawhar Jordan (RB) | elevated | elevated for this game | OFFICIAL (Texans, Dec 12); not yet on a list |
+
+Also out: BAL OLB Trey Hendrickson, TB S Antoine Winfield Jr., HOU both starting tackles
+(per Texans reports), NYJ OT Blake Freeland. Late-game and Sunday-night lists are not out yet.
