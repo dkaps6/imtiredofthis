@@ -152,6 +152,22 @@ No list seen showed a starter inactive.
 KC, CIN, DEN, NYJ, TEN, CLE, MIA, HOU full lists were not readable; none of those teams had a
 questionable skill player left unresolved except as noted above.
 
-Late games (LAC @ LV, LAR @ SF, NYG @ SEA: lists about 2:35-2:55 PM ET), Sunday night
-(BUF @ GB, about 6:50 PM ET) and Monday (PIT @ JAX) are not out yet. Reported so far:
-NYG RB Cam Skattebo expected to play.
+## Game-day inactives, late games (sweep 3:00 PM ET)
+
+| Game | Team | Player | Game day | Label |
+|---|---|---|---|---|
+| LAC @ LV | LAC | **WR Tre' Harris** | **INACTIVE** (back) | OFFICIAL (Chargers list: LB Daiyan Henley, WR Tre' Harris, QB Jake Browning (emergency 3rd QB), **RB Kimani Vidal**, **RB Jaleel McLaughlin**, OLB Bud Dupree, OL Alex Harkey) |
+| | LAC | WR Theo Wease Jr. | active | NOT ON LIST |
+| | LV | **TE Brock Bowers** | **ACTIVE** (ankle; first game since the Seattle game) | REPORTED (CBS Sports live tracker); full Raiders list not seen; CB Darrell Luter and DT JJ Pegues out on Friday's report |
+| LAR @ SF | SF | **WR Mike Evans** (Achilles), **WR Deebo Samuel Sr.** (shoulder) | **both ACTIVE** | REPORTED (CBS Sports live tracker); SF list not seen |
+| | LAR | RB Kyren Williams off the injury report, plays; WR Davante Adams ruled out; Puka Nacua still out | | REPORTED; Rams list not seen |
+| NYG @ SEA | NYG | **RB Cam Skattebo** | plays (limited Thursday) | REPORTED (ESPN notes, Giants final report) |
+| | NYG | **TE Isaiah Likely** | plays (no designation, full practice all week) | Giants final report |
+| | NYG | **TE Theo Johnson**, DB Tavierre Thomas, OL Aaron Stinnie, OL J.C. Davis, DL C.J. Okoye | inactive | REPORTED (CBS tracker; layout ambiguous, unconfirmed) |
+| | NYG | CB Korie Black, CB Colton Hood, RB Tyrone Tracy Jr. | questionable going in; no game-day word | |
+| | SEA | RT Abraham Lucas, CB Nehemiah Pritchett out; DT Jarran Reed doubtful | | Friday report |
+
+QB starters, late games: Herbert (LAC; Browning inactive as the emergency QB), Mendoza (LV),
+Stafford (LAR), Purdy (SF), McCarthy (NYG), Darnold (SEA). No report has any of them out.
+
+Sunday night (BUF @ GB, about 6:50 PM ET) and Monday (PIT @ JAX) are not out yet.
