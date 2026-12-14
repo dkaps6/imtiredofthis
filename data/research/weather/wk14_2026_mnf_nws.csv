@@ -1,0 +1,5 @@
+game,stadium,kickoff_utc,status,hour_local,temp_f,wind,wind_dir,precip_pct,conditions,window_max_gust_mph,nws_update_time
+PIT @ JAX,EverBank Stadium,2026-12-15T01:15:00Z,OK,2026-12-14T20:00:00-05:00,68,12 mph,S,59,Showers And Thunderstorms Likely,16.1,2026-12-14T21:56:32+00:00
+PIT @ JAX,EverBank Stadium,2026-12-15T01:15:00Z,OK,2026-12-14T21:00:00-05:00,68,10 mph,S,64,Showers And Thunderstorms Likely,16.1,2026-12-14T21:56:32+00:00
+PIT @ JAX,EverBank Stadium,2026-12-15T01:15:00Z,OK,2026-12-14T22:00:00-05:00,68,10 mph,SW,62,Showers And Thunderstorms Likely,16.1,2026-12-14T21:56:32+00:00
+PIT @ JAX,EverBank Stadium,2026-12-15T01:15:00Z,OK,2026-12-14T23:00:00-05:00,67,9 mph,SW,71,Showers And Thunderstorms Likely,16.1,2026-12-14T21:56:32+00:00
