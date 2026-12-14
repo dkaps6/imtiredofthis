@@ -184,4 +184,20 @@ Stafford (LAR), Purdy (SF), McCarthy (NYG), Darnold (SEA). No report has any of 
 QBs: Josh Allen (BUF) and Jordan Love (GB); no report has either out.
 Kickoff weather (NWS, this morning): 28 F, wind 3 mph, gusts 10, no rain.
 
-Monday (PIT @ JAX) is not out yet.
+## Game-day status, Monday night PIT @ JAX (sweep 6:52 PM ET)
+
+The official lists posted about 6:45 PM ET but were not yet readable through search, so
+these are final-report and pregame-report statuses, not confirmed inactives.
+
+| Team | Player | Status | Label |
+|---|---|---|---|
+| PIT | **RB Rico Dowdle** | questionable, now listed for **illness**: cleared the concussion protocol, practiced fully Friday, missed Saturday; game-time decision | REPORTED (NBC Sports, Steelers report) |
+| PIT | Edge Jack Sawyer, CB Brandin Echols, CB Donte Kent | out | Friday report |
+| PIT | QB Mason Rudolph | starts; Drew Allar expected to dress as QB3 | REPORTED (Steelers Depot projection) |
+| JAX | **RB Bhayshul Tuten** (ankle, foot) | questionable, **likely to play** | INSIDER (Garafolo) |
+| JAX | **WR Parker Washington** | **out** (shoulder) | Friday report |
+| JAX | **RB J.K. Dobbins** | newly signed, expected active | REPORTED |
+| JAX | **QB Trevor Lawrence**, **WR Jakobi Meyers**, TE Brenton Strange | no designation, full practice | official report (one outlet listed Meyers with an ankle; the final report has no designation) |
+
+**Kickoff forecast (NWS, refreshed 4:56 PM ET):** 68 F, **showers and thunderstorms likely, 59-71%
+by hour**, wind 9-12 mph from the south, gusts to 16. (`data/research/weather/wk14_2026_mnf_nws.csv`)
