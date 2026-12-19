@@ -3,21 +3,21 @@
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
-      "bytes_gz": 3290,
-      "bytes_raw": 23220,
-      "sha256_raw": "e1a45ff81b8ca724576f9cc66d6ed16add10f9f49b1c262c4662a3964a8249a1"
+      "bytes_gz": 4703,
+      "bytes_raw": 32133,
+      "sha256_raw": "28fc10207d337b95ee858e05a87740d2f168b306658006637e2503ebf8689a73"
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
       "bytes_gz": 340,
-      "bytes_raw": 584,
-      "sha256_raw": "9dbdb683854f2b095ac9dd80919cc77e589c295c950eb3f2a77f12193a314549"
+      "bytes_raw": 585,
+      "sha256_raw": "1be672dee09932e7027ab9ee5d17216bd5f5dd1237d0520cf9f8dc95ae9c4365"
     },
     "data/metrics_ready.csv": {
       "archived_as": "metrics_ready.csv.gz",
-      "bytes_gz": 9633,
-      "bytes_raw": 235091,
-      "sha256_raw": "fbb1bc8c8619ccd243643b8c52f68341371caef9780271ec4d7bbcd95c9468bc"
+      "bytes_gz": 18270,
+      "bytes_raw": 525472,
+      "sha256_raw": "83a2ce8582db37765719fa5d997c7d275f7d087ffeeb8fd514325ac89302ecf5"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -33,33 +33,33 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 39639,
-      "bytes_raw": 169671,
-      "sha256_raw": "78fb9e88c7fb87bfa82f79a62d48f8a316b935896f8db65e497037b007ec97b9"
+      "bytes_gz": 35973,
+      "bytes_raw": 154173,
+      "sha256_raw": "bb645426923f7f6ccedfeead7b2842bc3fe2505159802ac24ea878265ceb81d4"
     },
     "data/model_rule_simulation_inputs.csv": {
       "archived_as": "model_rule_simulation_inputs.csv.gz",
-      "bytes_gz": 15068,
-      "bytes_raw": 295592,
-      "sha256_raw": "9f3e0e035704034fdb77bf97fc8117c89821f0df633ad534e4ed2aad5f2cce05"
+      "bytes_gz": 29976,
+      "bytes_raw": 663061,
+      "sha256_raw": "41bd6104f23f2ef15e80c0dc43e35269e4bc03de5cc6a7fac2c19f69a19d9e55"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 15662,
-      "bytes_raw": 250069,
-      "sha256_raw": "61a19d0acf59e3975b6d7f8b413cb013b9916bcdb21da60ccf73fbb41ccd51e7"
+      "bytes_gz": 14586,
+      "bytes_raw": 226683,
+      "sha256_raw": "3a89d907bf51a503dd47d1bcf315634071c55fae8c78d201ea39e4c636635646"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 82972,
-      "bytes_raw": 350753,
-      "sha256_raw": "aa51fd73529e7c3189b8b9b82be16583186f08b28dec538d990ecefa889469c9"
+      "bytes_gz": 75367,
+      "bytes_raw": 318425,
+      "sha256_raw": "76369f14ba0ce4a7c59a54fefbe7329fb8ace2911c7e4967e9bc7c06920ce014"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
-      "bytes_gz": 4719,
-      "bytes_raw": 12278,
-      "sha256_raw": "c1ccc23840d2638b489a5fa9330595038f454a063c523c0b713b02861d3c48b9"
+      "bytes_gz": 4718,
+      "bytes_raw": 12277,
+      "sha256_raw": "d2f5e7c3f50d87aa555ad12bc80edbf4317c635f833cce211103635b7135ff1a"
     },
     "data/rb_receptions_opponent_context.csv": {
       "archived_as": "rb_receptions_opponent_context.csv.gz",
@@ -81,15 +81,15 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1308,
-      "bytes_raw": 4398,
-      "sha256_raw": "ca1889b740bce5732e280d8fae7d9660f74e7db708631b83b7c7ec25f4a42083"
+      "bytes_gz": 1254,
+      "bytes_raw": 4189,
+      "sha256_raw": "94b1225374fb1e7a62f759e88d4fee8a88169fbadb2655926ed2173faddd8237"
     }
   },
   "required_column_stripped": {},
   "required_missing": [],
-  "source_git_sha": "3954e17bbe3c1e4f5478c58e52c4cccfef5632cf",
-  "source_run_id": "50060332687",
+  "source_git_sha": "73484296ac09047ebf852265c4a83c20b70c5f93",
+  "source_run_id": "50500956145",
   "stem": "2026_wk15",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
