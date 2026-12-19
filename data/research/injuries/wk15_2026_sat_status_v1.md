@@ -30,6 +30,27 @@ players are pregame statuses, not confirmed inactives.
 
 **Kickoff weather (NWS):** 34-39 F, wind 0-5 mph, gusts 10, no precipitation.
 
-## CHI @ BUF (8:20 PM ET)
-Pending the 6:55 PM ET check. **Kickoff weather (NWS):** 30 F, wind 5-7 mph, gusts 15,
-14-17% chance of snow showers.
+## CHI @ BUF (8:20 PM ET), sweep 6:58 PM ET
+Official inactive lists post about 6:50 PM ET; not yet readable through search, so these are
+final-report and pregame statuses, not confirmed inactives.
+
+| Team | Player | Status | Label |
+|---|---|---|---|
+| CHI | **RB D'Andre Swift** | **no designation, full practice**; expected active. First game back after resting through week 14 (knee) | OFFICIAL report; REPORTED (ESPN preview) |
+| CHI | RB Kyle Monangai | started week 14 in Swift's place; Swift's return is the dossier RED flag on his workload | dossier flag, not checked further |
+| BUF | **WR DJ Moore** | **no designation** (limited Thursday, knee); expected to start | OFFICIAL report |
+| CHI | QB Caleb Williams; BUF QB Josh Allen | start; neither on the report | OFFICIAL report |
+| CHI | **TE Colston Loveland** | out (knee) | OFFICIAL report |
+| CHI | TE Hayden Large | questionable (abdomen), full practice | OFFICIAL report |
+| CHI | S Cam Lewis, CB Clark Phillips III, OT Ozzy Trapilo | out | OFFICIAL report |
+| BUF | TE Keleki Latu | out (thumb) | OFFICIAL report |
+| BUF | DE Greg Rousseau | questionable | REPORTED (SI final report) |
+
+### Dossier RED flags (`data/research/dossiers/wk15_2026_CHI_at_BUF_flags_v1.csv`)
+| Player | Flag | Answer |
+|---|---|---|
+| D'Andre Swift | snap drop 47%; first game back | full practice, no designation; workload after a week off unknown |
+| Kyle Monangai | Swift back: less work | open: the role split is a football read, not a status fact |
+| Kalif Raymond, Dawson Knox, Tyrell Shavers | snap drops | not checked |
+
+**Kickoff weather (NWS):** 30 F, wind 5-7 mph, gusts 15, 14-17% chance of snow showers.
