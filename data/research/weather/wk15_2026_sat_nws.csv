@@ -1,0 +1,8 @@
+game,stadium,kickoff_utc,status,hour_local,temp_f,wind,wind_dir,precip_pct,conditions,window_max_gust_mph,nws_update_time
+SEA @ PHI,Lincoln Financial Field,2026-12-19T22:00:00Z,OK,2026-12-19T17:00:00-05:00,39,5 mph,NW,0,Partly Sunny,10.4,2026-12-19T10:03:13+00:00
+SEA @ PHI,Lincoln Financial Field,2026-12-19T22:00:00Z,OK,2026-12-19T18:00:00-05:00,36,5 mph,NW,0,Partly Cloudy,10.4,2026-12-19T10:03:13+00:00
+SEA @ PHI,Lincoln Financial Field,2026-12-19T22:00:00Z,OK,2026-12-19T19:00:00-05:00,34,0 mph,,0,Partly Cloudy,10.4,2026-12-19T10:03:13+00:00
+CHI @ BUF,Highmark Stadium,2026-12-20T01:20:00Z,OK,2026-12-19T20:00:00-05:00,30,5 mph,S,17,Slight Chance Snow Showers,15.0,2026-12-19T18:22:44+00:00
+CHI @ BUF,Highmark Stadium,2026-12-20T01:20:00Z,OK,2026-12-19T21:00:00-05:00,30,5 mph,S,15,Slight Chance Snow Showers,15.0,2026-12-19T18:22:44+00:00
+CHI @ BUF,Highmark Stadium,2026-12-20T01:20:00Z,OK,2026-12-19T22:00:00-05:00,30,6 mph,S,14,Cloudy,15.0,2026-12-19T18:22:44+00:00
+CHI @ BUF,Highmark Stadium,2026-12-20T01:20:00Z,OK,2026-12-19T23:00:00-05:00,30,7 mph,S,14,Cloudy,15.0,2026-12-19T18:22:44+00:00
