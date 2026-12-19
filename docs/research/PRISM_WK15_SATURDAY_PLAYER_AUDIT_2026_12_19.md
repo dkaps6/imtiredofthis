@@ -40,7 +40,7 @@ Ordered by football case, role evidence, frozen price-band eligibility, cushion,
 | SEA | Jaxon Smith-Njigba | rec 87.0/102.5 | PASS pricing: 1,548 yards /13, 37% target share, recent 32-yard DAL game was 3 targets on 14 team throws; PHI CB injuries strengthen but -11.5 script resembles DAL. 70+ -420 only 3/5; 50+ -1400 12/13, 4/5, BE93.3%; no value shown. Under 102.5 disagrees with established production. |
 | SEA | Zach Charbonnet | rush 43.4/70.5 | HOLD flagged knee; see ranked board. |
 | SEA | Emanuel Wilson | rush 39.3/37.5 | HOLD injury dependency only. Prior starting history inflated compared with current 27/32% snaps, last two 72/87 on 10/14 carries, large-favorite script helps but 25+ -250 fails raw floor and backup role. Role-change only if Charbonnet status changes. |
-| SEA | AJ Barner | rec 25.1/19.5 | PASS: 10+ -330 11/13, 4/5 but role 75/90/100/84, latest 75 < 0.85*91.3=77.6; 2 targets W14. O19.5 4/13 despite model. |
+| SEA | AJ Barner | rec 25.1/19.5 | PASS: 10+ -330 11/13, 4/5 but role 75/90/100/84, latest 75 < 0.85*91.3=77.6; 2 targets W14. O19.5 5/13 despite model. |
 | SEA | Cooper Kupp | rec 20.2/16.5 | PASS: 10+ -230 11/13, 4/5 but 47/37/81/61 snaps, latest 47 < 0.85*59.7=50.7; 1 target W14. |
 | SEA | Rashid Shaheed | rec 21.9/17.5 | PASS: 17/22/0/8/1 recent recorded yards; unstable opportunities, ankle report cleared; 10+ not floor. |
 | SEA | Tory Horton | rec 15.5/0.5 | PASS: return after multiple missing games; 27% snaps, zero targets/production W14; extreme model gap misleading. |
