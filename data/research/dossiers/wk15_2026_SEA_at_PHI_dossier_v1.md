@@ -33,7 +33,7 @@ Built only from games before this week. Information for the football read (rule 
 - **PHI vs RB1s, catches (information only, NOT predictive):** +0.1 vs their own average (#14 toughest of 32; 12 games). Chuba Hubbard 1 vs 3; D'Andre Swift 2 vs 3; Jaylen Warren 2 vs 3; Jonathan Taylor 4 vs 3.
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
 - **By game script (2025-26):** lost by 8+ 23 (1g); within 7 39 (8g); won by 8+ 63 (13g).
-- **Market:** catches line 1.5, model 1.6; rec yds line 10.5, model 12.9; rush_rec_yards line 86.5, model 56.2; rush yds line 70.5, model 43.4.
+- **Market:** rush_rec_yards line 86.5, model 56.2; rec yds line 10.5, model 12.9; catches line 1.5, model 1.6; rush yds line 70.5, model 43.4.
 - **Flags:** **RED** listed Questionable
 
 ### Emanuel Wilson (SEA RB2)
@@ -47,7 +47,7 @@ Built only from games before this week. Information for the football read (rule 
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
 - **Vs PHI before:** 2024 wk1 46 rush yds; 2025 wk10 2 rush yds (his 2025-26 average 41).
 - **By game script (2025-26):** lost by 8+ 21 (3g); within 7 33 (14g); won by 8+ 59 (9g).
-- **Market:** rush_rec_yards line 44.5, model 48.3; catches line 0.5, model 1.0; rec yds line 2.5, model 9.0; rush yds line 37.5, model 39.3.
+- **Market:** rush yds line 37.5, model 39.3; rec yds line 2.5, model 9.0; catches line 0.5, model 1.0; rush_rec_yards line 44.5, model 48.3.
 - **Flags:** none.
 
 ### AJ Barner (SEA TE1)
@@ -55,19 +55,19 @@ Built only from games before this week. Information for the football read (rule 
 - **Red zone:** 11 of 55 team targets inside the 20.
 - **Next Gen:** separation 4.0 yds, share of team air yards 7%, avg depth 2.5 yds.
 - **This week:** not on the injury report.
-- **PHI vs TE1s, rec yds (information only, NOT predictive):** -1.5 vs their own average (#16 toughest of 32; 12 games). Trey McBride 64 vs 60; Isaiah Likely 53 vs 57; Tyler Warren 34 vs 39; Darren Waller 0 vs 38.
-- **PHI vs TE1s, catches (information only, NOT predictive):** -0.8 vs their own average (#4 toughest of 32; 12 games). Trey McBride 3 vs 8; Isaiah Likely 5 vs 5; Tyler Warren 3 vs 5; Chig Okonkwo 2 vs 4.
+- **PHI vs TE1s, rec yds (information only, NOT predictive):** +0.1 vs their own average (#21 toughest of 32; 12 games). Trey McBride 64 vs 60; Isaiah Likely 53 vs 57; Tyler Warren 34 vs 39; Darren Waller 0 vs 38.
+- **PHI vs TE1s, catches (information only, NOT predictive):** -0.7 vs their own average (#4 toughest of 32; 12 games). Trey McBride 3 vs 8; Isaiah Likely 5 vs 5; Tyler Warren 3 vs 5; Chig Okonkwo 2 vs 4.
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
 - **By game script (2025-26):** lost by 8+ 23 (1g); within 7 30 (13g); won by 8+ 24 (16g).
-- **Market:** catches line 2.5, model 2.7; rec yds line 19.5, model 25.1.
+- **Market:** rec yds line 19.5, model 25.1; catches line 2.5, model 2.7.
 - **Flags:** **RED** snap share dropped: last game 75% vs 91% before
 
 ### Eric Saubert (SEA TE2)
 - **Role:** TE2; snaps last 5: 48% · 46% · 19% · 52% · 57%; targets share season 2%, last 3 3%.
 - **Red zone:** 2 of 55 team targets inside the 20.
 - **This week:** not on the injury report.
-- **PHI vs TE2s, rec yds (information only, NOT predictive):** -3.0 vs their own average (#11 toughest of 32; 9 games). Colston Loveland 31 vs 41; Tommy Tremble 46 vs 28; Pat Freiermuth 39 vs 28; Elijah Higgins 0 vs 18.
-- **PHI vs TE2s, catches (information only, NOT predictive):** -0.1 vs their own average (#12 toughest of 32; 9 games). Colston Loveland 4 vs 4; Pat Freiermuth 5 vs 3; Tommy Tremble 4 vs 3; Elijah Higgins 0 vs 2.
+- **PHI vs TE2s, rec yds (information only, NOT predictive):** -5.1 vs their own average (#6 toughest of 32; 9 games). Colston Loveland 31 vs 41; Darnell Washington 22 vs 30; Tommy Tremble 46 vs 28; Elijah Higgins 0 vs 18.
+- **PHI vs TE2s, catches (information only, NOT predictive):** -0.3 vs their own average (#7 toughest of 32; 9 games). Colston Loveland 4 vs 4; Tommy Tremble 4 vs 3; Elijah Higgins 0 vs 2; Darnell Washington 3 vs 2.
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
 - **By game script (2025-26):** within 7 2 (10g); won by 8+ 4 (9g).
 - **Flags:** none.
@@ -76,7 +76,7 @@ Built only from games before this week. Information for the football read (rule 
 - **Role:** TE3; snaps last 5: 40% · 46% · 28% · 46% · 41%; targets share season 3%, last 3 3%.
 - **Red zone:** 0 of 55 team targets inside the 20.
 - **This week:** not on the injury report.
-- **PHI vs TE3s, rec yds (information only, NOT predictive):** -5.6 vs their own average (#5 toughest of 32; 6 games). Mitchell Evans 0 vs 22; Cole Kmet 0 vs 10; Hunter Long 10 vs 6; Andrew Ogletree 0 vs 3.
+- **PHI vs TE3s, rec yds (information only, NOT predictive):** -5.6 vs their own average (#4 toughest of 32; 6 games). Mitchell Evans 0 vs 22; Cole Kmet 0 vs 10; Hunter Long 10 vs 6; Andrew Ogletree 0 vs 3.
 - **PHI vs TE3s, catches (information only, NOT predictive):** -0.7 vs their own average (#3 toughest of 32; 6 games). Mitchell Evans 0 vs 2; Cole Kmet 0 vs 2; Hunter Long 1 vs 1; Andrew Ogletree 0 vs 0.
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
 - **By game script (2025-26):** within 7 0 (2g); won by 8+ 0 (4g).
@@ -91,7 +91,7 @@ Built only from games before this week. Information for the football read (rule 
 - **PHI vs WR1s, catches (information only, NOT predictive):** -0.6 vs their own average (#11 toughest of 32; 12 games). CeeDee Lamb 5 vs 8; CeeDee Lamb 7 vs 8; Malik Nabers 5 vs 6; Davante Adams 4 vs 6.
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
 - **By game script (2025-26):** lost by 8+ 118 (1g); within 7 117 (13g); won by 8+ 107 (16g).
-- **Market:** catches line 6.5, model 5.4; rec yds line 102.5, model 87.0.
+- **Market:** rec yds line 102.5, model 87.0; catches line 6.5, model 5.4.
 - **Flags:** none.
 
 ### Tory Horton (SEA WR2)
@@ -99,8 +99,8 @@ Built only from games before this week. Information for the football read (rule 
 - **Red zone:** 3 of 55 team targets inside the 20.
 - **Next Gen:** separation 2.2 yds, share of team air yards 14%, avg depth 7.8 yds.
 - **This week:** not on the injury report.
-- **PHI vs WR2s, rec yds (information only, NOT predictive):** +2.3 vs their own average (#21 toughest of 32; 12 games). Puka Nacua 125 vs 103; Carnell Tate 27 vs 94; George Pickens 57 vs 78; George Pickens 67 vs 78.
-- **PHI vs WR2s, catches (information only, NOT predictive):** +0.5 vs their own average (#26 toughest of 32; 12 games). Puka Nacua 9 vs 11; George Pickens 4 vs 6; George Pickens 5 vs 6; Carnell Tate 3 vs 5.
+- **PHI vs WR2s, rec yds (information only, NOT predictive):** +6.1 vs their own average (#26 toughest of 32; 12 games). Puka Nacua 125 vs 103; Carnell Tate 27 vs 94; George Pickens 57 vs 78; George Pickens 67 vs 78.
+- **PHI vs WR2s, catches (information only, NOT predictive):** +0.7 vs their own average (#28 toughest of 32; 12 games). Puka Nacua 9 vs 11; George Pickens 4 vs 6; George Pickens 5 vs 6; Carnell Tate 3 vs 5.
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
 - **By game script (2025-26):** lost by 8+ 26 (1g); within 7 19 (6g); won by 8+ 17 (8g).
 - **Market:** rec yds line 0.5, model 15.5.
@@ -111,12 +111,12 @@ Built only from games before this week. Information for the football read (rule 
 - **Red zone:** 7 of 55 team targets inside the 20.
 - **Next Gen:** separation 3.3 yds, share of team air yards 15%, avg depth 6.9 yds.
 - **This week:** not on the injury report.
-- **PHI vs WR3s, rec yds (information only, NOT predictive):** +21.1 vs their own average (#32 toughest of 32; 12 games). Rome Odunze 44 vs 69; Ryan Flournoy 70 vs 42; Konata Mumpfield 7 vs 38; Roman Wilson 43 vs 36.
-- **PHI vs WR3s, catches (information only, NOT predictive):** +0.4 vs their own average (#26 toughest of 32; 12 games). Rome Odunze 3 vs 4; Ryan Flournoy 4 vs 4; Konata Mumpfield 1 vs 2; Elic Ayomanor 2 vs 2.
+- **PHI vs WR3s, rec yds (information only, NOT predictive):** +17.3 vs their own average (#32 toughest of 32; 12 games). Rome Odunze 44 vs 69; Ryan Flournoy 70 vs 42; Konata Mumpfield 7 vs 38; Germie Bernard 40 vs 34.
+- **PHI vs WR3s, catches (information only, NOT predictive):** +0.3 vs their own average (#22 toughest of 32; 12 games). Rome Odunze 3 vs 4; Ryan Flournoy 4 vs 4; Germie Bernard 6 vs 3; Konata Mumpfield 1 vs 2.
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
 - **Vs PHI before:** 2024 wk12 60 rec yds (his 2025-26 average 32).
 - **By game script (2025-26):** lost by 8+ 7 (1g); within 7 33 (13g); won by 8+ 32 (15g).
-- **Market:** catches line 1.5, model 1.6; rec yds line 16.5, model 20.2.
+- **Market:** rec yds line 16.5, model 20.2; catches line 1.5, model 1.6.
 - **Flags:** **RED** snap share dropped: last game 47% vs 60% before
 
 ### Rashid Shaheed (SEA WR4)
@@ -125,12 +125,12 @@ Built only from games before this week. Information for the football read (rule 
 - **Next Gen:** separation 3.2 yds, share of team air yards 27%, avg depth 12.8 yds.
 - **This week:** no game designation; practice: Full Participation in Practice.
 - **Missed recently:** weeks 9 (those weeks are not his form).
-- **PHI vs WR4s, rec yds (information only, NOT predictive):** -9.3 vs their own average (#5 toughest of 32; 10 games). Tutu Atwell 8 vs 27; Josh Cameron 43 vs 27; Chimere Dike 0 vs 25; Dyami Brown 0 vs 22.
+- **PHI vs WR4s, rec yds (information only, NOT predictive):** -9.3 vs their own average (#4 toughest of 32; 10 games). Tutu Atwell 8 vs 27; Josh Cameron 43 vs 27; Chimere Dike 0 vs 25; Dyami Brown 0 vs 22.
 - **PHI vs WR4s, catches (information only, NOT predictive):** -0.6 vs their own average (#3 toughest of 32; 10 games). Chimere Dike 0 vs 3; Josh Cameron 3 vs 2; Dyami Brown 0 vs 2; Tutu Atwell 1 vs 2.
 - **PHI scheme:** blitzes 25% of dropbacks (#28 most of 32); 6.3 in the box on runs (#22 most).
-- **Vs PHI before:** 2024 wk3 0 rec yds (his 2025-26 average 31).
+- **Vs PHI before:** 2024 wk3 0 rec yds (his 2025-26 average 30).
 - **By game script (2025-26):** lost by 8+ 54 (5g); within 7 26 (13g); won by 8+ 26 (11g).
-- **Market:** catches line 1.5, model 1.7; rec yds line 17.5, model 21.9.
+- **Market:** rec yds line 17.5, model 21.9; catches line 1.5, model 1.7.
 - **Flags:** none.
 
 **Not expected to play:** Drew Lock (this week's roster has him SEA RES (traded, released or reserve)); George Holani (this week's roster has him SEA RES (traded, released or reserve)); Jadarian Price (this week's roster has him SEA RES (traded, released or reserve)).
@@ -164,7 +164,7 @@ Built only from games before this week. Information for the football read (rule 
 - **SEA vs RB1s, catches (information only, NOT predictive):** +0.2 vs their own average (#22 toughest of 32; 12 games). Christian McCaffrey 3 vs 4; Christian McCaffrey 5 vs 4; Kenneth Walker III 4 vs 3; D'Andre Swift 2 vs 3.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
 - **By game script (2025-26):** lost by 8+ 50 (7g); within 7 56 (17g); won by 8+ 120 (3g).
-- **Market:** rush yds line 44.5, model 42.6; rush_rec_yards line 52.5, model 51.9; catches line 0.5, model 1.4; rec yds line 3.5, model 9.3.
+- **Market:** rec yds line 3.5, model 9.3; catches line 0.5, model 1.4; rush_rec_yards line 52.5, model 51.9; rush yds line 44.5, model 42.6.
 - **Flags:** none.
 
 ### Tank Bigsby (PHI RB2)
@@ -172,7 +172,7 @@ Built only from games before this week. Information for the football read (rule 
 - **Red zone:** 0 of 29 team targets inside the 20; 6 of 52 carries.
 - **This week:** not on the injury report.
 - **Missed recently:** weeks 9, 11, 12, 13 (those weeks are not his form).
-- **SEA vs RB2s, rush yds (information only, NOT predictive):** -7.7 vs their own average (#7 toughest of 32; 11 games). Jeremiyah Love 29 vs 50; Ashton Jeanty 18 vs 40; Kaelon Black 6 vs 34; Kaelon Black 16 vs 33.
+- **SEA vs RB2s, rush yds (information only, NOT predictive):** -7.7 vs their own average (#6 toughest of 32; 11 games). Jeremiyah Love 29 vs 50; Ashton Jeanty 18 vs 40; Kaelon Black 6 vs 34; Kaelon Black 16 vs 33.
 - **SEA vs RB2s, rec yds (information only, NOT predictive):** -2.7 vs their own average (#10 toughest of 32; 11 games). Ashton Jeanty 46 vs 46; RJ Harvey 31 vs 46; Emmett Johnson 17 vs 31; Rachaad White 6 vs 13.
 - **SEA vs RB2s, catches (information only, NOT predictive):** -0.3 vs their own average (#10 toughest of 32; 11 games). RJ Harvey 3 vs 5; Ashton Jeanty 4 vs 4; Emmett Johnson 2 vs 2; Rachaad White 1 vs 2.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
@@ -185,8 +185,8 @@ Built only from games before this week. Information for the football read (rule 
 - **Red zone:** 0 of 29 team targets inside the 20; 12 of 52 carries.
 - **This week:** not on the injury report.
 - **Missed recently:** weeks 9 (those weeks are not his form).
-- **SEA vs RB3s, rush yds (information only, NOT predictive):** -1.0 vs their own average (#18 toughest of 32; 8 games). Kimani Vidal 25 vs 24; Tyler Badie 6 vs 8; Tyrone Tracy Jr. 5 vs 7; Jordan James 0 vs 3.
-- **SEA vs RB3s, rec yds (information only, NOT predictive):** -2.1 vs their own average (#16 toughest of 32; 8 games). Kimani Vidal 11 vs 12; Tyrone Tracy Jr. 7 vs 9; Tyler Badie 0 vs 6; Hunter Luepke 0 vs 2.
+- **SEA vs RB3s, rush yds (information only, NOT predictive):** -1.0 vs their own average (#19 toughest of 32; 8 games). Kimani Vidal 25 vs 24; Tyler Badie 6 vs 8; Tyrone Tracy Jr. 5 vs 7; Jordan James 0 vs 3.
+- **SEA vs RB3s, rec yds (information only, NOT predictive):** -2.1 vs their own average (#15 toughest of 32; 8 games). Kimani Vidal 11 vs 12; Tyrone Tracy Jr. 7 vs 9; Tyler Badie 0 vs 6; Hunter Luepke 0 vs 2.
 - **SEA vs RB3s, catches (information only, NOT predictive):** -0.2 vs their own average (#13 toughest of 32; 8 games). Kimani Vidal 2 vs 2; Tyrone Tracy Jr. 1 vs 1; Hunter Luepke 0 vs 1; Tyler Badie 0 vs 1.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
 - **By game script (2025-26):** lost by 8+ 0 (4g); within 7 12 (16g); won by 8+ 1 (3g).
@@ -201,7 +201,7 @@ Built only from games before this week. Information for the football read (rule 
 - **SEA vs TE1s, rec yds (information only, NOT predictive):** -6.9 vs their own average (#3 toughest of 32; 12 games). Brock Bowers 18 vs 85; George Kittle 24 vs 63; Trey McBride 41 vs 62; Trey McBride 54 vs 61.
 - **SEA vs TE1s, catches (information only, NOT predictive):** +0.4 vs their own average (#24 toughest of 32; 12 games). Trey McBride 7 vs 7; Trey McBride 8 vs 7; Brock Bowers 2 vs 6; Isaiah Likely 7 vs 5.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
-- **Vs SEA before:** 2025 wk9 46 rec yds (his 2025-26 average 31).
+- **Vs SEA before:** 2025 wk9 46 rec yds (his 2025-26 average 30).
 - **By game script (2025-26):** lost by 8+ 33 (8g); within 7 32 (7g); won by 8+ 21 (3g).
 - **Flags:** none.
 
@@ -211,10 +211,10 @@ Built only from games before this week. Information for the football read (rule 
 - **This week:** not on the injury report.
 - **Missed recently:** weeks 11 (those weeks are not his form).
 - **SEA vs TE2s, rec yds (information only, NOT predictive):** -5.9 vs their own average (#3 toughest of 32; 9 games). Michael Mayer 16 vs 42; Ben Sinnott 0 vs 24; Noah Gray 44 vs 22; Thomas Fidone II 0 vs 18.
-- **SEA vs TE2s, catches (information only, NOT predictive):** -0.5 vs their own average (#3 toughest of 32; 9 games). Michael Mayer 2 vs 4; Noah Gray 3 vs 2; Ben Sinnott 0 vs 2; Elijah Higgins 2 vs 2.
+- **SEA vs TE2s, catches (information only, NOT predictive):** -0.5 vs their own average (#2 toughest of 32; 9 games). Michael Mayer 2 vs 4; Noah Gray 3 vs 2; Ben Sinnott 0 vs 2; Elijah Higgins 2 vs 2.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
 - **By game script (2025-26):** lost by 8+ 13 (4g); within 7 17 (1g).
-- **Market:** catches line 1.5, model 1.6; rec yds line 13.5, model 17.0.
+- **Market:** rec yds line 13.5, model 17.0; catches line 1.5, model 1.6.
 - **Flags:** none.
 
 ### Johnny Mundt (PHI TE3)
@@ -222,7 +222,7 @@ Built only from games before this week. Information for the football read (rule 
 - **Red zone:** 0 of 29 team targets inside the 20.
 - **This week:** not on the injury report.
 - **SEA vs TE3s, rec yds (information only, NOT predictive):** -0.8 vs their own average (#17 toughest of 32; 4 games). Ian Thomas 13 vs 16; Colson Yankoff 2 vs 2; Brayden Willis 0 vs 0; Brayden Willis 0 vs 0.
-- **SEA vs TE3s, catches (information only, NOT predictive):** +0.1 vs their own average (#19 toughest of 32; 4 games). Ian Thomas 1 vs 1; Colson Yankoff 1 vs 0; Brayden Willis 0 vs 0; Brayden Willis 0 vs 0.
+- **SEA vs TE3s, catches (information only, NOT predictive):** +0.1 vs their own average (#21 toughest of 32; 4 games). Ian Thomas 1 vs 1; Colson Yankoff 1 vs 0; Brayden Willis 0 vs 0; Brayden Willis 0 vs 0.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
 - **Vs SEA before:** 2025 wk6 14 rec yds (his 2025-26 average 8).
 - **By game script (2025-26):** lost by 8+ 8 (5g); within 7 6 (10g); won by 8+ 14 (3g).
@@ -234,11 +234,11 @@ Built only from games before this week. Information for the football read (rule 
 - **Next Gen:** separation 2.5 yds, share of team air yards 47%, avg depth 12.5 yds.
 - **This week:** no game designation; practice: Full Participation in Practice.
 - **Missed recently:** weeks 9 (those weeks are not his form).
-- **SEA vs WR1s, rec yds (information only, NOT predictive):** -14.8 vs their own average (#4 toughest of 32; 12 games). George Pickens 23 vs 82; Malik Nabers 66 vs 71; Mike Evans 39 vs 69; Michael Wilson 60 vs 61.
-- **SEA vs WR1s, catches (information only, NOT predictive):** -0.2 vs their own average (#15 toughest of 32; 12 games). Malik Nabers 7 vs 6; George Pickens 3 vs 6; Michael Wilson 6 vs 6; Stefon Diggs 4 vs 5.
+- **SEA vs WR1s, rec yds (information only, NOT predictive):** -12.5 vs their own average (#4 toughest of 32; 12 games). George Pickens 23 vs 82; Malik Nabers 66 vs 71; Mike Evans 39 vs 69; Rome Odunze 87 vs 65.
+- **SEA vs WR1s, catches (information only, NOT predictive):** -0.4 vs their own average (#12 toughest of 32; 12 games). Malik Nabers 7 vs 6; George Pickens 3 vs 6; Michael Wilson 6 vs 6; Stefon Diggs 4 vs 5.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
 - **By game script (2025-26):** lost by 8+ 47 (5g); within 7 71 (17g); won by 8+ 59 (3g).
-- **Market:** rec yds line 59.5, model 69.5; catches line 5.5, model 5.0.
+- **Market:** catches line 5.5, model 5.0; rec yds line 59.5, model 69.5.
 - **Flags:** none.
 
 ### Makai Lemon (PHI WR2)
@@ -246,8 +246,8 @@ Built only from games before this week. Information for the football read (rule 
 - **Red zone:** 4 of 29 team targets inside the 20.
 - **Next Gen:** separation 2.9 yds, share of team air yards 20%, avg depth 6.8 yds.
 - **This week:** not on the injury report.
-- **SEA vs WR2s, rec yds (information only, NOT predictive):** -13.5 vs their own average (#3 toughest of 32; 12 games). CeeDee Lamb 99 vs 109; Michael Wilson 18 vs 67; Rome Odunze 87 vs 65; Reggie Virgil 25 vs 57.
-- **SEA vs WR2s, catches (information only, NOT predictive):** -1.1 vs their own average (#1 toughest of 32; 12 games). CeeDee Lamb 5 vs 8; Michael Wilson 2 vs 6; Keenan Allen 2 vs 5; Rome Odunze 4 vs 4.
+- **SEA vs WR2s, rec yds (information only, NOT predictive):** -15.8 vs their own average (#1 toughest of 32; 12 games). CeeDee Lamb 99 vs 109; Michael Wilson 18 vs 67; Luther Burden III 56 vs 61; Reggie Virgil 25 vs 57.
+- **SEA vs WR2s, catches (information only, NOT predictive):** -0.9 vs their own average (#3 toughest of 32; 12 games). CeeDee Lamb 5 vs 8; Michael Wilson 2 vs 6; Keenan Allen 2 vs 5; Luther Burden III 7 vs 4.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
 - **By game script (2025-26):** lost by 8+ 47 (6g); within 7 22 (7g).
 - **Market:** rec yds line 26.5, model 32.6; catches line 3.5, model 3.2.
@@ -258,11 +258,11 @@ Built only from games before this week. Information for the football read (rule 
 - **Red zone:** 0 of 29 team targets inside the 20.
 - **Next Gen:** separation 3.8 yds, share of team air yards 26%, avg depth 25.2 yds.
 - **This week:** not on the injury report.
-- **SEA vs WR3s, rec yds (information only, NOT predictive):** -8.7 vs their own average (#2 toughest of 32; 12 games). Ladd McConkey 0 vs 56; Ryan Flournoy 33 vs 46; Deebo Samuel Sr. 87 vs 41; Marvin Harrison Jr. 0 vs 33.
-- **SEA vs WR3s, catches (information only, NOT predictive):** -0.3 vs their own average (#6 toughest of 32; 12 games). Ladd McConkey 0 vs 4; Ryan Flournoy 4 vs 4; Deebo Samuel Sr. 6 vs 3; Kalif Raymond 2 vs 3.
+- **SEA vs WR3s, rec yds (information only, NOT predictive):** -9.9 vs their own average (#2 toughest of 32; 12 games). Ladd McConkey 0 vs 56; Ryan Flournoy 33 vs 46; Deebo Samuel Sr. 87 vs 41; Marvin Harrison Jr. 0 vs 33.
+- **SEA vs WR3s, catches (information only, NOT predictive):** -0.4 vs their own average (#5 toughest of 32; 12 games). Ladd McConkey 0 vs 4; Ryan Flournoy 4 vs 4; Deebo Samuel Sr. 6 vs 3; Kalif Raymond 2 vs 3.
 - **SEA scheme:** blitzes 26% of dropbacks (#25 most of 32); 6.3 in the box on runs (#19 most).
 - **By game script (2025-26):** lost by 8+ 4 (6g); within 7 21 (4g); won by 8+ 19 (4g).
-- **Market:** catches line 1.5, model 1.2; rec yds line 10.5, model 15.1.
+- **Market:** rec yds line 10.5, model 15.1; catches line 1.5, model 1.2.
 - **Flags:** none.
 
-**Not expected to play:** Dallas Goedert (listed Out); Marquise Brown (missed the last game, not on this week's report, no sportsbook line (likely IR or released)); Elijah Mitchell (this week's roster has him PHI CUT (traded, released or reserve)); Darius Cooper (listed Out); Jaydon Blue (this week's roster has him NO DEV (traded, released or reserve)); AJ Dillon (this week's roster has him PHI DEV (traded, released or reserve)).
+**Not expected to play:** Dallas Goedert (this week's roster has him PHI INA (traded, released or reserve)); Marquise Brown (missed the last game, not on this week's report, no sportsbook line (likely IR or released)); Elijah Mitchell (this week's roster has him PHI CUT (traded, released or reserve)); Darius Cooper (this week's roster has him PHI INA (traded, released or reserve)); Jaydon Blue (this week's roster has him NO DEV (traded, released or reserve)); AJ Dillon (this week's roster has him PHI DEV (traded, released or reserve)).
