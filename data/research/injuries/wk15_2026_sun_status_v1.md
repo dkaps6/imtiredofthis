@@ -47,5 +47,43 @@ MIA RB Ollie Gordon II (ankle; reported unlikely); WAS WR Antonio Williams (full
 - Both were added to `data/manual_roster_overrides.csv` after the paid run fail-closed on them at
   the identity gate; the re-gate passed.
 
-## Not yet checked
-Game-day inactives; kickoff weather; individual dossier RED flags (dossiers building now).
+## Game-day status, 1:00 PM games (sweep 11:40 AM ET)
+Official lists posted about 11:30 AM ET but were not yet readable through search, so these are
+pregame statuses, **not confirmed inactives**.
+
+| Team | Player | Game day | Label |
+|---|---|---|---|
+| JAX | **QB Quinn Ewers** | starts (4th career start, 1st of 2026); Lawrence did not clear the concussion protocol | OFFICIAL report |
+| MIA | **QB Malik Willis** | starts | INSIDER (Pelissero, Rapoport) |
+| CIN | QB Joe Burrow | "good to go" | OFFICIAL (Bengals) |
+| MIA | **RB Ollie Gordon II** | **not expected to play** (ankle); Miami elevated a practice-squad back | INSIDER (Rapoport) |
+| GB | WR Skyy Moore | active, back from the rib injury | REPORTED (A to Z Sports) |
+| WAS | **WR Antonio Williams** | **likely to play** (knee; full practice Friday) | INSIDER (Rapoport) |
+| CAR | **TE Darren Waller** | doubtful, expected to sit | REPORTED |
+| CIN | **RB Samaje Perine** | questionable (hip, no Friday practice); could be inactive | REPORTED; **unresolved** |
+| CLE | WR Denzel Boston | cleared the concussion protocol Saturday; still questionable | REPORTED |
+| ATL | RB Brian Robinson | **conflicting**: one report has him still on IR with his practice window open, another questionable | **unresolved** |
+| CIN | LB Oren Burks | out (not activated from IR) | OFFICIAL (Bengals) |
+| CAR | OLB Pat Jones, LB Devin Lloyd | out | OFFICIAL (Panthers) |
+
+All other 1:00 QB starters: same as their last two games, no designation, FanDuel line on them
+(Dalton, Daniels, Brissett, Rudolph, Burrow, Young, Sanders, McCarthy, Love, Stroud,
+Richardson, Ward, Rattler, Mayfield).
+
+### Dossier RED flags, 1:00 games: teammates returning (role facts, not checked further)
+WAS Antonio Williams back (flags on Diggs, Burks, Van Jefferson); BAL Rashod Bateman back
+(flags on Zay Flowers, Ja'Kobi Lane, Elijah Sarratt). Snap-drop flags for other players
+(e.g. NYG Skattebo 48%, CLE Jeudy 41%, PIT Warren 54%) are listed in the flags files and
+were not checked individually.
+
+### Kickoff weather, 1:00 outdoor games (NWS, this morning)
+| Game | Temp | Wind (max sustained) | Gusts | Precip |
+|---|---|---|---|---|
+| BAL @ PIT | 43 F | 12 mph | 21 | 3% |
+| IND @ TEN | 55 F | 10 mph | 18 | 0% |
+| CLE @ NYG | 42 F | 9 mph | 16 | 0% |
+| MIA @ GB | 38 F | 8 mph | 22 | 23% |
+| CIN @ CAR | 51 F | 8 mph | 16 | 0% |
+| ATL @ WAS | 47 F | 7 mph | 13 | 1% |
+| NO @ TB | 65 F | 6 mph | 10 | 0% |
+No game reaches the 15 mph band. JAX @ HOU is under a retractable roof.
