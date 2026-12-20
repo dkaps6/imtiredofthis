@@ -87,3 +87,16 @@ were not checked individually.
 | ATL @ WAS | 47 F | 7 mph | 13 | 1% |
 | NO @ TB | 65 F | 6 mph | 10 | 0% |
 No game reaches the 15 mph band. JAX @ HOU is under a retractable roof.
+
+## Board refresh (paid run 50652785273, fetched 11:52 AM ET)
+- Cost 136 OddsAPI credits (165 -> 29). Passed the identity gate with no unresolved players.
+- **Only the 4 later games were priced** (NYJ @ ARI, DAL @ LAR, DEN @ LV, DET @ MIN). The 8 1:00
+  games were fetched 67 minutes before kickoff; the availability timing gate requires official
+  inactives for any game inside 75 minutes and fail-closed them (`REQUIRED_MISSING_FAIL_CLOSED`).
+  Their lines on the board are still the 8:38 AM capture (run 50632743548).
+- Later games, morning vs refresh (FanDuel main lines): 15 of 139 moved, none by more than 4
+  yards. Largest: George Pickens rec yds 64.5 -> 60.5, Jordan Addison 41.5 -> 44.5,
+  Isaac TeSlaa 13.5 -> 11.5, Trey McBride 62.5 -> 60.5. Model projections changed by under
+  1 yard.
+- Archived on main `1ce3b545`: board rows for those 4 events now come from the refresh;
+  alt ladders in `alt_props/2026_wk15_sun2.csv`.
