@@ -1,17 +1,23 @@
 {
-  "complete": false,
+  "complete": true,
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
-      "bytes_gz": 4592,
-      "bytes_raw": 33850,
-      "sha256_raw": "2a2630445faf672c4844d14ffc13b8ea2beb913ee0d8c1e21808bb9d7ec32ce3"
+      "bytes_gz": 4742,
+      "bytes_raw": 32412,
+      "sha256_raw": "4e4938e32a7581bf665cecf94adb96281fa73551348105d30b2fccbd13794529"
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
-      "bytes_gz": 223,
-      "bytes_raw": 258,
-      "sha256_raw": "aa677fd3e34b98318fff2df0a6fb2fdfd54ca2b7fcfdac591f9c3a1c3edbc47f"
+      "bytes_gz": 341,
+      "bytes_raw": 585,
+      "sha256_raw": "ddafcf81e01c6ff14cbbdbb1cca41945e2d3af32bbdd22c455e9dbeb69701286"
+    },
+    "data/metrics_ready.csv": {
+      "archived_as": "metrics_ready.csv.gz",
+      "bytes_gz": 88703,
+      "bytes_raw": 2810045,
+      "sha256_raw": "ad872a30e86b6b1bbde620109eca5fa2acf2199fdc885cdf492d60cb24307e2d"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -27,21 +33,27 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 31175,
-      "bytes_raw": 133152,
-      "sha256_raw": "58cb26463a35e800676249d70d17cd8f23d311a4e806ab7216311a58a8e62482"
+      "bytes_gz": 32029,
+      "bytes_raw": 138242,
+      "sha256_raw": "44e44b42f35c24b865c9eefe0f6a77dcd01f2b68c45ada25fd3a0070eee2d014"
+    },
+    "data/model_rule_simulation_inputs.csv": {
+      "archived_as": "model_rule_simulation_inputs.csv.gz",
+      "bytes_gz": 148969,
+      "bytes_raw": 3548738,
+      "sha256_raw": "2cb5e0e619d3b9d0053def2fa1a40f266c0ba664e5f3481fd25714573a01fdf1"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 13078,
-      "bytes_raw": 195728,
-      "sha256_raw": "98542f83ad51be4b64ebb9c77de603dec085b14835bc2dbee7d12e976b7847c3"
+      "bytes_gz": 13357,
+      "bytes_raw": 202142,
+      "sha256_raw": "206b8d7b51d9d4b8a9752a49a1955b1e07be8dcc4fb2e615ab6416f11498fbfd"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 65102,
-      "bytes_raw": 274884,
-      "sha256_raw": "a17fb922061474006a4f2b085a2a5c764e86094353743b6e0bde7fd07a669177"
+      "bytes_gz": 66808,
+      "bytes_raw": 283229,
+      "sha256_raw": "1f1ff8dd0c4b8bc488be5b292617575a6e15522300f9cfd74c55c8522e6e1f44"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
@@ -55,6 +67,12 @@
       "bytes_raw": 3258,
       "sha256_raw": "51a9f203b9d7791dc502e282b15e8e4877d9a4e5c2fa1e23761fec91e94e63c1"
     },
+    "data/rb_rush_synthesis_context.csv": {
+      "archived_as": "rb_rush_synthesis_context.csv.gz",
+      "bytes_gz": 143,
+      "bytes_raw": 157,
+      "sha256_raw": "4a07c70be06434c6cb44e7e77416e7881519c95ce64a448f19e0def102b3785d"
+    },
     "data/team_week_map.csv": {
       "archived_as": "team_week_map.csv.gz",
       "bytes_gz": 5914,
@@ -63,18 +81,15 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1206,
-      "bytes_raw": 4232,
-      "sha256_raw": "12c92551c8d7b93c65728028d2c100b0b69a755a86ae5a7ddd8e112d82a6696d"
+      "bytes_gz": 938,
+      "bytes_raw": 3176,
+      "sha256_raw": "28f2d45376b3092db95cb4d5f2a52e86715943a074169e4eb403415b5928f32e"
     }
   },
   "required_column_stripped": {},
-  "required_missing": [
-    "data/metrics_ready.csv",
-    "data/model_rule_simulation_inputs.csv"
-  ],
-  "source_git_sha": "0ef47f0ed2ca43a55cd992cf89d082972c0d5453",
-  "source_run_id": "50580068279",
+  "required_missing": [],
+  "source_git_sha": "dca7237f07e02a24b52d0cd8ee40ea1b9419c22c",
+  "source_run_id": "50632743548",
   "stem": "2026_wk15",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
