@@ -34,7 +34,14 @@ def main() -> int:
 
     run("scripts/providers/ourlads_depth_status_v1.py")
     run("scripts/providers/espn_official_inactives_v1.py")
-    timing = ["scripts/validate_current_player_availability_timing_v1.py", "--season", str(a.season), "--week", str(week)]
+    # Official game-day inactive sections (NFL.com, hardened M78 parser). The ESPN file
+    # above is an injury proxy that never certifies a section, so without this every
+    # game inside T-75 is withheld even after the clubs post their lists (2026-12-20).
+    run("scripts/providers/nfl_official_inactives_v1.py",
+        "--out", "data/official_inactives_nfl_v1.csv",
+        "--status", "data/official_inactives_nfl_v1_status.json")
+    run("scripts/providers/official_inactives_merge_v1.py", "--week", str(week))
+    timing =["scripts/validate_current_player_availability_timing_v1.py", "--season", str(a.season), "--week", str(week)]
     if a.asof_utc:
         timing += ["--asof-utc", a.asof_utc]
     run(*timing)
