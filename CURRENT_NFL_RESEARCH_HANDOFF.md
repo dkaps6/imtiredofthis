@@ -3,6 +3,13 @@
 ## TOP CHECKPOINT — 2026-11-20 — V30 — **NO PREGAME FILTER PICKS OUT WINNING MODEL BETS ON 2024-25 LINES; THE PRICE ALREADY PREDICTS HIT RATE; THE RB-UNDER RULE AND THE PASSING-YARDS EDGE BOTH FAILED OUT OF SAMPLE**
 
 **Repo:** dkaps6/imtiredofthis. **Branch:** `claude/nice-cori-4qkwqs`.
+
+**Latest operational slate checkpoint (2026-12-20, Week 15 Sunday, PRE-INACTIVES REV2):** `docs/research/PRISM_WK15_SUNDAY_PRE_INACTIVES_REV2_CONTEXT_2026_12_20.md` and `docs/research/PRISM_WK15_SUNDAY_PRE_INACTIVES_RANKED_BOARD_REV2_2026_12_20.csv` (23 provisional ranked, 17 early/4 late/2 SNF; 162 holds; no locks). REV2 corrects active blank stat rows: Flournoy W12 0 yards/55 snaps, now HOLD (3/5), Bernard 8/13, Otton 6/13; Jameson Williams lower rank due both starting tackles out. Original ranking and full 185-player, 12-game dossier review preserved in `docs/research/PRISM_WK15_SUNDAY_PRE_INACTIVES_RANKING_NOTES_2026_12_20.md` and `docs/research/PRISM_WK15_SUNDAY_DOSSIER_REVIEW_2026_12_20.csv`. Run 50632743548. Do not read empty stats as inactive; recheck participating zero games for any promoted holds. Next: 11:30 ET early official inactive/RED/pricing, target 12:45 ET, later windows separately. 8:40 ET FD quotes still archived/unrefreshed. No changes to V30/frozen rules or fixed count. No measured long-term edge claimed.
+
+**11:18 ET execution note:** `docs/research/PRISM_WK15_SUNDAY_EARLY_PRELOCK_EXECUTION_2026_12_20.md` — new Full Slate run 50644852520 is football-only, not a price refresh; old run 50632743548 remains FD 08:40 ET. All 17 early names remain provisional; Bradley/Dyami/ATL Brian Robinson availability checked, Diggs DNP non-injury, Boston still Q. Exact FD quote list and 11:30/12:45 action plan recorded. Taylor small sample clarified 3 and 4 catches in two Richardson starts (2/2 at 2+); no locks.
+
+**11:26 ET supplemental hold review:** `docs/research/PRISM_WK15_SUNDAY_ADDITIONAL_HOLD_CHECKS_2026_12_20.md` — no count changes. Dulcich 11/13 not 11/12 due W4 active zero, 7/8 with Willis, GB difficult TE role and weather; Hubbard favorable outside-tackle matchup but price/lineup watch; TB/CLE injury backfields and Rattler held for genuine role-sample uncertainty. Early 17 provisional unchanged, 11:30 official lists next.
+
 - V29 is archived verbatim at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V29_PRE_V30_2026-11-20.md`.
   Its items 1-15 are kept below, still current except where V30 says otherwise.
 - V28 is at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V28_PRE_V29_2026-11-19.md`. Its §0
