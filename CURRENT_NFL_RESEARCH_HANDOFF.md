@@ -3,6 +3,9 @@
 ## TOP CHECKPOINT — 2026-11-20 — V30 — **NO PREGAME FILTER PICKS OUT WINNING MODEL BETS ON 2024-25 LINES; THE PRICE ALREADY PREDICTS HIT RATE; THE RB-UNDER RULE AND THE PASSING-YARDS EDGE BOTH FAILED OUT OF SAMPLE**
 
 **Repo:** dkaps6/imtiredofthis. **Branch:** `claude/nice-cori-4qkwqs`.
+
+**Latest operational slate checkpoint (2026-12-20, Week 15 Sunday, PRE-INACTIVES):** `docs/research/PRISM_WK15_SUNDAY_PREGAME_INTAKE_2026_12_20.md` and `docs/research/PRISM_WK15_SUNDAY_PLAYER_INTAKE_2026_12_20.csv`. Run 50632743548, 12 Sunday games, 185 canonical priced players, no final picks/tickets; resume all unresolved individual dossiers, roles and current availability before lock. This pointer does not supersede V30 research or change frozen rules.
+
 - V29 is archived verbatim at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V29_PRE_V30_2026-11-20.md`.
   Its items 1-15 are kept below, still current except where V30 says otherwise.
 - V28 is at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V28_PRE_V29_2026-11-19.md`. Its §0
