@@ -1,0 +1,64 @@
+name: Research raw FanDuel prices v1
+
+# Prices-only capture of FanDuel player main and alternate lines for a UTC window.
+# No model, no gates, nothing feeds production. Exists so a refresh inside 75 minutes of
+# kickoff still yields a price list (operator, 2026-12-20). USES ODDS API CREDITS:
+# about 10 per event. Manual dispatch only.
+
+on:
+  push:
+    paths:
+      - "data/research/prices/raw_request.csv"
+  workflow_dispatch:
+    inputs:
+      window_start:
+        description: "UTC ISO start (events at/after), e.g. 2026-12-20T17:30:00Z"
+        required: true
+      window_end:
+        description: "UTC ISO end (events at/before)"
+        required: true
+      label:
+        description: "Output label, e.g. 2026_wk15_sun_1pm"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q pandas requests
+      - name: Fetch FanDuel prices
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          IN_START: ${{ github.event.inputs.window_start }}
+          IN_END: ${{ github.event.inputs.window_end }}
+          IN_LABEL: ${{ github.event.inputs.label }}
+        run: |
+          if [ -z "$IN_START" ]; then
+            # push trigger: data/research/prices/raw_request.csv holds window_start,window_end,label
+            IFS=, read -r IN_START IN_END IN_LABEL < <(tail -n 1 data/research/prices/raw_request.csv | tr -d '\r')
+          fi
+          echo "window $IN_START .. $IN_END label $IN_LABEL"
+          python scripts/research/fetch_raw_prices_v1.py --start "$IN_START" --end "$IN_END" \
+            --out "data/research/prices/raw_${IN_LABEL}.csv"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raw-prices-${{ github.run_id }}
+          path: data/research/prices/raw_*.csv
+          retention-days: 90
+      - name: Commit the prices to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/research/prices/raw_*.csv
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Raw FanDuel prices ${{ github.event.inputs.label }} (run ${{ github.run_id }})"
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break || sleep 5; done
