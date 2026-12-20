@@ -1,23 +1,17 @@
 {
-  "complete": true,
+  "complete": false,
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
-      "bytes_gz": 4703,
-      "bytes_raw": 32133,
-      "sha256_raw": "28fc10207d337b95ee858e05a87740d2f168b306658006637e2503ebf8689a73"
+      "bytes_gz": 4592,
+      "bytes_raw": 33850,
+      "sha256_raw": "2a2630445faf672c4844d14ffc13b8ea2beb913ee0d8c1e21808bb9d7ec32ce3"
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
-      "bytes_gz": 340,
-      "bytes_raw": 585,
-      "sha256_raw": "1be672dee09932e7027ab9ee5d17216bd5f5dd1237d0520cf9f8dc95ae9c4365"
-    },
-    "data/metrics_ready.csv": {
-      "archived_as": "metrics_ready.csv.gz",
-      "bytes_gz": 18270,
-      "bytes_raw": 525472,
-      "sha256_raw": "83a2ce8582db37765719fa5d997c7d275f7d087ffeeb8fd514325ac89302ecf5"
+      "bytes_gz": 223,
+      "bytes_raw": 258,
+      "sha256_raw": "aa677fd3e34b98318fff2df0a6fb2fdfd54ca2b7fcfdac591f9c3a1c3edbc47f"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -33,27 +27,21 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 35973,
-      "bytes_raw": 154173,
-      "sha256_raw": "bb645426923f7f6ccedfeead7b2842bc3fe2505159802ac24ea878265ceb81d4"
-    },
-    "data/model_rule_simulation_inputs.csv": {
-      "archived_as": "model_rule_simulation_inputs.csv.gz",
-      "bytes_gz": 29976,
-      "bytes_raw": 663061,
-      "sha256_raw": "41bd6104f23f2ef15e80c0dc43e35269e4bc03de5cc6a7fac2c19f69a19d9e55"
+      "bytes_gz": 31175,
+      "bytes_raw": 133152,
+      "sha256_raw": "58cb26463a35e800676249d70d17cd8f23d311a4e806ab7216311a58a8e62482"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 14586,
-      "bytes_raw": 226683,
-      "sha256_raw": "3a89d907bf51a503dd47d1bcf315634071c55fae8c78d201ea39e4c636635646"
+      "bytes_gz": 13078,
+      "bytes_raw": 195728,
+      "sha256_raw": "98542f83ad51be4b64ebb9c77de603dec085b14835bc2dbee7d12e976b7847c3"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 75367,
-      "bytes_raw": 318425,
-      "sha256_raw": "76369f14ba0ce4a7c59a54fefbe7329fb8ace2911c7e4967e9bc7c06920ce014"
+      "bytes_gz": 65102,
+      "bytes_raw": 274884,
+      "sha256_raw": "a17fb922061474006a4f2b085a2a5c764e86094353743b6e0bde7fd07a669177"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
@@ -67,12 +55,6 @@
       "bytes_raw": 3258,
       "sha256_raw": "51a9f203b9d7791dc502e282b15e8e4877d9a4e5c2fa1e23761fec91e94e63c1"
     },
-    "data/rb_rush_synthesis_context.csv": {
-      "archived_as": "rb_rush_synthesis_context.csv.gz",
-      "bytes_gz": 143,
-      "bytes_raw": 157,
-      "sha256_raw": "4a07c70be06434c6cb44e7e77416e7881519c95ce64a448f19e0def102b3785d"
-    },
     "data/team_week_map.csv": {
       "archived_as": "team_week_map.csv.gz",
       "bytes_gz": 5914,
@@ -81,15 +63,18 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1254,
-      "bytes_raw": 4189,
-      "sha256_raw": "94b1225374fb1e7a62f759e88d4fee8a88169fbadb2655926ed2173faddd8237"
+      "bytes_gz": 1206,
+      "bytes_raw": 4232,
+      "sha256_raw": "12c92551c8d7b93c65728028d2c100b0b69a755a86ae5a7ddd8e112d82a6696d"
     }
   },
   "required_column_stripped": {},
-  "required_missing": [],
-  "source_git_sha": "73484296ac09047ebf852265c4a83c20b70c5f93",
-  "source_run_id": "50500956145",
+  "required_missing": [
+    "data/metrics_ready.csv",
+    "data/model_rule_simulation_inputs.csv"
+  ],
+  "source_git_sha": "0ef47f0ed2ca43a55cd992cf89d082972c0d5453",
+  "source_run_id": "50580068279",
   "stem": "2026_wk15",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
