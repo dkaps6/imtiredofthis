@@ -119,3 +119,17 @@ readable through search.
 
 QB starters: Slovis, Geno Smith, Dak Prescott, Matthew Stafford, Bo Nix, Fernando Mendoza;
 no report has any of them out. All three games are indoors (ARI and LV roofs, SoFi).
+
+## Game-day status, Sunday night DET @ MIN (sweep 6:57 PM ET, indoors)
+Official lists post about 6:50 PM ET; not yet readable through search.
+
+| Team | Player | Game day | Label |
+|---|---|---|---|
+| DET | **RB Jahmyr Gibbs** | plays: no designation ("90-95% healthy"); carries the load with Pacheco and Vaki out | OFFICIAL report; REPORTED |
+| DET | RBs Isiah Pacheco (ankle), Sione Vaki (concussion) | out | OFFICIAL report |
+| DET | **WR Jameson Williams** | no designation, listed as a starter; **traveled to Minnesota separately for personal reasons**, expected to play | REPORTED (Lions travel update) |
+| DET | WR DeAndre Carter, CB Ennis Rakestraw Jr. | questionable | OFFICIAL report |
+| DET | OL Giovanni Manu (Achilles), Devin Cochran, Blake Miller, DL Tyler Lacy, Thomas Harper | out | OFFICIAL report |
+| MIN | **TE T.J. Hockenson** (chest, illness) | questionable, **expected to play**; FB Max Bredeson would take TE snaps if not | REPORTED (Yahoo); unconfirmed |
+| MIN | CB Isaiah Rodgers, WR Myles Price | returning | REPORTED |
+| DET / MIN | QBs Jared Goff, Kirk Cousins | start | no designation |
