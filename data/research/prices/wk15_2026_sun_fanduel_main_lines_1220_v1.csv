@@ -1,0 +1,442 @@
+kickoff,game,team,player,market,line,over,under,model,earlier_line,line_change
+01:00 PM,ATL @ WAS,ATL,Andy Dalton,Passing yds,207.5,-113,-113,206.9,207.5,0.0
+01:00 PM,ATL @ WAS,ATL,Andy Dalton,Rushing yds,0.5,-128,100,2.5,0.5,0.0
+01:00 PM,ATL @ WAS,ATL,Bijan Robinson,Receiving yds,28.5,-113,-113,28.9,25.5,3.0
+01:00 PM,ATL @ WAS,ATL,Bijan Robinson,Receptions,3.5,-106,-125,3.4,3.5,0.0
+01:00 PM,ATL @ WAS,ATL,Bijan Robinson,Rush+rec yds,109.5,-111,-115,94.6,104.5,5.0
+01:00 PM,ATL @ WAS,ATL,Bijan Robinson,Rushing yds,75.5,-113,-113,65.7,74.5,1.0
+01:00 PM,ATL @ WAS,ATL,Brian Robinson Jr.,Rushing yds,15.5,-113,-113,11.4,15.5,0.0
+01:00 PM,ATL @ WAS,ATL,Drake London,Receiving yds,77.5,-113,-113,63.0,79.5,-2.0
+01:00 PM,ATL @ WAS,ATL,Drake London,Receptions,5.5,-158,118,4.7,5.5,0.0
+01:00 PM,ATL @ WAS,ATL,Jahan Dotson,Receiving yds,24.5,-113,-113,27.0,24.5,0.0
+01:00 PM,ATL @ WAS,ATL,Jahan Dotson,Receptions,1.5,-138,104,1.7,1.5,0.0
+01:00 PM,ATL @ WAS,ATL,Kyle Pitts,Receiving yds,34.5,-113,-113,32.0,34.5,0.0
+01:00 PM,ATL @ WAS,ATL,Kyle Pitts,Receptions,3.5,-112,-118,3.4,3.5,0.0
+01:00 PM,ATL @ WAS,ATL,Zachariah Branch,Receiving yds,22.5,-113,-113,14.6,18.5,4.0
+01:00 PM,ATL @ WAS,ATL,Zachariah Branch,Receptions,2.5,-108,-122,1.5,2.5,0.0
+01:00 PM,ATL @ WAS,WAS,Antonio Williams,Receiving yds,30.5,-113,-113,33.3,33.5,-3.0
+01:00 PM,ATL @ WAS,WAS,Antonio Williams,Receptions,2.5,-158,118,2.9,3.5,-1.0
+01:00 PM,ATL @ WAS,WAS,Austin Ekeler,Receiving yds,10.5,-113,-113,12.1,10.5,0.0
+01:00 PM,ATL @ WAS,WAS,Austin Ekeler,Receptions,2.5,136,-182,1.8,2.5,0.0
+01:00 PM,ATL @ WAS,WAS,Austin Ekeler,Rush+rec yds,32.5,-113,-113,29.9,32.5,0.0
+01:00 PM,ATL @ WAS,WAS,Austin Ekeler,Rushing yds,17.5,-113,-113,17.8,17.5,0.0
+01:00 PM,ATL @ WAS,WAS,Chig Okonkwo,Receiving yds,35.5,-113,-113,33.5,35.5,0.0
+01:00 PM,ATL @ WAS,WAS,Chig Okonkwo,Receptions,3.5,-148,112,3.6,3.5,0.0
+01:00 PM,ATL @ WAS,WAS,Jacory Croskey-Merritt,Receiving yds,2.5,-113,-113,8.7,2.5,0.0
+01:00 PM,ATL @ WAS,WAS,Jacory Croskey-Merritt,Receptions,0.5,-205,152,1.4,0.5,0.0
+01:00 PM,ATL @ WAS,WAS,Jacory Croskey-Merritt,Rush+rec yds,70.5,-111,-115,54.7,66.5,4.0
+01:00 PM,ATL @ WAS,WAS,Jacory Croskey-Merritt,Rushing yds,63.5,-113,-113,46.0,60.5,3.0
+01:00 PM,ATL @ WAS,WAS,Jayden Daniels,Passing yds,215.5,-113,-113,211.1,215.5,0.0
+01:00 PM,ATL @ WAS,WAS,Jayden Daniels,Rushing yds,27.5,-113,-113,21.7,27.5,0.0
+01:00 PM,ATL @ WAS,WAS,Rachaad White,Rushing yds,9.5,-113,-113,24.1,9.5,0.0
+01:00 PM,ATL @ WAS,WAS,Stefon Diggs,Receiving yds,47.5,-113,-113,44.0,47.5,0.0
+01:00 PM,ATL @ WAS,WAS,Stefon Diggs,Receptions,4.5,-122,-108,3.8,4.5,0.0
+01:00 PM,ATL @ WAS,,Treylon Burks,Receiving yds,25.5,-113,-113,,,
+01:00 PM,ATL @ WAS,,Treylon Burks,Receptions,1.5,-132,100,,,
+01:00 PM,BAL @ PIT,BAL,Derrick Henry,Receiving yds,8.5,-113,-113,10.6,6.5,2.0
+01:00 PM,BAL @ PIT,BAL,Derrick Henry,Receptions,1.5,-130,-102,1.7,1.5,0.0
+01:00 PM,BAL @ PIT,BAL,Derrick Henry,Rush+rec yds,69.5,-115,-111,59.7,72.5,-3.0
+01:00 PM,BAL @ PIT,BAL,Derrick Henry,Rushing yds,57.5,-113,-113,49.1,61.5,-4.0
+01:00 PM,BAL @ PIT,BAL,Ja'Kobi Lane,Receiving yds,19.5,-113,-113,27.5,19.5,0.0
+01:00 PM,BAL @ PIT,BAL,Ja'Kobi Lane,Receptions,1.5,-114,-114,2.1,1.5,0.0
+01:00 PM,BAL @ PIT,BAL,Jacoby Brissett,Passing yds,233.5,-113,-113,237.3,233.5,0.0
+01:00 PM,BAL @ PIT,BAL,Jacoby Brissett,Rushing yds,3.5,-113,-113,3.7,3.5,0.0
+01:00 PM,BAL @ PIT,BAL,Josh Cuevas,Receiving yds,12.5,-113,-113,17.6,12.5,0.0
+01:00 PM,BAL @ PIT,BAL,Josh Cuevas,Receptions,1.5,-102,-130,1.6,1.5,0.0
+01:00 PM,BAL @ PIT,BAL,Justice Hill,Receiving yds,17.5,-113,-113,16.3,17.5,0.0
+01:00 PM,BAL @ PIT,BAL,Justice Hill,Receptions,2.5,-136,102,2.4,2.5,0.0
+01:00 PM,BAL @ PIT,BAL,Justice Hill,Rush+rec yds,40.5,-113,-113,37.9,38.5,2.0
+01:00 PM,BAL @ PIT,BAL,Justice Hill,Rushing yds,19.5,-113,-113,21.6,17.5,2.0
+01:00 PM,BAL @ PIT,BAL,Mark Andrews,Receiving yds,19.5,-113,-113,24.5,17.5,2.0
+01:00 PM,BAL @ PIT,BAL,Mark Andrews,Receptions,2.5,-102,-130,2.6,2.5,0.0
+01:00 PM,BAL @ PIT,BAL,Matthew Hibner,Receiving yds,9.5,-113,-113,20.7,9.5,0.0
+01:00 PM,BAL @ PIT,BAL,Matthew Hibner,Receptions,1.5,106,-140,1.7,1.5,0.0
+01:00 PM,BAL @ PIT,BAL,Rashod Bateman,Receiving yds,22.5,-113,-113,21.4,22.5,0.0
+01:00 PM,BAL @ PIT,BAL,Rashod Bateman,Receptions,1.5,-130,-102,1.5,1.5,0.0
+01:00 PM,BAL @ PIT,BAL,Zay Flowers,Receiving yds,80.5,-113,-113,60.4,80.5,0.0
+01:00 PM,BAL @ PIT,BAL,Zay Flowers,Receptions,5.5,-154,116,4.5,5.5,0.0
+01:00 PM,BAL @ PIT,PIT,DK Metcalf,Receiving yds,49.5,-113,-113,42.7,48.5,1.0
+01:00 PM,BAL @ PIT,PIT,DK Metcalf,Receptions,3.5,-114,-114,2.9,3.5,0.0
+01:00 PM,BAL @ PIT,PIT,Darnell Washington,Receiving yds,14.5,-113,-113,19.8,14.5,0.0
+01:00 PM,BAL @ PIT,PIT,Darnell Washington,Receptions,1.5,-102,-130,1.7,1.5,0.0
+01:00 PM,BAL @ PIT,PIT,Germie Bernard,Receiving yds,20.5,-113,-113,35.3,18.5,2.0
+01:00 PM,BAL @ PIT,PIT,Germie Bernard,Receptions,2.5,112,-148,3.0,2.5,0.0
+01:00 PM,BAL @ PIT,PIT,Jaylen Warren,Receiving yds,16.5,-113,-113,18.3,16.5,0.0
+01:00 PM,BAL @ PIT,PIT,Jaylen Warren,Receptions,3.5,140,-188,2.2,3.5,0.0
+01:00 PM,BAL @ PIT,PIT,Jaylen Warren,Rush+rec yds,80.5,-113,-113,62.8,80.5,0.0
+01:00 PM,BAL @ PIT,PIT,Jaylen Warren,Rushing yds,58.5,-113,-113,44.5,58.5,0.0
+01:00 PM,BAL @ PIT,PIT,Mason Rudolph,Passing yds,201.5,-113,-113,212.3,202.5,-1.0
+01:00 PM,BAL @ PIT,PIT,Mason Rudolph,Rushing yds,6.5,-120,-106,4.8,6.5,0.0
+01:00 PM,BAL @ PIT,PIT,Pat Freiermuth,Receiving yds,28.5,-113,-113,25.2,30.5,-2.0
+01:00 PM,BAL @ PIT,PIT,Pat Freiermuth,Receptions,2.5,-166,124,2.6,2.5,0.0
+01:00 PM,BAL @ PIT,PIT,Rico Dowdle,Receiving yds,8.5,-113,-113,11.5,8.5,0.0
+01:00 PM,BAL @ PIT,PIT,Rico Dowdle,Receptions,1.5,-108,-122,1.7,1.5,0.0
+01:00 PM,BAL @ PIT,PIT,Rico Dowdle,Rush+rec yds,40.5,-113,-113,38.9,42.5,-2.0
+01:00 PM,BAL @ PIT,PIT,Rico Dowdle,Rushing yds,27.5,-113,-113,27.4,29.5,-2.0
+01:00 PM,BAL @ PIT,,Michael Pittman Jr.,Receiving yds,10.5,-113,-113,,,
+01:00 PM,BAL @ PIT,,Michael Pittman Jr.,Receptions,1.5,134,-180,,,
+01:00 PM,CIN @ CAR,CAR,Bryce Young,Passing yds,258.5,-113,-113,245.5,258.5,0.0
+01:00 PM,CIN @ CAR,CAR,Bryce Young,Rushing yds,4.5,-113,-113,0.7,3.5,1.0
+01:00 PM,CIN @ CAR,CAR,Chuba Hubbard,Receiving yds,20.5,-113,-113,20.0,20.5,0.0
+01:00 PM,CIN @ CAR,CAR,Chuba Hubbard,Receptions,2.5,-172,128,2.7,2.5,0.0
+01:00 PM,CIN @ CAR,CAR,Chuba Hubbard,Rush+rec yds,106.5,-113,-113,84.2,106.5,0.0
+01:00 PM,CIN @ CAR,CAR,Chuba Hubbard,Rushing yds,80.5,-113,-113,64.3,80.5,0.0
+01:00 PM,CIN @ CAR,CAR,Jalen Coker,Receiving yds,60.5,-113,-113,53.5,60.5,0.0
+01:00 PM,CIN @ CAR,CAR,Jalen Coker,Receptions,3.5,-188,140,3.9,3.5,0.0
+01:00 PM,CIN @ CAR,CAR,John Metchie III,Receiving yds,5.5,-113,-113,14.7,5.5,0.0
+01:00 PM,CIN @ CAR,CAR,John Metchie III,Receptions,0.5,-250,182,1.3,1.5,-1.0
+01:00 PM,CIN @ CAR,CAR,Jonathon Brooks,Receiving yds,6.5,-113,-113,14.3,6.5,0.0
+01:00 PM,CIN @ CAR,CAR,Jonathon Brooks,Receptions,1.5,134,-180,1.6,1.5,0.0
+01:00 PM,CIN @ CAR,CAR,Jonathon Brooks,Rush+rec yds,23.5,-113,-115,32.9,23.5,0.0
+01:00 PM,CIN @ CAR,CAR,Jonathon Brooks,Rushing yds,12.5,-113,-113,18.7,12.5,0.0
+01:00 PM,CIN @ CAR,CAR,Mitchell Evans,Receiving yds,17.5,-113,-113,16.8,17.5,0.0
+01:00 PM,CIN @ CAR,CAR,Mitchell Evans,Receptions,2.5,154,-210,1.6,2.5,0.0
+01:00 PM,CIN @ CAR,CAR,Tetairoa McMillan,Receiving yds,65.5,-113,-113,58.9,65.5,0.0
+01:00 PM,CIN @ CAR,CAR,Tetairoa McMillan,Receptions,4.5,-172,128,4.3,4.5,0.0
+01:00 PM,CIN @ CAR,CAR,Tommy Tremble,Receiving yds,40.5,-113,-113,29.3,40.5,0.0
+01:00 PM,CIN @ CAR,CAR,Tommy Tremble,Receptions,3.5,-154,116,2.8,3.5,0.0
+01:00 PM,CIN @ CAR,CIN,Andrei Iosivas,Receiving yds,10.5,-113,-113,18.5,9.5,1.0
+01:00 PM,CIN @ CAR,CIN,Andrei Iosivas,Receptions,1.5,168,-230,1.4,1.5,0.0
+01:00 PM,CIN @ CAR,CIN,Chase Brown,Receiving yds,28.5,-113,-113,20.0,28.5,0.0
+01:00 PM,CIN @ CAR,CIN,Chase Brown,Receptions,3.5,-188,140,3.0,3.5,0.0
+01:00 PM,CIN @ CAR,CIN,Chase Brown,Rush+rec yds,86.5,-113,-113,66.3,83.5,3.0
+01:00 PM,CIN @ CAR,CIN,Chase Brown,Rushing yds,53.5,-113,-113,46.3,50.5,3.0
+01:00 PM,CIN @ CAR,CIN,Ja'Marr Chase,Receiving yds,94.5,-113,-113,58.9,94.5,0.0
+01:00 PM,CIN @ CAR,CIN,Ja'Marr Chase,Receptions,6.5,-180,134,5.1,6.5,0.0
+01:00 PM,CIN @ CAR,CIN,Jack Endries,Receiving yds,11.5,-113,-113,15.5,11.5,0.0
+01:00 PM,CIN @ CAR,CIN,Jack Endries,Receptions,1.5,-106,-125,1.6,1.5,0.0
+01:00 PM,CIN @ CAR,CIN,Joe Burrow,Passing yds,304.5,-113,-113,263.0,304.5,0.0
+01:00 PM,CIN @ CAR,CIN,Joe Burrow,Rushing yds,9.5,-120,-106,11.1,9.5,0.0
+01:00 PM,CIN @ CAR,CIN,Mike Gesicki,Receiving yds,20.5,-113,-113,20.9,20.5,0.0
+01:00 PM,CIN @ CAR,CIN,Mike Gesicki,Receptions,1.5,-144,108,1.8,1.5,0.0
+01:00 PM,CIN @ CAR,CIN,Tee Higgins,Receiving yds,71.5,-113,-113,41.1,72.5,-1.0
+01:00 PM,CIN @ CAR,CIN,Tee Higgins,Receptions,4.5,-130,-102,3.1,4.5,0.0
+01:00 PM,CIN @ CAR,,Colbie Young,Receiving yds,4.5,-113,-113,,,
+01:00 PM,CIN @ CAR,,Colbie Young,Receptions,0.5,-160,120,,,
+01:00 PM,CIN @ CAR,,Dohnte Meyers,Receiving yds,6.5,-113,-113,,,
+01:00 PM,CIN @ CAR,,Dohnte Meyers,Receptions,0.5,-188,140,,,
+01:00 PM,CIN @ CAR,,Ja'Tavion Sanders,Receiving yds,3.5,-113,-113,,,
+01:00 PM,CIN @ CAR,,Ja'Tavion Sanders,Receptions,0.5,-148,112,,,
+01:00 PM,CIN @ CAR,,Samaje Perine,Receiving yds,4.5,-113,-113,,,
+01:00 PM,CIN @ CAR,,Samaje Perine,Receptions,0.5,-245,178,,,
+01:00 PM,CIN @ CAR,,Samaje Perine,Rush+rec yds,25.5,-113,-115,,,
+01:00 PM,CIN @ CAR,,Samaje Perine,Rushing yds,17.5,-113,-113,,,
+01:00 PM,CLE @ NYG,CLE,Denzel Boston,Receiving yds,31.5,-113,-113,25.3,30.5,1.0
+01:00 PM,CLE @ NYG,CLE,Denzel Boston,Receptions,2.5,-114,-114,2.1,2.5,0.0
+01:00 PM,CLE @ NYG,CLE,Dylan Sampson,Receiving yds,26.5,-113,-113,18.6,26.5,0.0
+01:00 PM,CLE @ NYG,CLE,Dylan Sampson,Receptions,3.5,-122,-108,2.5,3.5,0.0
+01:00 PM,CLE @ NYG,CLE,Dylan Sampson,Rush+rec yds,55.5,-111,-115,38.1,55.5,0.0
+01:00 PM,CLE @ NYG,CLE,Dylan Sampson,Rushing yds,24.5,-113,-113,19.6,25.5,-1.0
+01:00 PM,CLE @ NYG,CLE,Harold Fannin Jr.,Receiving yds,48.5,-113,-113,42.1,49.5,-1.0
+01:00 PM,CLE @ NYG,CLE,Harold Fannin Jr.,Receptions,4.5,-118,-112,4.0,4.5,0.0
+01:00 PM,CLE @ NYG,CLE,KC Concepcion,Receiving yds,49.5,-113,-113,46.2,45.5,4.0
+01:00 PM,CLE @ NYG,CLE,KC Concepcion,Receptions,4.5,106,-140,3.8,4.5,0.0
+01:00 PM,CLE @ NYG,CLE,Raheim Sanders,Rushing yds,46.5,-113,-113,29.0,47.5,-1.0
+01:00 PM,CLE @ NYG,CLE,Shedeur Sanders,Passing yds,220.5,-113,-113,213.9,220.5,0.0
+01:00 PM,CLE @ NYG,CLE,Shedeur Sanders,Rushing yds,28.5,-113,-113,10.9,28.5,0.0
+01:00 PM,CLE @ NYG,NYG,Cam Skattebo,Receiving yds,6.5,-113,-113,14.4,6.5,0.0
+01:00 PM,CLE @ NYG,NYG,Cam Skattebo,Receptions,1.5,162,-220,1.8,1.5,0.0
+01:00 PM,CLE @ NYG,NYG,Cam Skattebo,Rush+rec yds,63.5,-113,-113,57.6,62.5,1.0
+01:00 PM,CLE @ NYG,NYG,Cam Skattebo,Rushing yds,51.5,-113,-113,43.2,51.5,0.0
+01:00 PM,CLE @ NYG,NYG,Isaiah Likely,Receiving yds,48.5,-113,-113,47.5,49.5,-1.0
+01:00 PM,CLE @ NYG,NYG,Isaiah Likely,Receptions,4.5,110,-146,4.7,4.5,0.0
+01:00 PM,CLE @ NYG,NYG,J.J. McCarthy,Passing yds,214.5,-113,-113,225.7,214.5,0.0
+01:00 PM,CLE @ NYG,NYG,J.J. McCarthy,Rushing yds,12.5,-113,-113,15.2,12.5,0.0
+01:00 PM,CLE @ NYG,NYG,Malachi Fields,Receiving yds,29.5,-113,-113,42.4,29.5,0.0
+01:00 PM,CLE @ NYG,NYG,Malachi Fields,Receptions,2.5,108,-144,2.7,2.5,0.0
+01:00 PM,CLE @ NYG,NYG,Malik Nabers,Receiving yds,62.5,-113,-113,53.9,61.5,1.0
+01:00 PM,CLE @ NYG,NYG,Malik Nabers,Receptions,5.5,118,-158,4.3,5.5,0.0
+01:00 PM,CLE @ NYG,NYG,Tyrone Tracy Jr.,Receiving yds,8.5,-113,-113,11.2,8.5,0.0
+01:00 PM,CLE @ NYG,NYG,Tyrone Tracy Jr.,Receptions,1.5,130,-174,1.3,1.5,0.0
+01:00 PM,CLE @ NYG,NYG,Tyrone Tracy Jr.,Rush+rec yds,32.5,-115,-111,27.8,32.5,0.0
+01:00 PM,CLE @ NYG,NYG,Tyrone Tracy Jr.,Rushing yds,19.5,-113,-113,16.6,19.5,0.0
+01:00 PM,CLE @ NYG,NYG,Xavier Gipson,Receiving yds,3.5,-113,-113,11.1,4.5,-1.0
+01:00 PM,CLE @ NYG,NYG,Xavier Gipson,Receptions,0.5,-152,114,1.1,0.5,0.0
+01:00 PM,CLE @ NYG,,Jerry Jeudy,Receiving yds,18.5,-113,-113,,,
+01:00 PM,CLE @ NYG,,Jerry Jeudy,Receptions,1.5,-158,118,,,
+01:00 PM,CLE @ NYG,,Theo Johnson,Receiving yds,4.5,-106,-120,,,
+01:00 PM,CLE @ NYG,,Theo Johnson,Receptions,0.5,-148,112,,,
+01:00 PM,IND @ TEN,IND,Anthony Gould,Receiving yds,28.5,-113,-113,23.3,29.5,-1.0
+01:00 PM,IND @ TEN,IND,Anthony Gould,Receptions,2.5,-108,-122,1.7,2.5,0.0
+01:00 PM,IND @ TEN,IND,Anthony Richardson,Passing yds,196.5,-113,-113,234.2,196.5,0.0
+01:00 PM,IND @ TEN,IND,Anthony Richardson,Rushing yds,48.5,-113,-113,15.9,47.5,1.0
+01:00 PM,IND @ TEN,IND,Ashton Dulin,Receiving yds,13.5,-113,-113,15.8,13.5,0.0
+01:00 PM,IND @ TEN,IND,Ashton Dulin,Receptions,1.5,182,-250,1.0,1.5,0.0
+01:00 PM,IND @ TEN,IND,Deion Burks,Receiving yds,13.5,-113,-113,13.6,13.5,0.0
+01:00 PM,IND @ TEN,IND,Deion Burks,Receptions,1.5,120,-160,1.1,1.5,0.0
+01:00 PM,IND @ TEN,IND,Jonathan Taylor,Receiving yds,20.5,-113,-113,21.7,20.5,0.0
+01:00 PM,IND @ TEN,IND,Jonathan Taylor,Receptions,3.5,154,-210,2.7,3.5,0.0
+01:00 PM,IND @ TEN,IND,Jonathan Taylor,Rush+rec yds,98.5,-113,-115,79.5,98.5,0.0
+01:00 PM,IND @ TEN,IND,Jonathan Taylor,Rushing yds,72.5,-113,-113,57.9,72.5,0.0
+01:00 PM,IND @ TEN,IND,Laquon Treadwell,Receiving yds,30.5,-113,-113,26.0,30.5,0.0
+01:00 PM,IND @ TEN,IND,Laquon Treadwell,Receptions,2.5,102,-136,1.9,2.5,0.0
+01:00 PM,IND @ TEN,IND,Seth McGowan,Rushing yds,22.5,-113,-113,27.3,22.5,0.0
+01:00 PM,IND @ TEN,IND,Tyler Warren,Receiving yds,38.5,-113,-113,44.3,37.5,1.0
+01:00 PM,IND @ TEN,IND,Tyler Warren,Receptions,4.5,124,-166,4.5,4.5,0.0
+01:00 PM,IND @ TEN,TEN,Calvin Ridley,Receiving yds,8.5,-102,-125,16.2,8.5,0.0
+01:00 PM,IND @ TEN,TEN,Calvin Ridley,Receptions,1.5,158,-215,1.2,1.5,0.0
+01:00 PM,IND @ TEN,TEN,Cam Ward,Passing yds,238.5,-113,-113,227.4,236.5,2.0
+01:00 PM,IND @ TEN,TEN,Cam Ward,Rushing yds,16.5,-113,-113,17.4,16.5,0.0
+01:00 PM,IND @ TEN,TEN,Carnell Tate,Receiving yds,77.5,-113,-113,61.0,77.5,0.0
+01:00 PM,IND @ TEN,TEN,Carnell Tate,Receptions,6.5,158,-215,4.1,6.5,0.0
+01:00 PM,IND @ TEN,TEN,Daniel Bellinger,Receiving yds,9.5,-113,-113,13.6,9.5,0.0
+01:00 PM,IND @ TEN,TEN,Daniel Bellinger,Receptions,1.5,140,-188,1.4,1.5,0.0
+01:00 PM,IND @ TEN,TEN,Elic Ayomanor,Receiving yds,26.5,-113,-113,26.7,29.5,-3.0
+01:00 PM,IND @ TEN,TEN,Elic Ayomanor,Receptions,2.5,102,-136,2.1,2.5,0.0
+01:00 PM,IND @ TEN,TEN,Gunnar Helm,Receiving yds,24.5,-113,-113,24.1,24.5,0.0
+01:00 PM,IND @ TEN,TEN,Gunnar Helm,Receptions,3.5,134,-180,2.9,3.5,0.0
+01:00 PM,IND @ TEN,TEN,Nicholas Singleton,Rushing yds,3.5,-106,-120,8.1,3.5,0.0
+01:00 PM,IND @ TEN,TEN,Tony Pollard,Receiving yds,19.5,-113,-113,15.2,19.5,0.0
+01:00 PM,IND @ TEN,TEN,Tony Pollard,Receptions,3.5,140,-188,2.3,3.5,0.0
+01:00 PM,IND @ TEN,TEN,Tony Pollard,Rush+rec yds,100.5,-115,-111,75.8,100.5,0.0
+01:00 PM,IND @ TEN,TEN,Tony Pollard,Rushing yds,76.5,-113,-113,60.6,76.5,0.0
+01:00 PM,IND @ TEN,TEN,Xavier Restrepo,Receiving yds,26.5,-113,-113,19.5,26.5,0.0
+01:00 PM,IND @ TEN,TEN,Xavier Restrepo,Receptions,3.5,112,-148,2.1,3.5,0.0
+01:00 PM,JAX @ HOU,HOU,C.J. Stroud,Passing yds,252.5,-113,-113,245.8,252.5,0.0
+01:00 PM,JAX @ HOU,HOU,C.J. Stroud,Rushing yds,11.5,-113,-113,6.9,11.5,0.0
+01:00 PM,JAX @ HOU,HOU,Dalton Schultz,Receiving yds,23.5,-113,-113,28.9,22.5,1.0
+01:00 PM,JAX @ HOU,HOU,Dalton Schultz,Receptions,2.5,-148,112,2.5,2.5,0.0
+01:00 PM,JAX @ HOU,HOU,Jawhar Jordan,Rushing yds,29.5,-113,-113,27.8,29.5,0.0
+01:00 PM,JAX @ HOU,HOU,Marvin Harrison Jr.,Receiving yds,30.5,-113,-113,24.8,27.5,3.0
+01:00 PM,JAX @ HOU,HOU,Marvin Harrison Jr.,Receptions,2.5,-138,104,2.1,2.5,0.0
+01:00 PM,JAX @ HOU,HOU,Nico Collins,Receiving yds,66.5,-113,-113,49.9,66.5,0.0
+01:00 PM,JAX @ HOU,HOU,Nico Collins,Receptions,4.5,-154,116,3.9,4.5,0.0
+01:00 PM,JAX @ HOU,HOU,Tank Dell,Receiving yds,33.5,-113,-113,22.4,31.5,2.0
+01:00 PM,JAX @ HOU,HOU,Tank Dell,Receptions,2.5,-136,102,2.0,2.5,0.0
+01:00 PM,JAX @ HOU,HOU,Woody Marks,Receiving yds,13.5,-113,-113,12.2,14.5,-1.0
+01:00 PM,JAX @ HOU,HOU,Woody Marks,Receptions,2.5,106,-140,1.7,2.5,0.0
+01:00 PM,JAX @ HOU,HOU,Woody Marks,Rush+rec yds,55.5,-113,-113,47.7,56.5,-1.0
+01:00 PM,JAX @ HOU,HOU,Woody Marks,Rushing yds,37.5,-113,-113,35.5,37.5,0.0
+01:00 PM,JAX @ HOU,HOU,Xavier Hutchinson,Receiving yds,35.5,-113,-113,31.2,30.5,5.0
+01:00 PM,JAX @ HOU,HOU,Xavier Hutchinson,Receptions,2.5,-172,128,2.7,2.5,0.0
+01:00 PM,JAX @ HOU,JAX,Bhayshul Tuten,Receiving yds,10.5,-113,-113,11.8,10.5,0.0
+01:00 PM,JAX @ HOU,JAX,Bhayshul Tuten,Receptions,1.5,-114,-114,1.5,1.5,0.0
+01:00 PM,JAX @ HOU,JAX,Bhayshul Tuten,Rush+rec yds,73.5,-113,-113,56.8,78.5,-5.0
+01:00 PM,JAX @ HOU,JAX,Bhayshul Tuten,Rushing yds,57.5,-113,-113,44.9,62.5,-5.0
+01:00 PM,JAX @ HOU,JAX,Brenton Strange,Receiving yds,22.5,-113,-113,28.9,23.5,-1.0
+01:00 PM,JAX @ HOU,JAX,Brenton Strange,Receptions,2.5,-128,-104,2.6,2.5,0.0
+01:00 PM,JAX @ HOU,JAX,Brian Thomas Jr,Receiving yds,7.5,-102,-125,17.4,7.5,0.0
+01:00 PM,JAX @ HOU,JAX,Brian Thomas Jr,Receptions,0.5,-225,164,1.5,0.5,0.0
+01:00 PM,JAX @ HOU,JAX,J.K. Dobbins,Rushing yds,21.5,-113,-113,27.8,21.5,0.0
+01:00 PM,JAX @ HOU,JAX,Jakobi Meyers,Receiving yds,29.5,-113,-113,54.8,29.5,0.0
+01:00 PM,JAX @ HOU,JAX,Jakobi Meyers,Receptions,3.5,122,-162,4.6,3.5,0.0
+01:00 PM,JAX @ HOU,JAX,Josh Cameron,Receiving yds,12.5,-113,-113,33.2,12.5,0.0
+01:00 PM,JAX @ HOU,JAX,Josh Cameron,Receptions,1.5,104,-138,2.7,1.5,0.0
+01:00 PM,JAX @ HOU,JAX,Parker Washington,Receiving yds,49.5,-113,-113,63.0,50.5,-1.0
+01:00 PM,JAX @ HOU,JAX,Parker Washington,Receptions,3.5,-148,112,4.9,3.5,0.0
+01:00 PM,JAX @ HOU,JAX,Quinn Ewers,Passing yds,179.5,-113,-113,208.8,179.5,0.0
+01:00 PM,JAX @ HOU,JAX,Quinn Ewers,Rushing yds,6.5,-113,-113,3.6,6.5,0.0
+01:00 PM,JAX @ HOU,JAX,Travis Hunter,Receiving yds,4.5,-111,-115,13.0,4.5,0.0
+01:00 PM,JAX @ HOU,JAX,Travis Hunter,Receptions,0.5,-210,154,1.3,0.5,0.0
+01:00 PM,MIA @ GB,GB,Chris Brooks,Rushing yds,3.5,-113,-113,10.7,3.5,0.0
+01:00 PM,MIA @ GB,GB,Christian Watson,Receiving yds,80.5,-113,-113,47.7,80.5,0.0
+01:00 PM,MIA @ GB,GB,Christian Watson,Receptions,4.5,-154,116,3.3,4.5,0.0
+01:00 PM,MIA @ GB,GB,Jonnu Smith,Receiving yds,15.5,-113,-113,13.9,15.5,0.0
+01:00 PM,MIA @ GB,GB,Jonnu Smith,Receptions,1.5,-138,104,1.4,1.5,0.0
+01:00 PM,MIA @ GB,GB,Jordan Love,Passing yds,280.5,-113,-113,257.4,280.5,0.0
+01:00 PM,MIA @ GB,GB,Jordan Love,Rushing yds,1.5,-106,-120,2.8,1.5,0.0
+01:00 PM,MIA @ GB,GB,Josh Jacobs,Receiving yds,18.5,-113,-113,13.4,18.5,0.0
+01:00 PM,MIA @ GB,GB,Josh Jacobs,Receptions,3.5,134,-180,2.0,3.5,0.0
+01:00 PM,MIA @ GB,GB,Josh Jacobs,Rush+rec yds,95.5,-113,-113,64.4,89.5,6.0
+01:00 PM,MIA @ GB,GB,Josh Jacobs,Rushing yds,70.5,-113,-113,51.1,65.5,5.0
+01:00 PM,MIA @ GB,GB,Matthew Golden,Receiving yds,83.5,-113,-113,54.8,83.5,0.0
+01:00 PM,MIA @ GB,GB,Matthew Golden,Receptions,5.5,-118,-112,3.8,5.5,0.0
+01:00 PM,MIA @ GB,GB,Savion Williams,Receiving yds,23.5,-113,-113,18.3,24.5,-1.0
+01:00 PM,MIA @ GB,GB,Savion Williams,Receptions,2.5,116,-154,1.8,2.5,0.0
+01:00 PM,MIA @ GB,GB,Savion Williams,Rush+rec yds,36.5,-113,-113,28.8,37.5,-1.0
+01:00 PM,MIA @ GB,GB,Savion Williams,Rushing yds,8.5,-113,-113,6.4,8.5,0.0
+01:00 PM,MIA @ GB,MIA,Caleb Douglas,Receiving yds,44.5,-113,-113,41.7,44.5,0.0
+01:00 PM,MIA @ GB,MIA,Caleb Douglas,Receptions,3.5,-130,-102,2.8,3.5,0.0
+01:00 PM,MIA @ GB,MIA,Chris Bell,Receiving yds,22.5,-113,-113,21.0,25.5,-3.0
+01:00 PM,MIA @ GB,MIA,Chris Bell,Receptions,2.5,134,-180,2.0,2.5,0.0
+01:00 PM,MIA @ GB,MIA,Greg Dulcich,Receiving yds,20.5,-113,-113,32.7,20.5,0.0
+01:00 PM,MIA @ GB,MIA,Greg Dulcich,Receptions,2.5,-125,-106,2.9,2.5,0.0
+01:00 PM,MIA @ GB,MIA,Jalen Tolbert,Receiving yds,6.5,-113,-113,16.7,6.5,0.0
+01:00 PM,MIA @ GB,MIA,Jalen Tolbert,Receptions,0.5,-188,140,1.2,0.5,0.0
+01:00 PM,MIA @ GB,MIA,Jaylen Wright,Receiving yds,4.5,-111,-115,9.0,3.5,1.0
+01:00 PM,MIA @ GB,MIA,Jaylen Wright,Receptions,1.5,154,-210,1.1,1.5,0.0
+01:00 PM,MIA @ GB,MIA,Jaylen Wright,Rush+rec yds,31.5,-111,-115,24.5,26.5,5.0
+01:00 PM,MIA @ GB,MIA,Jaylen Wright,Rushing yds,22.5,-113,-113,15.5,20.5,2.0
+01:00 PM,MIA @ GB,MIA,Kaytron Allen,Rushing yds,43.5,-113,-113,20.5,43.5,0.0
+01:00 PM,MIA @ GB,MIA,Kevin Coleman Jr.,Receiving yds,15.5,-113,-113,10.5,16.5,-1.0
+01:00 PM,MIA @ GB,MIA,Kevin Coleman Jr.,Receptions,1.5,-122,-108,0.8,1.5,0.0
+01:00 PM,MIA @ GB,MIA,Malik Willis,Passing yds,179.5,-113,-113,195.2,175.5,4.0
+01:00 PM,MIA @ GB,MIA,Malik Willis,Rushing yds,26.5,-113,-113,9.8,26.5,0.0
+01:00 PM,NO @ TB,NO,Chris Olave,Receiving yds,70.5,-113,-113,65.7,70.5,0.0
+01:00 PM,NO @ TB,NO,Chris Olave,Receptions,5.5,108,-144,4.5,5.5,0.0
+01:00 PM,NO @ TB,NO,Devaughn Vele,Receiving yds,28.5,-113,-113,29.1,28.5,0.0
+01:00 PM,NO @ TB,NO,Devaughn Vele,Receptions,3.5,120,-160,2.8,3.5,0.0
+01:00 PM,NO @ TB,NO,Jordyn Tyson,Receiving yds,35.5,-113,-113,29.5,35.5,0.0
+01:00 PM,NO @ TB,NO,Jordyn Tyson,Receptions,3.5,-108,-122,2.9,3.5,0.0
+01:00 PM,NO @ TB,NO,Juwan Johnson,Receiving yds,26.5,-113,-113,29.3,26.5,0.0
+01:00 PM,NO @ TB,NO,Juwan Johnson,Receptions,2.5,-138,104,2.4,2.5,0.0
+01:00 PM,NO @ TB,NO,Noah Fant,Receiving yds,5.5,-120,-106,17.1,5.5,0.0
+01:00 PM,NO @ TB,NO,Noah Fant,Receptions,1.5,142,-192,1.8,1.5,0.0
+01:00 PM,NO @ TB,NO,Spencer Rattler,Passing yds,205.5,-113,-113,229.2,205.5,0.0
+01:00 PM,NO @ TB,NO,Spencer Rattler,Rushing yds,18.5,-113,-113,6.8,18.5,0.0
+01:00 PM,NO @ TB,NO,Travis Etienne Jr.,Receiving yds,9.5,-113,-113,11.6,9.5,0.0
+01:00 PM,NO @ TB,NO,Travis Etienne Jr.,Receptions,1.5,-174,130,1.6,1.5,0.0
+01:00 PM,NO @ TB,NO,Travis Etienne Jr.,Rush+rec yds,60.5,-111,-115,46.8,59.5,1.0
+01:00 PM,NO @ TB,NO,Travis Etienne Jr.,Rushing yds,46.5,-113,-113,35.2,46.5,0.0
+01:00 PM,NO @ TB,TB,Baker Mayfield,Passing yds,231.5,-113,-113,210.6,231.5,0.0
+01:00 PM,NO @ TB,TB,Baker Mayfield,Rushing yds,14.5,-113,-113,5.2,14.5,0.0
+01:00 PM,NO @ TB,TB,Cade Otton,Receiving yds,30.5,-113,-113,36.9,30.5,0.0
+01:00 PM,NO @ TB,TB,Cade Otton,Receptions,3.5,112,-148,3.9,3.5,0.0
+01:00 PM,NO @ TB,TB,Chris Godwin,Receiving yds,23.5,-113,-113,26.1,23.5,0.0
+01:00 PM,NO @ TB,TB,Chris Godwin,Receptions,2.5,-172,128,2.6,2.5,0.0
+01:00 PM,NO @ TB,TB,Emeka Egbuka,Receiving yds,43.5,-113,-113,43.8,43.5,0.0
+01:00 PM,NO @ TB,TB,Emeka Egbuka,Receptions,4.5,118,-158,3.7,4.5,0.0
+01:00 PM,NO @ TB,TB,Jalen McMillan,Receiving yds,14.5,-113,-113,16.8,14.5,0.0
+01:00 PM,NO @ TB,TB,Jalen McMillan,Receptions,1.5,102,-136,1.4,1.5,0.0
+01:00 PM,NO @ TB,TB,Josh Williams,Receiving yds,15.5,-113,-113,11.3,12.5,3.0
+01:00 PM,NO @ TB,TB,Josh Williams,Receptions,1.5,-166,124,1.3,1.5,0.0
+01:00 PM,NO @ TB,TB,Josh Williams,Rush+rec yds,43.5,-115,-111,28.7,40.5,3.0
+01:00 PM,NO @ TB,TB,Josh Williams,Rushing yds,21.5,-113,-113,17.4,21.5,0.0
+01:00 PM,NO @ TB,TB,Sean Tucker,Receiving yds,7.5,-106,-120,6.8,6.5,1.0
+01:00 PM,NO @ TB,TB,Sean Tucker,Receptions,1.5,144,-194,0.9,1.5,0.0
+01:00 PM,NO @ TB,TB,Sean Tucker,Rush+rec yds,79.5,-115,-111,31.6,76.5,3.0
+01:00 PM,NO @ TB,TB,Sean Tucker,Rushing yds,67.5,-113,-113,24.8,65.5,2.0
+01:00 PM,NO @ TB,TB,Ted Hurst III,Receiving yds,41.5,-113,-113,25.4,41.5,0.0
+01:00 PM,NO @ TB,TB,Ted Hurst III,Receptions,3.5,132,-178,1.8,3.5,0.0
+01:00 PM,NO @ TB,,Audric Estime,Receiving yds,1.5,108,-138,,,
+01:00 PM,NO @ TB,,Audric Estime,Rush+rec yds,28.5,-111,-115,,,
+01:00 PM,NO @ TB,,Audric Estime,Rushing yds,22.5,-113,-113,,,
+04:05 PM,NYJ @ ARI,ARI,Bam Knight,Rushing yds,25.5,-113,-113,29.9,25.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Elijah Higgins,Receiving yds,7.5,-113,-113,12.9,7.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Elijah Higgins,Receptions,1.5,148,-200,1.4,1.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Harrison Wallace III,Receiving yds,43.5,-113,-113,27.7,43.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Harrison Wallace III,Receptions,4.5,134,-180,2.2,4.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Kedon Slovis,Passing yds,199.5,-113,-113,210.6,199.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Kedon Slovis,Rushing yds,9.5,-104,-122,2.7,9.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Reggie Virgil,Receiving yds,21.5,-113,-113,22.4,21.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Reggie Virgil,Receptions,1.5,-118,-112,1.4,1.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Simi Fehoko,Receiving yds,19.5,-113,-113,19.0,19.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Simi Fehoko,Receptions,2.5,134,-180,1.6,2.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Trey McBride,Receiving yds,60.5,-113,-113,43.5,60.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Trey McBride,Receptions,6.5,-106,-125,4.7,6.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Tyler Allgeier,Receiving yds,8.5,-113,-113,8.2,8.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Tyler Allgeier,Receptions,1.5,-122,-108,1.3,1.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Tyler Allgeier,Rush+rec yds,67.5,-113,-113,49.5,67.5,0.0
+04:05 PM,NYJ @ ARI,ARI,Tyler Allgeier,Rushing yds,54.5,-113,-113,41.3,54.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Adonai Mitchell,Receiving yds,39.5,-113,-113,30.4,39.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Adonai Mitchell,Receptions,2.5,-106,-125,2.3,2.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Braelon Allen,Receiving yds,8.5,-113,-113,10.8,8.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Braelon Allen,Receptions,1.5,102,-136,1.3,1.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Braelon Allen,Rush+rec yds,69.5,-113,-113,49.7,69.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Braelon Allen,Rushing yds,56.5,-113,-113,38.9,56.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Breece Hall,Receiving yds,20.5,-113,-113,18.0,20.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Breece Hall,Receptions,2.5,-128,-104,2.1,2.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Breece Hall,Rush+rec yds,74.5,-111,-115,53.1,74.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Breece Hall,Rushing yds,48.5,-113,-113,35.1,48.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Garrett Wilson,Receiving yds,58.5,-113,-113,51.6,58.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Garrett Wilson,Receptions,4.5,-125,-106,4.2,4.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Geno Smith,Passing yds,229.5,-113,-113,221.6,229.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Geno Smith,Rushing yds,4.5,100,-128,3.8,4.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Kenyon Sadiq,Receiving yds,15.5,-113,-113,17.5,15.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Kenyon Sadiq,Receptions,1.5,-130,-102,1.8,1.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Mason Taylor,Receiving yds,21.5,-113,-113,25.5,21.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Mason Taylor,Receptions,2.5,-132,100,2.4,2.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Omar Cooper Jr.,Receiving yds,34.5,-113,-113,33.1,34.5,0.0
+04:05 PM,NYJ @ ARI,NYJ,Omar Cooper Jr.,Receptions,2.5,-158,118,2.4,2.5,0.0
+04:25 PM,DAL @ LAR,DAL,CeeDee Lamb,Receiving yds,91.5,-113,-113,65.1,91.5,0.0
+04:25 PM,DAL @ LAR,DAL,CeeDee Lamb,Receptions,7.5,102,-136,4.9,7.5,0.0
+04:25 PM,DAL @ LAR,DAL,Dak Prescott,Passing yds,259.5,-113,-113,263.3,259.5,0.0
+04:25 PM,DAL @ LAR,DAL,Dak Prescott,Rushing yds,10.5,-113,-113,10.6,10.5,0.0
+04:25 PM,DAL @ LAR,DAL,George Pickens,Receiving yds,60.5,-113,-113,49.3,60.5,0.0
+04:25 PM,DAL @ LAR,DAL,George Pickens,Receptions,5.5,130,-174,3.6,5.5,0.0
+04:25 PM,DAL @ LAR,DAL,Jashaun Corbin,Rushing yds,10.5,-113,-113,22.5,10.5,0.0
+04:25 PM,DAL @ LAR,DAL,Javonte Williams,Receiving yds,10.5,-113,-113,12.2,10.5,0.0
+04:25 PM,DAL @ LAR,DAL,Javonte Williams,Receptions,2.5,106,-140,2.0,2.5,0.0
+04:25 PM,DAL @ LAR,DAL,Javonte Williams,Rush+rec yds,76.5,-113,-113,68.1,76.5,0.0
+04:25 PM,DAL @ LAR,DAL,Javonte Williams,Rushing yds,61.5,-113,-113,55.9,61.5,0.0
+04:25 PM,DAL @ LAR,DAL,Ryan Flournoy,Receiving yds,30.5,-113,-113,27.6,30.5,0.0
+04:25 PM,DAL @ LAR,DAL,Ryan Flournoy,Receptions,2.5,-166,124,2.4,2.5,0.0
+04:25 PM,DAL @ LAR,LAR,Blake Corum,Receiving yds,11.5,-113,-113,10.7,11.5,0.0
+04:25 PM,DAL @ LAR,LAR,Blake Corum,Receptions,1.5,-136,102,1.3,1.5,0.0
+04:25 PM,DAL @ LAR,LAR,Blake Corum,Rush+rec yds,109.5,-113,-113,65.7,109.5,0.0
+04:25 PM,DAL @ LAR,LAR,Blake Corum,Rushing yds,93.5,-113,-113,55.0,93.5,0.0
+04:25 PM,DAL @ LAR,LAR,CJ Daniels,Receiving yds,12.5,-113,-113,14.6,12.5,0.0
+04:25 PM,DAL @ LAR,LAR,CJ Daniels,Receptions,1.5,172,-235,1.0,1.5,0.0
+04:25 PM,DAL @ LAR,LAR,Colby Parkinson,Receiving yds,26.5,-113,-113,18.2,26.5,0.0
+04:25 PM,DAL @ LAR,LAR,Colby Parkinson,Receptions,3.5,100,-132,2.1,3.5,0.0
+04:25 PM,DAL @ LAR,LAR,Konata Mumpfield,Receiving yds,51.5,-113,-113,25.0,51.5,0.0
+04:25 PM,DAL @ LAR,LAR,Konata Mumpfield,Receptions,3.5,-122,-108,2.2,3.5,0.0
+04:25 PM,DAL @ LAR,LAR,Kyren Williams,Receiving yds,16.5,-113,-113,13.9,16.5,0.0
+04:25 PM,DAL @ LAR,LAR,Kyren Williams,Receptions,2.5,-118,-112,1.8,2.5,0.0
+04:25 PM,DAL @ LAR,LAR,Kyren Williams,Rush+rec yds,57.5,-113,-113,45.2,57.5,0.0
+04:25 PM,DAL @ LAR,LAR,Kyren Williams,Rushing yds,36.5,-113,-113,31.4,36.5,0.0
+04:25 PM,DAL @ LAR,LAR,Matthew Stafford,Passing yds,228.5,-113,-113,249.4,228.5,0.0
+04:25 PM,DAL @ LAR,LAR,Matthew Stafford,Rushing yds,0.5,118,-150,2.5,0.5,0.0
+04:25 PM,DAL @ LAR,LAR,Max Klare,Receiving yds,7.5,-113,-113,13.7,7.5,0.0
+04:25 PM,DAL @ LAR,LAR,Max Klare,Receptions,0.5,-188,140,1.2,0.5,0.0
+04:25 PM,DAL @ LAR,LAR,Tutu Atwell,Receiving yds,18.5,-113,-113,20.4,18.5,0.0
+04:25 PM,DAL @ LAR,LAR,Tutu Atwell,Receptions,1.5,104,-138,1.2,1.5,0.0
+04:25 PM,DAL @ LAR,LAR,Tyler Higbee,Receiving yds,36.5,-113,-113,25.2,37.5,-1.0
+04:25 PM,DAL @ LAR,LAR,Tyler Higbee,Receptions,3.5,-106,-125,2.2,3.5,0.0
+04:25 PM,DEN @ LV,DEN,Adam Trautman,Receiving yds,6.5,-113,-113,15.4,6.5,0.0
+04:25 PM,DEN @ LV,DEN,Adam Trautman,Receptions,1.5,148,-200,1.5,1.5,0.0
+04:25 PM,DEN @ LV,DEN,Bo Nix,Passing yds,233.5,-113,-113,276.1,233.5,0.0
+04:25 PM,DEN @ LV,DEN,Bo Nix,Rushing yds,8.5,-113,-113,11.2,8.5,0.0
+04:25 PM,DEN @ LV,DEN,Courtland Sutton,Receiving yds,21.5,-113,-113,27.8,21.5,0.0
+04:25 PM,DEN @ LV,DEN,Courtland Sutton,Receptions,2.5,120,-160,2.4,2.5,0.0
+04:25 PM,DEN @ LV,DEN,Evan Engram,Receiving yds,19.5,-113,-113,20.5,19.5,0.0
+04:25 PM,DEN @ LV,DEN,Evan Engram,Receptions,2.5,124,-166,1.9,2.5,0.0
+04:25 PM,DEN @ LV,DEN,Jaylen Waddle,Receiving yds,45.5,-113,-113,42.9,45.5,0.0
+04:25 PM,DEN @ LV,DEN,Jaylen Waddle,Receptions,3.5,-136,102,3.2,3.5,0.0
+04:25 PM,DEN @ LV,DEN,Jonah Coleman,Receiving yds,8.5,-128,100,16.5,8.5,0.0
+04:25 PM,DEN @ LV,DEN,Jonah Coleman,Receptions,1.5,116,-154,2.3,1.5,0.0
+04:25 PM,DEN @ LV,DEN,Jonah Coleman,Rush+rec yds,85.5,-113,-113,64.1,85.5,0.0
+04:25 PM,DEN @ LV,DEN,Jonah Coleman,Rushing yds,71.5,-113,-113,47.6,71.5,0.0
+04:25 PM,DEN @ LV,DEN,Pat Bryant,Receiving yds,43.5,-113,-113,37.0,43.5,0.0
+04:25 PM,DEN @ LV,DEN,Pat Bryant,Receptions,3.5,-106,-125,3.2,3.5,0.0
+04:25 PM,DEN @ LV,DEN,RJ Harvey,Receiving yds,26.5,-113,-113,22.1,26.5,0.0
+04:25 PM,DEN @ LV,DEN,RJ Harvey,Receptions,3.5,-130,-102,2.6,3.5,0.0
+04:25 PM,DEN @ LV,DEN,RJ Harvey,Rush+rec yds,45.5,-115,-111,42.8,45.5,0.0
+04:25 PM,DEN @ LV,DEN,RJ Harvey,Rushing yds,15.5,-113,-113,20.6,15.5,0.0
+04:25 PM,DEN @ LV,LV,Ashton Jeanty,Receiving yds,28.5,-113,-113,25.6,28.5,0.0
+04:25 PM,DEN @ LV,LV,Ashton Jeanty,Receptions,3.5,-130,-102,3.1,3.5,0.0
+04:25 PM,DEN @ LV,LV,Ashton Jeanty,Rush+rec yds,76.5,-113,-113,76.4,76.5,0.0
+04:25 PM,DEN @ LV,LV,Ashton Jeanty,Rushing yds,43.5,-113,-113,50.8,43.5,0.0
+04:25 PM,DEN @ LV,LV,Brock Bowers,Receiving yds,63.5,-113,-113,43.9,63.5,0.0
+04:25 PM,DEN @ LV,LV,Brock Bowers,Receptions,5.5,-102,-130,4.0,5.5,0.0
+04:25 PM,DEN @ LV,LV,Fernando Mendoza,Passing yds,194.5,-113,-113,213.6,189.5,5.0
+04:25 PM,DEN @ LV,LV,Fernando Mendoza,Rushing yds,17.5,-113,-113,12.9,17.5,0.0
+04:25 PM,DEN @ LV,LV,Michael Mayer,Receiving yds,22.5,-113,-113,29.5,22.5,0.0
+04:25 PM,DEN @ LV,LV,Michael Mayer,Receptions,2.5,-128,-104,3.0,2.5,0.0
+04:25 PM,DEN @ LV,LV,Mike Washington Jr.,Rushing yds,25.5,-113,-113,25.0,25.5,0.0
+04:25 PM,DEN @ LV,LV,Tre Tucker,Receiving yds,28.5,-113,-113,40.2,28.5,0.0
+04:25 PM,DEN @ LV,LV,Tre Tucker,Receptions,2.5,102,-136,2.7,2.5,0.0
+08:20 PM,DET @ MIN,DET,Amon-Ra St. Brown,Receiving yds,75.5,-113,-113,73.5,75.5,0.0
+08:20 PM,DET @ MIN,DET,Amon-Ra St. Brown,Receptions,6.5,-172,128,5.7,6.5,0.0
+08:20 PM,DET @ MIN,DET,Isaac TeSlaa,Receiving yds,11.5,-113,-113,16.6,11.5,0.0
+08:20 PM,DET @ MIN,DET,Isaac TeSlaa,Receptions,1.5,154,-210,1.2,1.5,0.0
+08:20 PM,DET @ MIN,DET,Jacob Saylors,Rushing yds,3.5,-120,-106,12.0,3.5,0.0
+08:20 PM,DET @ MIN,DET,Jahmyr Gibbs,Receiving yds,25.5,-113,-113,30.4,25.5,0.0
+08:20 PM,DET @ MIN,DET,Jahmyr Gibbs,Receptions,3.5,-120,-110,3.6,3.5,0.0
+08:20 PM,DET @ MIN,DET,Jahmyr Gibbs,Rush+rec yds,114.5,-113,-113,104.1,114.5,0.0
+08:20 PM,DET @ MIN,DET,Jahmyr Gibbs,Rushing yds,83.5,-113,-113,73.7,83.5,0.0
+08:20 PM,DET @ MIN,DET,Jameson Williams,Receiving yds,48.5,-113,-113,60.8,48.5,0.0
+08:20 PM,DET @ MIN,DET,Jameson Williams,Receptions,3.5,-118,-112,3.9,3.5,0.0
+08:20 PM,DET @ MIN,DET,Jared Goff,Passing yds,238.5,-113,-113,266.6,238.5,0.0
+08:20 PM,DET @ MIN,DET,Jared Goff,Rushing yds,2.5,-113,-113,6.4,2.5,0.0
+08:20 PM,DET @ MIN,DET,Sam LaPorta,Receiving yds,36.5,-113,-113,38.3,36.5,0.0
+08:20 PM,DET @ MIN,DET,Sam LaPorta,Receptions,3.5,-108,-122,3.4,3.5,0.0
+08:20 PM,DET @ MIN,MIN,Aaron Jones,Receiving yds,13.5,-113,-113,13.7,13.5,0.0
+08:20 PM,DET @ MIN,MIN,Aaron Jones,Receptions,2.5,116,-154,1.8,2.5,0.0
+08:20 PM,DET @ MIN,MIN,Aaron Jones,Rush+rec yds,50.5,-111,-115,52.5,50.5,0.0
+08:20 PM,DET @ MIN,MIN,Aaron Jones,Rushing yds,32.5,-113,-113,38.9,32.5,0.0
+08:20 PM,DET @ MIN,MIN,Ben Yurosek,Receiving yds,7.5,-113,-113,14.2,7.5,0.0
+08:20 PM,DET @ MIN,MIN,Ben Yurosek,Receptions,0.5,-250,182,1.4,0.5,0.0
+08:20 PM,DET @ MIN,MIN,Cody White,Receiving yds,3.5,114,-146,14.5,3.5,0.0
+08:20 PM,DET @ MIN,MIN,Jordan Addison,Receiving yds,44.5,-113,-113,32.3,44.5,0.0
+08:20 PM,DET @ MIN,MIN,Jordan Addison,Receptions,3.5,-122,-108,2.5,3.5,0.0
+08:20 PM,DET @ MIN,MIN,Jordan Mason,Receiving yds,2.5,-113,-113,7.0,2.5,0.0
+08:20 PM,DET @ MIN,MIN,Jordan Mason,Receptions,0.5,-172,128,1.0,0.5,0.0
+08:20 PM,DET @ MIN,MIN,Jordan Mason,Rush+rec yds,50.5,-113,-113,44.2,50.5,0.0
+08:20 PM,DET @ MIN,MIN,Jordan Mason,Rushing yds,43.5,-113,-113,37.2,43.5,0.0
+08:20 PM,DET @ MIN,MIN,Justin Jefferson,Receiving yds,88.5,-113,-113,76.4,88.5,0.0
+08:20 PM,DET @ MIN,MIN,Justin Jefferson,Receptions,7.5,-114,-114,5.8,7.5,0.0
+08:20 PM,DET @ MIN,MIN,Kirk Cousins,Passing yds,248.5,-113,-113,274.3,248.5,0.0
+08:20 PM,DET @ MIN,MIN,Kirk Cousins,Rushing yds,0.5,-128,100,3.6,0.5,0.0
+08:20 PM,DET @ MIN,MIN,T.J. Hockenson,Receiving yds,43.5,-113,-113,37.3,43.5,0.0
+08:20 PM,DET @ MIN,MIN,T.J. Hockenson,Receptions,4.5,-102,-130,3.7,4.5,0.0
