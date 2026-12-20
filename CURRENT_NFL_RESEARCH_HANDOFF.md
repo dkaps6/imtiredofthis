@@ -8,6 +8,8 @@
 
 **11:18 ET execution note:** `docs/research/PRISM_WK15_SUNDAY_EARLY_PRELOCK_EXECUTION_2026_12_20.md` — new Full Slate run 50644852520 is football-only, not a price refresh; old run 50632743548 remains FD 08:40 ET. All 17 early names remain provisional; Bradley/Dyami/ATL Brian Robinson availability checked, Diggs DNP non-injury, Boston still Q. Exact FD quote list and 11:30/12:45 action plan recorded. Taylor small sample clarified 3 and 4 catches in two Richardson starts (2/2 at 2+); no locks.
 
+**11:26 ET supplemental hold review:** `docs/research/PRISM_WK15_SUNDAY_ADDITIONAL_HOLD_CHECKS_2026_12_20.md` — no count changes. Dulcich 11/13 not 11/12 due W4 active zero, 7/8 with Willis, GB difficult TE role and weather; Hubbard favorable outside-tackle matchup but price/lineup watch; TB/CLE injury backfields and Rattler held for genuine role-sample uncertainty. Early 17 provisional unchanged, 11:30 official lists next.
+
 - V29 is archived verbatim at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V29_PRE_V30_2026-11-20.md`.
   Its items 1-15 are kept below, still current except where V30 says otherwise.
 - V28 is at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V28_PRE_V29_2026-11-19.md`. Its §0
