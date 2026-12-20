@@ -100,3 +100,22 @@ No game reaches the 15 mph band. JAX @ HOU is under a retractable roof.
   1 yard.
 - Archived on main `1ce3b545`: board rows for those 4 events now come from the refresh;
   alt ladders in `alt_props/2026_wk15_sun2.csv`.
+
+## Game-day status, late games (sweep 3:05 PM ET)
+Official lists post about 2:35 PM (4:05 game) and 2:55 PM (4:25 games); most were not yet
+readable through search.
+
+| Game | Player | Game day | Label |
+|---|---|---|---|
+| NYJ @ ARI | QB **Kedon Slovis** | starts; Carson Beck active as the backup | REPORTED (Yahoo Sports inactives report) |
+| NYJ @ ARI | RB **Jeremiyah Love** | **OUT**, not activated from IR | REPORTED (Yahoo Sports) |
+| NYJ @ ARI | TE **Trey McBride** | active | REPORTED (live coverage) |
+| NYJ @ ARI | S Wydett Williams | out (knee) | REPORTED |
+| DAL @ LAR | TE **Jake Ferguson** | questionable; early-morning reports say he will **not** play | REPORTED; **unconfirmed** |
+| DAL @ LAR | WR KaVontae Turpin | questionable (toe), practiced Friday only | **unresolved** |
+| DAL @ LAR | WR **George Pickens** | not on the injury report | OFFICIAL report |
+| DEN @ LV | WR **Pat Bryant**, WR **Tre Tucker** | not on the injury report; no report of either out | Broncos and Raiders lists **not seen** |
+| DEN @ LV | TE Brock Bowers (ankle), WR Jack Bech (concussion) | questionable; no game-day word found | **unresolved** |
+
+QB starters: Slovis, Geno Smith, Dak Prescott, Matthew Stafford, Bo Nix, Fernando Mendoza;
+no report has any of them out. All three games are indoors (ARI and LV roofs, SoFi).
