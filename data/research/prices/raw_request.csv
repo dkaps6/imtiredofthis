@@ -1,2 +1,2 @@
-window_start,window_end,label
-2026-12-20T12:00:00Z,2026-12-21T03:00:00Z,2026_wk15_sun_refresh
+window_start,window_end,label,markets
+2026-12-22T00:00:00Z,2026-12-22T03:00:00Z,2026_wk15_mnf_all_props,full

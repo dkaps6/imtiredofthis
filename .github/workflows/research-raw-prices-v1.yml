@@ -20,6 +20,10 @@ on:
       label:
         description: "Output label, e.g. 2026_wk15_sun_1pm"
         required: true
+      markets:
+        description: "core (player yards/catches, main and alt; ~10 credits per event) or full (every market; ~40)"
+        required: false
+        default: "core"
 
 permissions:
   contents: write
@@ -40,14 +44,15 @@ jobs:
           IN_START: ${{ github.event.inputs.window_start }}
           IN_END: ${{ github.event.inputs.window_end }}
           IN_LABEL: ${{ github.event.inputs.label }}
+          IN_MARKETS: ${{ github.event.inputs.markets }}
         run: |
           if [ -z "$IN_START" ]; then
             # push trigger: data/research/prices/raw_request.csv holds window_start,window_end,label
-            IFS=, read -r IN_START IN_END IN_LABEL < <(tail -n 1 data/research/prices/raw_request.csv | tr -d '\r')
+            IFS=, read -r IN_START IN_END IN_LABEL IN_MARKETS < <(tail -n 1 data/research/prices/raw_request.csv | tr -d '\r')
           fi
           echo "window $IN_START .. $IN_END label $IN_LABEL"
           python scripts/research/fetch_raw_prices_v1.py --start "$IN_START" --end "$IN_END" \
-            --out "data/research/prices/raw_${IN_LABEL}.csv"
+            --markets "${IN_MARKETS:-core}" --out "data/research/prices/raw_${IN_LABEL}.csv"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

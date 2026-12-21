@@ -29,6 +29,21 @@ MARKETS = [
     "player_pass_yds_alternate", "player_rush_yds_alternate", "player_reception_yds_alternate",
     "player_receptions_alternate", "player_rush_reception_yds_alternate",
 ]
+# Every NFL player prop and game market OddsAPI lists for event odds (operator 2026-12-21:
+# "all game props lines"). Keys the provider rejects for an event are skipped one by one.
+FULL = MARKETS + [
+    "h2h", "spreads", "totals",
+    "player_pass_tds", "player_pass_completions", "player_pass_attempts", "player_pass_interceptions",
+    "player_pass_longest_completion", "player_pass_rush_yds", "player_rush_attempts", "player_rush_longest",
+    "player_reception_longest", "player_rush_reception_tds", "player_rush_tds", "player_reception_tds",
+    "player_anytime_td", "player_1st_td", "player_last_td", "player_tds_over",
+    "player_field_goals", "player_kicking_points", "player_pats",
+    "player_sacks", "player_solo_tackles", "player_tackles_assists", "player_defensive_interceptions",
+    "player_pass_tds_alternate", "player_pass_completions_alternate", "player_pass_attempts_alternate",
+    "player_rush_attempts_alternate", "player_rush_tds_alternate", "player_reception_tds_alternate",
+    "player_pass_rush_yds_alternate", "player_assists_alternate", "player_sacks_alternate",
+    "player_solo_tackles_alternate", "player_tackles_assists_alternate",
+]
 
 
 def main() -> int:
@@ -37,7 +52,9 @@ def main() -> int:
     ap.add_argument("--end", required=True, help="UTC ISO, events starting at/before")
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--book", default="fanduel")
+    ap.add_argument("--markets", default="core", help="core (player yards/catches, main and alt) or full (every market)")
     a = ap.parse_args()
+    markets = FULL if a.markets == "full" else MARKETS
     key = os.environ.get("ODDS_API_KEY", "")
     if not key:
         print("FATAL: ODDS_API_KEY not set"); return 1
@@ -50,14 +67,27 @@ def main() -> int:
     print(f"events in window: {len(events)}")
     rows = []
     fetched = datetime.now(timezone.utc).isoformat()
-    for e in events:
-        q = requests.get(f"{BASE}/events/{e['id']}/odds", timeout=30, params={
-            "apiKey": key, "bookmakers": a.book, "markets": ",".join(MARKETS), "oddsFormat": "american"})
-        print(e["away_team"], "@", e["home_team"], q.status_code,
+    def get(eid, mks):
+        q = requests.get(f"{BASE}/events/{eid}/odds", timeout=30, params={
+            "apiKey": key, "bookmakers": a.book, "markets": ",".join(mks), "oddsFormat": "american"})
+        print("  ", len(mks), "markets", q.status_code,
               {k: v for k, v in q.headers.items() if k.lower().startswith("x-requests")})
-        if q.status_code != 200:
-            continue
-        for bk in q.json().get("bookmakers", []):
+        return q
+    for e in events:
+        print(e["away_team"], "@", e["home_team"])
+        q = get(e["id"], markets)
+        payloads = []
+        if q.status_code == 200:
+            payloads.append(q.json())
+        elif q.status_code == 422 and len(markets) > 1:
+            # one bad key rejects the whole request: retry market by market, keep what works
+            for m in markets:
+                qm = get(e["id"], [m])
+                if qm.status_code == 200:
+                    payloads.append(qm.json())
+                else:
+                    print("   skipped", m, qm.text[:120])
+        for bk in (b for pl in payloads for b in pl.get("bookmakers", [])):
             for mk in bk.get("markets", []):
                 for o in mk.get("outcomes", []):
                     rows.append({
