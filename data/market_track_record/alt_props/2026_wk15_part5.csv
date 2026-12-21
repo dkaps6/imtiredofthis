@@ -1,0 +1,773 @@
+event_id,commence_time,book,book_title,market,player,side,line,price_american,fetched_at
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,149.5,-1100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,159.5,-750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,169.5,-531,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,179.5,-383,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,189.5,-289,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,199.5,-222,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,209.5,-172,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,219.5,-134,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,226.5,-113,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,229.5,-105,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,239.5,119,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,249.5,149,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,259.5,186,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,269.5,233,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,279.5,293,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,289.5,367,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,299.5,460,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,309.5,575,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,319.5,710,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,329.5,880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,339.5,1080,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,349.5,1340,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,359.5,1620,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,369.5,1920,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,379.5,2200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,389.5,2600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Patrick Mahomes,OVER,399.5,3000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,149.5,-140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,158.5,-111,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,159.5,-108,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,169.5,119,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,179.5,152,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,189.5,197,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,199.5,250,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,209.5,317,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,219.5,402,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,229.5,511,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,239.5,630,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,249.5,800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,259.5,990,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,269.5,1240,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,279.5,1540,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,289.5,1880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,299.5,2200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,309.5,2500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_pass_yds_alternate,Tommy DeVito,OVER,319.5,2900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Tommy DeVito,OVER,99.5,-800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Tommy DeVito,OVER,124.5,-330,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Tommy DeVito,OVER,149.5,-154,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Tommy DeVito,OVER,174.5,132,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Tommy DeVito,OVER,199.5,240,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Tommy DeVito,OVER,224.5,450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Tommy DeVito,OVER,249.5,800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Tommy DeVito,OVER,274.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,149.5,-1200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,174.5,-490,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,199.5,-245,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,224.5,-130,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,249.5,146,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,274.5,250,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,299.5,430,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,324.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_pass_yds_alternate,Patrick Mahomes,OVER,349.5,1200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Patrick Mahomes,OVER,149.5,-3000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Tommy DeVito,OVER,199.5,225,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Patrick Mahomes,OVER,249.5,130,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Tommy DeVito,OVER,249.5,700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Tommy DeVito,OVER,349.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Tommy DeVito,OVER,299.5,1650,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Patrick Mahomes,OVER,349.5,1200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Tommy DeVito,OVER,149.5,-185,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Patrick Mahomes,OVER,199.5,-300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_pass_yds_alternate,Patrick Mahomes,OVER,299.5,425,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,39.5,-2700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,49.5,-1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,59.5,-483,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,69.5,-273,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,79.5,-163,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,87.5,-112,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,89.5,-103,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,99.5,147,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,109.5,222,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,119.5,328,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,129.5,483,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,139.5,710,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,149.5,1020,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,159.5,1480,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,169.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,179.5,2900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Kenneth Walker III,OVER,189.5,3900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,19.5,-2100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,24.5,-1060,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,29.5,-610,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,39.5,-256,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,49.5,-131,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,51.5,-115,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,59.5,137,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,69.5,224,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,79.5,365,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,89.5,573,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,99.5,870,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,109.5,1320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,119.5,1960,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,129.5,2800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Rhamondre Stevenson,OVER,139.5,3700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,9.5,-208,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,14.5,-122,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,15.5,-109,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,19.5,134,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,24.5,203,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,29.5,294,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,39.5,561,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,49.5,990,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,59.5,1580,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,69.5,2300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Emmett Johnson,OVER,79.5,3300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Tommy DeVito,OVER,9.5,-216,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Tommy DeVito,OVER,14.5,-119,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Tommy DeVito,OVER,19.5,146,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Tommy DeVito,OVER,24.5,233,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Tommy DeVito,OVER,29.5,365,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Tommy DeVito,OVER,39.5,840,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Tommy DeVito,OVER,49.5,1660,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Tommy DeVito,OVER,59.5,2900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Patrick Mahomes,OVER,7.5,-117,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Patrick Mahomes,OVER,9.5,110,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Patrick Mahomes,OVER,14.5,190,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Patrick Mahomes,OVER,19.5,315,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Patrick Mahomes,OVER,24.5,490,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Patrick Mahomes,OVER,29.5,740,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Patrick Mahomes,OVER,39.5,1600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_yds_alternate,Patrick Mahomes,OVER,49.5,2900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,49.5,-1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,59.5,-470,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,69.5,-270,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,79.5,-168,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,89.5,-106,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,99.5,140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,109.5,198,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,124.5,320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,149.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Kenneth Walker III,OVER,174.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Tommy DeVito,OVER,4.5,-800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Tommy DeVito,OVER,9.5,-275,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Tommy DeVito,OVER,14.5,-132,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Tommy DeVito,OVER,19.5,142,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Tommy DeVito,OVER,24.5,230,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Tommy DeVito,OVER,29.5,370,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Tommy DeVito,OVER,39.5,850,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Patrick Mahomes,OVER,4.5,-205,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Patrick Mahomes,OVER,9.5,114,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Patrick Mahomes,OVER,14.5,210,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Patrick Mahomes,OVER,19.5,350,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Patrick Mahomes,OVER,24.5,580,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Patrick Mahomes,OVER,29.5,880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,4.5,-420,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,9.5,-200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,14.5,-114,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,19.5,136,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,24.5,194,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,29.5,265,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,39.5,430,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,49.5,700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,59.5,920,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Emmett Johnson,OVER,69.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,24.5,-1450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,29.5,-700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,39.5,-280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,49.5,-138,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,59.5,132,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,69.5,220,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,79.5,360,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,89.5,550,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,99.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,109.5,1100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_rush_yds_alternate,Rhamondre Stevenson,OVER,124.5,1700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Rhamondre Stevenson,OVER,99.5,700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Rhamondre Stevenson,OVER,124.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Rhamondre Stevenson,OVER,74.5,260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Rhamondre Stevenson,OVER,24.5,-1600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Rhamondre Stevenson,OVER,49.5,-140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Tommy DeVito,OVER,49.5,950,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Patrick Mahomes,OVER,74.5,1700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Tommy DeVito,OVER,24.5,200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Tommy DeVito,OVER,99.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Tommy DeVito,OVER,74.5,1750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Patrick Mahomes,OVER,49.5,1100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Patrick Mahomes,OVER,99.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_yds_alternate,Patrick Mahomes,OVER,24.5,340,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,9.5,-1180,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,14.5,-690,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,19.5,-439,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,24.5,-302,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,29.5,-221,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,39.5,-124,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,41.5,-113,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,49.5,132,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,59.5,210,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,69.5,330,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,79.5,499,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,89.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,99.5,1080,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,109.5,1520,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,119.5,2200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Travis Kelce,OVER,129.5,3100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,9.5,-1260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,14.5,-720,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,19.5,-460,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,24.5,-314,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,29.5,-224,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,39.5,-126,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,41.5,-113,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,49.5,130,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,59.5,211,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,69.5,331,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,79.5,496,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,89.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,99.5,1140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,109.5,1680,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,119.5,2300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Josh Downs,OVER,129.5,3200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,9.5,-910,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,14.5,-490,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,19.5,-316,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,24.5,-216,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,29.5,-154,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,34.5,-113,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,39.5,118,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,49.5,198,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,59.5,325,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,69.5,515,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,79.5,800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,89.5,1260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,99.5,1880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,109.5,2700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rashee Rice,OVER,119.5,3800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,9.5,-493,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,14.5,-302,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,19.5,-199,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,24.5,-139,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,28.5,-110,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,29.5,-104,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,39.5,169,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,49.5,278,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,59.5,446,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,69.5,680,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,79.5,1040,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,89.5,1620,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,99.5,2300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Romeo Doubs,OVER,109.5,3400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,9.5,-568,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,14.5,-328,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,19.5,-216,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,24.5,-151,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,28.5,-114,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,29.5,-108,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,39.5,166,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,49.5,279,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,59.5,445,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,69.5,700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,79.5,1140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,89.5,1800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,99.5,2500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Mack Hollins,OVER,109.5,3500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,9.5,-486,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,14.5,-283,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,19.5,-183,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,24.5,-127,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,26.5,-111,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,29.5,110,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,39.5,196,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,49.5,336,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,59.5,551,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,69.5,870,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,79.5,1340,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,89.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Hunter Henry,OVER,99.5,2900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,9.5,-377,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,14.5,-228,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,19.5,-153,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,23.5,-115,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,24.5,-108,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,29.5,129,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,39.5,238,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,49.5,396,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,59.5,650,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,69.5,1060,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,79.5,1600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,89.5,2300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,DeMario Douglas,OVER,99.5,3400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,9.5,-235,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,14.5,-168,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,19.5,-110,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,24.5,133,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,29.5,177,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,39.5,302,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,49.5,507,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,59.5,820,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,69.5,1300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,79.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Cyrus Allen,OVER,89.5,3000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,9.5,-245,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,14.5,-144,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,17.5,-111,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,19.5,106,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,24.5,155,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,29.5,218,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,39.5,404,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,49.5,700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,59.5,1160,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,69.5,1800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,79.5,2800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Eli Raridon,OVER,89.5,3900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,9.5,-164,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,14.5,-111,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,19.5,134,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,24.5,188,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,29.5,255,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,39.5,433,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,49.5,730,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,59.5,1200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,69.5,1880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,79.5,2800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Xavier Worthy,OVER,89.5,4000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,9.5,-340,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,14.5,-183,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,19.5,-112,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,24.5,134,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,29.5,195,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,39.5,398,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,49.5,710,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,59.5,1200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,69.5,1880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Rhamondre Stevenson,OVER,79.5,2800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,9.5,-261,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,14.5,-144,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,17.5,-108,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,19.5,112,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,24.5,170,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,29.5,251,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,39.5,495,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,49.5,890,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,59.5,1480,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,69.5,2200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Kenneth Walker III,OVER,79.5,3300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,9.5,-179,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,13.5,-115,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,14.5,-106,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,19.5,145,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,24.5,214,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,29.5,305,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,39.5,595,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,49.5,1060,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,59.5,1800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Emmett Johnson,OVER,69.5,2900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,9.5,-134,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,11.5,-107,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,14.5,126,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,19.5,188,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,24.5,272,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,29.5,388,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,39.5,760,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,49.5,1340,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,59.5,2200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_reception_yds_alternate,Noah Gray,OVER,69.5,3500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,4.5,-1450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,9.5,-550,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,14.5,-310,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,19.5,-192,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,24.5,-132,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,29.5,108,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,39.5,194,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,49.5,310,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,59.5,490,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,69.5,700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,79.5,1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Romeo Doubs,OVER,89.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,4.5,-1450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,9.5,-550,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,14.5,-310,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,19.5,-188,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,24.5,-122,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,29.5,118,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,39.5,220,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,49.5,370,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,59.5,580,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,69.5,880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Hunter Henry,OVER,79.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,9.5,-1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,14.5,-500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,19.5,-320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,24.5,-220,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,29.5,-154,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,39.5,118,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,49.5,194,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,59.5,300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,69.5,450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,79.5,640,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,89.5,920,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,99.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rashee Rice,OVER,109.5,1700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,4.5,-390,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,9.5,-240,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,14.5,-158,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,19.5,-112,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,24.5,122,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,29.5,162,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,39.5,250,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,49.5,390,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,59.5,580,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Cyrus Allen,OVER,69.5,800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,4.5,-900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,9.5,-420,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,14.5,-240,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,19.5,-146,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,24.5,102,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,29.5,146,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,39.5,250,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,49.5,410,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,59.5,640,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,69.5,920,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,DeMario Douglas,OVER,79.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,4.5,-1600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,9.5,-580,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,14.5,-320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,19.5,-200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,24.5,-130,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,29.5,110,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,39.5,194,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,49.5,320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,59.5,490,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,69.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,79.5,1100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Mack Hollins,OVER,89.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,4.5,-580,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,9.5,-270,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,14.5,-158,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,19.5,100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,24.5,152,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,29.5,210,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,39.5,390,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,49.5,640,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,59.5,1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Eli Raridon,OVER,69.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,14.5,-1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,19.5,-550,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,24.5,-350,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,29.5,-245,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,39.5,-128,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,49.5,138,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,59.5,220,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,69.5,320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,79.5,520,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,89.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,99.5,1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Travis Kelce,OVER,109.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,4.5,-270,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,9.5,-168,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,14.5,-112,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,19.5,126,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,24.5,174,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,29.5,225,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,39.5,350,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,49.5,550,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Xavier Worthy,OVER,59.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,4.5,-350,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,9.5,-178,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,14.5,-102,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,19.5,148,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,24.5,210,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,29.5,290,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,39.5,520,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,49.5,850,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Emmett Johnson,OVER,59.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,14.5,-1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,19.5,-550,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,24.5,-360,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,29.5,-245,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,39.5,-125,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,49.5,140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,59.5,220,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,69.5,320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,79.5,520,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,89.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,99.5,1000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Josh Downs,OVER,109.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,4.5,-600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,9.5,-260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,14.5,-140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,19.5,118,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,24.5,182,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,29.5,265,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,39.5,490,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,49.5,850,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Kenneth Walker III,OVER,59.5,1260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,4.5,-900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,9.5,-340,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,14.5,-178,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,19.5,100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,24.5,158,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,29.5,230,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,39.5,470,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,49.5,880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_reception_yds_alternate,Rhamondre Stevenson,OVER,59.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rhamondre Stevenson,OVER,74.5,1700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rhamondre Stevenson,OVER,49.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rhamondre Stevenson,OVER,99.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rhamondre Stevenson,OVER,24.5,145,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,DeMario Douglas,OVER,49.5,425,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Xavier Worthy,OVER,74.5,1300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Travis Kelce,OVER,99.5,850,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Hunter Henry,OVER,49.5,360,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,DeMario Douglas,OVER,99.5,1800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Cyrus Allen,OVER,49.5,400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Hunter Henry,OVER,74.5,1100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Travis Kelce,OVER,49.5,120,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Xavier Worthy,OVER,124.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Travis Kelce,OVER,24.5,-400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Xavier Worthy,OVER,24.5,180,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rashee Rice,OVER,24.5,-275,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,DeMario Douglas,OVER,24.5,110,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,DeMario Douglas,OVER,74.5,1100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Romeo Doubs,OVER,49.5,275,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,DeMario Douglas,OVER,124.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Romeo Doubs,OVER,74.5,775,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Travis Kelce,OVER,124.5,1500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rashee Rice,OVER,99.5,1250,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Xavier Worthy,OVER,49.5,600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Xavier Worthy,OVER,99.5,1900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Romeo Doubs,OVER,24.5,-145,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Romeo Doubs,OVER,99.5,1500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Hunter Henry,OVER,124.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Cyrus Allen,OVER,99.5,1700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Mack Hollins,OVER,124.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Josh Downs,OVER,99.5,825,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Mack Hollins,OVER,74.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rashee Rice,OVER,124.5,1900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Hunter Henry,OVER,99.5,1800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Hunter Henry,OVER,24.5,-135,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rashee Rice,OVER,74.5,550,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Romeo Doubs,OVER,124.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Noah Gray,OVER,24.5,260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Noah Gray,OVER,99.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Mack Hollins,OVER,99.5,1500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Noah Gray,OVER,74.5,1800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Noah Gray,OVER,49.5,950,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Cyrus Allen,OVER,74.5,950,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Mack Hollins,OVER,49.5,250,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Travis Kelce,OVER,74.5,360,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Josh Downs,OVER,124.5,1500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Josh Downs,OVER,49.5,115,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Rashee Rice,OVER,49.5,180,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Josh Downs,OVER,74.5,340,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Mack Hollins,OVER,24.5,-175,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Josh Downs,OVER,24.5,-450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Cyrus Allen,OVER,124.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Cyrus Allen,OVER,24.5,120,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Eli Raridon,OVER,74.5,1350,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Eli Raridon,OVER,24.5,165,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Eli Raridon,OVER,49.5,600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Eli Raridon,OVER,124.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_reception_yds_alternate,Eli Raridon,OVER,99.5,1900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,1.5,-1500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,2.5,-417,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,3.5,-164,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,4.5,132,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,5.5,264,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,6.5,524,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,7.5,990,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,8.5,1720,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Josh Downs,OVER,9.5,2700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Travis Kelce,OVER,1.5,-1120,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Travis Kelce,OVER,2.5,-318,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Travis Kelce,OVER,3.5,-127,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Travis Kelce,OVER,4.5,172,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Travis Kelce,OVER,5.5,358,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Travis Kelce,OVER,6.5,720,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Travis Kelce,OVER,7.5,1320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Travis Kelce,OVER,8.5,2100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rhamondre Stevenson,OVER,1.5,-595,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rhamondre Stevenson,OVER,2.5,-195,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rhamondre Stevenson,OVER,3.5,118,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rhamondre Stevenson,OVER,4.5,249,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rhamondre Stevenson,OVER,5.5,497,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rhamondre Stevenson,OVER,6.5,950,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rhamondre Stevenson,OVER,7.5,1700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rhamondre Stevenson,OVER,8.5,2700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rashee Rice,OVER,1.5,-640,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rashee Rice,OVER,2.5,-199,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rashee Rice,OVER,3.5,120,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rashee Rice,OVER,4.5,268,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rashee Rice,OVER,5.5,545,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rashee Rice,OVER,6.5,1100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Rashee Rice,OVER,7.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Hunter Henry,OVER,1.5,-405,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Hunter Henry,OVER,2.5,-135,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Hunter Henry,OVER,3.5,173,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Hunter Henry,OVER,4.5,371,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Hunter Henry,OVER,5.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Hunter Henry,OVER,6.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Hunter Henry,OVER,7.5,2300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Mack Hollins,OVER,1.5,-421,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Mack Hollins,OVER,2.5,-143,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Mack Hollins,OVER,3.5,166,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Mack Hollins,OVER,4.5,362,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Mack Hollins,OVER,5.5,710,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Mack Hollins,OVER,6.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Mack Hollins,OVER,7.5,2300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Kenneth Walker III,OVER,1.5,-363,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Kenneth Walker III,OVER,2.5,-120,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Kenneth Walker III,OVER,3.5,204,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Kenneth Walker III,OVER,4.5,457,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Kenneth Walker III,OVER,5.5,1020,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Kenneth Walker III,OVER,6.5,1900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Romeo Doubs,OVER,1.5,-293,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Romeo Doubs,OVER,2.5,-103,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Romeo Doubs,OVER,3.5,232,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Romeo Doubs,OVER,4.5,517,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Romeo Doubs,OVER,5.5,1080,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Romeo Doubs,OVER,6.5,2000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,DeMario Douglas,OVER,1.5,-244,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,DeMario Douglas,OVER,2.5,117,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,DeMario Douglas,OVER,3.5,284,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,DeMario Douglas,OVER,4.5,650,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,DeMario Douglas,OVER,5.5,1320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,DeMario Douglas,OVER,6.5,2400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Eli Raridon,OVER,1.5,-192,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Eli Raridon,OVER,2.5,150,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Eli Raridon,OVER,3.5,377,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Eli Raridon,OVER,4.5,850,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Eli Raridon,OVER,5.5,1720,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Eli Raridon,OVER,6.5,2900,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Emmett Johnson,OVER,1.5,-146,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Emmett Johnson,OVER,2.5,203,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Emmett Johnson,OVER,3.5,533,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Emmett Johnson,OVER,4.5,1220,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Emmett Johnson,OVER,5.5,2300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Noah Gray,OVER,1.5,115,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Noah Gray,OVER,2.5,363,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Noah Gray,OVER,3.5,990,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Noah Gray,OVER,4.5,2200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Cyrus Allen,OVER,1.5,112,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Cyrus Allen,OVER,2.5,351,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Cyrus Allen,OVER,3.5,990,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Cyrus Allen,OVER,4.5,2300,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Xavier Worthy,OVER,1.5,144,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Xavier Worthy,OVER,2.5,456,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Xavier Worthy,OVER,3.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_receptions_alternate,Xavier Worthy,OVER,4.5,2800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Kenneth Walker III,OVER,1.5,-360,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Kenneth Walker III,OVER,2.5,-125,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Kenneth Walker III,OVER,3.5,188,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Kenneth Walker III,OVER,4.5,390,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Kenneth Walker III,OVER,5.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Kenneth Walker III,OVER,6.5,1260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Mack Hollins,OVER,1.5,-470,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Mack Hollins,OVER,2.5,-154,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Mack Hollins,OVER,3.5,162,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Mack Hollins,OVER,4.5,350,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Mack Hollins,OVER,5.5,680,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Mack Hollins,OVER,6.5,1200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Xavier Worthy,OVER,0.5,-320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Xavier Worthy,OVER,1.5,152,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Xavier Worthy,OVER,2.5,450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Eli Raridon,OVER,0.5,-1100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Eli Raridon,OVER,1.5,-205,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Eli Raridon,OVER,2.5,154,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Eli Raridon,OVER,3.5,370,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Eli Raridon,OVER,4.5,800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Eli Raridon,OVER,5.5,1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Hunter Henry,OVER,1.5,-450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Hunter Henry,OVER,2.5,-146,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Hunter Henry,OVER,3.5,172,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Hunter Henry,OVER,4.5,360,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Hunter Henry,OVER,5.5,680,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Hunter Henry,OVER,6.5,1200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Emmett Johnson,OVER,0.5,-670,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Emmett Johnson,OVER,1.5,-148,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Emmett Johnson,OVER,2.5,188,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Emmett Johnson,OVER,3.5,410,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Emmett Johnson,OVER,4.5,850,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Emmett Johnson,OVER,5.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rhamondre Stevenson,OVER,1.5,-700,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rhamondre Stevenson,OVER,2.5,-230,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rhamondre Stevenson,OVER,3.5,104,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rhamondre Stevenson,OVER,4.5,210,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rhamondre Stevenson,OVER,5.5,410,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rhamondre Stevenson,OVER,6.5,750,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rhamondre Stevenson,OVER,7.5,1260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Josh Downs,OVER,2.5,-440,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Josh Downs,OVER,3.5,-166,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Josh Downs,OVER,4.5,130,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Josh Downs,OVER,5.5,250,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Josh Downs,OVER,6.5,470,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Josh Downs,OVER,7.5,800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Josh Downs,OVER,8.5,1280,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Cyrus Allen,OVER,0.5,-450,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Cyrus Allen,OVER,1.5,104,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Cyrus Allen,OVER,2.5,320,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Cyrus Allen,OVER,3.5,880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Romeo Doubs,OVER,1.5,-380,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Romeo Doubs,OVER,2.5,-122,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Romeo Doubs,OVER,3.5,198,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Romeo Doubs,OVER,4.5,410,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Romeo Doubs,OVER,5.5,850,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Romeo Doubs,OVER,6.5,1500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,DeMario Douglas,OVER,1.5,-310,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,DeMario Douglas,OVER,2.5,100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,DeMario Douglas,OVER,3.5,240,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,DeMario Douglas,OVER,4.5,520,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,DeMario Douglas,OVER,5.5,920,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rashee Rice,OVER,1.5,-670,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rashee Rice,OVER,2.5,-210,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rashee Rice,OVER,3.5,118,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rashee Rice,OVER,4.5,240,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rashee Rice,OVER,5.5,490,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rashee Rice,OVER,6.5,880,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Rashee Rice,OVER,7.5,1500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Travis Kelce,OVER,1.5,-1400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Travis Kelce,OVER,2.5,-330,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Travis Kelce,OVER,3.5,-136,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Travis Kelce,OVER,4.5,162,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Travis Kelce,OVER,5.5,310,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Travis Kelce,OVER,6.5,580,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Travis Kelce,OVER,7.5,920,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,fanduel,FanDuel,player_receptions_alternate,Travis Kelce,OVER,8.5,1500,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,59.5,-1720,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,69.5,-810,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,79.5,-447,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,89.5,-268,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,99.5,-169,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,108.5,-115,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,109.5,-110,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,119.5,132,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,129.5,191,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,139.5,278,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,149.5,400,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,159.5,574,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,169.5,810,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,179.5,1140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,189.5,1600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,199.5,2200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Kenneth Walker III,OVER,209.5,3100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,39.5,-1200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,49.5,-528,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,59.5,-270,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,69.5,-155,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,76.5,-110,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,79.5,105,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,89.5,164,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,99.5,253,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,109.5,376,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,119.5,553,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,129.5,800,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,139.5,1140,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,149.5,1600,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,159.5,2200,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,169.5,3000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,24.5,-211,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,33.5,-111,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,39.5,129,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,49.5,227,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,59.5,384,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,69.5,610,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,79.5,940,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,89.5,1440,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,99.5,2100,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,draftkings,DraftKings,player_rush_reception_yds_alternate,Emmett Johnson,OVER,109.5,3000,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,99.5,260,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,124.5,650,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,49.5,-550,2026-12-21T17:38:06.608189+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,betmgm,BetMGM,player_rush_reception_yds_alternate,Rhamondre Stevenson,OVER,74.5,-115,2026-12-21T17:38:06.608189+00:00
