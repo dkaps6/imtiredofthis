@@ -1,0 +1,495 @@
+event_id,commence_time,away_team,home_team,book,market,player,side,line,price_american,fetched_at
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,h2h,,Kansas City Chiefs,,-770,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,h2h,,New England Patriots,,530,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,spreads,,Kansas City Chiefs,-10.5,-110,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,spreads,,New England Patriots,10.5,-110,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,totals,,Over,36.5,-115,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,totals,,Under,36.5,-105,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Kenneth Walker III,Yes,,280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Rhamondre Stevenson,Yes,,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Travis Kelce,Yes,,800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Rashee Rice,Yes,,950,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Josh Downs,Yes,,950,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Cyrus Allen,Yes,,1800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Noah Gray,Yes,,2000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Emmett Johnson,Yes,,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Xavier Worthy,Yes,,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Patrick Mahomes,Yes,,2500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,New England Patriots Defense,Yes,,3000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Romeo Doubs,Yes,,3000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Mack Hollins,Yes,,3000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Eli Raridon,Yes,,3300,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Hunter Henry,Yes,,3300,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Kansas City Chiefs Defense,Yes,,3500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Corey Kiner,Yes,,3500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,DeMario Douglas,Yes,,4000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,John FitzPatrick,Yes,,5000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Jake Briningstool,Yes,,5000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Tommy DeVito,Yes,,5500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Andrew Armstrong,Yes,,6000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Jaydn Ott,Yes,,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Reggie Gilliam,Yes,,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Kyle Williams,Yes,,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Efton Chism III,Yes,,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_1st_td,Cameron Latu,Yes,,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Kenneth Walker III,Yes,,-165,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Rhamondre Stevenson,Yes,,165,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Travis Kelce,Yes,,210,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Josh Downs,Yes,,250,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Rashee Rice,Yes,,270,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Emmett Johnson,Yes,,500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Cyrus Allen,Yes,,550,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Noah Gray,Yes,,600,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Xavier Worthy,Yes,,650,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Romeo Doubs,Yes,,650,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Mack Hollins,Yes,,650,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Hunter Henry,Yes,,650,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Patrick Mahomes,Yes,,700,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Eli Raridon,Yes,,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Kansas City Chiefs Defense,Yes,,900,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,DeMario Douglas,Yes,,900,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,New England Patriots Defense,Yes,,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Corey Kiner,Yes,,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Tommy DeVito,Yes,,1200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,John FitzPatrick,Yes,,1600,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Jake Briningstool,Yes,,1600,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Andrew Armstrong,Yes,,2000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Efton Chism III,Yes,,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Kyle Williams,Yes,,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Jaydn Ott,Yes,,4000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Reggie Gilliam,Yes,,4500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_anytime_td,Cameron Latu,Yes,,5000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Kenneth Walker III,Yes,,340,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Rhamondre Stevenson,Yes,,600,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Josh Downs,Yes,,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Travis Kelce,Yes,,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Rashee Rice,Yes,,1200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Emmett Johnson,Yes,,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Romeo Doubs,Yes,,1700,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Mack Hollins,Yes,,1800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Eli Raridon,Yes,,1800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Hunter Henry,Yes,,1800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Patrick Mahomes,Yes,,2000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Cyrus Allen,Yes,,2000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Kansas City Chiefs Defense,Yes,,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Noah Gray,Yes,,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Xavier Worthy,Yes,,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,DeMario Douglas,Yes,,2500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Tommy DeVito,Yes,,3000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Corey Kiner,Yes,,3000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,New England Patriots Defense,Yes,,3500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Efton Chism III,Yes,,4500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Kyle Williams,Yes,,4500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,John FitzPatrick,Yes,,5000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Jake Briningstool,Yes,,5000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Reggie Gilliam,Yes,,7500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Jaydn Ott,Yes,,8000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Andrew Armstrong,Yes,,8000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_last_td,Cameron Latu,Yes,,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds,Patrick Mahomes,Over,239.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds,Patrick Mahomes,Under,239.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,149.5,-1800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,174.5,-670,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,199.5,-320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,224.5,-166,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,249.5,112,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,274.5,198,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,299.5,350,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,324.5,580,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,349.5,920,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Patrick Mahomes,Over,374.5,1500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,99.5,-1600,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,124.5,-580,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,149.5,-260,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,174.5,-128,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,199.5,154,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,224.5,280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,249.5,520,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,274.5,880,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_rush_yds_alternate,Tommy DeVito,Over,299.5,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds,Patrick Mahomes,Over,1.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds,Patrick Mahomes,Under,1.5,-115,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds,Tommy DeVito,Over,0.5,-115,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds,Tommy DeVito,Under,0.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds_alternate,Tommy DeVito,Over,0.5,-118,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds_alternate,Tommy DeVito,Over,1.5,490,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds_alternate,Patrick Mahomes,Over,0.5,-670,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds_alternate,Patrick Mahomes,Over,1.5,-112,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds_alternate,Patrick Mahomes,Over,2.5,320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_tds_alternate,Patrick Mahomes,Over,3.5,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds,Patrick Mahomes,Over,228.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds,Patrick Mahomes,Under,228.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds,Tommy DeVito,Over,159.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds,Tommy DeVito,Under,159.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Tommy DeVito,Over,99.5,-800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Tommy DeVito,Over,124.5,-330,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Tommy DeVito,Over,149.5,-154,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Tommy DeVito,Over,174.5,132,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Tommy DeVito,Over,199.5,240,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Tommy DeVito,Over,224.5,450,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Tommy DeVito,Over,249.5,800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Tommy DeVito,Over,274.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,149.5,-1200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,174.5,-490,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,199.5,-245,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,224.5,-130,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,249.5,146,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,274.5,250,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,299.5,430,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,324.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds_alternate,Patrick Mahomes,Over,349.5,1200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Romeo Doubs,Over,27.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Romeo Doubs,Under,27.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,DeMario Douglas,Over,23.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,DeMario Douglas,Under,23.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Hunter Henry,Over,26.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Hunter Henry,Under,26.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Eli Raridon,Over,18.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Eli Raridon,Under,18.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Emmett Johnson,Over,13.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Emmett Johnson,Under,13.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Rhamondre Stevenson,Over,18.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Rhamondre Stevenson,Under,18.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Josh Downs,Over,41.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Josh Downs,Under,41.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Xavier Worthy,Over,14.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Xavier Worthy,Under,14.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Kenneth Walker III,Over,16.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Kenneth Walker III,Under,16.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Noah Gray,Over,10.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Noah Gray,Under,10.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Cyrus Allen,Over,19.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Cyrus Allen,Under,19.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Travis Kelce,Over,41.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Travis Kelce,Under,41.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Rashee Rice,Over,34.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Rashee Rice,Under,34.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Mack Hollins,Over,27.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Mack Hollins,Under,27.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,4.5,-1450,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,9.5,-550,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,14.5,-310,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,19.5,-192,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,24.5,-132,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,29.5,108,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,39.5,194,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,49.5,310,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,59.5,490,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,69.5,700,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,79.5,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Romeo Doubs,Over,89.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,4.5,-1450,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,9.5,-550,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,14.5,-310,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,19.5,-188,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,24.5,-122,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,29.5,118,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,39.5,220,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,49.5,370,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,59.5,580,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,69.5,880,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Hunter Henry,Over,79.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,9.5,-1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,14.5,-500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,19.5,-320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,24.5,-220,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,29.5,-154,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,39.5,118,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,49.5,194,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,59.5,300,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,69.5,450,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,79.5,640,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,89.5,920,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,99.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rashee Rice,Over,109.5,1700,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,4.5,-390,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,9.5,-240,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,14.5,-158,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,19.5,-112,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,24.5,122,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,29.5,162,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,39.5,250,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,49.5,390,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,59.5,580,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Cyrus Allen,Over,69.5,800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,4.5,-900,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,9.5,-420,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,14.5,-240,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,19.5,-146,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,24.5,102,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,29.5,146,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,39.5,250,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,49.5,410,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,59.5,640,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,69.5,920,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,DeMario Douglas,Over,79.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,4.5,-1600,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,9.5,-580,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,14.5,-320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,19.5,-200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,24.5,-130,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,29.5,110,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,39.5,194,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,49.5,320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,59.5,490,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,69.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,79.5,1100,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Mack Hollins,Over,89.5,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,4.5,-580,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,9.5,-270,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,14.5,-158,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,19.5,100,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,24.5,152,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,29.5,210,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,39.5,390,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,49.5,640,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,59.5,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Eli Raridon,Over,69.5,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,14.5,-1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,19.5,-550,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,24.5,-350,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,29.5,-245,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,39.5,-128,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,49.5,138,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,59.5,220,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,69.5,320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,79.5,520,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,89.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,99.5,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Travis Kelce,Over,109.5,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,4.5,-270,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,9.5,-168,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,14.5,-112,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,19.5,126,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,24.5,174,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,29.5,225,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,39.5,350,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,49.5,550,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Xavier Worthy,Over,59.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,4.5,-350,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,9.5,-178,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,14.5,-102,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,19.5,148,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,24.5,210,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,29.5,290,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,39.5,520,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,49.5,850,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Emmett Johnson,Over,59.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,14.5,-1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,19.5,-550,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,24.5,-360,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,29.5,-245,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,39.5,-125,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,49.5,140,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,59.5,220,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,69.5,320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,79.5,520,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,89.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,99.5,1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Josh Downs,Over,109.5,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,4.5,-600,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,9.5,-260,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,14.5,-140,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,19.5,118,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,24.5,182,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,29.5,265,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,39.5,490,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,49.5,850,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Kenneth Walker III,Over,59.5,1260,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,4.5,-900,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,9.5,-340,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,14.5,-178,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,19.5,100,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,24.5,158,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,29.5,230,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,39.5,470,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,49.5,880,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds_alternate,Rhamondre Stevenson,Over,59.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Kenneth Walker III,Over,2.5,-122,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Kenneth Walker III,Under,2.5,-108,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Hunter Henry,Over,2.5,-132,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Hunter Henry,Under,2.5,100,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Romeo Doubs,Over,2.5,-114,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Romeo Doubs,Under,2.5,-114,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,DeMario Douglas,Over,2.5,104,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,DeMario Douglas,Under,2.5,-138,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Eli Raridon,Over,1.5,-188,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Eli Raridon,Under,1.5,140,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Josh Downs,Over,4.5,134,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Josh Downs,Under,4.5,-180,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Emmett Johnson,Over,1.5,-140,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Emmett Johnson,Under,1.5,106,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Xavier Worthy,Over,1.5,154,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Xavier Worthy,Under,1.5,-210,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Noah Gray,Over,1.5,120,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Noah Gray,Under,1.5,-160,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Rashee Rice,Over,3.5,120,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Rashee Rice,Under,3.5,-160,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Travis Kelce,Over,3.5,-130,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Travis Kelce,Under,3.5,-102,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Cyrus Allen,Over,1.5,106,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Cyrus Allen,Under,1.5,-140,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Rhamondre Stevenson,Over,3.5,112,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Rhamondre Stevenson,Under,3.5,-148,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Mack Hollins,Over,2.5,-144,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions,Mack Hollins,Under,2.5,108,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Kenneth Walker III,Over,1.5,-360,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Kenneth Walker III,Over,2.5,-125,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Kenneth Walker III,Over,3.5,188,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Kenneth Walker III,Over,4.5,390,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Kenneth Walker III,Over,5.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Kenneth Walker III,Over,6.5,1260,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Mack Hollins,Over,1.5,-470,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Mack Hollins,Over,2.5,-154,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Mack Hollins,Over,3.5,162,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Mack Hollins,Over,4.5,350,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Mack Hollins,Over,5.5,680,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Mack Hollins,Over,6.5,1200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Xavier Worthy,Over,0.5,-320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Xavier Worthy,Over,1.5,152,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Xavier Worthy,Over,2.5,450,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Eli Raridon,Over,0.5,-1100,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Eli Raridon,Over,1.5,-205,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Eli Raridon,Over,2.5,154,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Eli Raridon,Over,3.5,370,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Eli Raridon,Over,4.5,800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Eli Raridon,Over,5.5,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Hunter Henry,Over,1.5,-450,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Hunter Henry,Over,2.5,-146,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Hunter Henry,Over,3.5,172,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Hunter Henry,Over,4.5,360,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Hunter Henry,Over,5.5,680,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Hunter Henry,Over,6.5,1200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Emmett Johnson,Over,0.5,-670,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Emmett Johnson,Over,1.5,-148,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Emmett Johnson,Over,2.5,188,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Emmett Johnson,Over,3.5,410,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Emmett Johnson,Over,4.5,850,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Emmett Johnson,Over,5.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rhamondre Stevenson,Over,1.5,-700,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rhamondre Stevenson,Over,2.5,-230,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rhamondre Stevenson,Over,3.5,104,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rhamondre Stevenson,Over,4.5,210,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rhamondre Stevenson,Over,5.5,410,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rhamondre Stevenson,Over,6.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rhamondre Stevenson,Over,7.5,1260,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Josh Downs,Over,2.5,-440,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Josh Downs,Over,3.5,-166,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Josh Downs,Over,4.5,130,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Josh Downs,Over,5.5,250,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Josh Downs,Over,6.5,470,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Josh Downs,Over,7.5,800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Josh Downs,Over,8.5,1280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Cyrus Allen,Over,0.5,-450,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Cyrus Allen,Over,1.5,104,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Cyrus Allen,Over,2.5,320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Cyrus Allen,Over,3.5,880,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Romeo Doubs,Over,1.5,-380,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Romeo Doubs,Over,2.5,-122,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Romeo Doubs,Over,3.5,198,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Romeo Doubs,Over,4.5,410,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Romeo Doubs,Over,5.5,850,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Romeo Doubs,Over,6.5,1500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,DeMario Douglas,Over,1.5,-310,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,DeMario Douglas,Over,2.5,100,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,DeMario Douglas,Over,3.5,240,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,DeMario Douglas,Over,4.5,520,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,DeMario Douglas,Over,5.5,920,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rashee Rice,Over,1.5,-670,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rashee Rice,Over,2.5,-210,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rashee Rice,Over,3.5,118,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rashee Rice,Over,4.5,240,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rashee Rice,Over,5.5,490,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rashee Rice,Over,6.5,880,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Rashee Rice,Over,7.5,1500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Travis Kelce,Over,1.5,-1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Travis Kelce,Over,2.5,-330,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Travis Kelce,Over,3.5,-136,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Travis Kelce,Over,4.5,162,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Travis Kelce,Over,5.5,310,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Travis Kelce,Over,6.5,580,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Travis Kelce,Over,7.5,920,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_receptions_alternate,Travis Kelce,Over,8.5,1500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_reception_yds,Emmett Johnson,Over,33.5,-111,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_reception_yds,Emmett Johnson,Under,33.5,-115,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_reception_yds,Kenneth Walker III,Over,109.5,-111,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_reception_yds,Kenneth Walker III,Under,109.5,-115,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_reception_yds,Rhamondre Stevenson,Over,74.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_reception_yds,Rhamondre Stevenson,Under,74.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Tommy DeVito,Over,15.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Tommy DeVito,Under,15.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Emmett Johnson,Over,14.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Emmett Johnson,Under,14.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Kenneth Walker III,Over,87.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Kenneth Walker III,Under,87.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Rhamondre Stevenson,Over,52.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Rhamondre Stevenson,Under,52.5,-113,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Patrick Mahomes,Over,7.5,-120,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Patrick Mahomes,Under,7.5,-106,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,49.5,-1000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,59.5,-470,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,69.5,-270,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,79.5,-168,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,89.5,-106,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,99.5,140,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,109.5,198,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,124.5,320,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,149.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Kenneth Walker III,Over,174.5,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Tommy DeVito,Over,4.5,-800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Tommy DeVito,Over,9.5,-275,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Tommy DeVito,Over,14.5,-132,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Tommy DeVito,Over,19.5,142,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Tommy DeVito,Over,24.5,230,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Tommy DeVito,Over,29.5,370,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Tommy DeVito,Over,39.5,850,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Patrick Mahomes,Over,4.5,-205,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Patrick Mahomes,Over,9.5,114,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Patrick Mahomes,Over,14.5,210,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Patrick Mahomes,Over,19.5,350,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Patrick Mahomes,Over,24.5,580,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Patrick Mahomes,Over,29.5,880,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,4.5,-420,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,9.5,-200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,14.5,-114,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,19.5,136,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,24.5,194,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,29.5,265,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,39.5,430,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,49.5,700,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,59.5,920,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Emmett Johnson,Over,69.5,1400,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,24.5,-1450,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,29.5,-700,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,39.5,-280,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,49.5,-138,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,59.5,132,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,69.5,220,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,79.5,360,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,89.5,550,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,99.5,750,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,109.5,1100,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds_alternate,Rhamondre Stevenson,Over,124.5,1700,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Kenneth Walker III,Over,2.5,1800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Rhamondre Stevenson,Over,2.5,8000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Travis Kelce,Over,2.5,12500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Josh Downs,Over,2.5,17500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Kenneth Walker III,Over,1.5,350,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Rhamondre Stevenson,Over,1.5,1200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Travis Kelce,Over,1.5,1800,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Rashee Rice,Over,1.5,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Josh Downs,Over,1.5,2200,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Emmett Johnson,Over,1.5,5000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Cyrus Allen,Over,1.5,6500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Patrick Mahomes,Over,1.5,8000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Noah Gray,Over,1.5,8000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Xavier Worthy,Over,1.5,8000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Romeo Doubs,Over,1.5,8000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Kansas City Chiefs Defense,Over,1.5,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,New England Patriots Defense,Over,1.5,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Mack Hollins,Over,1.5,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Hunter Henry,Over,1.5,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Eli Raridon,Over,1.5,10000,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Corey Kiner,Over,1.5,12500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,DeMario Douglas,Over,1.5,12500,2026-12-21T17:35:16.528280+00:00
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,New England Patriots,Kansas City Chiefs,fanduel,player_tds_over,Tommy DeVito,Over,1.5,17500,2026-12-21T17:35:16.528280+00:00
