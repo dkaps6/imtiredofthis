@@ -1,0 +1,19 @@
+event_id,commence_time,home_team,away_team,book,book_title,market,name,price_american,point
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,draftkings,DraftKings,h2h,Kansas City Chiefs,-630,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,draftkings,DraftKings,h2h,New England Patriots,462,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,draftkings,DraftKings,spreads,Kansas City Chiefs,-110,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,draftkings,DraftKings,spreads,New England Patriots,-109,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,draftkings,DraftKings,totals,Over,-113,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,draftkings,DraftKings,totals,Under,-106,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,fanduel,FanDuel,h2h,Kansas City Chiefs,-770,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,fanduel,FanDuel,h2h,New England Patriots,530,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,fanduel,FanDuel,spreads,Kansas City Chiefs,-110,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,fanduel,FanDuel,spreads,New England Patriots,-110,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,fanduel,FanDuel,totals,Over,-115,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,fanduel,FanDuel,totals,Under,-105,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,betmgm,BetMGM,h2h,Kansas City Chiefs,-625,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,betmgm,BetMGM,h2h,New England Patriots,475,
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,betmgm,BetMGM,spreads,Kansas City Chiefs,-110,-10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,betmgm,BetMGM,spreads,New England Patriots,-108,10.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,betmgm,BetMGM,totals,Over,-110,36.5
+b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,KC,NE,betmgm,BetMGM,totals,Under,-108,36.5

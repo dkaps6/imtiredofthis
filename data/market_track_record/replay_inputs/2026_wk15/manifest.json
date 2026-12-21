@@ -1,17 +1,23 @@
 {
-  "complete": false,
+  "complete": true,
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
-      "bytes_gz": 4622,
-      "bytes_raw": 34062,
-      "sha256_raw": "0d077af3d67647f440eb7f7de64b6c6a1c2d5975eb222b0414c332b92119b76a"
+      "bytes_gz": 4742,
+      "bytes_raw": 32412,
+      "sha256_raw": "4741ef605a8a8a2e5ad2451db928b4266440b60d30284b818d98c548d66dda47"
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
-      "bytes_gz": 223,
-      "bytes_raw": 258,
-      "sha256_raw": "b86f4ca3c54a60dc9ed6e913ef3f4780306e89d8215ebc71f16c7788ea24c28c"
+      "bytes_gz": 341,
+      "bytes_raw": 585,
+      "sha256_raw": "ddafcf81e01c6ff14cbbdbb1cca41945e2d3af32bbdd22c455e9dbeb69701286"
+    },
+    "data/metrics_ready.csv": {
+      "archived_as": "metrics_ready.csv.gz",
+      "bytes_gz": 9897,
+      "bytes_raw": 259253,
+      "sha256_raw": "29a40cdfab14c1fa2731867e6d5f31e655b7dde6eaaf823d3dcc2fc94c37c9b6"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -27,21 +33,27 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 13106,
-      "bytes_raw": 54589,
-      "sha256_raw": "54bf9699fb0d39da83bf6cef3b2478d1cf1dfc823e3c06de38e8f63711b506d5"
+      "bytes_gz": 3038,
+      "bytes_raw": 10925,
+      "sha256_raw": "477119cf7bfb67f5f25aacb2904525d79e56bd731bac0d188ea53929acde2ddc"
+    },
+    "data/model_rule_simulation_inputs.csv": {
+      "archived_as": "model_rule_simulation_inputs.csv.gz",
+      "bytes_gz": 15831,
+      "bytes_raw": 326922,
+      "sha256_raw": "dab7a477d68336b29a76c97706aa45bfbb9b14fb8c91d1aa9ac06e1ae95703ef"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 6608,
-      "bytes_raw": 79146,
-      "sha256_raw": "3355a0de6ac330033ea931893646518e54764e57ab7cab100544ec9839ac952a"
+      "bytes_gz": 3004,
+      "bytes_raw": 16551,
+      "sha256_raw": "546b83c7d40b9cfa22fd9e889481edfb712d1f4adeb3fd214e3bf286d6d24540"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 27138,
-      "bytes_raw": 111658,
-      "sha256_raw": "271db4f1ac329ff06802be5ee44060ae0c31889db7cc7a8a3ee4a2d8ed921453"
+      "bytes_gz": 6241,
+      "bytes_raw": 22975,
+      "sha256_raw": "b69075f227d391ce9c012538ea3dec3aee91980eb20b10e5d7632d154918cfc4"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
@@ -55,6 +67,12 @@
       "bytes_raw": 3258,
       "sha256_raw": "51a9f203b9d7791dc502e282b15e8e4877d9a4e5c2fa1e23761fec91e94e63c1"
     },
+    "data/rb_rush_synthesis_context.csv": {
+      "archived_as": "rb_rush_synthesis_context.csv.gz",
+      "bytes_gz": 143,
+      "bytes_raw": 157,
+      "sha256_raw": "4a07c70be06434c6cb44e7e77416e7881519c95ce64a448f19e0def102b3785d"
+    },
     "data/team_week_map.csv": {
       "archived_as": "team_week_map.csv.gz",
       "bytes_gz": 5914,
@@ -63,18 +81,15 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 938,
-      "bytes_raw": 3176,
-      "sha256_raw": "28f2d45376b3092db95cb4d5f2a52e86715943a074169e4eb403415b5928f32e"
+      "bytes_gz": 870,
+      "bytes_raw": 3086,
+      "sha256_raw": "5cf0eca4f673f31938bcbd3392ff932ece61338cee067fbe28b296da0e7a863d"
     }
   },
   "required_column_stripped": {},
-  "required_missing": [
-    "data/metrics_ready.csv",
-    "data/model_rule_simulation_inputs.csv"
-  ],
-  "source_git_sha": "cca625fb502497536a9f5ad723ebf57fdc6fa8ab",
-  "source_run_id": "50657812749",
+  "required_missing": [],
+  "source_git_sha": "6ab4ac8bb1e2bacb93c9b4695c1f5eb999d45e14",
+  "source_run_id": "50859291915",
   "stem": "2026_wk15",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
