@@ -1,80 +1,80 @@
 week,event_id,player,team,market,book,line,odds,own_hits,own_games,ctx_hits,ctx_games,model_p,observed_stat,hit,source_scope,join_status
-9,e354e6a04b1cb9c96e549b863debb92e,Braelon Allen,NYJ,rush_yards,fanduel,14.5,-600,6,8,,,,33,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,39aeac43cea7b12558b91cdab1255a10,Xavier Hutchinson,HOU,rec_yards,fanduel,9.5,-350,7,7,,,,29,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,fe93e6ab1e553c0169936a0a983c324f,Malachi Fields,NYG,rec_yards,fanduel,9.5,-390,7,7,,,,40,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,014282b888c741b7d70c857c09f40aa7,Darren Waller,CAR,rec_yards,fanduel,9.5,-270,6,7,,,,90,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,ac9d38a18d5c92814233a31aa9a48d78,Tre Tucker,LV,rec_yards,fanduel,14.5,-490,7,8,,,,55,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,ac9d38a18d5c92814233a31aa9a48d78,Ashton Jeanty,LV,rush_yards,fanduel,14.5,-340,7,8,,,,25,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,014282b888c741b7d70c857c09f40aa7,J.K. Dobbins,DEN,rush_yards,fanduel,14.5,-310,7,8,,,,18,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,39aeac43cea7b12558b91cdab1255a10,Dalton Schultz,HOU,rec_yards,fanduel,14.5,-600,6,7,,,,42,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,17ad7eff2f7875e20a8109abe40470e3,Aaron Jones,MIN,rush_yards,fanduel,14.5,-650,7,7,,,,16,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,39aeac43cea7b12558b91cdab1255a10,Omarion Hampton,LAC,rush_yards,fanduel,14.5,-800,7,7,,,,60,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,014282b888c741b7d70c857c09f40aa7,Tetairoa McMillan,CAR,rec_yards,fanduel,24.5,-1200,6,7,,,,56,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,9760d8f19f84bfee300a74ceb656c95d,Bucky Irving,TB,rush_yards,fanduel,29.5,-1400,8,8,,,,97,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,39aeac43cea7b12558b91cdab1255a10,Quentin Johnston,LAC,rec_yards,fanduel,14.5,-380,5,6,,,,58,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e571bab6736f9338130a78a4f75c3231,Juwan Johnson,NO,rec_yards,fanduel,14.5,-280,5,7,,,,34,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,17ad7eff2f7875e20a8109abe40470e3,Khalil Shakir,BUF,rec_yards,fanduel,19.5,-450,6,7,,,,58,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,17ad7eff2f7875e20a8109abe40470e3,Jordan Addison,MIN,rec_yards,fanduel,19.5,-450,5,6,,,,28,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,fe93e6ab1e553c0169936a0a983c324f,Malik Nabers,NYG,rec_yards,fanduel,29.5,-1400,5,7,,,,43,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,014282b888c741b7d70c857c09f40aa7,Jaylen Waddle,DEN,rec_yards,fanduel,19.5,-850,5,8,,,,22,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e571bab6736f9338130a78a4f75c3231,Chris Olave,NO,rec_yards,fanduel,29.5,-1400,7,7,,,,98,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,44d8c37868b700e90f816db7c5df5cdd,Jameson Williams,DET,rec_yards,fanduel,24.5,-550,7,7,,,,31,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e354e6a04b1cb9c96e549b863debb92e,Kenyon Sadiq,NYJ,rec_yards,fanduel,9.5,-300,5,8,,,,49,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,2922c573ec3df8466c4a34975e446898,Tucker Kraft,GB,rec_yards,fanduel,19.5,-800,7,8,,,,1,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,014282b888c741b7d70c857c09f40aa7,Courtland Sutton,DEN,rec_yards,fanduel,14.5,-490,6,8,,,,45,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,415fc42e72888c63e82f7bce24c65391,Keenan Allen,IND,rec_yards,fanduel,19.5,-650,6,7,,,,26,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e354e6a04b1cb9c96e549b863debb92e,Travis Kelce,KC,rec_yards,fanduel,19.5,-750,6,7,,,,72,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,2922c573ec3df8466c4a34975e446898,Christian Watson,GB,rec_yards,fanduel,29.5,-1100,8,8,,,,171,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,9760d8f19f84bfee300a74ceb656c95d,Rome Odunze,CHI,rec_yards,fanduel,24.5,-420,8,8,,,,60,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e354e6a04b1cb9c96e549b863debb92e,Xavier Worthy,KC,rec_yards,fanduel,14.5,-360,5,7,,,,48,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e571bab6736f9338130a78a4f75c3231,Alvin Kamara,NO,rush_yards,fanduel,14.5,-700,4,6,,,,32,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,240e23b02b1e3fef655d04a286b5a623,Michael Wilson,ARI,rec_yards,fanduel,24.5,-490,7,8,,,,60,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,240e23b02b1e3fef655d04a286b5a623,AJ Barner,SEA,rec_yards,fanduel,14.5,-280,5,8,,,,7,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,fe93e6ab1e553c0169936a0a983c324f,Makai Lemon,PHI,rec_yards,fanduel,19.5,-450,5,8,,,,61,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,fe93e6ab1e553c0169936a0a983c324f,Darius Cooper,PHI,rec_yards,fanduel,14.5,-280,5,8,,,,25,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,89de07377e0aa8ffaa2ae6a7dc0855cc,Blake Corum,LAR,rush_yards,fanduel,19.5,-1400,5,8,,,,58,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,415fc42e72888c63e82f7bce24c65391,Tyler Warren,IND,rec_yards,fanduel,19.5,-800,4,6,,,,44,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,39aeac43cea7b12558b91cdab1255a10,Nico Collins,HOU,rec_yards,fanduel,29.5,-1100,4,5,,,,55,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,17ad7eff2f7875e20a8109abe40470e3,T.J. Hockenson,MIN,rec_yards,fanduel,19.5,-600,5,7,,,,33,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,415fc42e72888c63e82f7bce24c65391,Javonte Williams,DAL,rush_yards,fanduel,29.5,-1800,8,8,,,,101,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e571bab6736f9338130a78a4f75c3231,Devaughn Vele,NO,rec_yards,fanduel,19.5,-380,7,7,,,,17,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,9760d8f19f84bfee300a74ceb656c95d,Cade Otton,TB,rec_yards,fanduel,14.5,-450,5,8,,,,25,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e354e6a04b1cb9c96e549b863debb92e,Mason Taylor,NYJ,rec_yards,fanduel,14.5,-310,4,6,,,,11,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,39aeac43cea7b12558b91cdab1255a10,Justin Herbert,LAC,rush_yards,fanduel,9.5,-550,6,7,,,,7,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e571bab6736f9338130a78a4f75c3231,KC Concepcion,CLE,rec_yards,fanduel,19.5,-700,6,8,,,,85,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,014282b888c741b7d70c857c09f40aa7,Chuba Hubbard,CAR,rec_yards,fanduel,9.5,-290,5,7,,,,17,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,9760d8f19f84bfee300a74ceb656c95d,Colston Loveland,CHI,rec_yards,fanduel,24.5,-800,5,8,,,,54,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e354e6a04b1cb9c96e549b863debb92e,Rashee Rice,KC,rec_yards,fanduel,24.5,-850,3,5,,,,49,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,2922c573ec3df8466c4a34975e446898,Rhamondre Stevenson,NE,rush_yards,fanduel,24.5,-1400,6,8,,,,32,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,240e23b02b1e3fef655d04a286b5a623,Cooper Kupp,SEA,rec_yards,fanduel,14.5,-300,6,8,,,,32,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e571bab6736f9338130a78a4f75c3231,Denzel Boston,CLE,rec_yards,fanduel,19.5,-450,7,8,,,,98,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,415fc42e72888c63e82f7bce24c65391,Jonathan Taylor,IND,rush_yards,fanduel,29.5,-700,7,8,,,,46,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,e571bab6736f9338130a78a4f75c3231,Quinshon Judkins,CLE,rush_yards,fanduel,29.5,-1200,5,7,,,,43,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,39aeac43cea7b12558b91cdab1255a10,Tre Harris,LAC,rec_yards,fanduel,14.5,-420,6,6,,,,6,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,89de07377e0aa8ffaa2ae6a7dc0855cc,Kyren Williams,LAR,rush_yards,fanduel,29.5,-1100,8,8,,,,45,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,415fc42e72888c63e82f7bce24c65391,Ryan Flournoy,DAL,rec_yards,fanduel,19.5,-580,8,8,,,,53,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,ac9d38a18d5c92814233a31aa9a48d78,George Kittle,SF,rec_yards,fanduel,29.5,-1400,5,7,,,,58,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,44d8c37868b700e90f816db7c5df5cdd,Sam LaPorta,DET,rec_yards,fanduel,24.5,-500,6,7,,,,32,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,014282b888c741b7d70c857c09f40aa7,Jalen Coker,CAR,rec_yards,fanduel,24.5,-580,4,6,,,,29,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,17ad7eff2f7875e20a8109abe40470e3,Josh Allen,BUF,rush_yards,fanduel,14.5,-580,5,7,,,,15,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,2922c573ec3df8466c4a34975e446898,Matthew Golden,GB,rec_yards,fanduel,29.5,-1100,7,8,,,,164,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,240e23b02b1e3fef655d04a286b5a623,Jaxon Smith-Njigba,SEA,rec_yards,fanduel,49.5,-1000,8,8,,,,51,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,9760d8f19f84bfee300a74ceb656c95d,Caleb Williams,CHI,rush_yards,fanduel,9.5,-420,3,5,,,,16,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,ac9d38a18d5c92814233a31aa9a48d78,Brock Purdy,SF,rush_yards,fanduel,9.5,-225,5,7,,,,40,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,44d8c37868b700e90f816db7c5df5cdd,Malik Washington,MIA,rec_yards,fanduel,19.5,-550,7,7,,,,21,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,ac9d38a18d5c92814233a31aa9a48d78,Ashton Jeanty,LV,rec_yards,fanduel,14.5,-700,8,8,,,,-5,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,9760d8f19f84bfee300a74ceb656c95d,D'Andre Swift,CHI,rush_yards,fanduel,29.5,-1200,8,8,,,,31,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,fe93e6ab1e553c0169936a0a983c324f,Saquon Barkley,PHI,rush_yards,fanduel,24.5,-670,4,6,,,,22,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,17ad7eff2f7875e20a8109abe40470e3,James Cook,BUF,rush_yards,fanduel,39.5,-1600,7,7,,,,107,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,ac9d38a18d5c92814233a31aa9a48d78,Christian McCaffrey,SF,rush_yards,fanduel,29.5,-850,6,7,,,,68,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,415fc42e72888c63e82f7bce24c65391,CeeDee Lamb,DAL,rec_yards,fanduel,39.5,-1200,7,8,,,,195,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,ac9d38a18d5c92814233a31aa9a48d78,Jordan Watkins,SF,rec_yards,fanduel,14.5,-230,3,5,,,,86,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,2922c573ec3df8466c4a34975e446898,DeMario Douglas,NE,rec_yards,fanduel,19.5,-470,6,8,,,,102,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,2922c573ec3df8466c4a34975e446898,Efton Chism III,NE,rec_yards,fanduel,14.5,-290,4,5,,,,49,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,415fc42e72888c63e82f7bce24c65391,Josh Downs,IND,rec_yards,fanduel,19.5,-650,6,8,,,,24,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,014282b888c741b7d70c857c09f40aa7,Chuba Hubbard,CAR,rush_yards,fanduel,39.5,-670,6,7,,,,79,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,89de07377e0aa8ffaa2ae6a7dc0855cc,Puka Nacua,LAR,rec_yards,fanduel,49.5,-1000,6,6,,,,150,1,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
-9,9760d8f19f84bfee300a74ceb656c95d,Baker Mayfield,TB,rush_yards,fanduel,9.5,-340,3,5,,,,0,0,archived W9 historical gate survivor; not original rank,archived joined outcome in survivor file
+9,e354e6a04b1cb9c96e549b863debb92e,Braelon Allen,NYJ,rush_yards,fanduel,14.5,-600,6,8,,,,33,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,39aeac43cea7b12558b91cdab1255a10,Xavier Hutchinson,HOU,rec_yards,fanduel,9.5,-350,7,7,,,,29,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,fe93e6ab1e553c0169936a0a983c324f,Malachi Fields,NYG,rec_yards,fanduel,9.5,-390,7,7,,,,40,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,014282b888c741b7d70c857c09f40aa7,Darren Waller,CAR,rec_yards,fanduel,9.5,-270,6,7,,,,90,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,ac9d38a18d5c92814233a31aa9a48d78,Tre Tucker,LV,rec_yards,fanduel,14.5,-490,7,8,,,,55,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,ac9d38a18d5c92814233a31aa9a48d78,Ashton Jeanty,LV,rush_yards,fanduel,14.5,-340,7,8,,,,25,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,014282b888c741b7d70c857c09f40aa7,J.K. Dobbins,DEN,rush_yards,fanduel,14.5,-310,7,8,,,,18,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,39aeac43cea7b12558b91cdab1255a10,Dalton Schultz,HOU,rec_yards,fanduel,14.5,-600,6,7,,,,42,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,17ad7eff2f7875e20a8109abe40470e3,Aaron Jones,MIN,rush_yards,fanduel,14.5,-650,7,7,,,,16,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,39aeac43cea7b12558b91cdab1255a10,Omarion Hampton,LAC,rush_yards,fanduel,14.5,-800,7,7,,,,60,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,014282b888c741b7d70c857c09f40aa7,Tetairoa McMillan,CAR,rec_yards,fanduel,24.5,-1200,6,7,,,,56,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,9760d8f19f84bfee300a74ceb656c95d,Bucky Irving,TB,rush_yards,fanduel,29.5,-1400,8,8,,,,97,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,39aeac43cea7b12558b91cdab1255a10,Quentin Johnston,LAC,rec_yards,fanduel,14.5,-380,5,6,,,,58,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e571bab6736f9338130a78a4f75c3231,Juwan Johnson,NO,rec_yards,fanduel,14.5,-280,5,7,,,,34,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,17ad7eff2f7875e20a8109abe40470e3,Khalil Shakir,BUF,rec_yards,fanduel,19.5,-450,6,7,,,,58,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,17ad7eff2f7875e20a8109abe40470e3,Jordan Addison,MIN,rec_yards,fanduel,19.5,-450,5,6,,,,28,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,fe93e6ab1e553c0169936a0a983c324f,Malik Nabers,NYG,rec_yards,fanduel,29.5,-1400,5,7,,,,43,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,014282b888c741b7d70c857c09f40aa7,Jaylen Waddle,DEN,rec_yards,fanduel,19.5,-850,5,8,,,,22,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e571bab6736f9338130a78a4f75c3231,Chris Olave,NO,rec_yards,fanduel,29.5,-1400,7,7,,,,98,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,44d8c37868b700e90f816db7c5df5cdd,Jameson Williams,DET,rec_yards,fanduel,24.5,-550,7,7,,,,31,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e354e6a04b1cb9c96e549b863debb92e,Kenyon Sadiq,NYJ,rec_yards,fanduel,9.5,-300,5,8,,,,49,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,2922c573ec3df8466c4a34975e446898,Tucker Kraft,GB,rec_yards,fanduel,19.5,-800,7,8,,,,1,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,014282b888c741b7d70c857c09f40aa7,Courtland Sutton,DEN,rec_yards,fanduel,14.5,-490,6,8,,,,45,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,415fc42e72888c63e82f7bce24c65391,Keenan Allen,IND,rec_yards,fanduel,19.5,-650,6,7,,,,26,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e354e6a04b1cb9c96e549b863debb92e,Travis Kelce,KC,rec_yards,fanduel,19.5,-750,6,7,,,,72,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,2922c573ec3df8466c4a34975e446898,Christian Watson,GB,rec_yards,fanduel,29.5,-1100,8,8,,,,171,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,9760d8f19f84bfee300a74ceb656c95d,Rome Odunze,CHI,rec_yards,fanduel,24.5,-420,8,8,,,,60,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e354e6a04b1cb9c96e549b863debb92e,Xavier Worthy,KC,rec_yards,fanduel,14.5,-360,5,7,,,,48,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e571bab6736f9338130a78a4f75c3231,Alvin Kamara,NO,rush_yards,fanduel,14.5,-700,4,6,,,,32,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,240e23b02b1e3fef655d04a286b5a623,Michael Wilson,ARI,rec_yards,fanduel,24.5,-490,7,8,,,,60,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,240e23b02b1e3fef655d04a286b5a623,AJ Barner,SEA,rec_yards,fanduel,14.5,-280,5,8,,,,7,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,fe93e6ab1e553c0169936a0a983c324f,Makai Lemon,PHI,rec_yards,fanduel,19.5,-450,5,8,,,,61,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,fe93e6ab1e553c0169936a0a983c324f,Darius Cooper,PHI,rec_yards,fanduel,14.5,-280,5,8,,,,25,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,89de07377e0aa8ffaa2ae6a7dc0855cc,Blake Corum,LAR,rush_yards,fanduel,19.5,-1400,5,8,,,,58,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,415fc42e72888c63e82f7bce24c65391,Tyler Warren,IND,rec_yards,fanduel,19.5,-800,4,6,,,,44,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,39aeac43cea7b12558b91cdab1255a10,Nico Collins,HOU,rec_yards,fanduel,29.5,-1100,4,5,,,,55,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,17ad7eff2f7875e20a8109abe40470e3,T.J. Hockenson,MIN,rec_yards,fanduel,19.5,-600,5,7,,,,33,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,415fc42e72888c63e82f7bce24c65391,Javonte Williams,DAL,rush_yards,fanduel,29.5,-1800,8,8,,,,101,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e571bab6736f9338130a78a4f75c3231,Devaughn Vele,NO,rec_yards,fanduel,19.5,-380,7,7,,,,17,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,9760d8f19f84bfee300a74ceb656c95d,Cade Otton,TB,rec_yards,fanduel,14.5,-450,5,8,,,,25,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e354e6a04b1cb9c96e549b863debb92e,Mason Taylor,NYJ,rec_yards,fanduel,14.5,-310,4,6,,,,11,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,39aeac43cea7b12558b91cdab1255a10,Justin Herbert,LAC,rush_yards,fanduel,9.5,-550,6,7,,,,7,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e571bab6736f9338130a78a4f75c3231,KC Concepcion,CLE,rec_yards,fanduel,19.5,-700,6,8,,,,85,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,014282b888c741b7d70c857c09f40aa7,Chuba Hubbard,CAR,rec_yards,fanduel,9.5,-290,5,7,,,,17,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,9760d8f19f84bfee300a74ceb656c95d,Colston Loveland,CHI,rec_yards,fanduel,24.5,-800,5,8,,,,54,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e354e6a04b1cb9c96e549b863debb92e,Rashee Rice,KC,rec_yards,fanduel,24.5,-850,3,5,,,,49,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,2922c573ec3df8466c4a34975e446898,Rhamondre Stevenson,NE,rush_yards,fanduel,24.5,-1400,6,8,,,,32,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,240e23b02b1e3fef655d04a286b5a623,Cooper Kupp,SEA,rec_yards,fanduel,14.5,-300,6,8,,,,32,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e571bab6736f9338130a78a4f75c3231,Denzel Boston,CLE,rec_yards,fanduel,19.5,-450,7,8,,,,98,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,415fc42e72888c63e82f7bce24c65391,Jonathan Taylor,IND,rush_yards,fanduel,29.5,-700,7,8,,,,46,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,e571bab6736f9338130a78a4f75c3231,Quinshon Judkins,CLE,rush_yards,fanduel,29.5,-1200,5,7,,,,43,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,39aeac43cea7b12558b91cdab1255a10,Tre Harris,LAC,rec_yards,fanduel,14.5,-420,6,6,,,,6,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,89de07377e0aa8ffaa2ae6a7dc0855cc,Kyren Williams,LAR,rush_yards,fanduel,29.5,-1100,8,8,,,,45,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,415fc42e72888c63e82f7bce24c65391,Ryan Flournoy,DAL,rec_yards,fanduel,19.5,-580,8,8,,,,53,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,ac9d38a18d5c92814233a31aa9a48d78,George Kittle,SF,rec_yards,fanduel,29.5,-1400,5,7,,,,58,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,44d8c37868b700e90f816db7c5df5cdd,Sam LaPorta,DET,rec_yards,fanduel,24.5,-500,6,7,,,,32,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,014282b888c741b7d70c857c09f40aa7,Jalen Coker,CAR,rec_yards,fanduel,24.5,-580,4,6,,,,29,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,17ad7eff2f7875e20a8109abe40470e3,Josh Allen,BUF,rush_yards,fanduel,14.5,-580,5,7,,,,15,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,2922c573ec3df8466c4a34975e446898,Matthew Golden,GB,rec_yards,fanduel,29.5,-1100,7,8,,,,164,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,240e23b02b1e3fef655d04a286b5a623,Jaxon Smith-Njigba,SEA,rec_yards,fanduel,49.5,-1000,8,8,,,,51,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,9760d8f19f84bfee300a74ceb656c95d,Caleb Williams,CHI,rush_yards,fanduel,9.5,-420,3,5,,,,16,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,ac9d38a18d5c92814233a31aa9a48d78,Brock Purdy,SF,rush_yards,fanduel,9.5,-225,5,7,,,,40,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,44d8c37868b700e90f816db7c5df5cdd,Malik Washington,MIA,rec_yards,fanduel,19.5,-550,7,7,,,,21,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,ac9d38a18d5c92814233a31aa9a48d78,Ashton Jeanty,LV,rec_yards,fanduel,14.5,-700,8,8,,,,-5,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,9760d8f19f84bfee300a74ceb656c95d,D'Andre Swift,CHI,rush_yards,fanduel,29.5,-1200,8,8,,,,31,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,fe93e6ab1e553c0169936a0a983c324f,Saquon Barkley,PHI,rush_yards,fanduel,24.5,-670,4,6,,,,22,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,17ad7eff2f7875e20a8109abe40470e3,James Cook,BUF,rush_yards,fanduel,39.5,-1600,7,7,,,,107,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,ac9d38a18d5c92814233a31aa9a48d78,Christian McCaffrey,SF,rush_yards,fanduel,29.5,-850,6,7,,,,68,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,415fc42e72888c63e82f7bce24c65391,CeeDee Lamb,DAL,rec_yards,fanduel,39.5,-1200,7,8,,,,195,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,ac9d38a18d5c92814233a31aa9a48d78,Jordan Watkins,SF,rec_yards,fanduel,14.5,-230,3,5,,,,86,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,2922c573ec3df8466c4a34975e446898,DeMario Douglas,NE,rec_yards,fanduel,19.5,-470,6,8,,,,102,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,2922c573ec3df8466c4a34975e446898,Efton Chism III,NE,rec_yards,fanduel,14.5,-290,4,5,,,,49,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,415fc42e72888c63e82f7bce24c65391,Josh Downs,IND,rec_yards,fanduel,19.5,-650,6,8,,,,24,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,014282b888c741b7d70c857c09f40aa7,Chuba Hubbard,CAR,rush_yards,fanduel,39.5,-670,6,7,,,,79,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,89de07377e0aa8ffaa2ae6a7dc0855cc,Puka Nacua,LAR,rec_yards,fanduel,49.5,-1000,6,6,,,,150,1,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
+9,9760d8f19f84bfee300a74ceb656c95d,Baker Mayfield,TB,rush_yards,fanduel,9.5,-340,3,5,,,,0,0,W9 retrospective gate fit-check survivor; not prospective or original rank,archived joined outcome in survivor file
 10,48e497c230e6c9afcb3b600091d28e17,Aaron Rodgers,PIT,pass_yards,fanduel,149.5,-1800,8,8,8,8,0.96686,143,0,archived W10 original check pass at least one tier; not original rank,exact event/player/market/book/line/price and SUN match
 10,48e497c230e6c9afcb3b600091d28e17,Aaron Rodgers,PIT,pass_yards,fanduel,174.5,-670,7,8,7,8,0.90203,143,0,archived W10 original check pass at least one tier; not original rank,exact event/player/market/book/line/price and SUN match
 10,48e497c230e6c9afcb3b600091d28e17,Aaron Rodgers,PIT,pass_yards,fanduel,199.5,-320,6,8,6,8,0.78613,143,0,archived W10 original check pass at least one tier; not original rank,exact event/player/market/book/line/price and SUN match
