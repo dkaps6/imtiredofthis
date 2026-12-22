@@ -1,6 +1,14 @@
 # CURRENT NFL RESEARCH HANDOFF — READ FIRST
 
-## TOP CHECKPOINT — 2026-11-20 — V30 — **NO PREGAME FILTER PICKS OUT WINNING MODEL BETS ON 2024-25 LINES; THE PRICE ALREADY PREDICTS HIT RATE; THE RB-UNDER RULE AND THE PASSING-YARDS EDGE BOTH FAILED OUT OF SAMPLE**
+## TOP CHECKPOINT — 2026-12-22 — WEEK 15 CLOSEOUT / CONFIDENCE RANKING AUDIT (RESEARCH ONLY; V30 AND FROZEN RULES REMAIN BINDING)
+
+**Active workstream:** operator agrees to investigate whether candidate identification was stronger than confidence ranking. Preserve the existing individual-player football assessment, frozen Week 13–16 rules, no preset count, and separate ATD/tickets. Do not reconstruct the model or rewrite past picks. Read [PRISM_RANKING_AUDIT_CONTINUITY_2026_12_22.md](docs/research/PRISM_RANKING_AUDIT_CONTINUITY_2026_12_22.md) first for the full process, sources, next-chat continuity, and research protocol.
+
+**Week 15 archive:** `data/research/ranking_audit/2026_wk15_main_market_backtest.csv` (571 unique rows, 569 settled 275–294), `data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv` (51, status preserved). Sat 7/7 including conditional/HOLD, Sunday refreshed combined 18–6: top seven 3–4; ranks 8–24 15–2; Monday provisional 2–3. Thursday was HOLD/REJECT only. Do not claim actual slips/profit or long-term edge. Monday weather schedule date defect verified on that snapshot, official kickoff wind 10 mph, causation unproven. Distinguish ranks, line-specific probabilities, price, player role/opportunity and efficiency. V30 null findings remain binding, as do rules frozen through Week 16.
+
+**Next:** recover Week 13/14 authentic pregame ranks, sources, exact prices, status, and actuals; compare like-scope top seven vs remaining and quoted break-even as diagnostic (not fair probability). Week15 outcome-known discovery, W13/14 retrospective replication; missing rows remain missing. No new weights, gates, live odds or production changes. At the next substantive checkpoint replace this TOP in place, archive prior TOP, and write findings plus row files to main. User explicitly requests continuous repo updates for seamless restart.
+
+**Former operational state/archival history:** exact pre-audit root archived at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_PRE_WK15_RANKING_AUDIT_2026-12-22.md`. The Week 15 pre-inactive notes below are historical, not current slate instructions; V30 and deeper prior research remain active as qualified.
 
 **Repo:** dkaps6/imtiredofthis. **Branch:** `claude/nice-cori-4qkwqs`.
 
