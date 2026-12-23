@@ -1,0 +1,20 @@
+player,team,market,group,eligible_exact_lines,selected_exact_lines,all_eligible_hit_rate,selected_hit_rate,prior_sequence,prior_volume_sequence,actual_w13,volume_w13,snap_pct_w13,actual_volume_below_prior_min,actual_result_below_prior_min,week,rank,result,rank_actual,rank_display_line,rank_provenance
+Cade Otton,TB,rec_yards,UNUSED_GROUP,3,0,1.0,,4 0 25 8 60  (wks 6-12),tgt 2 1 8 3 8,58,4,91,False,False,14,1,W,65,25.0,postgame transcript recovery; original message not independently opened
+Drake London,ATL,rec_yards,UNUSED_GROUP,1,0,1.0,,66 8 68 109 108  (wks 7-12),tgt 10 6 5 12 10,88,11,89,False,False,14,4,W,126,50.0,postgame transcript recovery; original message not independently opened
+Bo Nix,DEN,pass_yards,UNUSED_GROUP,2,0,1.0,,222 222 237 225 169  (wks 7-12),att 29 32 37 35 40,258,27,84,True,False,14,5,W,314,202.5,postgame transcript recovery; original message not independently opened
+Khalil Shakir,BUF,rec_yards,SELECTED_GROUP,7,3,1.0,1.0,64 58 26 101 33  (wks 8-12),tgt 6 4 3 9 6,90,7,70,False,False,14,6,W,68,30.0,postgame transcript recovery; original message not independently opened
+Khalil Shakir,BUF,rec_yards,SELECTED_GROUP,7,3,1.0,1.0,64 58 26 101 33  (wks 8-12),tgt 6 4 3 9 6,90,7,70,False,False,14,9,W,68,40.0,postgame transcript recovery; original message not independently opened
+Cade Otton,TB,rec_yards,UNUSED_GROUP,3,0,1.0,,4 0 25 8 60  (wks 6-12),tgt 2 1 8 3 8,58,4,91,False,False,14,11,W,65,30.0,postgame transcript recovery; original message not independently opened
+Drake London,ATL,rec_yards,UNUSED_GROUP,1,0,1.0,,66 8 68 109 108  (wks 7-12),tgt 10 6 5 12 10,88,11,89,False,False,14,12,W,126,60.0,postgame transcript recovery; original message not independently opened
+Pat Bryant,DEN,rec_yards,SELECTED_GROUP,6,1,1.0,1.0,44 47 56 32 42  (wks 3-12),tgt 2 3 5 4 7,115,8,61,False,False,14,15,W,79,30.0,postgame transcript recovery; original message not independently opened
+Isaiah Likely,NYG,rec_yards,UNUSED_GROUP,1,0,1.0,,12 53 127 35 30  (wks 7-12),tgt 4 6 11 3 2,57,11,79,False,False,14,16,W,66,30.0,postgame transcript recovery; original message not independently opened
+Stefon Diggs,WAS,rec_yards,UNUSED_GROUP,3,0,1.0,,38 51 83 45 66  (wks 8-12),tgt 6 5 10 6 7,30,5,74,False,True,15,1,W,74,30.0,W15 recovered final rank evidence audit; pregame integrity flags separate
+Pat Bryant,DEN,rec_yards,SELECTED_GROUP,6,1,1.0,1.0,44 47 56 32 42  (wks 3-12),tgt 2 3 5 4 7,115,8,61,False,False,15,4,W,84,30.0,W15 recovered final rank evidence audit; pregame integrity flags separate
+Drake London,ATL,rec_yards,UNUSED_GROUP,1,0,1.0,,66 8 68 109 108  (wks 7-12),tgt 10 6 5 12 10,88,11,89,False,False,15,5,L,0,50.0,W15 recovered final rank evidence audit; pregame integrity flags separate
+Isaiah Likely,NYG,rec_yards,UNUSED_GROUP,1,0,1.0,,12 53 127 35 30  (wks 7-12),tgt 4 6 11 3 2,57,11,79,False,False,15,6,L,20,30.0,W15 recovered final rank evidence audit; pregame integrity flags separate
+Bryce Young,CAR,pass_yards,UNUSED_GROUP,8,0,0.75,,209 276 200 254 304  (wks 8-12),att 41 39 30 30 29,255,38,100,False,False,15,7,W,340,200.0,W15 recovered final rank evidence audit; pregame integrity flags separate
+Jameson Williams,DET,rec_yards,SELECTED_GROUP,5,2,0.6,0.0,70 31 50 93 68  (wks 8-12),tgt 6 2 7 4 9,28,2,72,False,True,15,13,W,78,25.0,W15 recovered final rank evidence audit; pregame integrity flags separate
+Tetairoa McMillan,CAR,rec_yards,SELECTED_GROUP,3,1,1.0,1.0,58 56 35 71 77  (wks 8-12),tgt 11 6 7 9 6,94,10,88,False,False,15,14,W,171,40.0,W15 recovered final rank evidence audit; pregame integrity flags separate
+Cade Otton,TB,rec_yards,UNUSED_GROUP,3,0,1.0,,4 0 25 8 60  (wks 6-12),tgt 2 1 8 3 8,58,4,91,False,False,15,15,W,32,30.5,W15 recovered final rank evidence audit; pregame integrity flags separate
+Trey McBride,ARI,rec_yards,SELECTED_GROUP,4,2,1.0,1.0,72 54 37 54 67  (wks 8-12),tgt 8 8 5 14 9,64,4,87,True,False,15,17,W,71,40.0,W15 recovered final rank evidence audit; pregame integrity flags separate
+Nico Collins,HOU,rec_yards,SELECTED_GROUP,3,1,0.0,0.0,6 55 94 58 102  (wks 7-12),tgt 5 4 16 5 8,15,7,83,False,False,15,22,L,37,50.0,W15 recovered final rank evidence audit; pregame integrity flags separate
