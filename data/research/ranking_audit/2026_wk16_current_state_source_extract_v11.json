@@ -1,0 +1,673 @@
+{
+  "schedule": "## NFL schedule\nGenerated at: 2026-12-22 08:03 PM EST\n\n## December 24, 2026\n- Game ID: eabc4389-f24f-4929-b521-c749649d8ce1 | Houston Texans (HOU) @ Philadelphia Eagles (PHI) [scheduled] | 2026-12-24 08:15 PM EST | REG | Regular season\n\n## December 25, 2026\n- Game ID: a177e6af-6537-455e-a171-f1c63df7c7b4 | Green Bay Packers (GB) @ Chicago Bears (CHI) [scheduled] | 2026-12-25 01:00 PM EST | REG | Regular season\n- Game ID: 0d379002-79b3-46ed-b03e-992d1cd5aaae | Buffalo Bills (BUF) @ Denver Broncos (DEN) [scheduled] | 2026-12-25 04:30 PM EST | REG | Regular season\n- Game ID: e7b13596-07ba-46fb-a0bc-708b0028046f | Los Angeles Rams (LA) @ Seattle Seahawks (SEA) [scheduled] | 2026-12-25 08:15 PM EST | REG | Regular season\n\n## December 26, 2026\n- Game ID: c1462298-7af6-46d7-9c5c-e58d825a54b7 | Cincinnati Bengals (CIN) @ Indianapolis Colts (IND) [scheduled] | 2026-12-26 04:30 PM EST | REG | Regular season\n- Game ID: 94b9414b-52d0-482d-a160-7e48cb294d1b | Washington Commanders (WAS) @ Minnesota Vikings (MIN) [scheduled] | 2026-12-26 08:00 PM EST | REG | Regular season\n\n## December 27, 2026\n- Game ID: 00a69671-f7c4-4a29-ab7e-3bccefcd391e | Carolina Panthers (CAR) @ Pittsburgh Steelers (PIT) [scheduled] | 2026-12-27 01:00 PM EST | REG | Regular season\n- Game ID: 616027df-1927-4d0e-95b1-cbfd70ce3cdf | Los Angeles Chargers (LAC) @ Miami Dolphins (MIA) [scheduled] | 2026-12-27 01:00 PM EST | REG | Regular season\n- Game ID: 71f16a56-f74c-4d64-bddf-8398199bb0f1 | Cleveland Browns (CLE) @ Baltimore Ravens (BAL) [scheduled] | 2026-12-27 01:00 PM EST | REG | Regular season\n- Game ID: 8985847a-98c7-42ee-adf9-d6188b202ccf | Tampa Bay Buccaneers (TB) @ Atlanta Falcons (ATL) [scheduled] | 2026-12-27 01:00 PM EST | REG | Regular season\n- Game ID: 8b0a5d33-6ec3-489f-9e4a-e3d75cd130cb | New England Patriots (NE) @ New York Jets (NYJ) [scheduled] | 2026-12-27 01:00 PM EST | REG | Regular season\n- Game ID: 8fc2db78-f5e8-4438-8387-f1800488d051 | Arizona Cardinals (ARI) @ New Orleans Saints (NO) [scheduled] | 2026-12-27 01:00 PM EST | REG | Regular season\n- Game ID: caade563-6cfd-4c6b-bb85-b77cff4ae91d | Tennessee Titans (TEN) @ Las Vegas Raiders (LV) [scheduled] | 2026-12-27 04:05 PM EST | REG | Regular season\n- Game ID: 37d78d27-be8d-403e-9509-8f072f59befe | San Francisco 49ers (SF) @ Kansas City Chiefs (KC) [scheduled] | 2026-12-27 04:25 PM EST | REG | Regular season\n- Game ID: 004685c5-5729-46d0-81b3-ca6884103ece | Jacksonville Jaguars (JAC) @ Dallas Cowboys (DAL) [scheduled] | 2026-12-27 08:20 PM EST | REG | Regular season\n\n## December 28, 2026\n- Game ID: c6446e76-32bb-42fa-9e58-ccdc8efbedfa | New York Giants (NYG) @ Detroit Lions (DET) [scheduled] | 2026-12-28 08:15 PM EST | REG | Regular season\n\nTo see other dates, call nfl_schedule_summary_source with date_from and date_to.",
+  "roles": [
+    {
+      "team": "HOU",
+      "source_name": "Kayshon Boutte",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Nico Collins",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Tank Dell",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Emari Demercado",
+      "position": "RB",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Xavier Hutchinson",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Brevin Jordan",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Marlin Klein",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Woody Marks",
+      "position": "RB",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Davis Mills",
+      "position": "QB",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Foster Moreau",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Nikko Remigio",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Dalton Schultz",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Cade Stover",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "C.J. Stroud",
+      "position": "QB",
+      "category": "Active"
+    },
+    {
+      "team": "HOU",
+      "source_name": "British Brooks",
+      "position": "RB",
+      "category": "Reserve/Injured"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Jayden Higgins",
+      "position": "WR",
+      "category": "Reserve/Injured"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Graham Mertz",
+      "position": "QB",
+      "category": "Reserve/Injured"
+    },
+    {
+      "team": "HOU",
+      "source_name": "David Montgomery",
+      "position": "RB",
+      "category": "Reserve/Injured"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Jaylin Noel",
+      "position": "WR",
+      "category": "Reserve/Injured"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Lewis Bond",
+      "position": "WR",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Jawhar Jordan",
+      "position": "RB",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Josh Kelly",
+      "position": "WR",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Bryce Oliver",
+      "position": "WR",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Joshua Pitsenberger",
+      "position": "RB",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Daniel Sobkowicz",
+      "position": "WR",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "HOU",
+      "source_name": "Noah Whittington",
+      "position": "RB",
+      "category": "Practice Squad/Injured"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Saquon Barkley",
+      "position": "RB",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Tank Bigsby",
+      "position": "RB",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Grant Calcaterra",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Darius Cooper",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Britain Covey",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Zach Ertz",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Dallas Goedert",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Makai Lemon",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Tanner McKee",
+      "position": "QB",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Joe Milton",
+      "position": "QB",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Elijah Moore",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Johnny Mundt",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Cole Payton",
+      "position": "QB",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Will Shipley",
+      "position": "RB",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "DeVonta Smith",
+      "position": "WR",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Eli Stowers",
+      "position": "TE",
+      "category": "Active"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Jalen Hurts",
+      "position": "QB",
+      "category": "Reserve/Injured"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Dontayvion Wicks",
+      "position": "WR",
+      "category": "Reserve/Injured"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Johnny Wilson",
+      "position": "WR",
+      "category": "Reserve/Injured"
+    },
+    {
+      "team": "PHI",
+      "source_name": "A.J. Dillon",
+      "position": "RB",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Erik Ezukanma",
+      "position": "WR",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Hayden Rucci",
+      "position": "TE",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Quentin Skinner",
+      "position": "WR",
+      "category": "Practice Squad"
+    },
+    {
+      "team": "PHI",
+      "source_name": "Carson Steele",
+      "position": "RB",
+      "category": "Practice Squad"
+    }
+  ],
+  "injuries": [
+    {
+      "team": "HOU",
+      "position": "G",
+      "player": "Ed Ingram",
+      "injury": "Ankle",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "TE",
+      "player": "Marlin Klein",
+      "injury": "Concussion",
+      "mon": "LP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "LB",
+      "player": "Henry To'oTo'o",
+      "injury": "Hand / Shoulder",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "DT",
+      "player": "Tommy Togiai",
+      "injury": "Hip",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "WR",
+      "player": "Tank Dell",
+      "injury": "Abdomen",
+      "mon": "LP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "DT",
+      "player": "Logan Hall",
+      "injury": "Knee",
+      "mon": "LP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "DE",
+      "player": "Will Anderson Jr.",
+      "injury": "Foot",
+      "mon": "LP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "S",
+      "player": "Reed Blankenship",
+      "injury": "Elbow / Shoulder",
+      "mon": "LP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "T",
+      "player": "Trent Brown",
+      "injury": "Finger",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "DE",
+      "player": "Jadeveon Clowney",
+      "injury": "Ankle /Foot",
+      "mon": "LP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "LB",
+      "player": "Jake Hansen",
+      "injury": "Back",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "DE",
+      "player": "Danielle Hunter",
+      "injury": "Shoulder",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "WR",
+      "player": "Xavier Hutchinson",
+      "injury": "Hip",
+      "mon": "LP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "LB",
+      "player": "Caleb Johnson",
+      "injury": "Knee",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "TE",
+      "player": "Brevin Jordan",
+      "injury": "Foot",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "CB",
+      "player": "Kamari Lassiter",
+      "injury": "Ankle",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "G",
+      "player": "Febechi Nwaiwu",
+      "injury": "Knee",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "T",
+      "player": "Braden Smith",
+      "injury": "Ankle / Knee / Shoulder",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "HOU",
+      "position": "CB",
+      "player": "Derek Stingley Jr.",
+      "injury": "Knee",
+      "mon": "LP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "RB",
+      "player": "Saquon Barkley",
+      "injury": "Neck",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "DT",
+      "player": "Jalen Carter",
+      "injury": "Neck",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "WR",
+      "player": "Darius Cooper",
+      "injury": "Knee",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "G",
+      "player": "Landon Dickerson",
+      "injury": "Ankle",
+      "mon": "DNP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "QB",
+      "player": "Joe Milton",
+      "injury": "Ankle",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "RB",
+      "player": "Will Shipley",
+      "injury": "Abdomen",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "OLB",
+      "player": "Nolan Smith",
+      "injury": "Elbow",
+      "mon": "DNP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "CB",
+      "player": "Riq Woolen",
+      "injury": "Quad",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "DT",
+      "player": "Byron Yound",
+      "injury": "Pectoral",
+      "mon": "DNP",
+      "tue": "DNP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "LB",
+      "player": "Jihaad Campbell",
+      "injury": "Hip",
+      "mon": "LP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "TE",
+      "player": "Dallas Goedert",
+      "injury": "Shoulder",
+      "mon": "LP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "CB",
+      "player": "Jonathan Jones",
+      "injury": "Ankle",
+      "mon": "LP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "C",
+      "player": "Drew Kendall",
+      "injury": "Knee / Heel",
+      "mon": "LP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "CB",
+      "player": "Kelee Ringo",
+      "injury": "Hamstring",
+      "mon": "LP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "WR",
+      "player": "DeVonta Smith",
+      "injury": "Glute",
+      "mon": "LP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "TE",
+      "player": "Eli Stowers",
+      "injury": "Ankle",
+      "mon": "LP",
+      "tue": "LP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "LB",
+      "player": "Jeremiah Trotter",
+      "injury": "Knee",
+      "mon": "LP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "T",
+      "player": "Markel Bell",
+      "injury": "Wrist",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "K",
+      "player": "Jake Elliott",
+      "injury": "Abdomen",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    },
+    {
+      "team": "PHI",
+      "position": "CB",
+      "player": "Mac McWilliams",
+      "injury": "Ankle",
+      "mon": "FP",
+      "tue": "FP",
+      "game_designation": ""
+    }
+  ],
+  "observed_at_utc": "2026-12-23T01:06:22Z",
+  "sources": {
+    "official_schedule": "https://media.nfl.com/content/dam/communications/documents/2026/Week%2016%20Schedule%20Announcement.pdf",
+    "hou_roster": "https://www.houstontexans.com/team/players-roster/",
+    "phi_roster": "https://www.philadelphiaeagles.com/team/players-roster/",
+    "phi_depth": "https://www.philadelphiaeagles.com/team/depth-chart",
+    "injury_report": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+    "phi_coach": "https://www.philadelphiaeagles.com/news/tanner-mckee-will-start-thursday-vs-texans-eagles-qb-jalen-hurts-joe-milton-cole-payton"
+  }
+}

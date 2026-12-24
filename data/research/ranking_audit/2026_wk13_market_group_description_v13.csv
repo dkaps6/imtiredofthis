@@ -1,0 +1,8 @@
+market,group,n,mean_prior_min_volume,mean_prior_volume_cv,mean_all_eligible_hit_fraction,volume_floor_breaks,volume_floor_evaluable,conversion_floor_breaks,conversion_floor_evaluable,scope
+pass_yards,SELECTED_GROUP,3,24.333333,0.20262433,0.44444467,0,3,0,3,"five archived stat records, not five proven full-role appearances; market-local comparison; no rank"
+pass_yards,UNUSED_GROUP,6,22.833333,0.24693,0.90277783,2,6,0,6,"five archived stat records, not five proven full-role appearances; market-local comparison; no rank"
+rec_yards,SELECTED_GROUP,10,3.7,0.3460748,0.78,1,10,1,10,"five archived stat records, not five proven full-role appearances; market-local comparison; no rank"
+rec_yards,UNUSED_GROUP,32,2.09375,0.44298903,0.72760416,6,32,4,30,"five archived stat records, not five proven full-role appearances; market-local comparison; no rank"
+receptions,UNUSED_GROUP,2,2.5,0.430281,0.5,1,2,1,2,"five archived stat records, not five proven full-role appearances; market-local comparison; no rank"
+rush_yards,SELECTED_GROUP,4,15.25,0.1939675,0.27083325,4,4,1,4,"five archived stat records, not five proven full-role appearances; market-local comparison; no rank"
+rush_yards,UNUSED_GROUP,1,1,0.549229,1,0,1,0,1,"five archived stat records, not five proven full-role appearances; market-local comparison; no rank"

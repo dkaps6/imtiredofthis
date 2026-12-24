@@ -1,0 +1,3160 @@
+{
+  "snapshot_date_et": "2026-12-23",
+  "scope": "first four games",
+  "rosters": [
+    {
+      "team": "HOU",
+      "name": "Kayshon Boutte",
+      "position": "WR",
+      "category": "Active",
+      "line": 66,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Nico Collins",
+      "position": "WR",
+      "category": "Active",
+      "line": 72,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Tank Dell",
+      "position": "WR",
+      "category": "Active",
+      "line": 74,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Emari Demercado",
+      "position": "RB",
+      "category": "Active",
+      "line": 75,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "category": "Active",
+      "line": 80,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "category": "Active",
+      "line": 82,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Brevin Jordan",
+      "position": "TE",
+      "category": "Active",
+      "line": 86,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Marlin Klein",
+      "position": "TE",
+      "category": "Active",
+      "line": 87,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Woody Marks",
+      "position": "RB",
+      "category": "Active",
+      "line": 90,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Davis Mills",
+      "position": "QB",
+      "category": "Active",
+      "line": 92,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Foster Moreau",
+      "position": "TE",
+      "category": "Active",
+      "line": 93,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Nikko Remigio",
+      "position": "WR",
+      "category": "Active",
+      "line": 100,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Dalton Schultz",
+      "position": "TE",
+      "category": "Active",
+      "line": 102,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Cade Stover",
+      "position": "TE",
+      "category": "Active",
+      "line": 108,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "category": "Active",
+      "line": 109,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "British Brooks",
+      "position": "RB",
+      "category": "Reserve/Injured",
+      "line": 120,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Jayden Higgins",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 126,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Graham Mertz",
+      "position": "QB",
+      "category": "Reserve/Injured",
+      "line": 129,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "David Montgomery",
+      "position": "RB",
+      "category": "Reserve/Injured",
+      "line": 130,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Jaylin Noel",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 131,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Lewis Bond",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 145,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Jawhar Jordan",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 151,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Josh Kelly",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 152,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Bryce Oliver",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 155,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Joshua Pitsenberger",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 157,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Daniel Sobkowicz",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 158,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "HOU",
+      "name": "Noah Whittington",
+      "position": "RB",
+      "category": "Practice Squad/Injured",
+      "line": 167,
+      "source": "https://www.houstontexans.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "category": "Active",
+      "line": 49,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Grant Calcaterra",
+      "position": "TE",
+      "category": "Active",
+      "line": 50,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Darius Cooper",
+      "position": "WR",
+      "category": "Active",
+      "line": 55,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Britain Covey",
+      "position": "WR",
+      "category": "Active",
+      "line": 57,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "A.J. Dillon",
+      "position": "RB",
+      "category": "Active",
+      "line": 60,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Zach Ertz",
+      "position": "TE",
+      "category": "Active",
+      "line": 65,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "category": "Active",
+      "line": 66,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Makai Lemon",
+      "position": "WR",
+      "category": "Active",
+      "line": 73,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Tanner McKee",
+      "position": "QB",
+      "category": "Active",
+      "line": 76,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Elijah Moore",
+      "position": "WR",
+      "category": "Active",
+      "line": 80,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Johnny Mundt",
+      "position": "TE",
+      "category": "Active",
+      "line": 84,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Cole Payton",
+      "position": "QB",
+      "category": "Active",
+      "line": 87,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Will Shipley",
+      "position": "RB",
+      "category": "Active",
+      "line": 91,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "category": "Active",
+      "line": 92,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Eli Stowers",
+      "position": "TE",
+      "category": "Active",
+      "line": 95,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Saquon Barkley",
+      "position": "RB",
+      "category": "Reserve/Injured",
+      "line": 105,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Jalen Hurts",
+      "position": "QB",
+      "category": "Reserve/Injured",
+      "line": 109,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Joe Milton",
+      "position": "QB",
+      "category": "Reserve/Injured",
+      "line": 110,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Dontayvion Wicks",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 112,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Johnny Wilson",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 113,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Erik Ezukanma",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 129,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Hayden Rucci",
+      "position": "TE",
+      "category": "Practice Squad",
+      "line": 134,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Quentin Skinner",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 135,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "PHI",
+      "name": "Carson Steele",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 136,
+      "source": "https://www.philadelphiaeagles.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Tanner Arkin",
+      "position": "TE",
+      "category": "Active",
+      "line": 48,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Chris Brooks",
+      "position": "RB",
+      "category": "Active",
+      "line": 51,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Matthew Golden",
+      "position": "WR",
+      "category": "Active",
+      "line": 61,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "category": "Active",
+      "line": 64,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Kaleb Johnson",
+      "position": "RB",
+      "category": "Active",
+      "line": 66,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "MarShawn Lloyd",
+      "position": "RB",
+      "category": "Active",
+      "line": 67,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Jordan Love",
+      "position": "QB",
+      "category": "Active",
+      "line": 68,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Bo Melton",
+      "position": "WR",
+      "category": "Active",
+      "line": 72,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Skyy Moore",
+      "position": "WR",
+      "category": "Active",
+      "line": 74,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Mark Redman",
+      "position": "TE",
+      "category": "Active",
+      "line": 81,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "category": "Active",
+      "line": 84,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "J. Michael Sturdivant",
+      "position": "WR",
+      "category": "Active",
+      "line": 87,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Tyrod Taylor",
+      "position": "QB",
+      "category": "Active",
+      "line": 88,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Christian Watson",
+      "position": "WR",
+      "category": "Active",
+      "line": 92,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Savion Williams",
+      "position": "WR",
+      "category": "Active",
+      "line": 97,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 109,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Jayden Reed",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 110,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Josh Whyle",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 111,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Luke Musgrave",
+      "position": "TE",
+      "category": "Reserve/Physically Unable to Perform",
+      "line": 123,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Drake Dabney",
+      "position": "TE",
+      "category": "Practice Squad",
+      "line": 130,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Kenny Fletcher Jr.",
+      "position": "TE",
+      "category": "Practice Squad",
+      "line": 132,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Cam Miller",
+      "position": "QB",
+      "category": "Practice Squad",
+      "line": 135,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Isaiah Neyor",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 136,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Coleman Owen",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 137,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "GB",
+      "name": "Quincy Skinner Jr.",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 140,
+      "source": "https://www.packers.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Salvon Ahmed",
+      "position": "RB",
+      "category": "Active",
+      "line": 49,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Tyson Bagent",
+      "position": "QB",
+      "category": "Active",
+      "line": 50,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Luther Burden III",
+      "position": "WR",
+      "category": "Active",
+      "line": 54,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Qadir Ismail",
+      "position": "TE",
+      "category": "Active",
+      "line": 62,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Roschon Johnson",
+      "position": "RB",
+      "category": "Active",
+      "line": 68,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Case Keenum",
+      "position": "QB",
+      "category": "Active",
+      "line": 71,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Hayden Large",
+      "position": "TE",
+      "category": "Active",
+      "line": 73,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Colston Loveland",
+      "position": "TE",
+      "category": "Active",
+      "line": 75,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Kyle Monangai",
+      "position": "RB",
+      "category": "Active",
+      "line": 79,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Rome Odunze",
+      "position": "WR",
+      "category": "Active",
+      "line": 82,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Kalif Raymond",
+      "position": "WR",
+      "category": "Active",
+      "line": 84,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Sam Roush",
+      "position": "TE",
+      "category": "Active",
+      "line": 85,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "D'Andre Swift",
+      "position": "RB",
+      "category": "Active",
+      "line": 92,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Zavion Thomas",
+      "position": "WR",
+      "category": "Active",
+      "line": 96,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Jahdae Walker",
+      "position": "WR",
+      "category": "Active",
+      "line": 100,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Caleb Williams",
+      "position": "QB",
+      "category": "Active",
+      "line": 101,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Brittain Brown",
+      "position": "RB",
+      "category": "Reserve/Injured",
+      "line": 109,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Stephen Carlson",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 111,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Nikola Kalinic",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 114,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Cole Kmet",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 115,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Zavier Scott",
+      "position": "RB",
+      "category": "Reserve/Injured; Designated for Return",
+      "line": 126,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Kaden Davis",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 133,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Rivaldo Fairweather",
+      "position": "TE",
+      "category": "Practice Squad",
+      "line": 135,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Scotty Miller",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 141,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "Dameon Pierce",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 142,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "CHI",
+      "name": "JP Richardson",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 143,
+      "source": "https://www.chicagobears.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Josh Allen",
+      "position": "QB",
+      "category": "Active",
+      "line": 44,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Kyle Allen",
+      "position": "QB",
+      "category": "Active",
+      "line": 45,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Skyler Bell",
+      "position": "WR",
+      "category": "Active",
+      "line": 49,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Keon Coleman",
+      "position": "WR",
+      "category": "Active",
+      "line": 57,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "James Cook III",
+      "position": "RB",
+      "category": "Active",
+      "line": 58,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Ray Davis",
+      "position": "RB",
+      "category": "Active",
+      "line": 63,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Greg Dortch",
+      "position": "WR",
+      "category": "Active",
+      "line": 66,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Jackson Hawes",
+      "position": "TE",
+      "category": "Active",
+      "line": 75,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Ty Johnson",
+      "position": "RB",
+      "category": "Active",
+      "line": 80,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Dalton Kincaid",
+      "position": "TE",
+      "category": "Active",
+      "line": 82,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Dawson Knox",
+      "position": "TE",
+      "category": "Active",
+      "line": 83,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Keleki Latu",
+      "position": "TE",
+      "category": "Active",
+      "line": 84,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "DJ Moore",
+      "position": "WR",
+      "category": "Active",
+      "line": 86,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Khalil Shakir",
+      "position": "WR",
+      "category": "Active",
+      "line": 91,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Tyrell Shavers",
+      "position": "WR",
+      "category": "Active",
+      "line": 92,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Joshua Palmer",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 104,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Frank Gore Jr.",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 118,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Stephen Gosnell",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 119,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Brock Lampe",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 122,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Ja'Mori Maclin",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 123,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Trent Sherfield",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 126,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "BUF",
+      "name": "Clayton Tune",
+      "position": "QB",
+      "category": "Practice Squad",
+      "line": 130,
+      "source": "https://www.buffalobills.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Nate Adkins",
+      "position": "TE",
+      "category": "Active",
+      "line": 54,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Tyler Badie",
+      "position": "RB",
+      "category": "Active",
+      "line": 57,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Dallen Bentley",
+      "position": "TE",
+      "category": "Active",
+      "line": 59,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Pat Bryant",
+      "position": "WR",
+      "category": "Active",
+      "line": 62,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Jonah Coleman",
+      "position": "RB",
+      "category": "Active",
+      "line": 64,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Sam Ehlinger",
+      "position": "QB",
+      "category": "Active",
+      "line": 67,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Evan Engram",
+      "position": "TE",
+      "category": "Active",
+      "line": 68,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Troy Franklin",
+      "position": "WR",
+      "category": "Active",
+      "line": 71,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "RJ Harvey",
+      "position": "RB",
+      "category": "Active",
+      "line": 72,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Marvin Mims Jr.",
+      "position": "WR",
+      "category": "Active",
+      "line": 82,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Bo Nix",
+      "position": "QB",
+      "category": "Active",
+      "line": 84,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Adam Prentice",
+      "position": "FB",
+      "category": "Active",
+      "line": 89,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Jarrett Stidham",
+      "position": "QB",
+      "category": "Active",
+      "line": 96,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Courtland Sutton",
+      "position": "WR",
+      "category": "Active",
+      "line": 99,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Adam Trautman",
+      "position": "TE",
+      "category": "Active",
+      "line": 101,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Jaylen Waddle",
+      "position": "WR",
+      "category": "Active",
+      "line": 104,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Caleb Lohner",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 115,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Michael Bandy",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 135,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Lil'Jordan Humphrey",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 138,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Kolbe Katsis",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 139,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Dane Key",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 140,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Lucas Krull",
+      "position": "TE",
+      "category": "Practice Squad",
+      "line": 141,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "DEN",
+      "name": "Cody Schrader",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 146,
+      "source": "https://www.denverbroncos.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Tutu Atwell",
+      "position": "WR",
+      "category": "Active",
+      "line": 42,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Stetson Bennett IV",
+      "position": "QB",
+      "category": "Active",
+      "line": 46,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Blake Corum",
+      "position": "RB",
+      "category": "Active",
+      "line": 48,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "CJ Daniels",
+      "position": "WR",
+      "category": "Active",
+      "line": 50,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "category": "Active",
+      "line": 60,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Max Klare",
+      "position": "TE",
+      "category": "Active",
+      "line": 65,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "category": "Active",
+      "line": 73,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "category": "Active",
+      "line": 75,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Brennan Presley",
+      "position": "WR",
+      "category": "Active",
+      "line": 77,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Ronnie Rivers",
+      "position": "RB",
+      "category": "Active",
+      "line": 80,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Ty Simpson",
+      "position": "QB",
+      "category": "Active",
+      "line": 82,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Xavier Smith",
+      "position": "WR",
+      "category": "Active",
+      "line": 83,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Matthew Stafford",
+      "position": "QB",
+      "category": "Active",
+      "line": 85,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Jack Stoll",
+      "position": "TE",
+      "category": "Active",
+      "line": 87,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Kyren Williams",
+      "position": "RB",
+      "category": "Active",
+      "line": 93,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Davis Allen",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 99,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Matthew Caldwell",
+      "position": "QB",
+      "category": "Reserve/Injured",
+      "line": 100,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Dean Connors",
+      "position": "RB",
+      "category": "Reserve/Injured",
+      "line": 101,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Terrance Ferguson",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 103,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Puka Nacua",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 109,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Jordan Whittington",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 112,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Davante Adams",
+      "position": "WR",
+      "category": "Reserve/Injured; Designated for Return",
+      "line": 118,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Alex Bachman",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 124,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Zach Horton",
+      "position": "TE",
+      "category": "Practice Squad",
+      "line": 129,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Tyler Scott",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 138,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Jordan Waters",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 139,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "LAR",
+      "name": "Dan Villari",
+      "position": "TE",
+      "category": "Practice Squad/Injured",
+      "line": 145,
+      "source": "https://www.therams.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "AJ Barner",
+      "position": "TE",
+      "category": "Active",
+      "line": 62,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "category": "Active",
+      "line": 64,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Irvin Charles",
+      "position": "WR",
+      "category": "Active",
+      "line": 65,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Sam Darnold",
+      "position": "QB",
+      "category": "Active",
+      "line": 67,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Tory Horton",
+      "position": "WR",
+      "category": "Active",
+      "line": 75,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Velus Jones Jr.",
+      "position": "RB",
+      "category": "Active",
+      "line": 79,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Nick Kallerup",
+      "position": "TE",
+      "category": "Active",
+      "line": 80,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "category": "Active",
+      "line": 82,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Jalen Milroe",
+      "position": "QB",
+      "category": "Active",
+      "line": 88,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Nick Mullens",
+      "position": "QB",
+      "category": "Active",
+      "line": 90,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Brady Russell",
+      "position": "FB",
+      "category": "Active",
+      "line": 102,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Eric Saubert",
+      "position": "TE",
+      "category": "Active",
+      "line": 103,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Rashid Shaheed",
+      "position": "WR",
+      "category": "Active",
+      "line": 104,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "category": "Active",
+      "line": 105,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "category": "Active",
+      "line": 112,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Elijah Arroyo",
+      "position": "TE",
+      "category": "Reserve/Injured",
+      "line": 119,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Jake Bobo",
+      "position": "WR",
+      "category": "Reserve/Injured",
+      "line": 120,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "George Holani",
+      "position": "RB",
+      "category": "Reserve/Injured",
+      "line": 123,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Drew Lock",
+      "position": "QB",
+      "category": "Reserve/Injured",
+      "line": 124,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Robbie Ouzts",
+      "position": "FB",
+      "category": "Reserve/Injured",
+      "line": 126,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Jadarian Price",
+      "position": "RB",
+      "category": "Reserve/Injured",
+      "line": 127,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Jacob De Jesus",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 138,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Montorie Foster Jr.",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 139,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Emmanuel Henderson Jr.",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 141,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Joe Mixon",
+      "position": "RB",
+      "category": "Practice Squad",
+      "line": 145,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Ben Sims",
+      "position": "TE",
+      "category": "Practice Squad",
+      "line": 148,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Ricky White III",
+      "position": "WR",
+      "category": "Practice Squad",
+      "line": 150,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    },
+    {
+      "team": "SEA",
+      "name": "Jacardia Wright",
+      "position": "RB",
+      "category": "Practice Squad/Injured",
+      "line": 156,
+      "source": "https://www.seahawks.com/team/players-roster/"
+    }
+  ],
+  "injuries": [
+    {
+      "team": "HOU",
+      "name": "Will Anderson Jr.",
+      "position": "DE",
+      "injury": "Foot",
+      "mon": "LP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Reed Blankenship",
+      "position": "S",
+      "injury": "Elbow / Shoulder",
+      "mon": "LP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Trent Brown",
+      "position": "T",
+      "injury": "Finger",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Jadeveon Clowney",
+      "position": "DE",
+      "injury": "Ankle /Foot",
+      "mon": "LP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Tank Dell",
+      "position": "WR",
+      "injury": "Abdomen",
+      "mon": "LP",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "QUESTIONABLE",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": "QUESTIONABLE"
+    },
+    {
+      "team": "HOU",
+      "name": "Logan Hall",
+      "position": "DE",
+      "injury": "Knee",
+      "mon": "LP",
+      "tue": "LP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Jake Hansen",
+      "position": "LB",
+      "injury": "Back",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Danielle Hunter",
+      "position": "DE",
+      "injury": "Shoulder",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "injury": "Hip",
+      "mon": "LP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Ed Ingram",
+      "position": "G",
+      "injury": "Ankle",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "HOU",
+      "name": "Caleb Johnson",
+      "position": "LB",
+      "injury": "Knee",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Brevin Jordan",
+      "position": "TE",
+      "injury": "Foot",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Marlin Klein",
+      "position": "TE",
+      "injury": "Concussion",
+      "mon": "LP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "HOU",
+      "name": "Kamari Lassiter",
+      "position": "CB",
+      "injury": "Ankle",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Febechi Nwaiwu",
+      "position": "G",
+      "injury": "Knee",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Braden Smith",
+      "position": "T",
+      "injury": "Ankle / Knee / Shoulder",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Derek Stingley Jr.",
+      "position": "CB",
+      "injury": "Knee",
+      "mon": "LP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "HOU",
+      "name": "Tommy Togiai",
+      "position": "DT",
+      "injury": "Hip",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "HOU",
+      "name": "Henry To'oTo'o",
+      "position": "LB",
+      "injury": "Hand / Shoulder",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "PHI",
+      "name": "Saquon Barkley",
+      "position": "RB",
+      "injury": "Neck",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "PHI",
+      "name": "Markel Bell",
+      "position": "T",
+      "injury": "Wrist",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Jihaad Campbell",
+      "position": "LB",
+      "injury": "Hip",
+      "mon": "LP",
+      "tue": "LP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Jalen Carter",
+      "position": "DT",
+      "injury": "Neck",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "QUESTIONABLE",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "QUESTIONABLE"
+    },
+    {
+      "team": "PHI",
+      "name": "Darius Cooper",
+      "position": "WR",
+      "injury": "Knee",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "PHI",
+      "name": "Landon Dickerson",
+      "position": "G",
+      "injury": "Ankle",
+      "mon": "DNP",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Jake Elliott",
+      "position": "K",
+      "injury": "Abdomen",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "injury": "Shoulder",
+      "mon": "LP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Jonathan Jones",
+      "position": "CB",
+      "injury": "Ankle",
+      "mon": "LP",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "QUESTIONABLE",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": "QUESTIONABLE"
+    },
+    {
+      "team": "PHI",
+      "name": "Drew Kendall",
+      "position": "C",
+      "injury": "Knee / Heel",
+      "mon": "LP",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Mac McWilliams",
+      "position": "CB",
+      "injury": "Ankle",
+      "mon": "FP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Joe Milton III",
+      "position": "QB",
+      "injury": "Ankle",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "PHI",
+      "name": "Kelee Ringo",
+      "position": "CB",
+      "injury": "Hamstring",
+      "mon": "LP",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "QUESTIONABLE",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": "QUESTIONABLE"
+    },
+    {
+      "team": "PHI",
+      "name": "Will Shipley",
+      "position": "RB",
+      "injury": "Abdomen",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "PHI",
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "injury": "Glute",
+      "mon": "LP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Nolan Smith",
+      "position": "LB",
+      "injury": "Elbow",
+      "mon": "DNP",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Eli Stowers",
+      "position": "TE",
+      "injury": "Ankle",
+      "mon": "LP",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Jeremiah Trotter Jr.",
+      "position": "LB",
+      "injury": "Knee",
+      "mon": "LP",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "NO_DESIGNATION",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "PHI",
+      "name": "Riq Woolen",
+      "position": "CB",
+      "injury": "Quad",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "LP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "PHI",
+      "name": "Byron Young",
+      "position": "DT",
+      "injury": "Pectoral",
+      "mon": "DNP",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "OUT",
+      "source": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles",
+      "source_note": "Club table updated Dec 23; final game designation; league name used where club has variant/typo",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": "OUT"
+    },
+    {
+      "team": "GB",
+      "name": "Aaron Banks",
+      "position": "G",
+      "injury": "Elbow / Shoulder",
+      "mon": "",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Warren Brinson",
+      "position": "DT",
+      "injury": "Groin",
+      "mon": "",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending; return window, not active",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Brandon Cisse",
+      "position": "CB",
+      "injury": "Ankle",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Kamal Hadden",
+      "position": "CB",
+      "injury": "Hamstring",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "injury": "Finger / Illness",
+      "mon": "",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Skyy Moore",
+      "position": "WR",
+      "injury": "Rib",
+      "mon": "",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Collin Oliver",
+      "position": "LB",
+      "injury": "Calf",
+      "mon": "",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending; return window, not active",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Micah Parsons",
+      "position": "LB",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Lukas Van Ness",
+      "position": "LB",
+      "injury": "Toe",
+      "mon": "",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "GB",
+      "name": "Christian Watson",
+      "position": "WR",
+      "injury": "Quadricep",
+      "mon": "",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Austin Booker",
+      "position": "DE",
+      "injury": "Oblique",
+      "mon": "",
+      "tue": "LP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Coby Bryant",
+      "position": "S",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "LP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending; return window, not active",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Kyler Gordon",
+      "position": "CB",
+      "injury": "Hamstring",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Elijah Hicks",
+      "position": "S",
+      "injury": "Toe",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Jonah Jackson",
+      "position": "G",
+      "injury": "Ankle / Knee",
+      "mon": "",
+      "tue": "LP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Buddy Johnson",
+      "position": "LB",
+      "injury": "Hamstring",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Cam Lewis",
+      "position": "S",
+      "injury": "Ankle",
+      "mon": "",
+      "tue": "LP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Colston Loveland",
+      "position": "TE",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "LP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Clark Phillips III",
+      "position": "CB",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Zavier Scott",
+      "position": "RB",
+      "injury": "Thumb",
+      "mon": "",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending; return window, not active",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "CHI",
+      "name": "Dillon Thieneman",
+      "position": "S",
+      "injury": "Concussion",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026",
+      "source_note": "Dec 23 club report; final status pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "BUF",
+      "name": "Terrel Bernard",
+      "position": "LB",
+      "injury": "",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.nfl.com/injuries/?week=15",
+      "source_note": "League page title explicitly Week 16; latest displayed practice status, not independently dated for BUF; not final Friday designations",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "BUF",
+      "name": "Zane Durant",
+      "position": "DE",
+      "injury": "",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.nfl.com/injuries/?week=15",
+      "source_note": "League page title explicitly Week 16; latest displayed practice status, not independently dated for BUF; not final Friday designations",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "BUF",
+      "name": "Greg Gaines",
+      "position": "DT",
+      "injury": "",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.nfl.com/injuries/?week=15",
+      "source_note": "League page title explicitly Week 16; latest displayed practice status, not independently dated for BUF; not final Friday designations",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "BUF",
+      "name": "Landon Jackson",
+      "position": "DE",
+      "injury": "",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.nfl.com/injuries/?week=15",
+      "source_note": "League page title explicitly Week 16; latest displayed practice status, not independently dated for BUF; not final Friday designations",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "BUF",
+      "name": "Keleki Latu",
+      "position": "TE",
+      "injury": "",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.nfl.com/injuries/?week=15",
+      "source_note": "League page title explicitly Week 16; latest displayed practice status, not independently dated for BUF; not final Friday designations",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "BUF",
+      "name": "Ed Oliver",
+      "position": "DE",
+      "injury": "",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.nfl.com/injuries/?week=15",
+      "source_note": "League page title explicitly Week 16; latest displayed practice status, not independently dated for BUF; not final Friday designations",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "BUF",
+      "name": "Greg Rousseau",
+      "position": "LB",
+      "injury": "",
+      "mon": "",
+      "tue": "",
+      "wed": "LP",
+      "game_status": "",
+      "source": "https://www.nfl.com/injuries/?week=15",
+      "source_note": "League page title explicitly Week 16; latest displayed practice status, not independently dated for BUF; not final Friday designations",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "BUF",
+      "name": "T.J. Sanders",
+      "position": "DE",
+      "injury": "",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.nfl.com/injuries/?week=15",
+      "source_note": "League page title explicitly Week 16; latest displayed practice status, not independently dated for BUF; not final Friday designations",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "Nik Bonitto",
+      "position": "LB",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "Jonathon Cooper",
+      "position": "LB",
+      "injury": "Ankle",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "D.J. Jones",
+      "position": "DT",
+      "injury": "Illness",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "Mike McGlinchey",
+      "position": "T",
+      "injury": "Ankle",
+      "mon": "",
+      "tue": "LP",
+      "wed": "LP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "Tyler Onyedim",
+      "position": "DT",
+      "injury": "Illness",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "Malcolm Roach",
+      "position": "DT",
+      "injury": "Illness",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "Alex Singleton",
+      "position": "LB",
+      "injury": "Ankle",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "JL Skinner",
+      "position": "S",
+      "injury": "Illness",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "Jordan Turner",
+      "position": "LB",
+      "injury": "Elbow",
+      "mon": "",
+      "tue": "FP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "DEN",
+      "name": "Eyioma Uwazurike",
+      "position": "DE",
+      "injury": "Illness",
+      "mon": "",
+      "tue": "DNP",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.denverbroncos.com/news/injuryreport/injury-report-pair-of-broncos-return-to-practice-5-players-do-not-practice-ahead-of-week-16-game-vs-bills",
+      "source_note": "Dec 23 club report; Thursday final status pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "LAR",
+      "name": "Davante Adams",
+      "position": "WR",
+      "injury": "Hamstring",
+      "mon": "",
+      "tue": "",
+      "wed": "LP",
+      "game_status": "OUT",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report LP; Rams separately ruled OUT after practice; return window not activated",
+      "designation_source": "https://www.therams.com/news/rams-wide-receiver-davante-adams-ruled-out-against-the-seahawks-on-christmas-night",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "LAR",
+      "name": "Myles Garrett",
+      "position": "LB",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "LAR",
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "injury": "Rest",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "LAR",
+      "name": "Omar Speights",
+      "position": "LB",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "LAR",
+      "name": "Matthew Stafford",
+      "position": "QB",
+      "injury": "Right elbow",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "LAR",
+      "name": "Josh Wallace",
+      "position": "CB",
+      "injury": "Hamstring",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "LAR",
+      "name": "Byron Young",
+      "position": "LB",
+      "injury": "Thigh",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "injury": "Concussion",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Irvin Charles",
+      "position": "WR",
+      "injury": "Ribs",
+      "mon": "",
+      "tue": "",
+      "wed": "LP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Josh Jobe",
+      "position": "CB",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "",
+      "wed": "DNP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "DNP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Tyrice Knight",
+      "position": "LB",
+      "injury": "Ankle",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "DeMarcus Lawrence",
+      "position": "LB",
+      "injury": "Shoulder",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Julian Neal",
+      "position": "CB",
+      "injury": "Hamstring",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Quenton Nelson",
+      "position": "G",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "",
+      "wed": "LP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "LP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Patrick O'Connell",
+      "position": "LB",
+      "injury": "Toe",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Ty Okada",
+      "position": "S",
+      "injury": "Knee",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Nehemiah Pritchett",
+      "position": "CB",
+      "injury": "Hamstring",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    },
+    {
+      "team": "SEA",
+      "name": "Jarran Reed",
+      "position": "DT",
+      "injury": "Toe",
+      "mon": "",
+      "tue": "",
+      "wed": "FP",
+      "game_status": "",
+      "source": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+      "source_note": "Dec 23 club report, supersedes league page where different; final designation pending",
+      "league_displayed_practice": "FP",
+      "league_displayed_game_status": ""
+    }
+  ],
+  "weather": [
+    {
+      "game": "HOU_PHI",
+      "segment": "Kickoff",
+      "temperature_f": 57,
+      "conditions": "Definite Rain",
+      "wind_mph": 11,
+      "wind_direction": "NW",
+      "precip_probability_pct": 99,
+      "gust_mph": 22,
+      "source": "https://www.nflweather.com/games/2026/week-16/texans-at-eagles"
+    },
+    {
+      "game": "HOU_PHI",
+      "segment": "Q2",
+      "temperature_f": 55,
+      "conditions": "Definite Rain",
+      "wind_mph": 12,
+      "wind_direction": "NW",
+      "precip_probability_pct": 99,
+      "gust_mph": 25,
+      "source": "https://www.nflweather.com/games/2026/week-16/texans-at-eagles"
+    },
+    {
+      "game": "HOU_PHI",
+      "segment": "Q3",
+      "temperature_f": 51,
+      "conditions": "Definite Rain",
+      "wind_mph": 12,
+      "wind_direction": "NW",
+      "precip_probability_pct": 99,
+      "gust_mph": 25,
+      "source": "https://www.nflweather.com/games/2026/week-16/texans-at-eagles"
+    },
+    {
+      "game": "HOU_PHI",
+      "segment": "Q4",
+      "temperature_f": 53,
+      "conditions": "Definite Rain",
+      "wind_mph": 12,
+      "wind_direction": "NW",
+      "precip_probability_pct": 98,
+      "gust_mph": 26,
+      "source": "https://www.nflweather.com/games/2026/week-16/texans-at-eagles"
+    },
+    {
+      "game": "GB_CHI",
+      "segment": "Kickoff",
+      "temperature_f": 30,
+      "conditions": "Clear",
+      "wind_mph": 14,
+      "wind_direction": "SW",
+      "precip_probability_pct": 0,
+      "gust_mph": 29,
+      "source": "https://www.nflweather.com/games/2026/week-16/packers-at-bears"
+    },
+    {
+      "game": "GB_CHI",
+      "segment": "Q2",
+      "temperature_f": 30,
+      "conditions": "Clear",
+      "wind_mph": 14,
+      "wind_direction": "SW",
+      "precip_probability_pct": 0,
+      "gust_mph": 27,
+      "source": "https://www.nflweather.com/games/2026/week-16/packers-at-bears"
+    },
+    {
+      "game": "GB_CHI",
+      "segment": "Q3",
+      "temperature_f": 32,
+      "conditions": "Clear",
+      "wind_mph": 14,
+      "wind_direction": "SW",
+      "precip_probability_pct": 0,
+      "gust_mph": 28,
+      "source": "https://www.nflweather.com/games/2026/week-16/packers-at-bears"
+    },
+    {
+      "game": "GB_CHI",
+      "segment": "Q4",
+      "temperature_f": 33,
+      "conditions": "Clear",
+      "wind_mph": 13,
+      "wind_direction": "SW",
+      "precip_probability_pct": 0,
+      "gust_mph": 28,
+      "source": "https://www.nflweather.com/games/2026/week-16/packers-at-bears"
+    },
+    {
+      "game": "BUF_DEN",
+      "segment": "Kickoff",
+      "temperature_f": 53,
+      "conditions": "Mostly Cloudy",
+      "wind_mph": 3,
+      "wind_direction": "SE",
+      "precip_probability_pct": 0,
+      "gust_mph": 8,
+      "source": "https://www.nflweather.com/games/2026/week-16/bills-at-broncos"
+    },
+    {
+      "game": "BUF_DEN",
+      "segment": "Q2",
+      "temperature_f": 51,
+      "conditions": "Mostly Cloudy",
+      "wind_mph": 3,
+      "wind_direction": "SW",
+      "precip_probability_pct": 0,
+      "gust_mph": 8,
+      "source": "https://www.nflweather.com/games/2026/week-16/bills-at-broncos"
+    },
+    {
+      "game": "BUF_DEN",
+      "segment": "Q3",
+      "temperature_f": 45,
+      "conditions": "Mostly Cloudy",
+      "wind_mph": 5,
+      "wind_direction": "NW",
+      "precip_probability_pct": 0,
+      "gust_mph": 9,
+      "source": "https://www.nflweather.com/games/2026/week-16/bills-at-broncos"
+    },
+    {
+      "game": "BUF_DEN",
+      "segment": "Q4",
+      "temperature_f": 41,
+      "conditions": "Mostly Cloudy",
+      "wind_mph": 5,
+      "wind_direction": "NW",
+      "precip_probability_pct": 0,
+      "gust_mph": 9,
+      "source": "https://www.nflweather.com/games/2026/week-16/bills-at-broncos"
+    },
+    {
+      "game": "LAR_SEA",
+      "segment": "Kickoff",
+      "temperature_f": 44,
+      "conditions": "Slight Chance Rain",
+      "wind_mph": 8,
+      "wind_direction": "S",
+      "precip_probability_pct": 20,
+      "gust_mph": 16,
+      "source": "https://www.nflweather.com/games/2026/week-16/rams-at-seahawks"
+    },
+    {
+      "game": "LAR_SEA",
+      "segment": "Q2",
+      "temperature_f": 44,
+      "conditions": "Slight Chance Rain",
+      "wind_mph": 6,
+      "wind_direction": "S",
+      "precip_probability_pct": 20,
+      "gust_mph": 15,
+      "source": "https://www.nflweather.com/games/2026/week-16/rams-at-seahawks"
+    },
+    {
+      "game": "LAR_SEA",
+      "segment": "Q3",
+      "temperature_f": 44,
+      "conditions": "Slight Chance Rain",
+      "wind_mph": 4,
+      "wind_direction": "SE",
+      "precip_probability_pct": 20,
+      "gust_mph": 9,
+      "source": "https://www.nflweather.com/games/2026/week-16/rams-at-seahawks"
+    },
+    {
+      "game": "LAR_SEA",
+      "segment": "Q4",
+      "temperature_f": 43,
+      "conditions": "Slight Chance Rain",
+      "wind_mph": 4,
+      "wind_direction": "SE",
+      "precip_probability_pct": 20,
+      "gust_mph": 9,
+      "source": "https://www.nflweather.com/games/2026/week-16/rams-at-seahawks"
+    }
+  ],
+  "snapshot_completed_utc": "2026-12-24T03:31:15Z",
+  "snapshot_note": "Observation window Dec 23 ET; not proof of individual page publication timestamps. BUF report not independently dated; field wed is latest displayed practice for BUF only.",
+  "extra_sources": {
+    "philadelphia_transaction": "https://www.philadelphiaeagles.com/news/eagles-place-saquon-barkley-joe-milton-and-byron-young-on-injured-reserve-aj-dillon-keyshawn-james-newby-zion-wilson",
+    "mckee_start": "https://www.philadelphiaeagles.com/news/tanner-mckee-will-start-thursday-vs-texans-eagles-qb-jalen-hurts-joe-milton-cole-payton",
+    "rams_prior": "https://www.therams.com/news/5-interesting-stats-from-rams-week-15-win-over-cowboys-blake-corum-highly-productive-on-zone-runs-myles-garrett-finds-favorable-matchup-and-matthew-stafford-s-effectiveness-against-blitz",
+    "seattle_prior": "https://www.seahawks.com/news/injury-updates-from-seahawks-week-15-win-in-philadelphia",
+    "gb_prior": "https://static.www.nfl.com/image/upload/v1797852320/gamecenter/ac604a6e-4feb-11f1-abca-2c54536568a9.pdf",
+    "chi_prior": "https://www.chicagobears.com/news/game-recap-bears-fall-to-bills-in-battle-of-11-2-teams",
+    "buf_prior": "https://www.buffalobills.com/news/bills-coaching-notes-rousseau-s-status-brady-s-play-calling-leonhard-s-denver-connections",
+    "den_prior": "https://www.buffalobills.com/news/bills-at-broncos-preview-how-the-afc-s-best-matchup-with-each-other-ahead-of-christmas-day",
+    "harvey_logs": "https://www.denverbroncos.com/team/players-roster/rj-harvey/logs/"
+  }
+}
