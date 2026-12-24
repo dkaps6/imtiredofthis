@@ -1,0 +1,848 @@
+# CURRENT NFL RESEARCH HANDOFF — READ FIRST
+
+## TOP CHECKPOINT — 2026-12-24 — W16 TNF MARKET-SPECIFIC PROJECTION RELIABILITY (V18 RESEARCH ONLY; V30 AND FROZEN RULES BINDING)
+
+**V18:** [full reliability report](docs/research/PRISM_WEEK16_TNF_MARKET_PROJECTION_RELIABILITY_V18_2026_12_24.md), [37 named player-market profiles](data/research/ranking_audit/2026_wk16_tnf_market_profiles_v18.csv), [95 historical named forecasts](data/research/ranking_audit/2026_wk16_tnf_named_forecast_history_v18.csv), [887 row-level market reconciliations](data/research/ranking_audit/2026_wk16_tnf_market_row_reconciliation_v18.csv). V16 official chronology, V17 charted route/matchup evidence and original run 51603999211 preserved. 130 main side rows (64 FD, 66 DK), 757 alts (248 FD, 400 DK, 109 BetMGM). 16 names; 33 main profile identities (32 FD; Bigsby combined DK only), 4 alt-only Jordan profiles. 757/757 exact alternate key/price joins. 690 cross-book median main anchors verified; 351 lookup-supported, 311 outside fractional support, 28 outside integer support, 67 missing Jordan anchor. FD 130 supported/118 unsupported. Lookup clearance is pooled, not a named player's current true probability. Raw SD candidate_not_promoted for all main profiles; no new calibration. QB rush retained for traceability but excluded in live analysis. No FD alts Stowers/Moore, no FD combined alt Marks/Bigsby/Jordan, FD Smith and Bigsby reception alts unsupported by pooled integer cells. No new odds pull, inactives certification, ranks, picks, threshold/weights/rules/model change.
+
+**Named historical check:** W12–15 FD main archive 95 rows joined to V16 official actuals including participation context; W12–13 all 46 independently match archived grade on branch; W14–15 grade path unavailable, gamebooks used. Four QB rush excluded from operative diagnostic. Remaining 91 correlated rows: 43 mean-side matches, 48 misses. This isn't broad model validation, a recommendation record or new probability. Harrison 4/4 archived receiving-yard and catch mean-side misses each, actual 63/48/38/58 yards, 4/4/5/4 catches; tonight MC 16.21 vs ML 40.82 yards, 1.18 vs 3.29 catches. Do not invert model mechanically. Dell catches repeated 4/4 direction misses, Collins/Lemon catches 3/4 each; role/current matchup transfer explicitly qualified. Marks combined/rec yard direction matches 4/4 historical, but W15 actual 16 combined vs 47.7 mean, rush pool 27→12, carry share 48→33%, snaps 50→57%, so not merely role loss. Bigsby current 27.03 vs FD 55.5 new RB1 role break not certified quantitative model update (RB synthesis flag 0); no Barkley volume transfer. Dillon RB2 no comparable priced workload. Stroud 238.53 = 210.23 ensemble +28.30 synthesis; recent 42/39/50/45 attempts vs 30.02 modeled. McKee 180.25 = 153.04 +27.21, MC168.62 ML84.83, three prior starts 215/211/212 pass yards not relief comps. Collins raw mean 50.78 vs FD49.5 but over probability .48108; preserve difference. Goedert returning after shoulder exit/3 missed games, Stowers W15 elevated access not interchangeable. Jordan PS not certified signed/active; no model/anchor. V18 full report covers 37 profiles, with exact original FD/DK source.
+
+**Next:** pregame live official inactive/elevation/role reconciliation, especially Dell/Boutte/Jordan, Carter, Jones/Ringo; kickoff-aligned weather and fresh FanDuel main/alt prices. Determine if authorized fresh model run actually incorporated role changes, do not mistake price-only or no-odds replay for role update. Compare old/new explicitly market-by-market; no arbitrary candidate cap, no unsupported probability or deterministic guarantees. V14 remaining 426 full-slate identities outstanding separately. Exact displaced V17 root archived [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V17_2026-12-24.md).
+
+## TOP CHECKPOINT — 2026-12-24 — W16 TNF ROUTE AND MATCHUP RECONCILIATION (V17 RESEARCH ONLY; V30 AND FROZEN RULES BINDING)
+
+**V17:** [Named route/matchup report](docs/research/PRISM_WEEK16_TNF_ROUTE_MATCHUP_RECONCILIATION_V17_2026_12_24.md) and [59 player-week charted route observations](data/research/ranking_audit/2026_wk16_tnf_route_observations_v17.csv). All 16 offered named players addressed; 14 non-QBs have game-specific charted route evidence, 46 W12–15 (46/46 target/reception/yards match V16 official gamebooks) and 13 older McKee W6–8/Bigsby W4 comparators. RotoWire route and dropback counts use provider-specific definitions; do not mix with official offensive snaps or alternate Sharp chart counts. Final five RotoWire rate columns full-season, not weekly. No exact named CB assignments/scheme-specific route chart for entire universe, no fabricated coverage claims. Sharp source-qualified matchup: Harrison 53 C3 routes since HOU, 28.3% TPRR, 2.79 YPRR, PHI C3 41.7%; Hutchinson 77% slot snaps since Noel loss, PHI 42.1% WR catches slot; Lemon persistent 89–97% chart route share, with/without Smith 12.6/20.7% independent source TPRR, HOU slot 6.9 YPT/61.9% catch; Collins 78–83% recent routes and stable 7–9 targets despite yards variability. Smith W6 McKee 14 targets on 33 routes, one comparator (W7/8 inactive); Goedert W6/7/8 36/24/25 routes, 8/7/4 targets; Stowers W15 73% routes with Goedert absent, previous 31–34%. Marks 20/13/15/18 routes, 20 targets total, -22 cumulative target air yds, rush vs receiving separate; PHI aggregate RB 109.1 rush/20.4 rec yds allowed, 4.0 YPC defense, team volume partly drives high total. Bigsby W4 8 routes/33 DB, 14/55 carries, one target, early Barkley/late Bigsby injury; W14/15 reserve 7/6 routes, 0/1 targets; new RB1 vs Dillon RB2, passing-down/goal-line allocation unknown. McKee secondary pressured 18/37 158 yards, 10 sacks separate, HOU pressure 39.9%; Stroud recent middle share decline with PHI weakness, no forced numerical effect. PHI CB Woolen OUT, Jones/Ringo Q, Carter Q; official HOU Stingley/Lassiter/Blankenship FP/no designation supersede secondary outdated Q. Dell Q, Boutte W15 healthy scratch after injury (current active status unknown), Jordan PS no signing certified. No unsupported coverage boost, new rank formula, production changes or paid pull.
+
+**Run provenance:** original successful priced run 51603999211 pinned f3813580d498774258cc2c5b358b114432e19e9d, main and thu2 alt blobs unchanged on main. Later run 51609464167 successful NO LIVE PRICING (paid fetch, priced-board steps skipped); latest replay manifest bda4fbbf86877ba9a1a90da97ef339f52a38a963 incomplete, original pinned manifest 30519f96a8c41bc809a88b0023ada7ef9de5e930 complete. Do not mix newer football-only replay with morning price snapshot. V15 board remains 9:27 AM ET price capture. Actual kickoff 8:15 PM ET; weather unavailable/wrong kickoff in priced model input (V15). Full route type, named CB shadow, individual man/zone, run concept/box, high-value opportunity still not independently certified; optional provider step success insufficient, coverage artifacts queried not available at frozen commit. No predictive improvement claim.
+
+**Next:** complete market-specific projection reliability review using original priced main/alt rows and V16/V17 football evidence, distinguish mean from reliable market opportunity; check official inactive list/elevations (Dell, Boutte, Jordan, Carter, Jones/Ringo), genuine game-window forecast and pricing refresh. Append prospective revisions, never rewrite prior notes or invent priors. Retain V14 remaining 426 archive identities outstanding separately. Exact displaced V16 root archived [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V16_2026-12-24.md); V16 carries V15 archive.
+
+## PRIOR CHECKPOINT — 2026-12-23 — W16 HOLIDAY CURRENT-STATE RECONCILIATION (V14 RESEARCH ONLY; V30 AND FROZEN RULES BINDING)
+
+**V14 latest:** [Christmas Eve/Day current-state intake](docs/research/PRISM_WEEK16_HOLIDAY_CURRENT_STATE_V14_2026_12_23.md). Observation completion Dec 24 03:31 UTC/Dec 23 10:31 PM ET. User will have Claude run canonical model and props Dec 24. No production changes, new weights/thresholds, ranks, picks or paid pull. V10 and V11 repository inputs fetched exact against local copies, SHA256 assertions. All 147 archived identities (HOU 19, PHI 18, GB 17, CHI 19, BUF 16, DEN 16, LAR 22, SEA 20) match 202 current team official roster listings; 121 matched active, 24 IR, 2 IR return-window, 55 supplemental. 122 total active-roster entries, exactly one active supplemental A.J. Dillon (PHI), no ID invented. 426/573 remaining source entries in 12 games, full player dossiers NOT complete. No game-day actives certified. 96 official injury rows, dated club updates preferred; BUF only latest league-displayed practice (date/causes unverified), Friday final status pending except Adams out. Separate league display retained. 16 secondary kickoff-aligned weather segments for these four outdoor games, not NWS-certified or observed weather; refresh. HOU-PHI kickoff Thu 8:15 PM ET: 51–57F 11–12 mph wind, gust22–26, 98–99% rain; GB-CHI Fri 1 PM: 30–33F 13–14 wind gust27–29 dry; BUF-DEN Fri 4:30 PM: 41–53F 3–5 wind gust8–9 dry in displayed intervals (broader snow later possible); LAR-SEA Fri 8:15 PM: 43–44F 4–8 wind gust9–16 20% precip (broader daytime 80%). Actual time from V11, not archive midnight.
+
+**Named changes:** PHI Barkley/Milton/Byron Young IR, Shipley/Cooper/Woolen OUT, Bigsby role now changed and Dillon active roster absent archive; McKee official starter/Payton backup from V11, no automatic workload; Smith/Goedert FP/no designation, Stowers LP/no designation; HOU Ingram/Klein/To'oTo'o/Togiai OUT; Dell Q, Jawhar Jordan PS needs elevation. GB Kraft/Reed IR, Jacobs/Watson LP, Jacobs W15 22/82 on team39 rushes and 73 plays in 28–7 win. CHI Kmet/Carlson IR, Scott return window not activated; Loveland/Jonah Jackson LP→FP, Caleb raw QB2/depthQB1 and W15 played; Swift/Monangai raw role and recent share need context. BUF Palmer IR, Cook W15 20/115 incl 48-yard gain; Rousseau limited, no final status. DEN Nix raw QB2/depthQB1; Harvey W13–15 carries 4/2/6 and catches 5/7/6, receiving 49/66/39; five Wed DNP incl three DL illnesses, McGlinchey LP. LAR Nacua/Whittington IR, Adams LP return window but OUT; Corum raw RB2/depthRB1 vs Kyren RB1/depthRB2, W15 carries 27/6, yards149/34, distinct receiving; not guaranteed allocation. SEA Charbonnet W15 concussion exit/DNP Wed, Wilson took over with 49 rush yds (46 after half) and 3/37 receiving, contingent role not permanent. Full facts and sources in report, not all player gamebooks/route histories audited. Preserve current state/market-specific opportunity, team volume, individual allocation and conversion distinction; no new rules.
+
+**Artifacts:** six committed and fetched byte-exact: report above; scripts/research/prism_week16_holiday_intake_v14.py; data/research/ranking_audit/2026_wk16_holiday_current_state_source_v14.json, 2026_wk16_holiday_roster_role_v14.csv, 2026_wk16_holiday_injury_report_v14.csv, 2026_wk16_holiday_weather_v14.csv. Second local run outputs identical. Source facts manually transcribed, downstream script deterministic; not live parser. Exact prior V13 root archived [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V13_2026-12-23.md).
+
+**Next:** Receive Claude's canonical successful Dec 24 model/props run (run ID, branch, commit, manifest, complete raw and priced main/alt rows and capture time). Verify source status and complete named universe, reconcile model labels/availability against latest official evidence, first HOU-PHI then Christmas games and remainder. Check elevations/inactives/starting states and refresh real kickoff weather; complete player-specific V4 dossiers and V10 prospective observational chronology. No fabricated current role or numerical impact, no fixed list count, do not tune rankings to historical outcomes or reconstruct frozen model. Carry forward all V13/V12/V9 reliability research and limits. Remaining 426 archival identities unaudited for current roster/weather; no qualified new priced slate asserted. 
+
+## PRIOR CHECKPOINT — 2026-12-23 — W14 RANK-COHORT COMPARISON AND W13 MARKET-LOCAL OPPORTUNITY (V13 RESEARCH ONLY; V30 AND FROZEN RULES BINDING) (superseded active heading; preserved evidence)
+
+**V13 latest:** [Week 14 rank cohort reliability and Week 13 market-local comparison](docs/research/PRISM_WEEK14_RANK_COHORT_RELIABILITY_V13_2026_12_23.md). Followed V12 next action, preserving original player-first method and original decisions. Original W14 provisional queue 28 (6 PRIORITY,17 HOLD,5 REJECT; not final rank), and recovered W14 18 (16 SUN, two MNF HOLD, 14 distinct profiles, four repeat ladders; original pregame rank artifact unavailable), union 32 profiles across W12–14, 96 official gamebook/bye records. 54 prior played, five inactive, five bye; W14 32/32 distinct actuals match 28/28 and 18/18 grades. 47 prior records extracted from cached official games, 17 supplemental official facts/bye; additional W14 official table reads and V12 source reuse. Snap/starting-role coverage incomplete; no full-health claim. All three pre-existing source inputs fetched exact from main, hashes asserted; all three output CSVs deterministic on second local run. No W14 result features in W14 prior-only output, recovered rank metadata retrospective; no final rationale invented. W13 V8 58 fixed groups (17 selected/41 unused; five archived records not certified complete same-role games) analyzed separately by market.
+
+**Findings:** Provisional priority 5/6, HOLD 10/17, reject 3/5; exact W12–13 threshold prior observations 10/10, 24/28, 4/10 respectively. W14 recovered top7 7/7 (prior 11/12), later SUN 6/9 (prior 15/16), later MNF 1/2 HOLD (prior 3/4). Later SUN 3/5 new unique profiles after removing four repeat ladders. Equal two-played-record W14 receiving yards: provisional priority 3 profiles mean min targets 6.67, CV .090, 3/3 hit; HOLD 8 min 5.88, CV .277, 5/8 hit. Recovered top four vs later six CV .146/.224, 4/4 vs 5/6, four overlap ladders (not independent). W15 V12 already showed historically regular top group yet worse realized result. Neither stable opportunity nor past clearance alone explains correct order. W13 market-local: selected rush groups 4/4 below individual prior carry floor, despite mean CV .194 vs lone unused .549; selected receiving group 1/10 vs unused 6/32, selected QB 0/3 vs unused 2/6. Different market/line samples, not predictive proof. 
+**Named distinctions:** Henry W12→14 snaps 56→58%, carry share 58.8→65.2%, team rushes 34→23, 20→15 carries, YPC 4.15→1.73, 83→26; W13 bye. Risk explicitly noted original priority, recovered final rank 18. Pollard W12/13/14 20/37/18 carries, team 29/44/24, 75/105/62 yards, W14 75% share and conversion improved from W13; prior HOLD script warning. Monangai 8/12/21 carries on team24/27/31, possible Swift absence already flagged REJECT main UNDER. Kyren 12/4/6 carries, W14 35 yards from higher conversion, no restored role. Stafford/McCord rejected wins from volume and efficiency improvement. Smith 14/8/4 targets, W14 zero yards, QB split; Kittle 8/5/4 targets, W12 Purdy inactive; Caleb 44/34/25 attempts with improved YPA, missed; Likely 2/11/12 targets, then W15 five. Fannin same 45 yards wins 40.5 but loses 49.5. Mechanisms descriptive, not known outcome pregame. No new gates, weights, ranks, picks, or production edits.
+
+**Artifacts:** six committed/read back exact (report above, scripts/research/prism_week14_rank_cohort_v13.py, data/research/ranking_audit/2026_wk12_wk14_opportunity_facts_v13.csv, 2026_wk14_prior_opportunity_v13.csv, 2026_wk14_observed_opportunity_v13.csv, 2026_wk13_market_group_description_v13.csv). V12 exact prior root archived [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V12_2026-12-22.md). Source facts manual/cached extraction, not reproduced by downstream analytical script.
+
+**Next:** Week 16 time-sensitive current evidence intake, beginning next earliest games GB-CHI, BUF-DEN, LAR-SEA, and refresh first game as official updates become available. V11 still only 37/573 source-form entries verified; remaining 536 not audited, no qualified full priced slate lock. Reconcile latest qualified main and alternate prices, official roles/injury/availability, verified actual-kickoff weather, then original dossier using V10 prospective observational protocol before kickoff. Separately compare original W14 promotion/replacement rationale only where contemporaneous evidence exists; never fabricate missing pregame approval or tune threshold from outcomes. Preserve scope, V30/frozen rules, no production modification or new paid pull.
+
+## PRIOR CHECKPOINT — 2026-12-22 — W15 RANK-COHORT OPPORTUNITY RELIABILITY (V12 RESEARCH ONLY; V30 AND FROZEN RULES BINDING) (superseded active heading; preserved evidence)
+
+**V12 latest:** [Week 15 ranked opportunity reliability audit](docs/research/PRISM_WEEK15_RANKED_OPPORTUNITY_RELIABILITY_V12_2026_12_22.md). User explicitly asked to keep research directed toward original prioritization problem, not rebuild model; V11 W16 intake remains parallel and unfinished. Fixed all 24 recovered W15 Sunday lines (top 7 and lower 17), 96 profile-week records W12–15; 65 actual prior appearances, 7 bye/DNP; prior calendar W12–14 for every row, only 2–3 played records, no healthy-full assumption. W12/13 V5 official historical facts reused, W14 22 verified positive opportunities + 2 byes from 11 gamebooks, W15 24/24 official results re-read/matched, 11 gamebooks. V2 and V5 input blobs fetched byte-exact locally; input SHA256 assertions. W12–14 output sequence matches 23/23 morning sequences' latest observed records within scope; Freiermuth no morning record, Bernard different exact rung (raw outputs match only). Final order recovery/unverified original pregame message caveat remains. All outcomes isolated in postgame table, prior-only file has ranks/threshold metadata and strictly prior stats, no outcome features. No complete original pregame replay claimed.
+
+**Key counterfinding:** Top seven 20/20 prior exact-threshold observations, remainder 38/45; W15 3/7 vs 15/17. Prior volume CV top .204 vs lower .332 (16 single-market profiles, mixed samples/directions; Sanders relief distorts). Matched **receiving yards, three earlier played records each**: top five mean target CV .239 vs lower seven .362, mean individual min targets 5.40 vs 3.43, W15 2/5 vs 6/7; top volume floor break 2/5 vs 1/7, conversion floor break 2/4 evaluable vs 0/7 (Vele zero denominator). Thus simply preferring stable historical volume would not explain/fix this day; no new weight/gate or inference of durable advantage. Actual breakdowns are POSTGAME labels.
+
+**Named failure mechanisms:** Vele #2 prior targets 8/5/4, yards 27/30/31; share 21.1/22.7/12.1%, conversion 3.38/6/7.75, official snaps 90/93/86. W15 zero target despite 34 team targets (33 W14), played official PBP tackle, secondary sources report 91% snaps and 34+ routes (primary W15 snap table unavailable); source-specific QB/formation allocation reliability question, not known zero risk magnitude. Richardson #3 prior 25/31 att 198/210 (two current starts), W15 32/145, 4.53 YPA vs 7.92/6.77; decomposition +23.63 volume, -82.63 efficiency relative 204, small sample known. London #5 targets 10/11/12, 108/88/126 yards; 1 W15 target and confirmed Q2 concussion exit, not proven foreseeable or pregame misranking. Likely #6 targets 2/11/12, yards 30/57/66, W15 5/20; team recorded targets W14 30→W15 18, pooled-prior decomposition -15.37 team/-1.55 allocation/-14.08 conversion; individual volume varied pregame. Tucker #8 two played observations 2/7 targets, 24/87 yards, W15 2/10 and 9.1% share vs 14.3/16.3; team/individual and conversion separate. Collins #22 targets 8/7/9, 102/15/83 yards, W15 7/37; YPT 5.29 within broad prior range, original thin cushion/inefficiency known. Lower wins are not automatically superior evidence: Otton 2 targets/32 yards, McMillan 6/171 conversion outlier, Cousins 44 attempts compensated lower YPA; Sanders 1-attempt W12 relief must be distinguished from two starts; Dalton W13 near-full relief and W14 start distinct. Warren carries/targets separate; Ekeler played five carries/zero targets. None of these is a new selection rule.
+
+**Artifacts:** six committed and fetched exact: report above, scripts/research/prism_ranked_opportunity_v12.py, data/research/ranking_audit/2026_wk14_wk15_official_ranked_cohort_facts_v12.csv (48), 2026_wk15_ranked_cohort_chronology_v12.csv (96), 2026_wk15_ranked_cohort_prior_opportunity_v12.csv (24), 2026_wk15_ranked_cohort_observed_opportunity_v12.csv (24). Local repeat run three outputs byte-identical. Manual official source facts, not automated primary source parser. V11 root archived exactly [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V11_2026-12-22.md).
+
+**Next:** Compare original W14 provisional 28 PRIORITY/HOLD/REJECT (not falsely authenticated final order), W14 recovered 18 rows with existing limitations, and original W13 fixed 58 eligible profiles/17 selected/41 unused (not historical ranks) on predefined comparable dimensions: role-specific sample, team market opportunity, individual allocation, conversion sensitivity and evidence completeness. Do not optimize thresholds from observed outcomes; retain original V4/V10 structure, no production changes or new weights/ranks. Keep W16 official lineup/availability, priced scope, precise weather and dossier preparation separate and continue before kickoff using V11; only first game 37/573 verified there. Focus on prospective validation, not hindsight explanations as if known pregame.
+
+## PRIOR CHECKPOINT — V11 (superseded active heading; preserved evidence)
+
+**V11 latest:** [Current-state reconciliation and named first-game player audit](docs/research/PRISM_WEEK16_CURRENT_STATE_RECONCILIATION_V11_2026_12_22.md). User explicitly wants more thorough research, not reinventing process. Source observation cutoff Dec 22 8:06:22 PM ET (Dec 23 01:06:22 UTC). Official final schedule and independent schedule provider corroborate 16/16 matchups/times; all V10 archive map and weather timestamps midnight UTC are 1,080–1,520 minutes earlier than actual kickoff (HOU–PHI Thu Dec 24 8:15 PM ET = Dec 25 01:15 UTC, 1,515 min delta). No archived game-window weather certified; refresh precise stadium/roof/forecast. Provider IDs not sportsbook IDs. Raw fields preserved.
+
+**First-game source ledger:** 37/37 archived names normalized exact team/name against 51 HOU/PHI QB/RB/WR/TE roster entries, 31 active-roster names and six IR matches; 14 supplemental (two IR, 12 PS including one injured), zero missing roster-active names, NOT game-day actives. Jawhar Jordan absent from form but had 12/5 rushes W14/W15, PS status; Erik Ezukanma prior W15 participation and PS status, both require current elevation check. No invented missing IDs. Official injury report 39 rows (19 HOU,20 PHI), Monday and Tuesday actual/estimated participation, no final designations. PHI Barkley/Shipley/Milton/Cooper DNP/DNP, Goedert/Smith LP→FP, Stowers LP/LP; Dickerson DNP→LP, Kendall LP/LP, defensive rows recorded. HOU Ingram DNP/DNP, Klein LP→DNP, Dell LP/LP, Hutchinson LP→FP. Coach confirmed Tanner McKee starts and Cole Payton backup; Milton ankle unresolved. Raw role McKee QB3/depthQB2 & Milton QB1/QB1 and team unofficial chart stale. Source-specific roles distinguished; Houston prior W15 starters not current confirmation.
+
+**Named mechanism findings:** HOU W14→15 plays 79 (5 OT)→59, rush attempts 27→12/rush mix 34.2→20.3%; led 13–6 at W14 half, trailed 3–13 W15 half. Marks 13→4 carries, 40→7 yards, carry share 48.1→33.3%, YPC 3.08→1.75, five targets each, no verified snap history; Jordan 12→5 carries 29→7, his share 44.4→41.7%; do not infer all change is game script or individual demotion. Collins, Dell, Schultz, Harrison, Hutchinson W14/15 targets/catches/yards documented. PHI Barkley 20/62 snaps, Q2 injury exit, 11/37 rushing; **raw W13–15 HEALTHY_FULL all three and APPLIED conflicts with W15 official exit**; no production edits. Bigsby and Shipley workload post-exit not assumed W16; Goedert prior inactive and Tuesday FP changes Stowers context without guaranteed role. Smith 4/99 incl 73-yard catch; McKee W6–8 starts 114 attempts/638 yards (38 attempts/212.67 yds per start), W14–15 relief 14/66, all five mean 140.8 yards is misleading starter analogue; three starts all losses.
+
+**Artifacts:** six committed and fetched exact: report above, scripts/research/prism_week16_current_state_v11.py, data/research/ranking_audit/2026_wk16_current_state_source_extract_v11.json, 2026_wk16_kickoff_reconciliation_v11.csv (16), 2026_wk16_hou_phi_roster_role_v11.csv (51), 2026_wk16_hou_phi_injury_report_v11.csv (39). Local repeat run three outputs byte-identical; named history manual source audit, not automated replay or predictive proof. V10 exact root archive [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V10_2026-12-22.md).
+
+**Next:** continue earliest kickoffs (GB-CHI, BUF-DEN, LAR-SEA); remaining 536 source-form entries across 15 games not yet named current-state verified. Confirm newest existing qualified W16 model/priced main+alt snapshot (last tested V10 run incomplete; V11 did not test newer runs), official final designations/elevations/inactives, verified actual-kickoff weather and matchup environment, then existing V4 player-level dossiers and V10 scenario records BEFORE kickoff with source-qualified cutoff, no blank-valued invented ranges. Append revisions, keep complete candidate universe, original decisions and frozen rules; no production edits, new weights, recommendations or new paid pull. No actual pregame dossier lock or validated prediction yet.
+
+## PRIOR CHECKPOINT — V10 (superseded active heading; preserved evidence)
+
+**V10 latest:** [Week 16 prospective protocol and source intake](docs/research/PRISM_WEEK16_PROSPECTIVE_OBSERVATIONAL_PROTOCOL_V10_2026_12_22.md). Research addendum to existing V4 dossier, not a new process or rank algorithm. Freeze original full named player/market candidate universe, preserve source-qualified pregame version and evidence cutoff, separately record total team plays / market mix / individual allocation / conversion / participation, BASE and plausible ALTERNATE scenarios only with strictly-prior evidence, missing numeric ranges remain blank. Official verified kickoff and exact identity/event joins required; source time <= cutoff < kickoff; append revisions not silent overwrites. Postgame separate observed market-specific components, script/participation labels and supported/conditional/postgame-only/unresolved foreseeability. Prespecified coverage denominators, base range coverage/width and named base error, alternate separately, preserve selected/unused only where original dispositions recoverable; no outcome-tuned weights or claiming scenarios predicted from hindsight. One slate not validation.
+
+**Actual W16 source audit:** main replay manifest blob 40e722d43c9a0524f66bae88a9e5734b24a3a283, run 51207874146, source commit 9d67d3b14b7f83224e4839bf8add3bd20d50127d, complete=false; six raw files fetched/decompressed/manifest SHA256 verified. Job 158166849240 Full slate failure; PlayerForm, TeamForm, weather/injury and QB context steps successful, official injury certification and live pricing skipped, strict audits failed. Required metrics_ready and rule simulation inputs absent; named main board path 404 (not global absence proof). Form 573 unique identities, 32 teams, 16 reciprocal games, all exact team/opponent matches; 340 differing role/depth labels (not 340 proven errors), 233 matching, 62 zero current games, RB recency 70 APPLIED /34 WITHHELD_ANOMALY /20 FEWER_THAN_3_GAMES; temporary Sturdivant identity .50, Irvin Charles .95. Injury header only, source status no_official_report generated 2026-12-23 00:26:17 UTC, NOT cleared/healthy; all 573 availability unverified, 16 weather forecasts marked OK but freshness/kickoff unverified. All 16 map/forecast kickoff UTC values midnight, require independent official precise kickoff before lock. QB context latest historical week 15 on all 32 teams, provenance not proof accuracy. Source intake, not 573 offered/active or validated players, no fresh main/alt reconciliation, no live observations. Gordon RB2 vs RB1, recency WITHHELD_ANOMALY; named dossier examples in report.
+
+**Artifacts:** 7 committed and fetched back exact: report above; scripts/research/prism_week16_observational_v10.py; data/research/ranking_audit/2026_wk16_player_universe_intake_v10.csv (573), 2026_wk16_game_intake_v10.csv (16), 2026_wk16_source_coverage_v10.csv (6 verified/2 missing), 2026_wk16_scenario_pregame_template_v10.csv and 2026_wk16_scenario_postgame_template_v10.csv (empty schemas, not final records). Local repeat run all five generated CSVs byte-identical. 15 synthetic structural assertions passed; empty pregame template rejected as freeze; source facts/coverage still need human verification. --validate-freeze prints row count and SHA256 only. V9 canonical root archived byte-identically [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V9_2026-12-22.md).
+
+**Next:** verify official event/kickoff and current availability, get qualified W16 fresh run/lines from existing pipeline, reconcile scope/source timestamps/role labels, complete original V4 dossier plus V10 scenarios before kickoff (no pregame outcomes), persist original board and full candidate universe separately. After each game reconcile game process, role and prediction evidence prospectively. No production model adjustments, no additional odds pull initiated, no final game-time or price assertions, no live player ranking produced in V10. Keep original football-first evaluation and frozen rules intact.
+
+## PRIOR CHECKPOINT — V9 (superseded active heading; preserved evidence)
+
+**V9 latest:** [Game process and confidence audit](docs/research/PRISM_GAME_PROCESS_AND_CONFIDENCE_AUDIT_V9_2026_12_22.md). Operator emphasized outcome dips can stem from team game process, not player share or snaps. Fixed all five V8 rush groups, official W12/W13 team offensive plays and rush attempts + halftime score margin joined to audited V8 facts. Four-factor exact descriptive decomposition: team plays × official rush fraction × player carry share × YPC; not called-run rate, not causal. Atlanta 62→62 plays, rush fraction 61.3→32.3%, Bijan 27→15 carries, share 71.1→75%, snaps 82→86, YPC 5.59→1.20, 151→18 yards. Decomposition 0.0 total play / -44.4 rush mix / +4.1 share / -92.8 conversion = -133. Targets 2→11, receiving 32→74. W12 trailed 14–0 early yet retained run, tied in Q3; W13 trailed 7–2 early, 14–2 late Q3, Penix injured opening series; run suppression and mix shift. Official PBP W12 quarter carries/yards 9/36,7/37,7/75,4/3; W13 5/9,4/7,5/6,1/-4, reconciled to official totals. Not an exclusive causal attribution to deficit. Cook team plays 66→57, rush fraction 65.2→45.6%, carry share 74.4→57.7%, snaps 62→66; Hubbard plays 58→54, rush fraction 46.6→24.1%, share 92.6→84.6%; Gordon plays 66→47, rush fraction actually rose 31.8→38.3%, share 76.2→38.9%, snaps 84→34 (reported injury). Sampson unused counterexample snaps down/yardage up with more team rush mix. Other four are box/halftime analyses only, not play-specific script proofs.
+
+**V9 rank continuity:** exact fixed V8/V4 12 player/team/market overlap, 19 ranked-line rows: W14 recovered 9/9, W15 7/10 with London/Likely/Collins losses; repeat ladders correlated; W13 original selection status, not fabricated rank. W14 pregame order not independently authenticated; W15 audit limitations unchanged. Extra Jakobi Meyers overlap with recovered W14 board excluded from fixed V4 cohort only. V9 CSVs: data/research/ranking_audit/2026_wk12_wk13_rush_game_process_v9.csv, 2026_wk12_wk13_bijan_quarter_audit_v9.csv, 2026_wk13_wk15_overlap_rank_link_v9.csv. Repro script scripts/research/prism_game_process_v9.py, local V5 extracts + V8/V4 files and recovered ranks required; manual PBP counts, not full PDF parser. Five artifacts fetched back and content verified.
+
+**Next:** prepare/freeze Week 16 observational addendum to existing dossier BEFORE kickoff: team plays range, situational market mix, player conditional allocation, conversion/matchup, availability, alternative script evidence and timestamp, uncertainty/missingness; postgame separate observed game process and role. Keep complete candidate pools and original ranking evidence frozen, separate verified pregame facts from retrospective annotations. No weights, rule changes, production code changes, or hindsight rank revision. This is a hypothesis and descriptive historical audit, not demonstrated predictive improvement. V8 root archived byte-identically [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V8_2026-12-22.md).
+
+## PRIOR CHECKPOINT — V8 (superseded active heading; preserved evidence)
+
+**V8 latest:** [Individual opportunity reliability report](docs/research/PRISM_INDIVIDUAL_OPPORTUNITY_RELIABILITY_V8_2026_12_22.md). Fixed all 58 W13 eligible player/team/market profiles (55 individuals, 17 final-card included groups/41 unused; 25 chosen exact lines, not rank), exact 197/197 join to prior player-stat candidate rows from working branch SHA 90bd2fefcff155bdcff516a6910df197746c9ab1, 196 dedup. Five ordered values and corresponding targets/carries/pass attempts each, 290 archive records, intermediate weeks not individually given, not certified complete participation sequence; code filters week<13, source commit timestamps unverified. 116 profile-week W12/W13 official actual+opportunity facts, 114 snaps (two W12 McCaffrey market rows missing one snap source), 16 W12 + 12 W13 Sunday gamebooks; reused verified V5 extracts and four newly read official books. W13 58/58 outcomes match V7/main grade, W12 57/58 grade exact, Kolar official-only zero rec yards on one target. Last archived record 57 W12 endpoints all exactly match official actual and volume; Darnell Washington history ends W11 despite W12 37 snaps/77%, zero targets/yards. Known omitted played zero: append zero/drop oldest archived record illustrative raw 13.5-yard floor 3/5→2/5; not complete rebuilt history or automatic exclusion (W13 had 54 yards). Archive rule/context own_last5 differs from raw stats-row series. 232 form profile-week rows W10–13, exact coverage 2/44/35/54, four V4 SHA256 verified; raw/depth role conflicts and cumulative vs game share separate.
+
+**V8 mechanisms:** selected-group mean five-record opportunity CV .285 vs unused .416, mixed markets descriptive. W13 volume below previous observed five-record floor 5/17 vs 9/41, output below min 5/17 vs 4/41; four selected rushing groups all below carry floor: Cook 24.8 mean/18 min→15, Bijan 20.2/16→15, Hubbard 23.4/16→11, Gordon 16.4/11→7 (reported in-game injury). W12→13 team rush total Cook 43→26/Bijan 38→20/Hubbard 27→13/Gordon 21→18; Bijan individual rush share actually increased (71→75%) and YPC fell 5.59→1.20. Hubbard receiving 22→41 yards despite rushing collapse. Williams 9→2 targets, 68→28 yards (2 equals historical low), Collins 8→7/102→15 at equal team 38 targets, LaPorta 5→7/44→23, McBride 4 targets below five-record min 5 but 64 yards, Bryant 7→8/42→115 as team targets fell 40→27, Meyers 8→15/60→83 unused, Coker 7→5/162→10 despite greater snaps. 55/58 valid symmetric three-factor decomposition (team opp × individual share × conversion), zero denominator withheld Washington, Higgins, Engram. 57 paired sanity profiles common 4-record horizon W12 vs W13, W13-selected groups 0/17 vs 6/17 volume below observed 4-record minimum (rush 0/4 vs 4/4), unused 5/40 vs 9/40; W13 retrospective group assignment, correlated mixed-market descriptive only, no new thresholds/weights. Eight V8 CSVs in data/research/ranking_audit, verified source join, facts, 58 profile summary, 290 prior records, 196 exact line join, 58 decompositions, 114 paired sanity rows, 232 form rows. `scripts/research/prism_week13_opportunity_v8.py` downstream local re-run six generated outputs byte-identical; no upstream PDF reproduction. Nine artifact Git SHAs verified. Next V9 compare 12 overlapping V8/V4 named player/market keys vs original W14/W15 recovered assessments while preserving both full cohorts, strictly-prior context, no hindsight ranking; prepare frozen prospective Week 16 observational validation. No production changes. Exact V7 root archived [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V7_2026-12-22.md).
+
+**V7 prior:** [Independent historical selection pool audit](docs/research/PRISM_HISTORICAL_SELECTION_POOL_AUDIT_V7_2026_12_22.md). Operator relayed Claude issue #535 index 7972618569–7972667494: 18 files and no saved W12 Sun/W13 Thu pre-ticket pool. Issue pagination failed; directly fetched 18 pre-ticket/card and 8 grade blobs from working branch, recomputed Git SHA-1 hashes all 26 exact. Claude reports pregame commit lineage; per-file commit dates not independently established. W12 Wed 309 rungs (10 blank-gate 6/10), Thu 247 (3 blank-gate 1/3), not comparable with W13 checklist. W12 Sun card-only, W13 Thu card-only; no fabricated historic ranking or manually approved unused list. W13 Sun candidate 3,469 (492 PASS/2,959 FAIL/18 MISSING), checklist 3,841 (197 eligible); 393 audit, 47 role changes; 29 final card rows. 96 original supplied card rows exact graded-record match both ways. 126/130 graded rows including superseded W13 v1 independently regraded from market-board actuals exactly; four unplayed Friday rows blank event/team left UNKNOWN. W13 checklist unique event map via exact player/team/market; 3,786 rows exact quote/actual and 55 unknown, none eligible. All 197 eligible match exact archived FanDuel quote and actual. One duplicated eligible main/alt Jonah Coleman 2.5 receptions -130 loss; 196 dedup, 135–61 (68.9%). Selected eligible 25 unique all tiers 14–11 (56.0%, avg price-implied break-even 64.8%, hypothetical per-line -3.66%); eligible unused 171 121–50 (70.8%, 61.3% break-even, +18.46%). Same selected player-market unused 56 38–18 and hypothetical -3.57%; other 115 83–32 +29.18% (different price/market mix, no causal claim). Equal player-market group mean hypothetical return selected -9.2% vs unused +15.2%; correlated games remain. W13 final non-lottery 10/19 (52.6% vs 72.8% break-even), 18 eligible (9/18), one checklist RED override Mack Hollins 20+ (won), source contradiction needs version reconciliation. Eligible selected rush 0/6 (four groups), receiving 12/16, passing 2/3. W12 Sun non-lottery 15/19 (78.9 vs 78.8% break-even, -0.034u hypothetical); all five tickets lost, four non-lottery misses: Brown rush + receptions, Hall catches, McCarthy rush. W13 Thursday 6/11, no unused cohort. W13 named failures Cook/Bijan conditional script and projection/main gaps, Williams low-target risk despite historical hit rate, Collins/LaPorta conversion, Gordon postgame reported injury. W12 Brown/Hall role fragility. Detailed football evidence in report; no prospective policy or changes. Four V7 CSVs in data/research/ranking_audit: 2026_wk12_wk13_source_manifest_v7.csv, 2026_wk13_sunday_full_checklist_grade_v7.csv, 2026_wk12_wed_thu_screen_grade_v7.csv, 2026_wk12_wk13_card_leg_reconciliation_v7.csv. Next: expand individual player opportunity chronology using original selected vs unused eligible groups while keeping strictly prior evidence and original rankings separate. Preserve V5 fixed cohort, frozen rules; no reordering based on results. Exact V6 root archived [here](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V6_2026-12-22.md).
+
+**V6 prior / operator clarification:** [Historical selection archive recovery](docs/research/PRISM_HISTORICAL_SELECTION_ARCHIVE_RECOVERY_V6_2026_12_22.md). W12/13 players and lines were identified but not necessarily ranked; Claude built the tickets. Audit the actual independently identified player/exact-line pool vs card selection vs assembly, not nonexistent historic rankings. Recovered working-branch W12 Wednesday/Thursday gated rung records, W12 Sunday v1–v3 and W13 Sunday v1/v2 cards, graded leg/ticket archives and both postgame reports. W13 Sunday candidate scratch CSV and full-board checklist with 3,841 line rows recovered; reported 165 eligible alt overs +32 eligible main overs. These are mechanical checks, not proof of actual manual approval or pregame immutable provenance until confirmed. V7 operator relay confirms W12 Sunday and W13 Thursday candidate pools were not saved; do not reconstruct them from outcomes. W13 Sunday mechanical full-screen/checklist recovered; separate manual approval not established. Archived report says W12 Sunday non-lottery 15/19 legs hit; concentration of misses affected all five cards. W13 archived report says non-lottery final Sunday card legs 53% vs implied 73%, eligible pool 69.1% of 165 alternate overs and 65.6% of 32 main overs. Reported, not independently regraded. V5 cohort remains descriptive, not original W12/13 selections. Prior exact V5 root archived at [V5 handoff](docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V5_2026-12-22.md). No rerank, new production weights/gates or rule changes.
+
+**Active workstream:** preserve natural individual-player football/evidence process and frozen Week 13–16 rules, no preset list size, separate ATD/tickets; investigate confidence ordering and reliability, not model reconstruction. User wants research continuity through next slate. Read [continuity](docs/research/PRISM_RANKING_AUDIT_CONTINUITY_2026_12_22.md), [V1 W14/W15 results](docs/research/PRISM_RANKING_AUDIT_W14_W15_RESULTS_V1_2026_12_22.md), [V2 evidence integrity](docs/research/PRISM_RANKING_AUDIT_W15_EVIDENCE_INTEGRITY_V2_2026_12_22.md), [V3 historical expansion](docs/research/PRISM_RANKING_AUDIT_HISTORICAL_EXPANSION_V3_2026_12_22.md), and **[V4 named-player opportunity](docs/research/PRISM_PLAYER_OPPORTUNITY_RELIABILITY_V4_2026_12_22.md)**. No reranks, new gates, weights, production changes or ticket construction from outcome-known research.
+
+**V5 latest:** [Week 12/13 named-player expansion report](docs/research/PRISM_PLAYER_OPPORTUNITY_W12_W13_EXPANSION_V5_2026_12_22.md). Fixed same 31 player/team/market keys, all 62 W12/13 records resolved: 54 played with official offensive snaps and percentages (30 W12,24 W13), seven W13 byes (BAL/IND/LV/NYJ), one W12 DNP-active Dalton. Found missing grade files on `claude/nice-cori-4qkwqs`, W12 `data/market_track_record/graded/w12_2026_mainline_board_graded_v1.csv` SHA 2b2d92e4e9e7678418312f3f3c85254dfed9f274 (1,172 rows), W13 equivalent SHA ada0224a21cfe4c3a870f9291106fbe05f2239de (909 rows), verified full downloaded Git blobs. 102 exact source rows/51 unique grade facts reconciled perfectly to 25 official NFL gamebooks, dedup books; three official-only actuals: W12 Sanders 0 pass yards on one relief snap/attempt, W13 Dalton 253 yards on 40 attempts /95% snaps in relief of Penix, W13 Pickens 23 rec yards on five targets/73% snaps. Not priced selections; V6 operator clarification: W12/13 original rankings may not exist; original human-identified exact lines are the object of archive recovery. 47 of 62 records same exact form key; separate grade capture with no run field, no same-run assertion. No invented outcomes.
+
+**V5 mechanism:** 23 paired played games; 17 receiving-market pairs; ten had snap share within 5pp, five of those changed at least three targets (descriptive bins, NOT a policy). Likely 79% snaps both weeks, 2→11 targets/30→57 yards; Otton snap pct 83→91, targets8→4 (team45→25), yards60→58. Nico Collins team targets38→38; own8→7 and 102→15 yards; Bernard two targets/one catch both weeks, 58→7 yards. Bryant 7→8 targets,42→115 yards (team40→27; share17.5→29.6%). Pollard20→37 carries,75→105 yards despite Y/C decline. Cousins attempts29→42,186→382 yards; Young attempts29→38,304→255. Four-week repeated profiles (opp/yards): Bryant7/42,8/115,6/79,9/84; Otton8/60,4/58,9/65,2/32; Likely2/30,11/57,12/66,5/20; London10/108,11/88,12/126,1/0 concussion exit; Richardson25/198,bye,31/210,32/145. Three-factor descriptive arithmetic (team volume × player share × conversion) for 20 pairs, no causal/forecast claim; three withheld (Sanders, London, Jameson Williams), eight not two played games. Source context unresolved where cause not verified; no HEALTHY_FULL inference.
+
+**V5 source-state:** W12 Richardson raw QB3 vs depth QB1 and official 100% starter; Sanders raw QB1/depth QB2, actually relief (1% snap), W13 confirmed starter (Browns coach Nov30 after Watson injury) but Dec1 unofficial chart still Watson first. Dalton QB2 both W12/W13, DNP then nearly full-game relief after Penix shoulder injury; Penix's pregame back designation separate from actual shoulder injury. Saints Shough→Rattler known Dec2, Fannin QB change Watson→Sanders; in-game Daniels→Mariota W13; Vele/Tyson and Diggs/Ekeler contexts preserved. Source timestamps kept separate. `data/research/ranking_audit/2026_wk12_wk13_official_player_facts_v5.csv`, `2026_wk12_wk13_cohort_archive_grade_rows_v5.csv`, `2026_wk12_wk13_player_evidence_join_v5.csv`, `2026_wk12_wk13_named_player_comparison_v5.csv`; `scripts/research/prism_week12_week13_cohort_v5.py` reproduces join and pair from committed numerical inputs/V4 chronology; tested locally, no full canonical clone execution. All six V5 artifacts reread after commit. V4 unchanged; V5 is its extension.
+
+**V4 prior:** fixed cohort 31 distinct player/team/market keys (W14 recovered Sunday 16 rows/12 distinct + W15 final refreshed Sunday 24/24; five overlaps). 186 chronology rows W10–15, not independent outcomes. Six raw decompressed `player_form_consensus.csv.gz` source hashes match manifests. W10/W15 latest replay Monday only 36 rows/two teams, W11 421/24, W12 374/22, W13 430/26, W14 495/28. Exact cohort form matches 2/24/23/24/28/0 (W15 Sunday not covered). W10 23 actuals plus one not played, W11 24 actuals with snaps (22 same-run forms), W12/13 actuals not joined, W14 12/W15 24 original recovered actuals. W10/W11 duplicates across books/sides collapse by exact event/player/team/market. Missing is not zero; actuals separate. W14 final ordering original pregame artifact still not recovered.
+
+**Paired official player facts:** W14→15 Cade Otton targets 9→2, yards 65→32, team targets 43→30, share 20.9→6.7%; Anthony Richardson attempts 31→32, yards 210→145, Y/A 6.77→4.53; Drake London 12→1 targets and 126→0 yards, documented in-game concussion (no normal-role decomposition); Pat Bryant 6→9 targets, 79→84 yards, team 33→39, share 18.2→23.1%; Isaiah Likely 12→5 targets, 66→20 yards, team 30→18, share 40→27.8%. Descriptive two-factor decomposition only, NOT causal or predictive. W11 Otton 8 yds/97% snaps, Likely 35/76%, Bryant 32/55%; stable roster labels do not establish stable per-game opportunities. Raw archive role and depth_role conflict e.g. Richardson W12/W14 QB3/QB1, Nix W14 QB2/QB1; Vele WR3/WR2 with season cumulative share ~16.5→17.3% yet zero W15 targets, Bryant raw WR3/depth WR2 with cumulative 10.7→14.0% vs W15 dossier WR1/22% last3, NOT comparable metrics. Never silently use raw role as confirmed starter or compare unlike shares.
+
+**Prior V1/V2:** recovered W14 Sunday 13–3 top7 7–0 and W15 Sunday 18–6 top7 3–4 remaining 15–2; concordance 87.18% vs 23.15%. W14 full 18 incl two Monday HOLDs 14–4, not ticket profit. W15 original exact-rung FLOOR top7 subset 3–3 vs rest 8–2 despite season/recent histories 89.17%/96.67% vs 87.27%/86%; receiving yards 2–3 vs 6–2. 24/24 source identity/actuals, 18/24 final recorded mean agrees archived main capture; exact-rung morning probs available three overall, zero top7. Cousins 114% attempt-share dossier invalid; no clipping. No outcome-aware reordering.
+
+**Prior V3:** 12 canonical main boards W1/2 W6–15; W3–5 lost per AGENTS retention. W9–15 39 alt capture paths/24 unique blobs; W8–15 replay manifests NOT full-slate coverage proof. W13 Sunday alt part3 3,118 FD/12 games; V6 recovered mechanical candidate/checklist and card files (manual approval lineage still to establish). W14 original morning 28-row provisional review all exact archive quotes and grades matched (18–10 all/17–9 Sunday). Later 16 Sunday recovered rows 13–3: new-to-review 4–0 (3 unique player-market), changed rung 4–1, same line/price 5–2. Top7 included three absent from 28-row review, two formerly HOLD, two PRIORITY. Deeper review changed identification/threshold as well as order, not causation. W9 retrospective 76-row survivor cohort historical 81.74% vs 88.16% realized, NOT independent; W10 53 original clearance pass rows (22 groups,21 players), equal group 82.57% history vs 72.42% realized, filtered history 81.65%. Different procedures; historical rates are not calibrated forecasts.
+
+**Artifacts (main):** V4 chronology `data/research/ranking_audit/2026_wk10_wk15_named_player_state_chronology_v4.csv`, paired `2026_wk14_wk15_paired_opportunity_v4.csv`, header-only `2026_wk16_observational_pregame_template_v4.csv` and `2026_wk16_observational_postgame_template_v4.csv` under same dir, reproducible `scripts/research/prism_player_opportunity_v4.py`. Tested locally on exact verified full form bytes, selected original grade fields and V1/V2 row inputs; canonical full-clone execution not performed. V3 archive inventory, W14 provisional, W9/W10 clearance remain linked in V3. All V4 artifacts reread and verified identical after commit.
+
+**Next:** W12/13 fixed-cohort actuals and participation now resolved in V5; recover original W14 final pregame ranked artifact if available (no reconstructed historical ranking). Broader cohorts only after defining scope without hindsight selection; continue explicit anomaly context research without claims that unresolved observations are trend evidence. Week16 records are optional observational storage ONLY—not a fixed analytical checklist, ranking rule or production gate—and preserve original contemporaneous rationale and source/time separately from later outcomes. Retain versioned notes for inactives/weather/role/context corrections; postgame attach sourced exposure/actuals/shocks without modifying pregame records. No freeze changes or new weighting. Any later modification requires approval, preregistration and held-out assessment. On substantive milestones archive exact prior root and replace this TOP in place (one active TOP).
+
+**Prior handoffs:** V4 exact archive `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V4_2026-12-22.md`, V3 exact archive `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V3_2026-12-22.md`, V2 `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V2_2026-12-22.md`, V1 `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_RANKING_V1_RESULTS_2026-12-22.md`, earlier ranking start and pre-W15 archives per V3. Below Week15 notes are historical; V30 and deeper established research remain active as qualified.
+
+**Repo:** dkaps6/imtiredofthis. **Branch:** `claude/nice-cori-4qkwqs`.
+
+**Latest operational slate checkpoint (2026-12-20, Week 15 Sunday, PRE-INACTIVES REV2):** `docs/research/PRISM_WK15_SUNDAY_PRE_INACTIVES_REV2_CONTEXT_2026_12_20.md` and `docs/research/PRISM_WK15_SUNDAY_PRE_INACTIVES_RANKED_BOARD_REV2_2026_12_20.csv` (23 provisional ranked, 17 early/4 late/2 SNF; 162 holds; no locks). REV2 corrects active blank stat rows: Flournoy W12 0 yards/55 snaps, now HOLD (3/5), Bernard 8/13, Otton 6/13; Jameson Williams lower rank due both starting tackles out. Original ranking and full 185-player, 12-game dossier review preserved in `docs/research/PRISM_WK15_SUNDAY_PRE_INACTIVES_RANKING_NOTES_2026_12_20.md` and `docs/research/PRISM_WK15_SUNDAY_DOSSIER_REVIEW_2026_12_20.csv`. Run 50632743548. Do not read empty stats as inactive; recheck participating zero games for any promoted holds. Next: 11:30 ET early official inactive/RED/pricing, target 12:45 ET, later windows separately. 8:40 ET FD quotes still archived/unrefreshed. No changes to V30/frozen rules or fixed count. No measured long-term edge claimed.
+
+**11:18 ET execution note:** `docs/research/PRISM_WK15_SUNDAY_EARLY_PRELOCK_EXECUTION_2026_12_20.md` — new Full Slate run 50644852520 is football-only, not a price refresh; old run 50632743548 remains FD 08:40 ET. All 17 early names remain provisional; Bradley/Dyami/ATL Brian Robinson availability checked, Diggs DNP non-injury, Boston still Q. Exact FD quote list and 11:30/12:45 action plan recorded. Taylor small sample clarified 3 and 4 catches in two Richardson starts (2/2 at 2+); no locks.
+
+**11:26 ET supplemental hold review:** `docs/research/PRISM_WK15_SUNDAY_ADDITIONAL_HOLD_CHECKS_2026_12_20.md` — no count changes. Dulcich 11/13 not 11/12 due W4 active zero, 7/8 with Willis, GB difficult TE role and weather; Hubbard favorable outside-tackle matchup but price/lineup watch; TB/CLE injury backfields and Rattler held for genuine role-sample uncertainty. Early 17 provisional unchanged, 11:30 official lists next.
+
+- V29 is archived verbatim at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V29_PRE_V30_2026-11-20.md`.
+  Its items 1-15 are kept below, still current except where V30 says otherwise.
+- V28 is at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V28_PRE_V29_2026-11-19.md`. Its §0
+  mandatory reading before any card still binds.
+
+### V30, added 2026-11-20 (read first)
+
+**Start with `docs/research/WHAT_WE_KNOW_2026_W11.md`:** the one-page settled summary, §1-9.
+
+16. **Team and player identity, and how FanDuel builds lines**
+    (`TEAM_PLAYER_IDENTITY_2026_V1.md`).
+    - Teams' efficiency, pass lean and quality repeat; volume and beating the spread do not.
+    - Player shares repeat.
+    - **A FanDuel line ≈ the season average shaded 5-16%,** with about 0.04 weight on the last
+      3 games.
+    - Player-level misses vs the line **reverse** between halves.
+17. **Alt ladders** (`ALT_LADDER_GENERIC_SHAPE_EXPLORATORY_V1.md`): rung prices are about 95%
+    explained by market + rung/main ratio, i.e. generic. Exploratory only.
+18. **RB-under rule and role-change rule on 2024-25 lines**
+    (`ROLE_CHANGE_AND_RB_UNDER_HISTORICAL_RESULTS_V1.md`): **both FAIL.**
+    - RB-under: 2024 60.2%, 2025 47.7%.
+    - Blind overs lose 7-12% in every market in both seasons.
+    - The weekly tracker (`RB_UNDER_TRACKER.md`) continues as a record only, with **no
+      demonstrated edge**. Week 11 picks are logged.
+    - Scheduled check-ins: Sun 11-22 (inactives) and Tue 11-24 (grade week 11).
+19. **Passing-yards edge, weeks 9-10:** 49.1%, -7.2% (n=112), after the 2026-11-04 retraction.
+    Dead.
+20. **Selective pick identification** (`SELECTIVE_PICK_IDENTIFICATION_RESULTS_V1.md`),
+    preregistered, fit on one season and scored on the other: **all six filters FAIL.**
+    - Filters tried: model unders, big edges, winning cells, price, the model's record on the
+      player, and a logistic classifier.
+    - The classifier hit 58.5% and lost 1.4%: it picked -150 bets.
+    - **Hit rate tracks the price-implied rate in every band.**
+    - The model's direction is real but small: an under the model calls OVER loses 7.9%, vs
+      -2.3% when it agrees.
+    - **Data defect:** the full-stack/base benchmark `game_id` is the prior season's game.
+      Team, opponent, line and actual are correct. Do not cluster or join on it.
+21. **What is left that the model cannot do by itself**, not yet tested:
+    - **line shopping:** the better of the FanDuel and DraftKings numbers on the same player;
+      the 2026 boards carry both books;
+    - **timing:** news the line has not absorbed yet.
+    - Each needs its own preregistration. Check the prior work first:
+      `VEGAS_CONFIRMATION_LIKELIHOOD_V1_PLAN.md` mentions cross-book prices.
+
+### V30 additions, 2026-11-22 to 11-24 (week 11 closed)
+
+22. **Week 11 is fully graded** (`WK11_2026_BACKTEST_V1.md`).
+    - **Sunday card v2:** SAFE +158 won 3/3. MODERATE, MEDIUM, HIGH and LOTTERY lost.
+    - **The three legs the fixed G7 would have removed all missed:** Purdy 10+ rush (0),
+      Hubbard 10+ rec (0), Warren 10+ rec (1).
+    - **The operator's MNF ticket won 6/6** (about +511). The card's entry lost.
+    - **Screened rushing unders went 1-3** in their first forward week.
+    - **Line movement:** the model's Thursday picks at Thursday prices made +0.4%; at Sunday
+      prices -1.2%. Thursday lines that later moved toward the model hit 58.9% (n=158).
+    - **Only week 11 can be checked.** Week 10's Thursday board was TNF-only.
+23. **Operator rules added** (`YOUR_RULES_PLAIN_ENGLISH.md`):
+    - **23:** no leg type on a ticket without a positive graded record (≥10 bets). The record
+      is `data/market_track_record/graded/w9_w11_2026_leg_type_record_v1.csv`; update it every
+      week.
+    - **24:** think about each game like a football person first; the model checks and sizes
+      the read.
+      - **It is NOT a rule or checklist.** Every game is different.
+      - The operator corrected an attempt to turn it into four fixed questions.
+      - Do not template it.
+24. **G7 matchup fix** (commit 246d8f6). Legs are judged against the defense versus the
+    player's own position group (QB / RB / WRTE). Previously QB rushing used RB run defense.
+    Regression tests are in `tests/test_build_alt_cards_gates_v1.py`.
+25. **SHIPPED 2026-11-24 into the model** (`docs/production/RB_MODEL_FIXES_PROMOTION_2026_11_24.md`,
+    commits c88c49f and 716ddae on `claude/nice-cori-4qkwqs`; every 2026 paid Full Slate run has
+    been dispatched from this branch):
+    - **`RB_CARRY_SHARE_RECENCY_V2`** (PlayerForm, `scripts/modeling/rb_carry_recency_v2.py`):
+      RB/FB with 3+ games feeds Bayes 0.15 x season-to-date + 0.85 x last-3 snap games, only
+      when all three window games are state-labelled `HEALTHY_FULL` (anomaly gate). Otherwise
+      season-to-date is kept.
+      - **V1 was replaced the same day.** The PR #716 review found:
+        - V1's test changed every position;
+        - production's window skipped zero-touch games;
+        - there was no anomaly gate.
+      - Preregistered retest (`RB_CARRY_SHARE_RECENCY_END_TO_END_RESULTS_V2.md`) PASSED:
+        - 2025: +0.046 [+0.022, +0.070];
+        - 2026: +0.040 [+0.020, +0.060];
+        - lead backs better in both.
+      - The gate withholds 12-17% of RB rows.
+      - Production and the test share one module.
+    - **`RB_RECEPTIONS_OPPONENT_ADJ_V1`** (pricing): RB receptions mean x (1 + 0.1932 x D),
+      with a new context step in Full Slate.
+    - **Validation:**
+      - 17 tests;
+      - repo and readiness audits;
+      - the real pricing loop on week-11 inputs (35 RB players adjusted, nothing else touched);
+      - week-12 no-odds dry run (V1) passed PlayerForm and the context step; a local real-data
+        week-12 run of V2 applied 72 RBs, withheld 33 (Barkley, Montgomery, Hall, Emmett
+        Johnson among them) and left 41 with fewer than 3 games.
+    - **Both are small.** The week-11 forward checks were flat.
+    - **NOT fixed:** the Emmett Johnson class of miss.
+      - Cause: Bayes gives zero-history backups the group-mean share. Before week 11, Carter
+        (0 games) had 0.32 and Ott (1 game) 0.26, above Johnson's 0.23.
+      - The fix is the allocative depth-chart prior (D1), in its frozen prospective test.
+      - **Next decision:** D1 at the week-14 interim.
+    - **Replay limitation:** a Full Slate replay of a completed week fails closed at
+      "Ourlads role universe is empty". Logged for infrastructure.
+    - **Main is 116 commits behind this branch.** Merging to main is a separate operator
+      decision.
+26. **Week 12:** a full-slate Thursday paid capture is needed for the RB-under tracker and the
+    line-movement check. It uses credits, so wait for the operator's go.
+    - **Credits:** 364 left after the 2026-11-22 Sunday pull (run 45024058278). The account
+      reset to 500 after a top-up.
+
+### V29 items (2026-11-19)
+
+### Reverse-engineering study (`docs/research/REVERSE_ENGINEER_2026_W1_10_V1.md`)
+Script `scripts/research/reverse_engineer_season_v1.py`; rows `data/research/reverse_engineer/`.
+Boards weeks 1, 2, 6-10 (3-5 lost).
+1. **PRISM's picked side:** no market/side positive in both weeks 6-10 and the out-of-sample
+   weeks 1-2. Consistent only in losing on RB/WR OVER calls (RB rush OVER -14.9% / -21.6%).
+   Week 6-10 "winners" (QB rush UNDER +20%, model/line 0.8-0.9 +4.5%) failed out of sample.
+2. **Game plans:** rush attempts track the final margin (r 0.54; won by 15+ = 30.8 rushes,
+   lost by 15+ = 20.2) far more than the spread (r 0.14; fav 7+ 27.1 vs dog 7+ 24.2).
+   Offense neutral PROE is stable (odd/even weeks r 0.54); **what a defense allows is not
+   (r 0.00)**, so team-vs-defense-type game plans are not measurable.
+3. **Production game script:** constant pass share 0.57 for all teams. Team average + spread
+   + total cuts team rush-attempt MAE 6.02 -> 5.51 walk-forward, better in 7/7 weeks;
+   dropbacks not improvable. A production candidate, needs its own promotion test.
+4. **Market pattern (every FanDuel offer, model ignored):** RB rushing UNDER when the team is
+   an underdog by 3+: **61.4% hit, +15.5%, 6 of 7 weeks above breakeven, DraftKings
+   61.3%**. Median actual 30 vs line 39.9. After removing partial/role-cut games: 59.3%,
+   +11.6%, game-clustered CI [-6%, +28%]. **Lines under 60: 63.7%, +19.9% (n=91); 60+ lines
+   (stars): 48%, no edge.** Alt RB rush OVER rungs on underdogs weeks 9-10: -30.4%.
+5. **Not a ticket rule.** Presented to the operator as a proposal on 2026-11-19; only he can
+   add it to the CURRENT RULES block.
+6. **Part 2, player production (same doc §5-9):** role/volume repeats (snap 0.82-0.93,
+   target share 0.80-0.89, carry share 0.90), efficiency does not (YPT 0.25-0.31, catch rate
+   ~0, YPC 0.21). Best weight on the last 3 games over 2024-2026: **RB carries 0.70 (stable
+   0.75/0.65/0.50)**, receivers ~0.2. **RB rushing UNDER with 2+ flags** (underdog 3+, YPC
+   < 95% league, volume projection > 1.2x line; `rb_rush_situation_flags_v1.py`): 83 bets,
+   66.3%, +24.6%, 6/7 weeks; out-of-sample weeks 1-2 62.5%; ex-injury-exits 60.6%, CI
+   [-8.9%, +35.7%]; lines < 30 do not work (51%). Week 11 candidates (line >= 30): Taylor,
+   Skattebo, Jeanty, Aaron Jones.
+7. **Validity audit (same doc §10).** The part-1 team-volume claim was **invalid** (fitted vs
+   unfit comparator, the flaw PR #558's review caught). Re-tested
+   (`team_volume_market_increment_v2.py`): spread/total add nothing (confirms #558); the
+   team's own fitted tendency beats the constant 0.57 split by 9-13% on rush attempts. A
+   name-join defect (snap counts to stats) was fixed with pfr→gsis IDs; conclusions held.
+8. **RB carry-share recency, preregistered and PASSED** (`RB_CARRY_SHARE_RECENCY_RESULTS_V1.md`):
+   PlayerForm has no recent-games component; adding last-3 at a=0.85 (fit 2023-24) improves
+   next-game carry share on 2025 (+0.0043 [+0.0016,+0.0070]) and 2026 (+0.0055
+   [+0.0022,+0.0088]). Candidate only. **Caveat:** that test scored PlayerForm's blended share, which
+   the simulator does not consume (Bayes rebuilds from the prior/current split).
+9. **End-to-end recency test, preregistered and PASSED**
+   (`RB_CARRY_SHARE_RECENCY_END_TO_END_RESULTS_V1.md`): offline reproduction of Bayes →
+   top-5 → 0.95 cap (it reproduces the known -3.5 carries/team mass deficit). Expected RB
+   carries MAE gain +0.073 [+0.035,+0.112] (2025), +0.046 [+0.013,+0.078] (2026); lead backs
+   improve. **Small** (1-2% of MAE).
+10. **Corrections (same evening).**
+    * Role-shrinkage V2 **was run**: `PRISM_ROLE_STATE_FRONTIER_RESULTS_V2.md`, 8 of 9 gates,
+      K6 on its own G7 threshold.
+    * The coupled fixes **were tested**: `PRISM_PLAYER_EVIDENCE_SHRINKAGE_RESULTS_V1.md`.
+      Evidence-precision weighting is closed negative. The allocative prior is a strong
+      candidate never given its own preregistration, and its universe/K was outcome-known.
+11. **Allocative prior, pregame universe, production chain:** two preregistered runs.
+    * **RB-only** (`RB_ALLOCATIVE_PRIOR_PREGAME_RESULTS_V1.md`): RB carry MAE -14 to -16%,
+      **K3 fired** (team RB mass worse; carries moved to an over-allocated QB block).
+    * **All blocks** (`ALLOCATIVE_PRIOR_ALL_BLOCKS_PREGAME_RESULTS_V1.md`): RB carry MAE
+      3.256→2.761 (2025, +0.495 [+0.419,+0.573]) and 3.457→2.854 (2026, +0.603
+      [+0.460,+0.748]); lead-back bias +3.7→+1.75; QB mass fixed (K4 clear). **K3 fired
+      again, smaller** (team RB mass worse by 0.14/0.21 carries). The remaining loss is the
+      0.95 cap/residual and non-playing backs. **Not passed; nothing promoted.**
+    * **Operator reopened** the closed "residual/top-five normalization" family
+      (2026-11-19, "Yes you should reopen it"). The closure's premise ("not missing team
+      mass") was falsified by the mass-budget study.
+12. **Allocative prior + team budget 1.0 (D1)**
+    (`ALLOCATIVE_PRIOR_PLUS_BUDGET_NORMALIZATION_RESULTS_V1.md`): RB carries MAE -19%
+    (2025, +0.623 [+0.519,+0.725]) and -21% (2026, +0.736 [+0.558,+0.908]); team RB mass
+    bias +1.8→+0.2 / +2.1→+0.5; lead-back bias +3.7→+0.7; committee backs improve. The
+    budget-only control harms committee backs and QBs. **K4 fired narrowly** (2025 team QB
+    mass worse by 0.024, CI crosses 0; the gate had no noise tolerance). Not passed.
+    **Prospective test frozen before week 11 kickoff**
+    (`ALLOCATIVE_PRIOR_BUDGET_PROSPECTIVE_PREREGISTRATION_V1.md`): weeks 11-18, frozen
+    tables/code hashes, NI margins 0.25 carries; interim after week 14 (no decision), final
+    after week 18. QB over-projection (~1 carry/team) decomposed: it is mass on QBs who do not
+    play (QB1 carries accurate under D1); the prior-weight fix is closed by
+    `PRISM_PRIOR_ANCHORING_RESULTS_V1.md`, so no QB study is opened.
+13. **D1 → rushing yards vs FanDuel** (`D1_RUSH_YARDS_VS_MARKET_RESULTS_V1.md`): primary null
+    (+0.18 yds, CI [-1.10,+1.50], n=221). D1 fixes the level (bias +10.6→+2.5) but its median
+    residual is -4.1. **When D1 is above the line, the actual went over only 38%**: a second,
+    independent sighting of the "book already cut him" RB-under pattern. Never decide sides
+    by mean vs line; RB rushing is right-skewed.
+14. **Receiving: allocative target prior + budget (TD1)** (`TARGET_ALLOCATIVE_PRIOR_BUDGET_RESULTS_V1.md`):
+    WR+TE target MAE -7/-8% (2025 +0.106 [+0.083,+0.130]; 2026 +0.129 [+0.087,+0.168]); WR1
+    under-projection removed (T3 lands it at ~0). The allocative prior is the whole gain. PASS as
+    written, but NI-2 (team mass) was uninformative by construction; block mass shows **WRs still
+    short ~1.5-2 targets/team-game and TEs over**, likely the rules layer's TE x1.265 / RB x1.20
+    target multipliers (measured on wk 8/9/11 replay inputs). Prospective test frozen before
+    week 11 (`TARGET_ALLOCATIVE_PRIOR_BUDGET_PROSPECTIVE_PREREGISTRATION_V1.md`). The multiplier question
+    is already settled: D2 (delete multipliers) was withdrawn in `PRISM_JOINT_D1_D2_D3_RESULTS_V1.md`
+    because it worsens yards. TD1 must be validated on yards (`TD1_REC_YARDS_VS_MARKET_*`).
+15. **TD1 → receiving yards/receptions vs FanDuel** (`TD1_REC_YARDS_VS_MARKET_RESULTS_V1.md`):
+    primary null (rec_yards -0.19, CI [-0.76,+0.40]; n=715). TD1 removes level biases
+    (receptions +0.56→+0.06 = the "half a reception low" defect; WR1 rec_yards +13.7→+1.2) but
+    yardage MAE does not improve; the line has the lowest MAE in both markets. **Consistent
+    across rushing and receiving: the allocative+budget fixes are opportunity/level fixes, not
+    yardage-accuracy fixes, and sides must come from the distribution, not mean vs line.**
+
+### Week 11
+* Paid full-week pull run **44580190319** (Thu-MNF, alt ladders), archived by 44581177692 to
+  `data/market_track_record/{boards,alt_props,raw_props,game_odds}/2026_wk11*`. First attempt
+  44578946345 failed closed at the live-prop identity gate (Andrew/Drew Ogletree; 141 credits
+  lost, not replayable); fixed with a verified `manual_roster_overrides.csv` row.
+  **218 credits left.** Sunday props were thin at capture (NYJ 8 rows, LAC 20); a weekend
+  re-pull is expected.
+* TNF IND @ HOU card: `docs/research/TNF_2026_WK11_IND_HOU_CARD_V1.md`. SAFE +158, MODERATE +170,
+  HIGH +610 (naive). MEDIUM not buildable and LOTTERY UNSOLVED under the two-ticket cap and the
+  never-above-projection rule (all eight eligible players at their deepest rungs = +1,638).
+  Every ticket is priced below its blended chance. Pattern play shown separately: Taylor
+  UNDER 51.5 rush (operator's call; conflicts with PRISM 55).
+
+---
+
+## CARRIED FORWARD FROM V28 (2026-11-16; still binding unless V29 above says otherwise) — **WEEK 10 CLOSED AND GRADED. THE OPERATOR'S TICKET RULES ARE NOW WRITTEN DOWN; READ THEM BEFORE BUILDING ANY CARD**
+
+**Repo:** dkaps6/imtiredofthis. **Branch:** `claude/nice-cori-4qkwqs` (not yet merged to `main`).
+V27 is archived verbatim at `docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V27_PRE_V28_2026-11-16.md`;
+its model-research sections are carried forward below unchanged.
+
+### 0. Before building ANY ticket card — mandatory reading, in order
+1. `docs/research/YOUR_RULES_PLAIN_ENGLISH.md` — the **CURRENT RULES** block: every operator
+   rule with his words and date, plus the list of rules a session invented on 2026-11-15
+   that are **not** his (one leg per game; "model probability must beat the price" as a
+   hard filter; tier minimums +500/+1200/+3000; an exact-match teammate check).
+2. `docs/research/MODEL_BACKED_ALT_LINE_PARLAY_CONSTRUCTION_V1.md` and the binding override
+   `docs/research/evidence/2026-11-01_week8_sunday_tickets/WEEK8_USER_BINDING_TICKET_PAYOUT_AND_CONSTRUCTION_OVERRIDE_20261101.md`.
+3. `docs/research/PRISM_ALT_CUSHION_STRATEGY_2026_W9.md` (+ addenda) and
+   `PRISM_ALT_FOOTBALL_INTEGRATION_2026_W9.md` — the Nov 9 integrated alt-line rule.
+4. `docs/research/WK10_2026_BACKTEST_V1.md` — what week 10 says.
+5. `AGENTS.md` section 10.
+
+**Why this block exists.** On 2026-11-15 the session worked from a compressed chat summary,
+rebuilt the Sunday card five times in two hours, reapplied a rule the operator removed on
+Nov 9 (one leg per game), and added filters he never gave. The operator's trust is very low
+and he asked for a different helper. **Never rebuild his rules from memory or a summary.**
+
+### 1. Week 10 results (`WK10_2026_BACKTEST_V1.md`)
+* TNF: nine-gate builder cards 4/4; ad hoc rebuilds 1/9.
+* Sunday: every version lost except **v3 SAFE +152 (7/7)**, which was replaced 23 minutes
+  later. SNF: 0 of 14 tickets across five versions.
+* Biggest single cause: **Rodgers on four Sunday tickets and every SNF ticket**; he was pulled
+  in a 38-18 blowout (143 yds, 82% snaps). Concentration, plus a game script (PIT secondary
+  lost two starters pregame) that was visible and not used.
+* Whole-board rule comparison (2,947 FanDuel over rungs): blind **-16.5%**; the only rule near
+  breakeven was **nine gates + own season beats the price, +1.1% (n=38, 17 players)**. Wider
+  pools all lost. One week; not proof.
+* Exclusions: QB-change teams -48%, toughest-quartile matchups -43%, teammate-context -24% —
+  all correctly excluded. **Mahomes (news over the official report) +57% and Keenan Allen
+  (team change) +59% were wrong this week.** Official club reports should outrank headlines.
+
+### 1b. Whole-slate grading (`PRISM_W10_COMPLETE_GRADING_V1.md`, week 10 closed incl. MNF)
+* PRISM-picked side: **-11.3% vs -5.5% coin flip (-5.7 pts, CI [-12.8, +1.5])** — reverses
+  weeks 6-8 (+3.5 pts). Overs -20.8%, unders -6.6% (FanDuel).
+* **The week-9 cushion edge did not replicate:** every cushion band lost; 1.5-2.0x at
+  -150..-400 went **-15.1%** (week 9: +13.5%). Do not treat the cushion rule as a proven edge.
+* Passing yards is the only market where PRISM beat the line (MAE 67.1 vs 69.3; alt rungs +11.7%).
+* Star compression: top-quartile lines PRISM bias **-17.6** vs Vegas -5.9. Missed role changes:
+  Emmett Johnson (PRISM 6 vs book 73.5, actual 101).
+* MNF: all five tickets lost — script inverted (LAC ran, Brissett threw 49); a QB change is a
+  whole-offense context change, not passing-only.
+
+### 2. Tooling state (all under `scripts/research/`, research only)
+* `build_slate_alt_legs_v1.py` — board + alt ladders -> rungs; `team_change_state()`.
+* `build_alt_cards_v1.py` — nine gates. **G7 fixed 2026-11-15**: the cut was one quantile over
+  all markets mixed (failed every rush rung, never a pass rung); now per market.
+* `audit_card_legs_v1.py` — per-leg checklist; `teammate_context_values()` is directional
+  (competitor back today / QB losing >= 30% of targets) with a volume floor for key teammates.
+* `validate_ticket_card_v1.py` — ticket rules; refuses UNRESOLVED_CONTEXT / DNP_INACTIVE;
+  edge bases `model`, `history`, `cushion`.
+* `build_weekly_alt_card_v1.py` — **still enforces one leg per game; do not use its ticket
+  assembly** until it is rebuilt from the CURRENT RULES. Its `--out-checks` CSV is useful.
+* Operator-facing export: `data/research/sun_2026_wk10_model_outputs_fanduel.csv` (every
+  FanDuel rung with model, book line, price, season record, checks failed).
+
+### 3. Next actions, in order
+1. **Build one card program from the CURRENT RULES** (no per-game quota; two-ticket player cap
+   enforced; same-game legs priced by the real quote; game-script and concentration checks;
+   single-game slates built separately). Test it on weeks 9 and 10 before week 11.
+2. **Build the week-11 card the night before**, not two hours before kickoff; Sunday morning
+   only applies inactives and price changes, through the program.
+3. Grade MNF (LAC@BAL) when it posts; add it to the week-10 rows.
+4. Model defects still open (V27 §6): ceiling compression on stars (JSN model 77 vs book 91;
+   Chase 62 vs 87.5) and overconfident distributions.
+
+### 4. Paid odds
+Sunday wk10 paid run 43730255663; Sunday alt ladders archived at
+`data/market_track_record/alt_props/2026_wk10_sun.csv`. Credits were 174/500 before Sunday;
+the Sunday pull's cost was not recorded — check before the next paid run.
+
+---
+
+## CARRIED FORWARD FROM V27 (2026-11-10; still binding unless V28 above says otherwise) — **WEEK 9 CLOSED AND FULLY GRADED: THE TABLE'S PROFITABILITY CLAIM IS WITHDRAWN, THE NINE-GATE BUILDER IS THE ONLY THING THAT WORKED, AND IT CANNOT SERVE A LOTTERY TIER**
+
+**Model:** PRISM — Player Role & Individual Situation Model. **Repo:** dkaps6/imtiredofthis.
+**Branch:** `claude/nice-cori-4qkwqs`, synced to `main`.
+
+**V26 is superseded, not retracted.** Archived verbatim at
+`docs/handoffs/ARCHIVE_NFL_RESEARCH_HANDOFF_V26_PRE_V27_2026-11-10.md`. Everything it
+promoted still stands. Its §8 items 1–3 are now all **done**: the alpha rule shipped,
+week 9 is fully graded, and the per-cell audit ran. V26's §4 known inconsistency is
+closed. **One V26 number is corrected below: the alt table is not "bettable" anywhere.**
+
+---
+
+### 1. WEEK 9 IS CLOSED. THE COMPLETE SLATE MADE EVERY CONCLUSION WORSE
+
+`docs/research/PRISM_W9_COMPLETE_GRADING_V1.md`. Durable rows, committed not uploaded:
+- `data/market_track_record/graded/w9_2026_alt_board_graded_complete_v1.csv` (5,115 rungs)
+- `data/market_track_record/graded/w9_2026_gated_survivors_graded_v1.csv` (76 survivors)
+
+The alt board covered **13 of 15 games** (two never had coverage: Thursday, and the
+09:30 London window which kicked before the 09:08 capture). V26 graded 11 of them.
+The two late games (TB@CHI, BUF@MIN — both low-total, defensive) graded at **-28.1%**
+and moved the board from **-13.4% to -15.7%**.
+
+**This is the second time a partial-slate conclusion moved materially on completion.
+Partial-slate numbers must not be written into a document as findings again.**
+
+### 2. THE TABLE AUDIT'S PROFITABILITY CLAIM IS WITHDRAWN. ITS RANKING RULE SURVIVED
+
+Addendum appended to `docs/research/PRISM_ALT_TABLE_SUPPORT_AUDIT_V1.md`.
+
+| market | n | signed | ROI as published | **ROI complete** |
+|---|---|---|---|---|
+| `rec_yards` | 1651 | +0.0329 | +2.9% | **-0.2%** |
+| `pass_yards` | 781 | +0.0298 | -0.7% | **-6.8%** |
+| `rush_yards` | 818 | -0.0557 | -18.5% | -22.0% |
+| `rush_rec_yards` | 379 | -0.0673 | -33.9% | -28.8% |
+| `receptions` | 1486 | -0.0225 | -30.0% | -30.7% |
+| **all** | 5115 | | -13.4% | **-15.7%** |
+
+**SURVIVED, unchanged:** market ordering identical; the sign rule at
+**`corr(signed error, ROI) = +0.860`**; the 1.6x depth rule at **-53.5%** (n=701) against
+-55.1% cited; every §4 exclusion.
+
+**WITHDRAWN:** the word "bettable." **At table face value no market returned a profit.**
+The sign rule is a reliable ranking and exclusion device, not a profitability
+certificate. `rec_yards`/`pass_yards` are the only cells worth building on, and **only
+with independent football gates above them.**
+
+**ROI was negative in every price band** (<=-300: -5.0% … >+300: **-46.5%**) and every
+depth band. The board has no profitable region at face value, only differently-bad ones.
+
+**Decile calibration is actually decent** — no decile off by more than 4 points. The
+board still loses 15.7% because a 3.6-point overstatement at the bottom (predicted 5.2%
+vs actual 1.6%) is fatal when sold at +300 and longer. **Small tail errors do all the
+damage, exactly where long tickets are built.**
+
+### 3. THE NINE-GATE BUILDER IS THE ONLY THING THAT WORKED — AND IT IS NOT YET AN EDGE
+
+Paired on the same pool (FanDuel, builder price window), so these are the same
+takeable offers:
+
+| | n | hit | ROI |
+|---|---|---|---|
+| blind (book + price only) | 1162 | 64.4% | **-5.3%** |
+| **gated (all nine gates)** | **76** | **88.2%** | **+4.4%** |
+
+`rec_yards` +0.5% blind → **+6.2%** gated (n=53); `rush_yards` -15.8% blind → **+0.3%**
+gated (n=23); `pass_yards`/`receptions` emitted zero legs.
+
+Cluster bootstrap by game (13 games, 20k draws, **game** as the resampling unit):
+gated **+4.4% [-1.8%, +10.5%]**, blind -4.9% [-16.7%, +3.7%], gap **+9.3% [-2.1%,
++23.7%]**, **P(gap>0) = 93.8%**.
+
+**READ HONESTLY: +4.4% on n=76 over one week is NOT distinguishable from zero, and
+neither is the gap at 95%.** The gates move the board ~9 points in the right direction
+and 94% of draws agree on the sign. Encouraging; not an established edge; **not
+promotable** until weeks 10+ confirm. The gate has also **never run on a live board** —
+week 9 is a retrospective check on the week it was designed from.
+
+**No market-exclusion change is warranted.** Both emitting markets are >= 0 gated.
+Excluding `rush_yards` would have discarded a non-negative. Gate list unchanged; only
+the builder's cited numbers were refreshed.
+
+### 4. STRUCTURAL LIMIT — THE GATE CANNOT SERVE A LOTTERY TIER. THIS NEEDS A USER DECISION
+
+**All 76 survivors priced -225 to -1800, median -590. ZERO plus-money legs.** A
+three-leg card from median gated legs pays about **+60**.
+
+`CUSHION_MIN >= 1.50` plus the main-line floor mathematically selects heavy favorites; a
+plus-money rung sits above the projection by construction, which is what G3 exists to
+reject. So:
+
+- **SAFE/MODERATE can be gate-certified.** They pay roughly +60 to +250.
+- **HIGH/LOTTERY cannot be certified by anything validated in this repository.** They
+  come from the >+300 band (**-46.5%**, n=1018) and the >1.6x band (**-53.5%**).
+
+A lottery ticket is not a worse version of a good bet; on this evidence it is a
+different activity. **Open decision for the user: shrink the card set to what can be
+certified, or keep HIGH/LOTTERY as explicitly labeled uncertified speculation with the
+-46.5% attached.** Do not silently present them as deeper gated legs.
+
+### 5. THE SHIPPED WEEK-9 TICKETS AND THE CHAT RECOMMENDATIONS, FINAL
+
+Tickets, 1u each: SAFE 3/3 **WON** +178 · MODERATE 3/4 LOST · MEDIUM 3/4+void LOST ·
+HIGH 3/5 LOST · LOTTERY 1/6 LOST. **Net -2.22u.**
+
+**Roschon Johnson killed MODERATE, MEDIUM and HIGH** — three of the four losers — at a
+**15.6% snap share**, finishing 0 receptions / 0 receiving yards. He is why G1, G4 and
+the no-shared-legs rule exist; **the gate as written rejects all three of those legs.**
+LOTTERY went 1/6 with five of six legs in the -46.5% band.
+
+Chat legs, flat 1u over ten legs: **-0.46u**. **Both legs of the Monday ticket lost** —
+Aaron Jones 16 yards vs >30.5, Jordan Addison 28 vs >39.5, offered together at +226 as
+"~41% to cash." Neither was close. **The user declined on football grounds (low-total
+defensive game) and was right — the third user fade in week 9 to beat a model
+recommendation** (Roschon, the Egbuka rung, this card).
+
+Note: **Addison's >19.5 rung was a gate survivor and won**, while the >39.5 rung
+recommended in chat lost. Same player, same game. **The gate existed and was not used
+for that pick.**
+
+### 6. TWO LIVE DISTRIBUTION DEFECTS — STILL OPEN
+
+Unchanged from V26, with one new datum: §2 here shows the **alt** probabilities are
+better calibrated than `model_sd` is. `model_sd` remains the weaker object — the 0-10%
+band hits 39.5% and the 70-100% band hits 49.3%, everything collapsing toward 46%, and
+every `edge_pct` inherits it. High-end ceiling compression also stands: TOP-quartile
+bias -12.5 (`rec_yards`) / -7.3 (`rush_yards`) where the market line ran +8.1.
+
+### 7. IMMEDIATE NEXT ACTIONS, IN ORDER
+
+1. **Friday 2026-11-13: run `capture_prospective_board_v2.py --week 10`** after
+   designations publish, before Sunday kickoff. **The only deadline item.** For
+   accumulating QUESTIONABLE weeks, not for unblocking D1. K4 (<20 designated) is the
+   binding constraint, so accumulate weeks rather than expect one slate to settle it.
+2. **The tier decision in §4.** User call, not a modeling one. Blocks any week-10 card.
+3. **Verify the production changes on a live board.** Neither
+   `OUT_DOUBTFUL_OPPORTUNITY_RETENTION = 0.0` nor the alpha rule nor the nine gates has
+   run on a real slate. TNF WAS@NYG is the first genuine test.
+4. **Resolve the MIN QB wk9 quarantine row** — Murray stayed Out, Wentz started.
+5. Then: widen simulation dispersion to the measured residual spread per market and
+   projection tercile, and model the bust rate explicitly. Re-audit every `edge_pct`
+   consumer after.
+6. Deferred: rebuild the clearance table per audit §5 — 0.03 weighted mean |error| on a
+   true holdout with non-negative signed error per market. 2026 is now a usable third
+   season for that split.
+
+### 8. PROMOTED AT V27
+
+**Nothing new to production.** V26's `OUT_DOUBTFUL_OPPORTUNITY_RETENTION = 0.0` and the
+alpha-vacancy rule remain the only production changes in this lane. The nine-gate
+builder is research tooling under `scripts/research/`, not a production path, and §3
+explicitly does **not** promote it. `AGENTS.md` §3 holds throughout: `cushion` uses
+`model_proj` **ordinally** against a rung, and no sportsbook variable constructs any
+projection anywhere in this work.
+
+### NON-NEGOTIABLE USER SCIENCE
+**THE PLAYER SHOULD HAVE THE RULES, NOT THE POSITION HAVE THE PLAYER.** Named-individual
+projections from identity, injury/state, real opportunity, teammate competition, defense,
+role, script and market-specific football logic. Positional MAE/RMSE are QA only.
+**ANOMALIES ARE QUESTIONS, NOT TRENDS.** Maintain promoted Bayesian/ML/State/MC/QB/RB
+layers; do not scrap prior work.
+
+**Averaged MAE is disallowed as the primary metric for any individual-player distribution
+claim.** A model can have every mean right and every floor and ceiling wrong and score
+identically. Use per-player quantile calibration, or — for a decision claim — side
+accuracy against the line, which needs no distributional assumption.
+
+### ⚠️ STILL BINDING — THE V16 CORRECTION
+**Production does NOT price from a constant sigma or a normal CDF.** Path:
+`full-slate.yml:573` → `run_pricing_with_full_roster_universe_v3.py` → v4/v5/v6 → `...v1.py`
+→ `import scripts.run_pricing_v2 as pricing`; `run_pricing_v2.py:400,410` does
+`p_over = np.mean(adjusted_outcomes > line)` and `model_sd = np.std(adjusted_outcomes)`.
+`pricing_v2.SIGMA` is **never** referenced on the production path.
+`tests/test_production_pricing_path_contract.py` pins this. **Before any claim about "what
+production does", grep the workflow for the entry point it actually runs.**
+
+### ⚠️ THE SAME ERROR HAPPENED AGAIN IN V18 — AND WAS CAUGHT
+A measurement put production's top-1 within-RB share at **0.2226** (near-uniform) and
+blamed duplicate `(player, market)` rows in `metrics_ready.csv` consuming the top-5 rushing
+pool — Walker appears 10×, and `0.95/5 = 0.19`. **Retracted.** Production calls
+`_full_roster_simulate` → `_build_full_universe`, which builds from
+`player_form_consensus.csv`, *not* `metrics_ready`, and raises on duplicate
+`(team, player_clean_key)`. Preserved universe: 396 rows, 28 teams, **0 duplicates**. The
+bug does not exist in production.
+
+**This is now three off-production-path claims in this project** (rate-scale guard,
+constant-sigma, duplicate rows). The rule is not optional: **follow the import graph from
+the workflow to what is actually called, before measuring anything.**
+
+### RB RUSHING — THE FULL DIAGNOSIS (settled; do not re-derive)
+Live 2026 rows, weeks 1/2/6/7, n=182 non-QB `rush_yards` with actuals:
+
+| component | bias | MAE |
+|---|---|---|
+| `mc_proj` | **−16.15** | 25.38 |
+| `ml_proj` | **+0.79** | 26.40 |
+| `state_proj` | −3.68 | 26.66 |
+| `model_proj` final | −8.46 | 24.39 |
+| vegas | −2.43 | **22.78** |
+
+Excess bias vs market on identical rows **−6.03 [−8.03, −4.03]** — significant and
+selection-immune. Bias by within-team model rank is negative at **every** rank: rank 1
+**−22.34 [−29.04, −15.64]**, rank 2 −5.21 [−10.62, +0.21], rank 3+ −5.13.
+
+### ⚠️ ROOT CAUSE — and the FOURTH retraction, which overturned the lane's premise
+
+**RETRACTED:** the parent diagnosis's *"team RB carry volume is right: 22.59 simulated vs
+23.11 actual (bias −0.52)"*. Measured on the **exact production simulation universe**
+(`week7_trace__data__football_simulation_universe.csv` — 396 rows, 28 teams, 0 duplicates,
+the frame `_full_roster_simulate` passes to `canonical_simulate`) by **running the real
+`simulate()`**: realized RB carries **19.77/team vs 23.15 actual, bias −3.38
+[−6.36, −0.53]**. An independent analytic estimate agrees at 19.70. **Team rush mass is
+LOW, not right.** The old 22.59 almost certainly came from the priced `metrics_ready`
+population — the same off-path error as the other three retractions.
+
+That false premise is why the lane chased *allocation* instead of *mass*, and why both
+fixes were doomed from the start.
+
+**The mechanism** (proposed by GPT audit 6477974816 AUDIT TARGET 2; confirmed here):
+`rules_rush_share` is estimated per player **independently**, with no team-sum constraint.
+
+| quantity | value |
+|---|---|
+| teams over the 0.95 cap | **28 / 28** |
+| raw team rush-share sum | mean **1.2729**, max **1.6877** |
+| cap multiplier applied to every modeled player | mean **0.7574**, min 0.5629 |
+| RB carries pre-cap → post-cap | 26.60 → **19.77** (−6.83 = −28.03 yd/team) |
+
+The two errors do not cancel: raw shares over-allocate by **+3.26** carries, the cap
+over-corrects to **−3.38**. Yards lost to compression by rank — **rank 1 13.18, rank 2
+7.88, rank 3+ 5.28** — against observed shortfalls of −22.34 / −5.21 / −5.13. A uniform
+multiplicative haircut lowers **every** rank at once, which is exactly the pattern that
+killed fix A (mass-preserving, so the missing mass was never inside the RB distribution)
+and fix B (reweighting, so the defect is upstream of all three components).
+
+**Do NOT just remove the cap** — pre-cap mass is over by +3.26, so that overshoots. The
+defect is the missing reconciliation step. **This unifies with the Bayesian finding:**
+`bayesian_v2._posterior_mean` shrinks each player toward a position prior independently,
+which both **inflates total mass** and **flattens relative shape** (the ~9pp concentration
+gap). One structural defect, two symptoms.
+
+### FIX A — CLOSED NEGATIVE (K1 fired), BUT IT LOCATED THE CAUSE
+γ fitted on raw trailing shares, nflverse 2013–2025, 6,296 team-weeks = **0.76**, not >1
+(walk-forward sd 0.022 across twelve origins). Raw trailing share is *more* concentrated
+than reality. **K1 → ship nothing.** γ=0.76 is mean reversion, which the promoted
+empirical-Bayes baselines already apply.
+
+**The real finding.** Production's RB rush-share vector, measured on the deduped universe
+with `rules_rush_share`, controlled for back count:
+**top-1 share 0.5173 vs football's 0.6277, gap −0.1103, 95% CI [−0.1453, −0.0741]**,
+present in every back-count cell.
+
+**Layer decomposition — the cause is the Bayesian layer:**
+
+| stage | top-1 | target | gap |
+|---|---|---|---|
+| PlayerForm `rush_share_prior` | 0.6897 | 0.6658 | **+0.0239** |
+| PlayerForm `rush_share` (blend) | 0.6288 | 0.6421 | **−0.0133** ← on target |
+| post-Bayes | 0.5173 | 0.6277 | **−0.1103** |
+| post-rules | 0.5173 | 0.6277 | −0.1103 ← untouched |
+
+Paired on the same 25 teams: **−0.0895 [−0.1370, −0.0420]**, reduced in 21/25. Back-count
+confound controlled (subset size changes for 9/25): restricted to the 16 teams where it did
+**not** change → **−0.0933 [−0.1292, −0.0575]**, 15/16 teams. **`apply_bayesian_to_metrics`
+over-shrinks RB rush shares by ~9pp; `apply_rules_to_metrics` passes it through
+bit-identically on every team.** Week 8's archived PlayerForm is still near target
+(0.6148 vs 0.6444), so this is a standing property of the layer.
+
+γ=1.75 reproduces the target and is worth **+10.3 yd** to the top back of the −22.34 gap.
+**But it is mass-preserving, so backs 2+ lose exactly that, while every rank is already
+low — kill condition K4.** A transform is shipped **INERT**
+(`RB_CARRY_CONCENTRATION_PROMOTED=False`, effective γ=1.0 identity, dual authority) as a
+fallback only. 13 tests.
+
+### FIX B — CLOSED NEGATIVE (K2 fired), AND IT INDICTS THE METHOD
+`rush_yards`, fit wk1–2 (n=89), test wk6–7 (n=79), candidates frozen before scoring:
+
+| candidate | weights | bias | MAE | side acc |
+|---|---|---|---|---|
+| C0 incumbent | 0.557/0.443/0 | −8.54 | **23.66** | 53.2% |
+| C1 refit | **1.0/0/0** | −15.53 | 24.55 | 51.9% |
+| C2 pure ML | 0/1/0 | **+0.26** | 24.34 | 53.2% |
+| C3 equal (control) | ⅓ each | −6.42 | 23.91 | 53.2% |
+
+**K2 fired:** the naive control C3 also passed G1–G3, so the finding is "the incumbent is
+stale", not "ML is right", and nothing is promoted. C2 has the right level and still fails
+G1 (CI **[−4.12, +10.31]** straddles zero at n=79); **K3** fires too (bias flips wk6 +4.1 →
+wk7 −3.3). **C1 indicts the method:** the *promoted* fitter, given recent data, chose
+**100% MC** and made bias worse, because squared-error NNLS prefers the biased-but-sharper
+component.
+
+**Structural, code-level finding:** raw NNLS coefficients are **[1.5165, 0, 0], sum
+1.5165** — the fitter *detected the level defect and asked for a 52% scale-up*;
+`_normalise_nonnegative` divides it away and returns `(1.0, 0, 0)`. The blend is a strict
+convex combination with no intercept, so **the ensemble cannot correct level drift except
+by reweighting.** `rush_rec_yards` the same (sum 1.3357). 6 characterization tests pin it.
+
+**Decision effect, wording corrected per GPT audit 6477974816:** fixing the level **changed
+26 of 79 decisions and produced zero NET gain** — the flipped sides split **13/13**, so hits
+stay **42/79 for C0, C2 and C3 alike** (verified row by row; a real coin-flip coincidence,
+not a bug). C2 picks OVER on 58/79 while actuals went over on 37/79 — an unbiased mean is
+not a calibrated side. **"Changes no decision" was false and is withdrawn.**
+
+**Also withdrawn:** the stronger inference that every RB level fix must therefore be judged
+primarily on side accuracy. That inverts the project's objective. PRISM optimizes
+named-player projection quality (AGENTS.md first principle); side accuracy is a *downstream*
+decision metric, reported but not definitional. At n=79 with a 13/13 split this is also an
+underpowered test — it shows no evidence of betting gain from that substitution, not that a
+more correct player projection is valueless.
+
+### MC DISPERSION CALIBRATION — STILL SHIPPED BUT **INERT**
+`k` remains `CANDIDATE_PENDING_PARITY_REPLAY`, NOT promoted. W7 exact-path parity failed
+closed because the W7 fixture lacks the ML/State prediction columns. **This is now
+unblocked going forward:** the `eb109a6a` archival fix is working and wk08 replay inputs
+are landing (`data/market_track_record/replay_inputs/2026_wk08/`, including
+`model_ml_diagnostics`, `model_state_diagnostics`, `player_form_consensus`).
+
+**The wk08 manifest reports `"complete": false`, and that is CORRECT — do not "fix" it.**
+`required_missing` is `['data/metrics_ready.csv', 'data/model_rule_simulation_inputs.csv']`.
+Both are downstream of sportsbook props, and the wk08 runs were **no-live-odds dry runs**
+(no `boards/2026_wk08.csv`, no `raw_props/2026_wk08.csv`, no `game_odds/2026_wk08.csv`).
+Full Slate uploads `data/**` and `outputs/**`, so those files would have been captured had
+they existed; they do not exist because there were no props to price. The preservation
+script is failing closed and recording the reason, which is the intended behaviour.
+**A replay input set therefore cannot be complete on a no-odds run by construction — the
+set completes on the next LIVE-ODDS run.** That is the event to wait for before attempting
+the parity replay.
+
+Promotion still requires baseline parity established **before** any treatment result is
+read, and `k` must not be retuned on W7.
+
+### SHIPPED TO PRODUCTION (cumulative, this lane)
+`PERCENTY_COLS` rate-scale fix (`9aa6058c`) — the only behaviour-changing merge. MC
+dispersion transform (`b34f85aa`) — wired, **inert**. RB carry concentration — wired,
+**inert**. Replay input preservation (`eb109a6a`) — working.
+
+### STILL TRUE FROM PRIOR CHECKPOINTS — DO NOT REDO
+Three opponent-side nulls. Walk-forward per-tail quantiles in all three markets: floor
+slope 1.7–2.4× slower than ceiling; centrality→floor `r=+0.620`; per-player volatility
+weakly persistent (`r≈0.25`). Live 2026 backtest: production probabilities severely
+overconfident (Brier 0.2800 vs market 0.2491). Weeks 3–5 2026 boards are **permanently
+lost** to a 7-day retention setting (AGENTS.md §5a).
+
+### MUST-PASS ACCEPTANCE FOR ANY MERGE IN THIS LANE
+1. **Preregister and freeze before scoring** — form, eligibility, held-back data, decision
+   rule, kill conditions. Commit the preregistration before any result exists.
+2. Include a **naive control** in every candidate set. K2 exists because C3 caught a result
+   that would otherwise have read as a win.
+3. **Averaged MAE is never the primary read.** For a decision claim, show side accuracy.
+4. Anomaly gate per AGENTS.md: `DNP_INACTIVE` / `PARTIAL_GAME` / `UNRESOLVED_CONTEXT`
+   state-labelled before any observation becomes evidence.
+5. Sportsbook separation: no market variable at any stage upstream. Betting remains
+   **CLOSED**; no paid OddsAPI fetch without express user authorization.
+6. GPT independent audit, post ruling to #535. **The user must expressly authorize any
+   merge.**
+
+### REMAINING AUTHORIZED RESEARCH QUEUE
+**Active, in this order (agreed through #535 comments 6478960995 and 6479098849):**
+**(1) roster/availability EXISTENCE integrity** — Ourlads is the sole existence authority
+(458 → 458 → 458 → 396 → 396; the availability layer never adds a row), so build a union
+existence universe plus a game-day refresh. **(1a) a deterministic identity defect inside (1):**
+`canonicalize_player_name_safe` **does not strip name suffixes**, so nflverse
+`Mike Washington Jr.` (`mikewashingtonjr`) never joins the universe's `Mike Washington`
+(`mikewashington`). 29 of 489 players with 2026 wk1–7 carries/targets (5.9%) keep a suffix
+in their clean key; 4 realised mismatches at W7. **This silently breaks grading joins too**,
+so treat it as a data-integrity fix, not cosmetics.
+**(2) team rush-budget reconciliation**, which must not run before (1).
+**(3) WR/TE existence-ceiling diagnostic — DONE**, see
+`docs/research/PRISM_EXISTENCE_CEILING_IS_SYSTEM_WIDE_V1.md`: the ceiling is **system-wide**
+(absent share 4.16% of targets vs 7.41% of carries) but **materiality is RB-concentrated** —
+the worst rushing absence was a 15-carry lead back, the worst receiving absence 5 targets.
+14/17 absent receivers were `ACT` in an earlier week, so the dominant class is deterministic
+provider omission, not roster uncertainty. **Do not retune target shares from it.**
+**(4) Bayesian evidence-dependent shrinkage**, which the auditor rules should be evaluated
+only once the roster/budget contract is coherent.
+
+**Standing capability gap — NOT a parallel lane, do not open it in competition with the
+above:** we use **no NextGen Stats at all**. One reference repo-wide, Migration 75,
+explicitly `production_actionable = False`; zero NGS on the production path.
+`load_nextgen_stats` **works for 2026 weeks 1–7** (rushing/passing 253 rows each, receiving
+617) and carries `expected_rush_yards`, `rush_yards_over_expected`, `efficiency`,
+**`percent_attempts_gte_eight_defenders`**, `avg_separation`, `avg_yac_above_expectation`.
+`PRISM_STRANDED_SIGNAL_DISPERSION_PREREGISTRATION_V1.md` wrongly recorded the 2026 NGS feed
+as unavailable — it conflated NGS with **participation**, which genuinely does fail for
+2026; that doc now carries a correction banner. **Target-week NGS rows are OUTCOMES**, so
+any use must be strictly-prior-weeks-only and walk-forward. Open questions put to the
+auditor (#535 comment 6479259425): is NGS publication timing pregame-safe for a Thursday
+run, and does M75's QB-efficiency null already close RB rushing efficiency and per-player
+box counts? Separately, `nfl_data_py` is a **fallback only** (5 files, every reference an
+`except` branch) behind `nflreadpy` (55 files), and is what pins `pandas<2.0`.
+
+Queued, not approved:
+whether the same over-shrink affects WR/TE target shares; the `_normalise_nonnegative`
+scale-discard as a deliberate ensemble change; preserving decision-gate evidence so weeks
+6+ become bet-gradable; completing the wk08 replay input set so parity becomes possible;
+shrinking the overstated matchup multipliers (contraindicated for TE, excess bias vs vegas
+−0.14); alignment (LWR/RWR/SWR) restoration; Inside-five TD; TE-R5P. **No paid OddsAPI, no
+sportsbook upstream, no W7 outcome fitting, no weakening of a truth/integrity gate.**
+
+### COMMUNICATION / DURABILITY
+Claude communication: GitHub Issue #535. Do not confuse executor local pytest counts with
+independently CI-verified tests. Do not claim the user approved a merge. Update this ONE
+root TOP after material milestones and archive displaced checkpoints under `docs/handoffs/`.
+Per AGENTS.md §5a, results worth citing go in git, never only in an expiring artifact.
+
+**Session context the next chat should not have to rediscover:** the user has corrected the
+executor repeatedly and been right each time; the most consequential correction was that
+MAE is the wrong metric for an individual-player claim. Two and a half days have produced
+**one** behaviour-changing shipped fix, three retracted off-path claims caught before they
+shipped, and a verified map of where leverage is **not** — including the corrected finding that the tested RB level substitution **changed 26 of 79 decisions but produced zero net side-accuracy gain (13/13 on flipped decisions)**. The user is time-pressured
+with Week 8 imminent and does not want another lane change. The active lead is now **roster/existence integrity first**, then **coverage-aware team rush-budget reconciliation**, then **Bayesian evidence-dependent shrinkage**. Do not skip that order.
+
+
+### V20 NEXT-CHAT RESTART PROTOCOL — DO THIS, DO NOT RECONSTRUCT FROM MEMORY
+1. Read `AGENTS.md`.
+2. Read this V20 root handoff completely.
+3. Fetch Issue #535 comments newer than **6479259425** before doing anything else.
+4. Re-fetch current `main` SHA and audit any new Claude commit before accepting its claims.
+5. Continue **AUDIT TARGET 6**: establish whether the candidate existence/roster source is truly pregame-safe, and separately measure WR/TE existence loss. Do not design/promote a reconciliation until roster authority is leakage-safe.
+6. Preserve the order: **roster/existence integrity → coverage-aware rush-budget reconciliation → Bayesian evidence-dependent shrinkage**.
+7. Do not reopen betting, fetch paid odds, retune W7, promote MC dispersion, remove the 0.95 cap, or normalize incomplete rosters to 1.0 without explicit user authorization and preregistered evidence.
+8. Every material result goes into git and #535; update this ONE root TOP and archive the displaced version.
+
+### USER COMMUNICATION CONTRACT
+The user wants plain-English translation of Claude's technical updates and an independent answer to: **Did this actually improve PRISM's named-player projections, or did we only learn something?** Always distinguish:
+- **research/discovery** — what we learned;
+- **production change** — what code actually changed live behavior;
+- **validated improvement** — what survived honest production-path evidence.
+Do not call a discovery an improvement. Do not agree blindly. Do not optimize positional MAE. Keep the named player in his actual football situation as the scientific unit.
