@@ -1,17 +1,23 @@
 {
-  "complete": false,
+  "complete": true,
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
-      "bytes_gz": 1585,
-      "bytes_raw": 11463,
-      "sha256_raw": "f1700a63b3d777d33e12f13e313eacc6baa3e41a10b0d36369555bcc3fc8298e"
+      "bytes_gz": 3571,
+      "bytes_raw": 25059,
+      "sha256_raw": "33ccc6076000896feb37c08b46c891f7572032fef6042b0b3b047493899ab2c8"
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
-      "bytes_gz": 225,
-      "bytes_raw": 261,
-      "sha256_raw": "e352f506bf9bb295a0025074a2cf84acffbf2a7b6bf70d06c021cac9c389b063"
+      "bytes_gz": 340,
+      "bytes_raw": 584,
+      "sha256_raw": "cf49cef845e595a3ea56e5a462316e75cb67a34814a9d130605d621a340fedc9"
+    },
+    "data/metrics_ready.csv": {
+      "archived_as": "metrics_ready.csv.gz",
+      "bytes_gz": 9084,
+      "bytes_raw": 220993,
+      "sha256_raw": "efcd275b641f3175d330d6dc47ba142d02e8850810572b8e00d9274f91d01928"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -27,21 +33,27 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 39833,
-      "bytes_raw": 170624,
-      "sha256_raw": "150abfb7b81dd1b50aa58286d347a1464f3e0e06c2d0002f499e6cf74a6a8afe"
+      "bytes_gz": 39640,
+      "bytes_raw": 170028,
+      "sha256_raw": "3b71c4a60790eacde77ca0a176d706af16f8feff4087194421cec766f9b4cfa3"
+    },
+    "data/model_rule_simulation_inputs.csv": {
+      "archived_as": "model_rule_simulation_inputs.csv.gz",
+      "bytes_gz": 14533,
+      "bytes_raw": 279291,
+      "sha256_raw": "c63b436e4a19ed565adf7fc039b01ec0fc71a19d47b7d621c1057dce6d090a13"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 15595,
-      "bytes_raw": 252379,
-      "sha256_raw": "620e2ee041cbeaf564948ca9aaae7f14c3696d32960a590a21b9156195e545b9"
+      "bytes_gz": 15545,
+      "bytes_raw": 251062,
+      "sha256_raw": "616379baed1e4091d234fabfabb7f4fc053156d24693bdcc0a42095a42efacf7"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 84247,
-      "bytes_raw": 354146,
-      "sha256_raw": "a9f5b10c6ed2bb714db72bad62fb64964f7d5c5078085608ea9228765db46cab"
+      "bytes_gz": 83887,
+      "bytes_raw": 352736,
+      "sha256_raw": "811e2de81bd88db003486344c5d1af0112217145d47b1cdd1c8344dc93ee2b7d"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
@@ -55,6 +67,12 @@
       "bytes_raw": 2893,
       "sha256_raw": "f9dc11f45250d3ba8cbe584e2eab083cde4bfcd23cfab13b2d0f63c99b17561d"
     },
+    "data/rb_rush_synthesis_context.csv": {
+      "archived_as": "rb_rush_synthesis_context.csv.gz",
+      "bytes_gz": 143,
+      "bytes_raw": 157,
+      "sha256_raw": "4a07c70be06434c6cb44e7e77416e7881519c95ce64a448f19e0def102b3785d"
+    },
     "data/team_week_map.csv": {
       "archived_as": "team_week_map.csv.gz",
       "bytes_gz": 5914,
@@ -63,18 +81,15 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1411,
-      "bytes_raw": 4589,
-      "sha256_raw": "dbf93ee22c981271a979b4141253ef216a236fdaf386ae4f6bc09de25b2b9fbf"
+      "bytes_gz": 1403,
+      "bytes_raw": 4564,
+      "sha256_raw": "3c320ad94d7b719b396dbd132a66b45d4bcff766984b4915373b42e4a99f9b52"
     }
   },
   "required_column_stripped": {},
-  "required_missing": [
-    "data/metrics_ready.csv",
-    "data/model_rule_simulation_inputs.csv"
-  ],
-  "source_git_sha": "7fe8e1a5501926f3870b6d939e10e91a4caddf0b",
-  "source_run_id": "51501469792",
+  "required_missing": [],
+  "source_git_sha": "9cc2f08838edd758af4f9385140e70cbe0e4294c",
+  "source_run_id": "51603999211",
   "stem": "2026_wk16",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
