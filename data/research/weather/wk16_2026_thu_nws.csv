@@ -1,0 +1,5 @@
+game,stadium,kickoff_utc,status,hour_local,temp_f,wind,wind_dir,precip_pct,conditions,window_max_gust_mph,nws_update_time
+HOU @ PHI,Lincoln Financial Field,2026-12-25T01:15:00Z,OK,2026-12-24T20:00:00-05:00,59,10 mph,W,99,Rain,24.2,2026-12-24T22:56:46+00:00
+HOU @ PHI,Lincoln Financial Field,2026-12-25T01:15:00Z,OK,2026-12-24T21:00:00-05:00,56,15 mph,NW,99,Rain,24.2,2026-12-24T22:56:46+00:00
+HOU @ PHI,Lincoln Financial Field,2026-12-25T01:15:00Z,OK,2026-12-24T22:00:00-05:00,54,15 mph,NW,98,Rain,24.2,2026-12-24T22:56:46+00:00
+HOU @ PHI,Lincoln Financial Field,2026-12-25T01:15:00Z,OK,2026-12-24T23:00:00-05:00,51,15 mph,NW,94,Rain,24.2,2026-12-24T22:56:46+00:00
