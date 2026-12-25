@@ -2,6 +2,10 @@
 
 Data only. Labels: **OFFICIAL** = the club's final injury report (nflreadpy `load_injuries(2026)` week 16, which carries the NFL report); **INSIDER** = a named beat reporter; **REPORTED** = media without a named source; **NOT ON LIST** = absent from the final report. The game-day inactive lists (posted about 6:45 PM ET) were **not yet published by any searchable source at 6:55 PM ET**. ESPN, NFL.com, Yahoo and team sites are blocked from this session.
 
+## Update 7:10 PM ET: inactives
+- **Tank Dell (HOU WR): INACTIVE** (abdomen). OFFICIAL inactive list, as reported by CBS Sports ("Texans' Tank Dell: Inactive Thursday night"), NBC Sports ("Tank Dell (abdomen) leads Texans' TNF inactives") and PFT ("Tank Dell is inactive on Thursday night"). FanDuel pulled his props by 7:08 PM ET.
+- **PHI inactives include Grant Calcaterra (TE) and Jonathan Jones (CB)** (Bleeding Green Nation headline). Neither is on the board. Full lists to follow at the 7:25 recheck.
+
 ## Settled items
 | Player | Team | Status | Label | Source |
 |---|---|---|---|---|
