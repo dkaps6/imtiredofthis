@@ -25,3 +25,21 @@ Data only. Labels: **OFFICIAL** = the club's game-day inactive list or final inj
 - Chicago Sun-Times: "Bears-Packers inactives: Secondary looking relatively solid for Christmas Day game"
 - ESPN: "Bears' Colston Loveland set to return Christmas Day vs. Packers"; NBC Chicago Bears injury report
 - nflreadpy load_rosters_weekly(2026) week 16 (Scott and Kraft RES)
+
+## BUF @ DEN (4:30 PM ET), checked 3:15 PM ET
+
+### Inactives (official)
+**Not yet published by any searchable source at 3:15 PM ET.** Recheck at 3:40 PM ET.
+
+### Final injury report (OFFICIAL, nflreadpy load_injuries 2026 week 16)
+- **BUF Out:** TE Keleki Latu (thumb), DT Greg Gaines (ankle), DE Landon Jackson (concussion), DE Zane Durant (neck). **Questionable:** OLB Greg Rousseau (knee, limited).
+- **DEN Out:** LB Alex Singleton (ankle), LB Jonathon Cooper (ankle). **Questionable:** OT Mike McGlinchey (ankle; full practice Thursday), DT Malcolm Roach (illness). Denver elevated two practice-squad players in their place (Yahoo).
+- **Players with FanDuel lines:** none of the 18 is on the injury report (NOT ON LIST): Allen, Cook, Ray Davis, Ty Johnson, DJ Moore, Shakir, Keon Coleman, Kincaid and Knox (BUF); Nix, Jonah Coleman, Harvey, Sutton, Waddle, Franklin, Bryant, Engram and Trautman (DEN). Yahoo's game-day 53-man roster lists Jonah Coleman and Trautman.
+- **Dossier RED flags:** the snap drops for DJ Moore (56% vs 70%), Shakir (57% vs 71%), Shavers (26% vs 43%), Jonah Coleman (46% vs 56%) and Trautman (48% vs 59%) are **not explained** by the injury report or the news found (UNRESOLVED_CONTEXT).
+- **Weather (NWS):** Denver 47 to 54 F, partly sunny, wind under 10 mph.
+
+### Sources
+- nflreadpy load_injuries(2026) week 16
+- Yahoo Sports: "Broncos' 53-man roster for Friday's game vs. Bills"
+- Buffalo Rumblings: Bills and Broncos injury report (Rousseau questionable, illness hits Denver)
+- Sports Betting Dime: Bills vs Broncos final injury reports
