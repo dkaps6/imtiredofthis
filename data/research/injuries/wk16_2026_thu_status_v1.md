@@ -2,6 +2,13 @@
 
 Data only. Labels: **OFFICIAL** = the club's final injury report (nflreadpy `load_injuries(2026)` week 16, which carries the NFL report); **INSIDER** = a named beat reporter; **REPORTED** = media without a named source; **NOT ON LIST** = absent from the final report. The game-day inactive lists (posted about 6:45 PM ET) were **not yet published by any searchable source at 6:55 PM ET**. ESPN, NFL.com, Yahoo and team sites are blocked from this session.
 
+## Inactives (official), 7:25 PM ET
+**HOU (7):** WR Tank Dell (abdomen), G Ed Ingram, TE Marlin Klein, DT Tommy Togiai, LB Henry To'oTo'o, G Wyatt Teller, DT Jaden Crumedy. OFFICIAL, as reported by SI (Texans On SI), CBS Sports, NBC Sports and FantasyPros.
+**PHI (6):** RB Will Shipley, CB Riq Woolen, WR Darius Cooper, TE Grant Calcaterra, CB Jonathan Jones, OT Ajani Cornelius. OFFICIAL, from the Eagles' own release (philadelphiaeagles.com). DT Jalen Carter (questionable, neck) is **active**. Saquon Barkley, Joe Milton III and Byron Young are not on the list because they are on injured reserve, per the Eagles' site.
+- **Board players inactive: Tank Dell only.** Every other board player is active: Stroud, Collins, Harrison Jr., Hutchinson, Schultz and Marks (HOU); McKee, Bigsby, Dillon, Goedert, Stowers, DeVonta Smith, Elijah Moore and Lemon (PHI).
+- **Jawhar Jordan:** not on Houston's inactive list and no signing reported, so he is not on the 53-man roster tonight. His offers stay quarantined (FanDuel posted none at 7:08 PM).
+- Source conflicts: Yahoo calls Dell's injury a shoulder; most outlets say abdomen. NBC Sports Philadelphia's list adds Lane Johnson (retired); the Eagles' own list of six omits him.
+
 ## Update 7:10 PM ET: inactives
 - **Tank Dell (HOU WR): INACTIVE** (abdomen). OFFICIAL inactive list, as reported by CBS Sports ("Texans' Tank Dell: Inactive Thursday night"), NBC Sports ("Tank Dell (abdomen) leads Texans' TNF inactives") and PFT ("Tank Dell is inactive on Thursday night"). FanDuel pulled his props by 7:08 PM ET.
 - **PHI inactives include Grant Calcaterra (TE) and Jonathan Jones (CB)** (Bleeding Green Nation headline). Neither is on the board. Full lists to follow at the 7:25 recheck.
