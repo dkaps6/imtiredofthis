@@ -11,7 +11,7 @@
       "archived_as": "injuries_source_status.json.gz",
       "bytes_gz": 222,
       "bytes_raw": 257,
-      "sha256_raw": "d5e13fddf195dc66980e69f19c2a10c5641fcf4c0af7bbd6f51f6735c09bdaef"
+      "sha256_raw": "f45d297b67e5614c8ec1bafe47ae2fc58bc6327dcd058009ef7f441bceec2407"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -63,9 +63,9 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1280,
+      "bytes_gz": 1279,
       "bytes_raw": 4236,
-      "sha256_raw": "531ba173213bd9263afcb622958e4057a2fb2d52e57952e90455bf4aa4c111b5"
+      "sha256_raw": "b6c9d746128581665ef18173907d8abcf0b17fcd5db5ae042443dc354dc99985"
     }
   },
   "required_column_stripped": {},
@@ -73,8 +73,8 @@
     "data/metrics_ready.csv",
     "data/model_rule_simulation_inputs.csv"
   ],
-  "source_git_sha": "6d3c6f0aa703f433cb77f66eb854e95fad867ead",
-  "source_run_id": "51804734035",
+  "source_git_sha": "16ee2d82e42d1dfcfd71592de3bb4fd392b27538",
+  "source_run_id": "51809087166",
   "stem": "2026_wk16",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
