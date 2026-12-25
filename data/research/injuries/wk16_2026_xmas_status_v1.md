@@ -48,3 +48,22 @@ Checked 3:45 PM ET.
 - Sports Betting Dime: Bills vs Broncos final injury reports
 - buffalobills.com: "Buffalo Bills inactives vs. Broncos"; Buffalo Rumblings: "Buffalo Bills Week 16 inactives at the Denver Broncos"
 - Yahoo Sports: "Broncos vs. Bills gameday inactives for Week 16"; CBS Sports live blog
+
+## LAR @ SEA (8:15 PM ET), checked 6:58 PM ET
+
+### Inactives (official)
+**Not yet published by any searchable source at 6:58 PM ET.** Recheck at 7:25 PM ET.
+
+### Final injury report (OFFICIAL, nflreadpy load_injuries 2026 week 16)
+- **LA Out:** WR Davante Adams (hamstring; on injured reserve and not activated, nflverse RES), LB Omar Speights (knee). **Questionable:** OLB Myles Garrett (knee, limited; reported likely to play).
+- **SEA Out:** RB Zach Charbonnet (concussion), CB Josh Jobe (knee), CB Julian Neal (hamstring, IR). **Questionable:** WR Irvin Charles (ribs, limited; special teamer).
+- **Puka Nacua (LA WR):** on injured reserve (nflverse RES week 16); not playing, not on the board.
+- **Players with FanDuel lines:** none of the 17 is on the injury report (NOT ON LIST): Stafford, Kyren Williams, Corum, Mumpfield, Atwell, Xavier Smith, CJ Daniels, Higbee, Parkinson and Klare (LAR); Darnold, Emanuel Wilson, Smith-Njigba, Kupp, Shaheed, Horton and Barner (SEA). Reports name Emanuel Wilson the lead back with Charbonnet out.
+- **Dossier RED flags:** the snap drops for Kyren Williams (42% vs 59%), Tutu Atwell (15% vs 24%) and Xavier Smith (10% vs 35%) are not explained by the injury report or the news found (UNRESOLVED_CONTEXT). With Adams and Nacua out, reports say Konata Mumpfield may be the top receiver.
+- **Weather (NWS):** Lumen Field 42 to 46 F, dry, wind 5 mph.
+
+### Sources
+- nflreadpy load_injuries(2026) and load_rosters_weekly(2026), week 16
+- ESPN: "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks"; "Seahawks rule out RB Charbonnet, CB Jobe for Christmas game against Rams"
+- therams.com and seahawks.com Week 16 injury reports
+- Yahoo Sports: Rams vs. Seahawks Christmas Day preview
