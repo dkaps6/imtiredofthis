@@ -29,7 +29,10 @@ Data only. Labels: **OFFICIAL** = the club's game-day inactive list or final inj
 ## BUF @ DEN (4:30 PM ET), checked 3:15 PM ET
 
 ### Inactives (official)
-**Not yet published by any searchable source at 3:15 PM ET.** Recheck at 3:40 PM ET.
+Checked 3:45 PM ET.
+- **BUF (6):** WR Skyler Bell, S Jalon Kilgore, OLB Mike Danna, OL Jude Bowry, TE Keleki Latu (thumb), DL Landon Jackson (concussion). OFFICIAL (buffalobills.com, Buffalo Rumblings). **Greg Rousseau is active** (Yahoo/PFT: "Greg Rousseau is active for the Bills against the Broncos").
+- **DEN:** LB Alex Singleton, LB Jonathon Cooper, QB Sam Ehlinger, OL Kage Casey, TE Dallen Bentley, DT Tyler Onyedim. OFFICIAL (Yahoo: "Broncos vs. Bills gameday inactives for Week 16"). The tweet in CBS Sports' live blog adds **S Taylor Rapp** as a seventh name; the sources conflict on Rapp. **Mike McGlinchey and Malcolm Roach are active** (on neither list; reported "good to go").
+- **Players with FanDuel lines who are inactive: none.** All 18 are active.
 
 ### Final injury report (OFFICIAL, nflreadpy load_injuries 2026 week 16)
 - **BUF Out:** TE Keleki Latu (thumb), DT Greg Gaines (ankle), DE Landon Jackson (concussion), DE Zane Durant (neck). **Questionable:** OLB Greg Rousseau (knee, limited).
@@ -43,3 +46,5 @@ Data only. Labels: **OFFICIAL** = the club's game-day inactive list or final inj
 - Yahoo Sports: "Broncos' 53-man roster for Friday's game vs. Bills"
 - Buffalo Rumblings: Bills and Broncos injury report (Rousseau questionable, illness hits Denver)
 - Sports Betting Dime: Bills vs Broncos final injury reports
+- buffalobills.com: "Buffalo Bills inactives vs. Broncos"; Buffalo Rumblings: "Buffalo Bills Week 16 inactives at the Denver Broncos"
+- Yahoo Sports: "Broncos vs. Bills gameday inactives for Week 16"; CBS Sports live blog
