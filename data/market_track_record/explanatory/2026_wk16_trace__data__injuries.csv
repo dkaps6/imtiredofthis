@@ -1,7 +1,7 @@
 player,team,season,week,status,practice_status,body_part,designation,source,report_available
-Isaac Seumalo,ARI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Budda Baker,ARI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Josh Sweat,ARI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Isaac Seumalo,ARI,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Budda Baker,ARI,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Josh Sweat,ARI,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Andrew Wingard,ARI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Kedon Slovis,ARI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Ke'Shawn Williams,ARI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
@@ -9,110 +9,124 @@ Cody Simon,ARI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Jeremiyah Love,ARI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Karson Sharar,ARI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Wydett Williams Jr.,ARI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Olamide Zaccheaus,ATL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Chris Lindstrom,ATL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Jake Matthews,ATL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Olamide Zaccheaus,ATL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Chris Lindstrom,ATL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+C.J. Henderson,ATL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Kyle Pitts,ATL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Drake London,ATL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Cameron Thomas,ATL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Bijan Robinson,ATL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 DeMarcco Hellams,ATL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Gervon Dexter Sr.,ATL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Gervon Dexter Sr.,ATL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Billy Bowman Jr.,ATL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Kendal Daniels,ATL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Calais Campbell,BAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Marlon Humphrey,BAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Jaylinn Hawkins,BAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Calais Campbell,BAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Marlon Humphrey,BAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Jaylinn Hawkins,BAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 John Simpson,BAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Kyle Hamilton,BAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Nate Wiggins,BAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Roger Rosengarten,BAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Roger Rosengarten,BAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Bilhal Kone,BAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Keondre Jackson,BAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Keondre Jackson,BAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Keyon Martin,BAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Mike Green,BAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Olaivavega Ioane,BAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Josh Cuevas,BAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Ethan Burke,BAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Josh Cuevas,BAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Ethan Burke,BAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Ed Oliver,BUF,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Greg Gaines,BUF,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Greg Rousseau,BUF,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Greg Gaines,BUF,2026,16,Out,Did Not Participate In Practice,Ankle,Out,nflverse,1
+Greg Rousseau,BUF,2026,16,Questionable,Limited Participation in Practice,Knee,Questionable,nflverse,1
 Terrel Bernard,BUF,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Landon Jackson,BUF,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Keleki Latu,BUF,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Landon Jackson,BUF,2026,16,Out,Did Not Participate In Practice,Concussion,Out,nflverse,1
+Keleki Latu,BUF,2026,16,Out,Did Not Participate In Practice,Thumb,Out,nflverse,1
 T.J. Sanders,BUF,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Zane Durant,BUF,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Zane Durant,BUF,2026,16,Out,Full Participation in Practice,Neck,Out,nflverse,1
 Darren Waller,CAR,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Damien Lewis,CAR,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Chuba Hubbard,CAR,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Chuba Hubbard,CAR,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jaycee Horn,CAR,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Patrick Jones II,CAR,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Ikem Ekwonu,CAR,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Devin Lloyd,CAR,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Bryce Young,CAR,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Jalen Coker,CAR,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Cam Lewis,CHI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Jonah Jackson,CHI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Buddy Johnson,CHI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Elijah Hicks,CHI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Kyler Gordon,CHI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Coby Bryant,CHI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Zavier Scott,CHI,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Clark Phillips III,CHI,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Buddy Johnson,CHI,2026,16,Out,Did Not Participate In Practice,Hamstring,Out,nflverse,1
+Elijah Hicks,CHI,2026,16,Out,Did Not Participate In Practice,Toe,Out,nflverse,1
+Kyler Gordon,CHI,2026,16,Out,Did Not Participate In Practice,Hamstring,Out,nflverse,1
+Coby Bryant,CHI,2026,16,Questionable,Limited Participation in Practice,Knee,Questionable,nflverse,1
+Zavier Scott,CHI,2026,16,Questionable,Full Participation in Practice,Thumb,Questionable,nflverse,1
+Clark Phillips III,CHI,2026,16,Out,Did Not Participate In Practice,Knee,Out,nflverse,1
 Austin Booker,CHI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Colston Loveland,CHI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Dillon Thieneman,CHI,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Jonathan Allen,CIN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Samaje Perine,CIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Oren Burks,CIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-B.J. Hill,CIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Kyle Dugger,CIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Dillon Thieneman,CHI,2026,16,Questionable,Full Participation in Practice,Concussion,Questionable,nflverse,1
+Jonathan Allen,CIN,2026,16,Questionable,Did Not Participate In Practice,Not injury related - resting player,Questionable,nflverse,1
+Samaje Perine,CIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Oren Burks,CIN,2026,16,Questionable,Full Participation in Practice,Groin,Questionable,nflverse,1
+B.J. Hill,CIN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Dexter Lawrence,CIN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Kyle Dugger,CIN,2026,16,Out,Did Not Participate In Practice,Ankle,Out,nflverse,1
 Joe Burrow,CIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Boye Mafe,CIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Jordan Battle,CIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Chase Brown,CIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Swayze Bozeman,CIN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Chase Brown,CIN,2026,16,Questionable,Full Participation in Practice,Ankle,Questionable,nflverse,1
+Swayze Bozeman,CIN,2026,16,Out,Did Not Participate In Practice,Neck,Out,nflverse,1
 PJ Jules,CIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Cedric Johnson,CIN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Colbie Young,CIN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Maliek Collins,CLE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Cedric Johnson,CIN,2026,16,Out,Did Not Participate In Practice,Shoulder,Out,nflverse,1
+Colbie Young,CIN,2026,16,Questionable,Limited Participation in Practice,Ribs,Questionable,nflverse,1
+Maliek Collins,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Tytus Howard,CLE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Elgton Jenkins,CLE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Quincy Williams,CLE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Elgton Jenkins,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Quincy Williams,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Tyson Campbell,CLE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Sam Williams,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Myles Harden,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Jared Verse,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Mike Hall Jr.,CLE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Malachi Corley,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Mason Graham,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Mason Graham,CLE,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Quinshon Judkins,CLE,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Emmanuel McNeil-Warren,CLE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Emmanuel McNeil-Warren,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 KC Concepcion,CLE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Quinnen Williams,DAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Tyler Goodson,DAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Tyler Goodson,DAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Otito Ogbonnia,DAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Cobie Durant,DAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Shavon Revel Jr.,DAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Cobie Durant,DAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Shavon Revel Jr.,DAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Caleb Downs,DAL,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Camden Brown,DAL,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Alex Singleton,DEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-D.J. Jones,DEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Mike McGlinchey,DEN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Malcolm Roach,DEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Jonathon Cooper,DEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Camden Brown,DAL,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Alex Singleton,DEN,2026,16,Out,Did Not Participate In Practice,Ankle,Out,nflverse,1
+D.J. Jones,DEN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Mike McGlinchey,DEN,2026,16,Questionable,Full Participation in Practice,Ankle,Questionable,nflverse,1
+Malcolm Roach,DEN,2026,16,Questionable,Did Not Participate In Practice,Illness,Questionable,nflverse,1
+Jonathon Cooper,DEN,2026,16,Out,Did Not Participate In Practice,Ankle,Out,nflverse,1
 Nik Bonitto,DEN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Eyioma Uwazurike,DEN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 JL Skinner,DEN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jordan Turner,DEN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Tyler Onyedim,DEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Tyler Onyedim,DEN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Amon-Ra St. Brown,DET,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Isiah Pacheco,DET,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Devin Cochran,DET,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Tyler Lacy,DET,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Giovanni Manu,DET,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Sione Vaki,DET,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Thomas Harper,DET,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Ennis Rakestraw Jr.,DET,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Blake Miller,DET,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Josh Jacobs,GB,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Aaron Banks,GB,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Micah Parsons,GB,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Skyy Moore,GB,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Christian Watson,GB,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Lukas Van Ness,GB,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Kamal Hadden,GB,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Collin Oliver,GB,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Warren Brinson,GB,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Brandon Cisse,GB,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Kamal Hadden,GB,2026,16,Out,Did Not Participate In Practice,Hamstring,Out,nflverse,1
+Collin Oliver,GB,2026,16,Out,Full Participation in Practice,Calf,Out,nflverse,1
+Warren Brinson,GB,2026,16,Questionable,Limited Participation in Practice,Groin,Questionable,nflverse,1
+Brandon Cisse,GB,2026,16,Out,Did Not Participate In Practice,Ankle,Out,nflverse,1
 Jadeveon Clowney,HOU,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Danielle Hunter,HOU,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Trent Brown,HOU,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
@@ -132,20 +146,21 @@ Will Anderson Jr.,HOU,2026,16,,Full Participation in Practice,Unknown,,nflverse,
 Kamari Lassiter,HOU,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Marlin Klein,HOU,2026,16,Out,Did Not Participate In Practice,Concussion,Out,nflverse,1
 Febechi Nwaiwu,HOU,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Charvarius Ward,IND,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Arden Key,IND,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jerry Tillery,IND,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Akeem Davis-Gaither,IND,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Akeem Davis-Gaither,IND,2026,16,Questionable,Full Participation in Practice,Knee,Questionable,nflverse,1
 Andrew Ogletree,IND,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Bernhard Raimann,IND,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Micheal Clemons,IND,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Anthony Gould,IND,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Justin Walley,IND,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Anthony Gould,IND,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Justin Walley,IND,2026,16,Out,Did Not Participate In Practice,Concussion,Out,nflverse,1
 Trevor Lawrence,JAX,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Daniel Faalele,JAX,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Antonio Johnson,JAX,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Parker Washington,JAX,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Chris Rodriguez Jr.,JAX,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Jalen McLeod,JAX,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Chris Rodriguez Jr.,JAX,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Jalen McLeod,JAX,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Quinn Ewers,JAX,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 LeQuint Allen Jr.,JAX,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Travis Hunter,JAX,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
@@ -163,33 +178,35 @@ Jeffrey Bassa,KC,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Omarr Norman-Lott,KC,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Bryson Eason,KC,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Matthew Stafford,LAR,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Davante Adams,LAR,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Davante Adams,LAR,2026,16,Out,Did Not Participate In Practice,Hamstring,Out,nflverse,1
 Tyler Higbee,LAR,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Myles Garrett,LAR,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Myles Garrett,LAR,2026,16,Questionable,Limited Participation in Practice,Knee,Questionable,nflverse,1
 Byron Young,LAR,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Josh Wallace,LAR,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Omar Speights,LAR,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Khalil Mack,LAC,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-David Njoku,LAC,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Omar Speights,LAR,2026,16,Out,Did Not Participate In Practice,Knee,Out,nflverse,1
+Khalil Mack,LAC,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+David Njoku,LAC,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Daiyan Henley,LAC,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Kimani Vidal,LAC,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-R.J. Mickens,LAC,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+R.J. Mickens,LAC,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Tre Harris,LAC,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Isaiah World,LAC,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Folorunso Fatukasi,LV,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Adam Butler,LV,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Folorunso Fatukasi,LV,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Maxx Crosby,LV,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Jeremy Chinn,LV,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Quay Walker,LV,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Dareke Young,LV,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Darrell Luter Jr.,LV,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Michael Mayer,LV,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Brock Bowers,LV,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Brock Bowers,LV,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 JJ Pegues,LV,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jack Bech,LV,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Aaron Brewer,MIA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jalen Reagor,MIA,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Zayne Anderson,MIA,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Malik Willis,MIA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Julius Brents,MIA,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Julius Brents,MIA,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Jaylen Wright,MIA,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Dante Trader Jr.,MIA,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Ollie Gordon II,MIA,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
@@ -197,34 +214,47 @@ Keith Cooper Jr.,MIA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jonah Savaiinaea,MIA,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Jacob Rodriguez,MIA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Trey Moore,MIA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Kyle Van Noy,MIN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Harrison Smith,MIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Kyle Van Noy,MIN,2026,16,Out,Did Not Participate In Practice,Hamstring,Out,nflverse,1
 Carson Wentz,MIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Aaron Jones,MIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Aaron Jones,MIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 T.J. Hockenson,MIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Josh Oliver,MIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-James Pierre,MIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Josh Oliver,MIN,2026,16,Out,Limited Participation in Practice,Biceps,Out,nflverse,1
+James Pierre,MIN,2026,16,Questionable,Full Participation in Practice,Concussion,Questionable,nflverse,1
 Cody White,MIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Chaz Chambliss,MIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Josh Metellus,MIN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Christian Darrisaw,MIN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Chaz Chambliss,MIN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Morgan Moses,NE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Reggie Gilliam,NE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Rhamondre Stevenson,NE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Tommy DeVito,NE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-DeMario Douglas,NE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+DeMario Douglas,NE,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Charles Woods,NE,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Drake Maye,NE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Andy Borregales,NE,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 TreVeyon Henderson,NE,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Kaden Elliss,NO,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Kaden Elliss,NO,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Anfernee Jennings,NO,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Pete Werner,NO,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Martin Emerson,NO,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Jonas Sanker,NO,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Christian Braswell,NO,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Jonas Sanker,NO,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Tyler Shough,NO,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Jordyn Tyson,NO,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Jordyn Tyson,NO,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Barion Brown,NO,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Harrison Phillips,NYJ,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Chris Manhertz,NYG,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Jon Runyan,NYG,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Darnell Mooney,NYG,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Paulson Adebo,NYG,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Kayvon Thibodeaux,NYG,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Deonte Banks,NYG,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Cam Skattebo,NYG,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Francis Mauigoa,NYG,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Harrison Phillips,NYJ,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Dylan Parham,NYJ,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Jeremy Ruckert,NYJ,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Tyler Baron,NYJ,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Tyler Baron,NYJ,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 David Bailey,NYJ,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Anez Cooper,NYJ,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jonathan Jones,PHI,2026,16,Questionable,Limited Participation in Practice,Ankle,Questionable,nflverse,1
@@ -247,30 +277,32 @@ Drew Kendall,PHI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Jihaad Campbell,PHI,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Eli Stowers,PHI,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Markel Bell,PHI,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Cameron Heyward,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Chris Boswell,PIT,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Cameron Heyward,PIT,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Chris Boswell,PIT,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jalen Ramsey,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-T.J. Watt,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+T.J. Watt,PIT,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Mason Rudolph,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Sean Murphy-Bunting,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Michael Pittman,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Michael Pittman,PIT,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Patrick Queen,PIT,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Pat Freiermuth,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Darnell Washington,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Darnell Washington,PIT,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Nick Herbig,PIT,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Mason McCormick,PIT,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Jack Sawyer,PIT,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Jack Sawyer,PIT,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Carson Bruener,PIT,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Donte Kent,PIT,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 DeMarcus Lawrence,SEA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jarran Reed,SEA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Quenton Nelson,SEA,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Josh Jobe,SEA,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Irvin Charles,SEA,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Quenton Nelson,SEA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Josh Jobe,SEA,2026,16,Out,Did Not Participate In Practice,Knee,Out,nflverse,1
+Irvin Charles,SEA,2026,16,Questionable,Limited Participation in Practice,Ribs,Questionable,nflverse,1
 Patrick O'Connell,SEA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Ty Okada,SEA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Zach Charbonnet,SEA,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Zach Charbonnet,SEA,2026,16,Out,Did Not Participate In Practice,Concussion,Out,nflverse,1
 Nehemiah Pritchett,SEA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Tyrice Knight,SEA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Julian Neal,SEA,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Julian Neal,SEA,2026,16,Out,Full Participation in Practice,Hamstring,Out,nflverse,1
 Trent Williams,SF,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Keenan Allen,SF,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Mike Evans,SF,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
@@ -289,19 +321,20 @@ Antoine Winfield Jr.,TB,2026,16,,Limited Participation in Practice,Unknown,,nflv
 Evan Deckers,TB,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Bucky Irving,TB,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 John Franklin-Myers,TEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
+Tony Pollard,TEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Tommy Townsend,TEN,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
 Truman Jones,TEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 James Williams,TEN,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Carnell Tate,TEN,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
 Stefon Diggs,WAS,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Deatrich Wise,WAS,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Frankie Luvu,WAS,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Charles Omenihu,WAS,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-K'Lavon Chaisson,WAS,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Amik Robertson,WAS,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Sam Cosmi,WAS,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
-Treylon Burks,WAS,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Quan Martin,WAS,2026,16,,Did Not Participate In Practice,Unknown,,nflverse,1
-Jordan Magee,WAS,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Deatrich Wise,WAS,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Frankie Luvu,WAS,2026,16,Questionable,Limited Participation in Practice,Ankle,Questionable,nflverse,1
+Charles Omenihu,WAS,2026,16,Out,Did Not Participate In Practice,Calf,Out,nflverse,1
+K'Lavon Chaisson,WAS,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Amik Robertson,WAS,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Sam Cosmi,WAS,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
+Treylon Burks,WAS,2026,16,Out,Did Not Participate In Practice,Quadricep,Out,nflverse,1
+Quan Martin,WAS,2026,16,Out,Did Not Participate In Practice,Groin,Out,nflverse,1
+Jordan Magee,WAS,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
 Jayden Daniels,WAS,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
-Antonio Williams,WAS,2026,16,,Limited Participation in Practice,Unknown,,nflverse,1
+Antonio Williams,WAS,2026,16,,Full Participation in Practice,Unknown,,nflverse,1
