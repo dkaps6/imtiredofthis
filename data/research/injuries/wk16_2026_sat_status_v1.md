@@ -24,3 +24,24 @@ Data only. Labels: **OFFICIAL** = the club's game-day inactive list or final inj
 - DraftSharks: "Chase Brown INACTIVE"; bengals.com Week 16 injury report
 - colts.com: "Colts rule out CB Justin Walley for Week 16 game vs. Cincinnati Bengals"
 - CBS Sports: "Colts' Andrew Ogletree: Returns to full participation Wednesday"
+
+## WAS @ MIN (8:00 PM ET), checked 6:48 PM ET
+
+### Inactives (official)
+- **WAS (7):** WR Treylon Burks (quad), QB Athan Kaliakmanis (emergency third QB), S Quan Martin, RB Robert Henry Jr., G Tanoa Togiai, T Esa Pole, DE Charles Omenihu. OFFICIAL (commanders.com). **Antonio Williams, Stefon Diggs and Frankie Luvu are not on it** and are active.
+- **MIN:** QB Carson Wentz (emergency third QB: listed inactive, dresses, plays only if Cousins and Kyler Murray are both forced out), QB Max Brosmer, OLB Kyle Van Noy (hamstring), LB Josh Ross, WR Jeshaun Jones. OFFICIAL (vikings.com); the page says it "will be updated", so the list may be incomplete. TE Josh Oliver (biceps) was ruled out on the final report.
+
+### Settled items
+| Player | Team | Status | Label |
+|---|---|---|---|
+| Kirk Cousins (QB) | MIN | **Starts** (seventh start since the Nov 10 trade); Kyler Murray is the backup | OFFICIAL (vikings.com) |
+| Antonio Williams (WR) | WAS | **Active**, first game back from meniscus surgery (RETURN_FROM_INJURY) | OFFICIAL (not on the list) |
+| Stefon Diggs (WR) | WAS | **Active** (limited in practice, knee/foot) | OFFICIAL (not on the list) |
+| Frankie Luvu (LB) | WAS | **Active** | OFFICIAL (not on the list) |
+
+- **Players with FanDuel lines who are inactive: none.** All 18 are active: Daniels, Croskey-Merritt, Ekeler, Rachaad White, Diggs, Antonio Williams, Van Jefferson, Jaden Bradley and Okonkwo (WAS); Cousins, Aaron Jones, Mason, Jefferson, Addison, Price, White, Hockenson and Yurosek (MIN).
+
+### Sources
+- commanders.com: "Inactives: Commanders vs. Vikings, Week 16"
+- vikings.com: "Vikings vs. Commanders Inactives for Week 16 of 2026"; "Final Vikings vs. Commanders Injury Report for Week 16 of 2026"
+- Hogs Haven: Commanders vs. Vikings injury report
