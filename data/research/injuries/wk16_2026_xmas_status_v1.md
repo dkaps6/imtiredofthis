@@ -52,7 +52,11 @@ Checked 3:45 PM ET.
 ## LAR @ SEA (8:15 PM ET), checked 6:58 PM ET
 
 ### Inactives (official)
-**Not yet published by any searchable source at 6:58 PM ET.** Recheck at 7:25 PM ET.
+Checked 7:27 PM ET.
+- **LA:** WR Davante Adams (hamstring), LB Omar Speights (knee), QB Ty Simpson (emergency third QB), DE Larrell Murchison, OLB Desjuan Johnson, S Maximus Pulley, WR Brennan Presley. OFFICIAL (therams.com). **Myles Garrett is active.**
+- **SEA (7):** RB Zach Charbonnet (concussion), CB Josh Jobe (knee), **WR Irvin Charles (ribs)**, QB Nick Mullens (emergency third QB), OL Bobby Hart, OL Chase Lundt, DT Deven Eastern. OFFICIAL (seahawks.com; NBC Sports; Field Gulls).
+- **Players with FanDuel lines who are inactive: none.** All 17 are active.
+- **Joe Mixon (SEA RB): REPORTED, unconfirmed.** The headline of Yahoo's live-updates page says "Joe Mixon to start". nflverse has him on Seattle's practice squad (DEV) for weeks 14 to 16, so he would need an elevation; Macdonald said earlier in the week there were "chances" of a debut. He has **no FanDuel line** on this morning's board, and Emanuel Wilson was reported as the lead back. Not confirmed by the team or a named reporter.
 
 ### Final injury report (OFFICIAL, nflreadpy load_injuries 2026 week 16)
 - **LA Out:** WR Davante Adams (hamstring; on injured reserve and not activated, nflverse RES), LB Omar Speights (knee). **Questionable:** OLB Myles Garrett (knee, limited; reported likely to play).
@@ -66,4 +70,6 @@ Checked 3:45 PM ET.
 - nflreadpy load_injuries(2026) and load_rosters_weekly(2026), week 16
 - ESPN: "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks"; "Seahawks rule out RB Charbonnet, CB Jobe for Christmas game against Rams"
 - therams.com and seahawks.com Week 16 injury reports
-- Yahoo Sports: Rams vs. Seahawks Christmas Day preview
+- Yahoo Sports: Rams vs. Seahawks Christmas Day preview; Yahoo live updates ("Joe Mixon to start")
+- therams.com: "Omar Speights and Larrell Murchison among Rams' inactives for Week 16 at Seahawks"; seahawks.com: "Seahawks vs. Rams Week 16 Inactives"; NBC Sports: "Zach Charbonnet (concussion) leads inactives vs. Rams"
+- Heavy: "Seahawks HC Mike Macdonald Gives Telling Joe Mixon Update Before Rams Game"
