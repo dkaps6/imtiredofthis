@@ -1,0 +1,2 @@
+week,game,team,alias,possible,pa,pc,py,ra,ry,tar,rec,recy,longrec,longrush,passQ,rushQ,tgtQ,recYQ,rushYQ,leadRush,tiedRush,trailRush,leadTar,tiedTar,trailTar,leadPass,tiedPass,trailPass,aliasKey
+15,"ATL-WAS","ATL","B.Robinson","Bijan Robinson;Brian Robinson Jr.",0,0,0,34,104,6,5,49,17,13,"0,0,0,0,0","8,10,12,4,0","2,1,2,1,0","11,17,14,7,0","22,33,37,12,0",0,15,19,0,4,2,0,0,0,"brobinson"
