@@ -150,11 +150,11 @@ Damien Lewis,CAR,,Limited Participation in Practice,,nfl.com
 Devin Lloyd,CAR,,Limited Participation in Practice,,nfl.com
 Darren Waller,CAR,Doubtful,Did Not Participate In Practice,Knee,nfl.com
 Bryce Young,CAR,,Full Participation in Practice,,nfl.com
-Chris Boswell,PIT,Questionable,Full Participation in Practice,Back,nfl.com
+Chris Boswell,PIT,,Full Participation in Practice,,nfl.com
 Carson Bruener,PIT,,Full Participation in Practice,,nfl.com
 Sean Murphy-Bunting,PIT,Out,Did Not Participate In Practice,Quadricep,nfl.com
-Pat Freiermuth,PIT,Questionable,Did Not Participate In Practice,"Knee, Hamstring",nfl.com
-Nick Herbig,PIT,Questionable,Full Participation in Practice,Ribs,nfl.com
+Pat Freiermuth,PIT,Out,Did Not Participate In Practice,"Knee, Hamstring",nfl.com
+Nick Herbig,PIT,,Full Participation in Practice,,nfl.com
 Cameron Heyward,PIT,,Full Participation in Practice,,nfl.com
 Donte Kent,PIT,Out,Full Participation in Practice,Knee,nfl.com
 Mason McCormick,PIT,Out,Did Not Participate In Practice,Ankle,nfl.com
@@ -194,14 +194,14 @@ Elgton Jenkins,CLE,,Full Participation in Practice,,nfl.com
 Quinshon Judkins,CLE,,Full Participation in Practice,,nfl.com
 Emmanuel McNeil-Warren,CLE,,Full Participation in Practice,,nfl.com
 Jared Verse,CLE,,Full Participation in Practice,,nfl.com
-Quincy Williams,CLE,Questionable,Limited Participation in Practice,Concussion,nfl.com
+Quincy Williams,CLE,,Limited Participation in Practice,,nfl.com
 Sam Williams,CLE,,Full Participation in Practice,,nfl.com
 Ethan Burke,BAL,,Full Participation in Practice,,nfl.com
 Calais Campbell,BAL,,Did Not Participate In Practice,,nfl.com
 Josh Cuevas,BAL,,Full Participation in Practice,,nfl.com
 Mike Green,BAL,Out,Did Not Participate In Practice,Foot,nfl.com
 Kyle Hamilton,BAL,Questionable,Limited Participation in Practice,Groin,nfl.com
-Jaylinn Hawkins,BAL,,Full Participation in Practice,,nfl.com
+Jaylinn Hawkins,BAL,Out,Full Participation in Practice,Back,nfl.com
 Marlon Humphrey,BAL,Questionable,Limited Participation in Practice,Concussion,nfl.com
 Olaivavega Ioane,BAL,,Full Participation in Practice,,nfl.com
 Keondre Jackson,BAL,Questionable,Limited Participation in Practice,Foot,nfl.com
@@ -214,6 +214,7 @@ Andy Borregales,NE,,Full Participation in Practice,,nfl.com
 Tommy DeVito,NE,Questionable,Limited Participation in Practice,Chest,nfl.com
 DeMario Douglas,NE,,Full Participation in Practice,,nfl.com
 Reggie Gilliam,NE,Out,Did Not Participate In Practice,Wrist,nfl.com
+Christian Gonzalez,NE,Questionable,,Illness,nfl.com
 TreVeyon Henderson,NE,Out,Did Not Participate In Practice,Illness,nfl.com
 Drake Maye,NE,Out,Did Not Participate In Practice,Fibula,nfl.com
 Morgan Moses,NE,,Full Participation in Practice,,nfl.com
@@ -222,7 +223,7 @@ Charles Woods,NE,,Full Participation in Practice,,nfl.com
 David Bailey,NYJ,Questionable,Limited Participation in Practice,Hamstring,nfl.com
 Tyler Baron,NYJ,Out,Full Participation in Practice,Knee,nfl.com
 Anez Cooper,NYJ,Out,Full Participation in Practice,Shoulder,nfl.com
-Dylan Parham,NYJ,Questionable,Limited Participation in Practice,Knee,nfl.com
+Dylan Parham,NYJ,Doubtful,Limited Participation in Practice,Knee,nfl.com
 Harrison Phillips,NYJ,,Full Participation in Practice,,nfl.com
 Jeremy Ruckert,NYJ,Questionable,Full Participation in Practice,Elbow,nfl.com
 Budda Baker,ARI,,Full Participation in Practice,,nfl.com
@@ -237,6 +238,7 @@ Wydett Williams Jr.,ARI,Questionable,Limited Participation in Practice,Knee,nfl.
 Andrew Wingard,ARI,Questionable,Limited Participation in Practice,Elbow,nfl.com
 Christian Braswell,NO,,Limited Participation in Practice,,nfl.com
 Barion Brown,NO,Out,Did Not Participate In Practice,Knee,nfl.com
+Vernon Broughton,NO,Questionable,,Illness,nfl.com
 Kaden Elliss,NO,,Full Participation in Practice,,nfl.com
 Martin Emerson,NO,Out,Did Not Participate In Practice,Shin,nfl.com
 Anfernee Jennings,NO,Out,Did Not Participate In Practice,Hamstring,nfl.com
@@ -322,20 +324,21 @@ Tyler Goodson,DAL,Questionable,Full Participation in Practice,Knee,nfl.com
 Otito Ogbonnia,DAL,Questionable,Limited Participation in Practice,Ankle,nfl.com
 Shavon Revel Jr.,DAL,,Full Participation in Practice,,nfl.com
 Quinnen Williams,DAL,,Full Participation in Practice,,nfl.com
-Paulson Adebo,NYG,,Did Not Participate In Practice,,nfl.com
-Deonte Banks,NYG,,Did Not Participate In Practice,,nfl.com
-Chris Manhertz,NYG,,Limited Participation in Practice,,nfl.com
+Paulson Adebo,NYG,Out,Did Not Participate In Practice,Shoulder,nfl.com
+Deonte Banks,NYG,Out,Did Not Participate In Practice,Concussion,nfl.com
+Chris Manhertz,NYG,,Full Participation in Practice,,nfl.com
 Francis Mauigoa,NYG,,Full Participation in Practice,,nfl.com
-Darnell Mooney,NYG,,Did Not Participate In Practice,,nfl.com
-Jon Runyan,NYG,,Did Not Participate In Practice,,nfl.com
+Darnell Mooney,NYG,Out,Limited Participation in Practice,Knee,nfl.com
+Jon Runyan,NYG,Out,Did Not Participate In Practice,Knee,nfl.com
 Cam Skattebo,NYG,,Full Participation in Practice,,nfl.com
-Kayvon Thibodeaux,NYG,,Limited Participation in Practice,,nfl.com
-Devin Cochran,DET,,Limited Participation in Practice,,nfl.com
-Thomas Harper,DET,,Full Participation in Practice,,nfl.com
-Tyler Lacy,DET,,Limited Participation in Practice,,nfl.com
-Giovanni Manu,DET,,Full Participation in Practice,,nfl.com
-Blake Miller,DET,,Did Not Participate In Practice,,nfl.com
-Isiah Pacheco,DET,,Limited Participation in Practice,,nfl.com
+Kayvon Thibodeaux,NYG,,Full Participation in Practice,,nfl.com
+Devin Cochran,DET,Questionable,Limited Participation in Practice,Knee,nfl.com
+Thomas Harper,DET,Out,Did Not Participate In Practice,Ankle,nfl.com
+Tyler Lacy,DET,Questionable,Limited Participation in Practice,Shoulder,nfl.com
+Giovanni Manu,DET,Out,Full Participation in Practice,Achilles,nfl.com
+Blake Miller,DET,Out,Did Not Participate In Practice,Knee,nfl.com
+Trevor Nowaske,DET,Questionable,Did Not Participate In Practice,Illness,nfl.com
+Isiah Pacheco,DET,Questionable,Limited Participation in Practice,Ankle,nfl.com
 Ennis Rakestraw Jr.,DET,,Full Participation in Practice,,nfl.com
-Amon-Ra St. Brown,DET,,Limited Participation in Practice,,nfl.com
+Amon-Ra St. Brown,DET,Questionable,Limited Participation in Practice,Ribs,nfl.com
 Sione Vaki,DET,,Full Participation in Practice,,nfl.com
