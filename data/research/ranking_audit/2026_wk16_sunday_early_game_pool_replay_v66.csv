@@ -1,0 +1,13 @@
+season,week,team,opponent,game_id,game_status,pregame_fd_spread_0924,pregame_fd_total_0924,prior_plays,prior_rush_pool_proxy,prior_pass_play_pool_proxy,actual_plays,actual_plays_pct_delta,actual_rush_attempts,actual_pass_attempts_plus_sacks,actual_pass_attempts,gross_pass_yards,turnovers,points,opp_points,went_ot
+2026,16,CAR,PIT,00a69671-f7c4-4a29-ab7e-3bccefcd391e,closed,-2.5,42.5,65.2,26.5,38.7,76,16.6,39,37,34,172,3,16,6,false
+2026,16,PIT,CAR,00a69671-f7c4-4a29-ab7e-3bccefcd391e,closed,2.5,42.5,62.1,25.0,37.1,58,-6.6,24,34,33,178,5,6,16,false
+2026,16,LAC,MIA,616027df-1927-4d0e-95b1-cbfd70ce3cdf,closed,-3.5,42.5,60.7,27.5,33.2,64,5.4,30,34,31,213,0,22,20,false
+2026,16,MIA,LAC,616027df-1927-4d0e-95b1-cbfd70ce3cdf,closed,3.5,42.5,56.7,25.1,31.6,60,5.8,26,34,30,233,2,20,22,false
+2026,16,CLE,BAL,71f16a56-f74c-4d64-bddf-8398199bb0f1,complete,3,41.5,61.7,26.7,35.0,66,7.0,22,44,37,232,0,20,23,true
+2026,16,BAL,CLE,71f16a56-f74c-4d64-bddf-8398199bb0f1,complete,-3,41.5,59.9,27.3,32.6,77,28.5,37,40,33,217,2,23,20,true
+2026,16,TB,ATL,8985847a-98c7-42ee-adf9-d6188b202ccf,closed,-3.5,41.5,64.4,30.5,33.9,69,7.1,38,31,30,212,0,26,9,false
+2026,16,ATL,TB,8985847a-98c7-42ee-adf9-d6188b202ccf,closed,3.5,41.5,60.4,27.2,33.2,45,-25.5,10,35,31,196,1,9,26,false
+2026,16,NE,NYJ,8b0a5d33-6ec3-489f-9e4a-e3d75cd130cb,closed,2.5,40.5,61.5,28.3,33.2,34,-44.7,17,17,14,49,1,0,34,false
+2026,16,NYJ,NE,8b0a5d33-6ec3-489f-9e4a-e3d75cd130cb,closed,-2.5,40.5,60.5,27.8,32.7,76,25.6,44,32,30,295,1,34,0,false
+2026,16,ARI,NO,8fc2db78-f5e8-4438-8387-f1800488d051,closed,7,44.5,63.7,25.4,38.3,62,-2.7,28,34,32,146,4,16,41,false
+2026,16,NO,ARI,8fc2db78-f5e8-4438-8387-f1800488d051,closed,-7,44.5,65.7,25.6,40.1,62,-5.6,32,30,27,293,0,41,16,false
