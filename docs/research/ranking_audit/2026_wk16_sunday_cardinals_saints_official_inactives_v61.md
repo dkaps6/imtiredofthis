@@ -1,0 +1,10 @@
+# V61 — official Arizona/New Orleans game-day lists acquired; early-window source closure remains partial
+Dec 27, 2026 pre-1 PM ET. V60 preserved. Arizona official list (09:30 local/11:30 ET): Kedon Slovis, Joey Aguilar, Evan Hull, Wydett Williams Jr., Karson Sharar, Lake McRee inactive. Jeremiyah Love and Carson Beck active together for first time, Dewey Wingard returning to start alongside Budda Baker. Ke'Shawn Williams absent from inactive list after questionable designation; available, workload not established. Jayden Williams out for season, club expects Elijah Wilkinson and Jedrick Wills to share RT snaps. Friday official Love pitch count remains, Hull out does not quantify new Allgeier/ Knight/ Love split.
+New Orleans club official 10:31 CT/11:31 ET: Tyler Shough, Bryce Lance, Barion Brown, Anfernee Jennings, Asim Richards, Nathan Shepherd inactive. Official club list takes precedence over conflicting secondary report. Rattler role already known. No automatic target redistribution; Olave/Tyson/Vele case states retained from V56, pending workload not fixed. Arizona McBride/Allgeier/Fehoko caveats remain; new QB and RB distributions not recalibrated.
+TB full list still not independently retrievable despite repeated official team, league and media checks; Friday report only Irving/Winfield out, Skule/Anzalone Q, Godwin unresolved. Do not claim not posted in reality, only unavailable in retrieved sources. No inference from quote presence. V60 direct and secondary elsewhere retained. No new late inactive confirmations, no postgame outcomes, scoring formula, model rerun or wagering selections.
+Official sources:
+https://www.azcardinals.com/news/for-first-time-carson-beck-jeremiyah-love-active-together-for-cardinals
+https://www.azcardinals.com/news/injury-report-week-16-vs-saints
+https://www.neworleanssaints.com/news/new-orleans-saints-inactives-arizona-cardinals-2026-nfl-week-16
+https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-25-winfield-jr-and-irving-ruled-out
+V59 all quote deltas and V56 comparative matrix remain reference evidence.
