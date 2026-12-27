@@ -63,3 +63,17 @@ Data only. Labels: **OFFICIAL** = the club's game-day inactive list (or a named 
 - NBC Sports PFT: "49ers don't activate Isaac Guerendo for Sunday's game"; 49ers.com: "Evans, Lenoir, Puni, and Samuel Sr. Ruled OUT vs. Chiefs"
 - 49ers.com: "Warner and Greenlaw Active vs. Chiefs; Week 16 Inactives #SFvsKC"; Yahoo: "Chiefs Week 16 inactives", "Inactives for San Francisco 49ers vs. Kansas City Chiefs, Week 16", Week 16 live updates (Geno Smith headline)
 - CBS Sports: "49ers' Brandin Cooks: Another healthy scratch"; NBC Sports Bay Area: "49ers rule out Mike Evans, three other starters for Week 16 vs. Chiefs"; Legion Report: "49ers vs. Chiefs Inactives" (unreliable)
+
+## JAX @ DAL (8:20 PM ET), checked 6:57 PM ET
+
+**Official inactive lists not found yet.** Recheck at 7:20 PM ET.
+
+- **QB Trevor Lawrence starts:** cleared concussion protocol, no designation. OFFICIAL (team announcement via CBS Sports and Yahoo). Ewers is back to backup.
+- **DAL RB Tyler Goodson:** activated from injured reserve on Saturday but still QUESTIONABLE (knee). OFFICIAL (Cowboys roster move; CBS Sports). He had no FanDuel lines; if he plays he is the No. 2 back behind Javonte Williams.
+- **JAX WR Josh Cameron and WR Brian Thomas Jr.:** no designation on the final report. NOT ON LIST; no news of either sitting.
+- **Already out** (final injury report): JAX RB LeQuint Allen Jr., DE Zach Durfee; DAL WR Camden Brown (placed on IR). Questionable: JAX CB Travis Hunter (thumb), OT Daniel Faalele; DAL DE Otito Ogbonnia. RB Bhayshul Tuten and WR Parker Washington are off the report.
+
+### Sources (JAX @ DAL)
+- CBS Sports: "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys"
+- CBS Sports: "Cowboys' Tyler Goodson: Activated from IR ahead of Week 16"; Yahoo: "Cowboys place WR Camden Brown on IR, activate Tyler Goodson"
+- Yardbarker: "Jaguars Land Important Travis Hunter Update Before Cowboys Game"; ESPN Week 16 inactives watch
