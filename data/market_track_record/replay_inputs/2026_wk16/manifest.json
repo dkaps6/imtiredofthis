@@ -11,7 +11,7 @@
       "archived_as": "injuries_source_status.json.gz",
       "bytes_gz": 223,
       "bytes_raw": 258,
-      "sha256_raw": "e41e58c666f07d089d50032146ed74454515f42847c8a345e7d5e7b9ada8233f"
+      "sha256_raw": "e6e3eac00d0c8c2b3c7740894b9a58c8ebdbdf7b9ec2ba697306eb71c942987b"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -73,8 +73,8 @@
     "data/metrics_ready.csv",
     "data/model_rule_simulation_inputs.csv"
   ],
-  "source_git_sha": "52e23ad3dd9986c042e8511197c27c2e5fdaf33c",
-  "source_run_id": "52139944486",
+  "source_git_sha": "f8be1b74a20c58d7a2520794399353ab23f1c5bb",
+  "source_run_id": "52141260468",
   "stem": "2026_wk16",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
