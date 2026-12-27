@@ -43,7 +43,7 @@ Data only. Labels: **OFFICIAL** = the club's game-day inactive list (or a named 
 
 ## 4:05 and 4:25 PM ET games, checked 3:00 PM ET
 
-**TEN @ LV: no player with FanDuel lines is inactive.** **SF @ KC: both official lists are not out yet; Brandin Cooks (SF) is UNRESOLVED.** Recheck at 3:25 PM ET.
+**No player with FanDuel lines is inactive in either late game** (SF @ KC lists completed 3:25 PM ET). Brandin Cooks (SF) is **active**.
 
 ### TEN @ LV (4:05 PM ET)
 - **LV inactives:** DE Maxx Crosby (shoulder), TE Michael Mayer (knee), S Jeremy Chinn (back), WR Dont'e Thornton, CB Darrell Luter, DT JJ Pegues. OFFICIAL (Yahoo / ProFootballTalk). **WR Jack Bech (neck) is not on the list, so he is active.** He practiced fully all week, his first game back.
@@ -52,14 +52,14 @@ Data only. Labels: **OFFICIAL** = the club's game-day inactive list (or a named 
 
 ### SF @ KC (4:25 PM ET)
 - **SF:** RB Isaac Guerendo is **OUT**: not activated from the PUP list (pectoral). He had no FanDuel lines. Also out: WR Mike Evans, WR Deebo Samuel Sr., G Dominick Puni, CB Deommodore Lenoir (49ers.com, ESPN). LB Dre Greenlaw (neck) is questionable.
-- **WR Brandin Cooks (has a FanDuel receiving line) is UNRESOLVED:**
-  - He was a healthy scratch in each of his last two games (CBS Sports).
-  - Legion Report lists him inactive today. That site was wrong on Godwin this morning.
-  - NBC Sports Bay Area expects him active as Watkins' backup with Evans and Samuel out.
-  - FanDuel had pulled his receptions line by 11:50 AM; his receiving line was still up.
-- **KC:** official list not found. C Creed Humphrey (knee) is questionable; DE Felix Anudike-Uzomah is out. **RB Emmett Johnson: no news either way.**
+- **SF inactives:** WR Mike Evans, WR Deebo Samuel Sr., CB Deommodore Lenoir, G Dominick Puni, DL Khalid Kareem, QB Kurtis Rourke (emergency third QB). OFFICIAL (49ers.com "Warner and Greenlaw Active vs. Chiefs; Week 16 Inactives"; Yahoo; 49ers Webzone). **WR Brandin Cooks is not on the list: active**, as is WR Jacob Cowing. Legion Report's list naming them was wrong again. LB Dre Greenlaw is active.
+- **KC inactives:** K Harrison Butker, QB Garrett Nussmeier (emergency third QB), DT Omarr Norman-Lott, OL Diego Pounds, OT Fred Johnson, DE Felix Anudike-Uzomah, DT Marcus Harris. OFFICIAL (Yahoo "Chiefs Week 16 inactives"). **RB Emmett Johnson is not on the list: active.** C Creed Humphrey is active.
+
+### In-game note, 1:00 games
+- **NYJ QB Geno Smith ruled out with a knee injury during NE @ NYJ.** REPORTED: Yahoo live-blog headline, 3:25 PM ET; no second source yet.
 
 ### Sources (late games)
 - Yahoo / ProFootballTalk: "Maxx Crosby is inactive for Raiders-Titans in Week 16"; NBC Sports Titans inactives; CBS Sports / RotoWire: "Raiders' Jack Bech: Looks ready to play Week 16"
 - NBC Sports PFT: "49ers don't activate Isaac Guerendo for Sunday's game"; 49ers.com: "Evans, Lenoir, Puni, and Samuel Sr. Ruled OUT vs. Chiefs"
+- 49ers.com: "Warner and Greenlaw Active vs. Chiefs; Week 16 Inactives #SFvsKC"; Yahoo: "Chiefs Week 16 inactives", "Inactives for San Francisco 49ers vs. Kansas City Chiefs, Week 16", Week 16 live updates (Geno Smith headline)
 - CBS Sports: "49ers' Brandin Cooks: Another healthy scratch"; NBC Sports Bay Area: "49ers rule out Mike Evans, three other starters for Week 16 vs. Chiefs"; Legion Report: "49ers vs. Chiefs Inactives" (unreliable)
