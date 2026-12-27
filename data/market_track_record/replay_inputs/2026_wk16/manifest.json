@@ -11,7 +11,7 @@
       "archived_as": "injuries_source_status.json.gz",
       "bytes_gz": 223,
       "bytes_raw": 258,
-      "sha256_raw": "3359f0c36e6edf83f778c009e71d0e6f5a111e989b700d27ac95e7db3b25d984"
+      "sha256_raw": "e41e58c666f07d089d50032146ed74454515f42847c8a345e7d5e7b9ada8233f"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -27,21 +27,21 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 23977,
-      "bytes_raw": 102147,
-      "sha256_raw": "9476fc92fdd6bda32ca94c45cc7e23334999fa0a43326c03fb10c85e21844889"
+      "bytes_gz": 9856,
+      "bytes_raw": 38859,
+      "sha256_raw": "738674701f5571fa015b3eada68f86a445476d6b7f0ceb980a4c837062edebe3"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 10337,
-      "bytes_raw": 148544,
-      "sha256_raw": "c687e6a42036fb9939d9ad01068062fab64e3f2177c1de8623ab953e311df507"
+      "bytes_gz": 5448,
+      "bytes_raw": 58145,
+      "sha256_raw": "8832dced307af24daa69c6b293df9d4deb8ac77f037b5d10c2c25f593301c958"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 49753,
-      "bytes_raw": 209549,
-      "sha256_raw": "2f8d9c24a98ffe23b62c811e2b9dc2d27392bc70e32d4b830aadd2a958ba6b00"
+      "bytes_gz": 20526,
+      "bytes_raw": 82135,
+      "sha256_raw": "854648d11683ad1556913c5ff7fc030fc1d933f28e78c27c1f3d3cfe0da3fcfe"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
@@ -73,8 +73,8 @@
     "data/metrics_ready.csv",
     "data/model_rule_simulation_inputs.csv"
   ],
-  "source_git_sha": "df0aa4b2fe52e696f2f087b48f3082801d244c21",
-  "source_run_id": "52139227528",
+  "source_git_sha": "52e23ad3dd9986c042e8511197c27c2e5fdaf33c",
+  "source_run_id": "52139944486",
   "stem": "2026_wk16",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
