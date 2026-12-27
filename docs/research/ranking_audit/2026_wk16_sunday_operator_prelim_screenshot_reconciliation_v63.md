@@ -1,0 +1,13 @@
+# V63 — operator-supplied earlier ranking screenshot, exact historical row reconciliation (research only)
+User screenshot shows morning 9:24 AM ET provisional order; only ranks 1–8 visible (rank 8 partly obscured; Fernando Mendoza inferred from matching LV–TEN 225+ passing yards -132 archived quote). This is **not a new or endorsed betting ranking**. Earlier order supplied by operator is frozen verbatim for review of ranking efficiency. Do not infer hidden rows. Reconciled exact thresholds with V53 morning crosswalk and V59 11:50:20 ET raw FanDuel snapshot. Integer 225+ equals Over 224.5; 200+ = Over 199.5, etc. Current odds refer only to that captured snapshot, not guaranteed book availability. All seven surviving quotes and one withdrawn exact threshold verified; model mean unchanged from earlier run (not a refreshed forecast).
+| Original shown rank | Player | Exact original market | Morning price | 11:50 price at same line | Morning PRISM mean | V56 evidence |
+|---:|---|---|---:|---:|---:|---|
+|1|Cam Ward|225+ passing|-136|-130|261.7912|mixed|
+|2|Bryce Young|200+ passing|-250|-245|245.8314|corroborated|
+|3|Ashton Jeanty|25+ receiving|-250|-220|37.5184|corroborated|
+|4|Cade Otton|O22.5 receiving|-113|not quoted|37.5337|corroborated|
+|5|Tetairoa McMillan|40+ receiving|-470|-470|66.1508|corroborated|
+|6|Hunter Henry|20+ receiving|-300|-320|34.2178|conditional|
+|7|Trey McBride|40+ receiving|-400|-400|44.0552|mixed|
+|8|Fernando Mendoza (cropped, inferred from unique matching quote)|225+ passing|-132|-130|248.1825|thin|
+Otton main now 27.5 at -113, no exact O22.5 in refreshed board. Do not substitute a higher threshold mechanically. Ward 7/14 at 225+ and 5/5 recent; near historic pass-play pool and late availability uncertainty contradict treating #1 as validated by recent hit streak. Young 13/14 at 200+; Coker active, Ekwonu out; passing volume and efficiency separate. Jeanty 12/14 at 25+, recent five targets W15, late status pending. McMillan 12/14 at 40+; high implied market probability, Coker active not full health. Henry QB DeVito active now, chest injury and target competition remain. McBride new QB and opponent TE context; market probability near observed historical rate. Mendoza 1/6 at 225+ despite model mean; uncalibrated second-order evidence. Archived counts and notes from V56, no inferred crossing probabilities or wagering selections, no postkickoff results. Keep screenshot order as a forensic artifact, not an updated ranking. V62 league early inactive closure and V59 all-game refreshed quote delta remain source of truth.
