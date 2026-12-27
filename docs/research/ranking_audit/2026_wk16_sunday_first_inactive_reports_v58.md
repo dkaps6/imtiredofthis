@@ -1,0 +1,20 @@
+# V58 — first early-window inactive reports (partial, secondary coverage)
+2026-12-27 11:33–11:35 AM ET publication timestamps, received after V57. V57 QA remains frozen. Three matchups' full listed game-day inactives now accessible from time-stamped secondary reports; direct club list or NFL league roundup not yet independently retrieved (Jets official linked social post could not be accessed). Do not claim official-primary verification or infer all medically available players have full role. CBS live tracker corroborates DeVito/Stevenson. Other three early matchups and all late official lists remain pending. No score/rule/model/price/rank changes.
+
+## NE–NYJ (11:33 ET)
+[Jet Press full lists](https://thejetpress.com/jets-inactives-list-week-16-game-vs-patriots-david-bailey-injury-status-revealed-01maw1ngz6s7), [CBS tracker 11:33](https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/). 
+- NE: Drake Maye, Karon Prunty, Channing Canada, Dametrious Crownover, Eric Gregory. Gonzalez, DeVito, Stevenson reported active; DeVito starts and Morton backs up. Henderson/Gilliam remain IR/out. NJ1/NJ2 retain actual current quarterback/backfield assumptions, but limited practice/injury management and alternative FB still matter. NJ3 Gonzalez available, remove absent-defender scenario but no fixed shadow. 
+- NYJ: Dylan Parham, Jelani Woods, Trevin Wallace, Jack Heflin, Tim Patrick, Jaden Keller; Bailey and Ruckert reported active. NJ4 Parham out, Meredith expected replacement (not confirmed starting), Levao depth; monitor interior protection/lane issue, Sadiq/Taylor competing TE role persists, Bailey pass rush present but health uncertain. Do not transfer Woods or Patrick empty targets mechanically.
+
+## LAC–MIA (11:35 ET)
+[Bolts From The Blue full lists](https://www.boltsfromtheblue.com/los-angeles-chargers-news/68227/chargers-reveal-week-16-inactives-vs-dolphins).
+- LAC: Daiyan Henley, Tre' Harris, Jake Browning (emergency QB), RJ Mickens, Gregory Desrosiers, Kyu Blu Kelly, Alex Harkey. Njoku/Vidal reported active; LM1/2 maintain complement and TE route competition, do not assign all rushes to Hampton or TE routes to Kolar. Mickens inactive and Kelly also out; LM4 changes safety/CB depth for Willis, Douglas, Bell, Coleman and Dulcich, no specific pairing.
+- MIA: JuJu Brents, Brady Cook (emergency QB), Zayne Anderson, Carlos Washington Jr., Alan Herron, Jonah Savaiinaea, Jalen Reagor. Brents absence removes LM3 projected outside defender possibility for Johnston/McConkey; no guaranteed target change, verify replacement. Trey Moore not listed inactive; confirm source if material. Savaiinaea known out, backfield Gordon/Wright and QB attempts not automatically changed.
+
+## CLE–BAL (11:35 ET)
+[Dawgs By Nature full lists](https://www.dawgsbynature.com/cleveland-browns-injuries/141945/browns-ravens-inactives-cleveland-gets-two-starters-active-while-baltimores-secondary-banged-up).
+- CLE: Taylen Green (emergency QB), Isaiah Bond, Parker Brailsford, Mike Hall Jr., Derek Barnett, Justin Jefferson, Tyson Campbell. Tytus Howard reported active/start, Quincy Williams cleared/available. CB1 more continuity in CLE protection and LB response than absence case but not full health; Barnett scratch & Hall/Campbell absent, not automatic positive to every BAL player. Judkins return retained; no explicit new carry cap.
+- BAL: Adam Randall, Emery Jones, Aeneas Peebles, John Jenkins, Nate Wiggins, Keyon Martin, Jaylinn Hawkins. Hamilton/Humphrey/Keondre Jackson/Bilhal Kone reported active; Green IR. CB2 mixed secondary: compare full-role CLE receivers against depleted rotation, not wholesale loss of Baltimore starters; preserve actual assignments uncertain. Randall inactive leaves Henry/Hill role context but no inferred rush share.
+
+## Pending
+CBS 11:33 Bucs/11:34 Miami/11:35 Cardinals headings, no full text list for TB or ARI. TB–ATL, ARI–NO, CAR–PIT full game-day lists still pending. No confirmed new price after 9:24:58 ET archive. Next direct club/league source or corroborating complete lists and material deltas only; later inactives remain after early kickoff. 
