@@ -11,7 +11,7 @@
       "archived_as": "injuries_source_status.json.gz",
       "bytes_gz": 223,
       "bytes_raw": 258,
-      "sha256_raw": "e5260ee5fbbf6ae25017be744dad6046d4f381ca879f6f0751a185ba6cf4dde8"
+      "sha256_raw": "c1c39bcaca6013e1b955f68c35a55e04f9e559ad660d7a7db8c2876c8a259fb9"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -45,9 +45,9 @@
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
-      "bytes_gz": 4686,
-      "bytes_raw": 12219,
-      "sha256_raw": "017cd4ea16588bc2f71f32730d2279835d601d98a7a5dcd1fe4d37f6296b3c4c"
+      "bytes_gz": 4692,
+      "bytes_raw": 12235,
+      "sha256_raw": "8a0db36f6d26740b62dcde30c132fa77d48106af79fe69ed36748bda8d8a43a3"
     },
     "data/rb_receptions_opponent_context.csv": {
       "archived_as": "rb_receptions_opponent_context.csv.gz",
@@ -73,8 +73,8 @@
     "data/metrics_ready.csv",
     "data/model_rule_simulation_inputs.csv"
   ],
-  "source_git_sha": "00187c5c6a5a831a280619bf7b138fffe3035c55",
-  "source_run_id": "52333513388",
+  "source_git_sha": "3e371525c0d357ff39642dba1f44a5aef48dc798",
+  "source_run_id": "52369672311",
   "stem": "2026_wk16",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
