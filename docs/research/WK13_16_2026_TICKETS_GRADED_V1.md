@@ -1,21 +1,18 @@
 # Tickets and ranked plays, weeks 13-16 2026, graded on final stats (2026-12-28)
 
-**Question (operator, 2026-12-28):** grade the tickets.
+**Question (operator, 2026-12-28):** grade the tickets. (Clarified the same day: from week 15 they are ranking lists; he builds the slips himself.)
 
 ## What is on record
-- **Placed slips.**
-  - Only **one** placed slip is on record: the operator's week 14 Sunday FanDuel ticket. The screenshot was sent in chat on 2026-12-13.
-  - Slips for weeks 13, 15 and 16 are not in the repo or the chat.
-  - ChatGPT's own week 16 notes say "no actual user receipts".
-  - Add any others to `PLACED` in the script when the operator supplies them.
-- **Proposed tickets.** 18 multi-leg tickets were written down before kickoff:
-  - week 13 Thursday and Sunday, built by Claude before the change of lead;
-  - week 14 TNF V2 and the week 14 Sunday interim card, built by ChatGPT.
-- **ChatGPT's ranked plays.** From week 15 on, ChatGPT stopped issuing tickets and gave ranked plays. There are 91 of them, graded as single legs at 1 unit each:
+- **From week 15 the deliverable is a ranking list, not tickets.** The operator, 2026-12-28: "we didnt create slips. We created rankings. We cant figure out ticket constrution so i changed it to just a ranking list and i would make the slips myself". The slips he builds from the list are his own and are not part of this record.
+- **ChatGPT's ranked plays (section 3) are therefore the main grade.** There are 91 of them, graded as single legs at 1 unit each:
   - week 14 Sunday and MNF;
   - week 15 TNF, Saturday, Sunday and MNF;
   - week 16 TNF top five;
   - the week 16 Sunday updated research board (17 players, 11:50 ET prices).
+- **Before week 15, tickets were still built.** 18 multi-leg tickets were written down before kickoff (section 2):
+  - week 13 Thursday and Sunday, built by Claude before the change of lead;
+  - week 14 TNF V2 and the week 14 Sunday interim card, built by ChatGPT.
+- **One slip of his own is in the record (section 1).** The operator sent the week 14 Sunday slip in chat on 2026-12-13.
 - **Not graded.** Week 16 Christmas and Saturday went through several revised lists with no single final one, so they are left out.
 
 ## Method

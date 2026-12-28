@@ -118,6 +118,11 @@ Shipped this season: RB carry-share recency, RB receptions opponent adjustment (
   (Nov 22)
 
 ### How to build tickets
+- **Since week 15, the deliverable is a ranking list; he builds the slips himself (Dec 28):** "we
+  didnt create slips. We created rankings. We cant figure out ticket constrution so i changed it to
+  just a ranking list and i would make the slips myself". The ticket rules below apply only if he
+  asks for tickets again. Grade the ranking (single legs, rank order), not tickets; his own slips
+  are his. Record: `docs/research/WK13_16_2026_TICKETS_GRADED_V1.md`.
 - Five tiers; don't skip tiers ("Confused why we skip medium and moderate", Nov 16); always
   produce a lottery when asked (Nov 15).
 - SAFE strictly over +150 (Nov 13); HIGH/LOTTERY over +600; LOTTERY at least 250x or UNSOLVED.
