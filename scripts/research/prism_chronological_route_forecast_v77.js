@@ -46,7 +46,7 @@ function grade(frozen,ledger,newPlayers,newTeams){
  const metrics=["baseline_targets","long_rate_forecast","same_qb_forecast","opp_pool_forecast","opp_pool_long_forecast"];
  for(let f of frozen){
    let key=K(f.week,f.team)+"|"+norm(f.player);known.add(key);let o=one(off.get(key)||[]),p=one(cur.get(key)||[]),t=one(tm.get(K(f.week,f.team))||[]), actual=o?S(o.targets):null;
-   const status=!o?"NO_UNIQUE_OFFICIAL_IDENTITY":o.state==="GAMEBOOK_INACTIVE"||o.state==="ACTIVE_DNP"?"INACTIVE_OR_DNP":actual===null||o.state==="ROSTER_ONLY_UNKNOWN"?"ACTUAL_UNKNOWN":!f.archived_roster?"PRIOR_ONLY_NOT_ARCHIVED_ROSTER":S(f.baseline_targets)===null?"NO_STRICT_PRIOR_PAIR":"GRADE_ARCHIVED_ROSTER_KNOWN_TARGET";
+   const status=!o?"NO_UNIQUE_OFFICIAL_IDENTITY":o.state==="GAMEBOOK_INACTIVE"||o.state==="ACTIVE_DNP"?"INACTIVE_OR_DNP":actual===null||o.state==="ROSTER_ONLY_UNKNOWN"?"ACTUAL_UNKNOWN":!B(f.archived_roster)?"PRIOR_ONLY_NOT_ARCHIVED_ROSTER":S(f.baseline_targets)===null?"NO_STRICT_PRIOR_PAIR":"GRADE_ARCHIVED_ROSTER_KNOWN_TARGET";
    let e={...f,grade_status:status,actual_state:o?.state||"",actual_targets:actual,actual_receiving_yards:o?S(o.rec_yards):null,current_routes:p?S(p.routes):null,current_snap_count:p?S(p.offensive_snaps):null,current_official_route_pair:!!(p&&B(p.exact_named_route_target_pair)),current_dropbacks:t?S(t.provider_dropbacks):null,current_team_targets:o?S(o.team_targets):null,actual_tprr:p&&B(p.exact_named_route_target_pair)?actual/S(p.routes):null,actual_route_share:p&&B(p.exact_named_route_target_pair)?S(p.routes)/S(p.provider_dropbacks):null};
    if(status==="GRADE_ARCHIVED_ROSTER_KNOWN_TARGET")for(let k of metrics){let x=S(f[k]);e[k+"_abs_error"]=x===null?null:Math.abs(x-actual);}
    rows.push(e);
