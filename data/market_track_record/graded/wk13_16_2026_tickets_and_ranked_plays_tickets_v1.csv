@@ -1,0 +1,20 @@
+kind,slate,built_by,ticket,legs,legs_won,void,result,payout_x,return_per_1,missed
+PLACED,wk14 SUN,operator,PLACED $25,5,5,0,WON,20.85,19.85,
+PROPOSED,wk13 THU,Claude,SAFE,5,3,0,LOST,2.67,-1.0,Travis Kelce 39.5+ rec_yards (14); Matthew Stafford 149.5+ pass_yards (126)
+PROPOSED,wk13 THU,Claude,MOD,4,1,0,LOST,5.04,-1.0,Travis Kelce 29.5+ rec_yards (14); Tyler Higbee U29.5 rec_yards (33); Matthew Stafford 149.5+ pass_yards (126)
+PROPOSED,wk13 THU,Claude,HIGH,4,2,0,LOST,8.76,-1.0,Patrick Mahomes U9.5 rush_yards (26); Tyler Higbee U29.5 rec_yards (33)
+PROPOSED,wk13 SUN,Claude,SAFE,4,2,0,LOST,2.75,-1.0,James Cook 69.5+ rush_yards (53); Jameson Williams 29.5+ rec_yards (28)
+PROPOSED,wk13 SUN,Claude,MODERATE,6,3,0,LOST,4.87,-1.0,Bijan Robinson 59.5+ rush_yards (18); Nico Collins 39.5+ rec_yards (15); Ollie Gordon II 39.5+ rush_yards (32)
+PROPOSED,wk13 SUN,Claude,MEDIUM,6,4,0,LOST,8.34,-1.0,Jameson Williams 39.5+ rec_yards (28); Bijan Robinson 69.5+ rush_yards (18)
+PROPOSED,wk13 SUN,Claude,HIGH,6,3,0,LOST,12.19,-1.0,James Cook 79.5+ rush_yards (53); Sam LaPorta 29.5+ rec_yards (23); Ollie Gordon II 39.5+ rush_yards (32)
+PROPOSED,wk13 SUN,Claude,LOTTERY,7,5,0,LOST,376.06,-1.0,Jared Goff 274.5+ pass_yards (258); Chuba Hubbard 79.5+ rush_yards (51)
+PROPOSED,wk14 TNF,ChatGPT,SAFE,3,2,0,LOST,3.08,-1.0,Mack Hollins 19.5+ rec_yards (14)
+PROPOSED,wk14 TNF,ChatGPT,MODERATE,3,2,0,LOST,4.31,-1.0,Mack Hollins 24.5+ rec_yards (14)
+PROPOSED,wk14 TNF,ChatGPT,MEDIUM,3,1,0,LOST,5.43,-1.0,Tommy DeVito 174.5+ pass_yards (163); Rhamondre Stevenson 19.5+ rec_yards (1)
+PROPOSED,wk14 TNF,ChatGPT,HIGH,4,3,0,LOST,10.78,-1.0,Tommy DeVito 199.5+ pass_yards (163)
+PROPOSED,wk14 TNF,ChatGPT,LOTTERY,7,3,0,LOST,465.09,-1.0,Kirk Cousins 274.5+ pass_yards (266); Tommy DeVito 224.5+ pass_yards (163); Mack Hollins 39.5+ rec_yards (14); Rhamondre Stevenson 19.5+ rec_yards (1)
+PROPOSED,wk14 SUN,ChatGPT,SAFE,3,3,0,WON,4.36,3.36,
+PROPOSED,wk14 SUN,ChatGPT,MODERATE,3,3,0,WON,4.56,3.56,
+PROPOSED,wk14 SUN,ChatGPT,MEDIUM,4,3,0,LOST,5.92,-1.0,Derrick Henry 49.5+ rush_yards (26)
+PROPOSED,wk14 SUN,ChatGPT,HIGH,4,2,0,LOST,11.72,-1.0,Tony Pollard 69.5+ rush_yards (62); Trevor Lawrence 224.5+ pass_yards (175)
+PROPOSED,wk14 SUN,ChatGPT,LOTTERY,4,3,0,LOST,23.42,-1.0,Harold Fannin Jr. 49.5+ rec_yards (45)

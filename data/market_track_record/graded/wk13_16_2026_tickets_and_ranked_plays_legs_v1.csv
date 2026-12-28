@@ -1,0 +1,177 @@
+ticket,player,market,side,threshold,price_american,week,slate,built_by,kind,source,rank,recorded,evidence_class,actual,result,snap_pct,pnl_1u
+PLACED $25,Mason Taylor,rec_yards,OVER,14.5,,14,wk14 SUN,operator,PLACED,operator screenshot 2026-12-13,,,,54.0,WIN,0.65,
+PLACED $25,Bo Nix,pass_yards,OVER,199.5,,14,wk14 SUN,operator,PLACED,operator screenshot 2026-12-13,,,,314.0,WIN,1.0,
+PLACED $25,Cade Otton,rec_yards,OVER,24.5,-132.0,14,wk14 SUN,operator,PLACED,operator screenshot 2026-12-13,,,,65.0,WIN,0.9,0.7575757575757576
+PLACED $25,Anthony Richardson,pass_yards,OVER,171.5,103.0,14,wk14 SUN,operator,PLACED,operator screenshot 2026-12-13,,,,210.0,WIN,1.0,1.03
+PLACED $25,Drake London,rec_yards,OVER,49.5,-132.0,14,wk14 SUN,operator,PLACED,operator screenshot 2026-12-13,,,,126.0,WIN,0.94,0.7575757575757576
+SAFE,Travis Kelce,rec_yards,OVER,39.5,-194.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,14.0,LOSS,0.91,-1.0
+SAFE,Kenneth Walker III,rush_yards,OVER,29.5,-800.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,60.0,WIN,0.62,0.125
+SAFE,Blake Corum,rush_yards,OVER,49.5,-360.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,107.0,WIN,0.83,0.2777777777777778
+SAFE,Matthew Stafford,pass_yards,OVER,149.5,-750.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,126.0,LOSS,1.0,-1.0
+SAFE,Rashee Rice,rec_yards,OVER,14.5,-1200.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,52.0,WIN,0.74,0.08333333333333333
+MOD,Travis Kelce,rec_yards,OVER,29.5,-380.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,14.0,LOSS,0.91,-1.0
+MOD,Kenneth Walker III,rec_yards,OVER,14.5,-114.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,40.0,WIN,0.62,0.8771929824561403
+MOD,Tyler Higbee,rec_yards,UNDER,29.5,-114.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,33.0,LOSS,0.85,-1.0
+MOD,Matthew Stafford,pass_yards,OVER,149.5,-750.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,126.0,LOSS,1.0,-1.0
+HIGH,Blake Corum,rush_yards,OVER,59.5,-210.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,107.0,WIN,0.83,0.47619047619047616
+HIGH,Rashee Rice,rec_yards,OVER,39.5,-146.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,52.0,WIN,0.74,0.684931506849315
+HIGH,Patrick Mahomes,rush_yards,UNDER,9.5,-114.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,26.0,LOSS,1.0,-1.0
+HIGH,Tyler Higbee,rec_yards,UNDER,29.5,-114.0,13,wk13 THU,Claude,PROPOSED,data/research/cards/wk13_2026_thu_kc_lar_card_v1.csv,,,,33.0,LOSS,0.85,-1.0
+SAFE,Trey McBride,rec_yards,OVER,29.5,-500.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,64.0,WIN,0.87,0.2
+SAFE,James Cook,rush_yards,OVER,69.5,-280.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,53.0,LOSS,0.66,-1.0
+SAFE,Jameson Williams,rec_yards,OVER,29.5,-420.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,28.0,LOSS,0.72,-1.0
+SAFE,Caleb Douglas,rec_yards,OVER,24.5,-275.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,70.0,WIN,0.7,0.36363636363636365
+MODERATE,Josh Allen,pass_yards,OVER,174.5,-500.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,217.0,WIN,1.0,0.2
+MODERATE,Bijan Robinson,rush_yards,OVER,59.5,-420.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,18.0,LOSS,0.86,-1.0
+MODERATE,Khalil Shakir,rec_yards,OVER,24.5,-310.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,90.0,WIN,0.7,0.3225806451612903
+MODERATE,Rome Odunze,rec_yards,OVER,29.5,-330.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,129.0,WIN,0.72,0.30303030303030304
+MODERATE,Nico Collins,rec_yards,OVER,39.5,-300.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,15.0,LOSS,0.83,-1.0
+MODERATE,Ollie Gordon II,rush_yards,OVER,39.5,-235.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,32.0,LOSS,0.34,-1.0
+MEDIUM,Trey McBride,rec_yards,OVER,39.5,-270.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,64.0,WIN,0.87,0.37037037037037035
+MEDIUM,Jameson Williams,rec_yards,OVER,39.5,-240.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,28.0,LOSS,0.72,-1.0
+MEDIUM,Bijan Robinson,rush_yards,OVER,69.5,-245.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,18.0,LOSS,0.86,-1.0
+MEDIUM,Khalil Shakir,rec_yards,OVER,29.5,-215.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,90.0,WIN,0.7,0.46511627906976744
+MEDIUM,Mack Hollins,rec_yards,OVER,19.5,-178.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,42.0,WIN,0.69,0.5617977528089888
+MEDIUM,Tetairoa McMillan,rec_yards,OVER,39.5,-300.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,94.0,WIN,0.88,0.3333333333333333
+HIGH,James Cook,rush_yards,OVER,79.5,-180.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,53.0,LOSS,0.66,-1.0
+HIGH,Caleb Douglas,rec_yards,OVER,39.5,-108.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,70.0,WIN,0.7,0.9259259259259259
+HIGH,Mack Hollins,rec_yards,OVER,19.5,-178.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,42.0,WIN,0.69,0.5617977528089888
+HIGH,Sam LaPorta,rec_yards,OVER,29.5,-270.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,23.0,LOSS,0.92,-1.0
+HIGH,Tetairoa McMillan,rec_yards,OVER,39.5,-300.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,94.0,WIN,0.88,0.3333333333333333
+HIGH,Ollie Gordon II,rush_yards,OVER,39.5,-235.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,32.0,LOSS,0.34,-1.0
+LOTTERY,Khalil Shakir,rec_yards,OVER,49.5,148.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,90.0,WIN,0.7,1.48
+LOTTERY,Caleb Douglas,rec_yards,OVER,49.5,148.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,70.0,WIN,0.7,1.48
+LOTTERY,Jared Goff,pass_yards,OVER,274.5,134.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,258.0,LOSS,1.0,-1.0
+LOTTERY,C.J. Stroud,pass_yards,OVER,224.5,112.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,238.0,WIN,1.0,1.12
+LOTTERY,Pat Bryant,rec_yards,OVER,29.5,114.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,115.0,WIN,0.61,1.14
+LOTTERY,Mitchell Evans,rec_yards,OVER,14.5,138.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,27.0,WIN,0.38,1.38
+LOTTERY,Chuba Hubbard,rush_yards,OVER,79.5,142.0,13,wk13 SUN,Claude,PROPOSED,data/research/cards/wk13_2026_sun_card_v2.csv,,,,51.0,LOSS,0.84,-1.0
+SAFE,Kirk Cousins,pass_yards,OVER,199.5,-320.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,266.0,WIN,1.0,0.3125
+SAFE,Hunter Henry,rec_yards,OVER,19.5,-152.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,43.0,WIN,0.76,0.6578947368421053
+SAFE,Mack Hollins,rec_yards,OVER,19.5,-240.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,14.0,LOSS,0.9,-1.0
+MODERATE,Hunter Henry,rec_yards,OVER,24.5,102.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,43.0,WIN,0.76,1.02
+MODERATE,Mack Hollins,rec_yards,OVER,24.5,-160.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,14.0,LOSS,0.9,-1.0
+MODERATE,T.J. Hockenson,rec_yards,OVER,24.5,-320.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,48.0,WIN,0.81,0.3125
+MEDIUM,Tommy DeVito,pass_yards,OVER,174.5,102.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,163.0,LOSS,1.0,-1.0
+MEDIUM,DeMario Douglas,rec_yards,OVER,14.5,-270.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,51.0,WIN,0.42,0.37037037037037035
+MEDIUM,Rhamondre Stevenson,rec_yards,OVER,19.5,-104.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,1.0,LOSS,0.77,-1.0
+HIGH,Kirk Cousins,pass_yards,OVER,199.5,-320.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,266.0,WIN,1.0,0.3125
+HIGH,T.J. Hockenson,rec_yards,OVER,24.5,-320.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,48.0,WIN,0.81,0.3125
+HIGH,Tommy DeVito,pass_yards,OVER,199.5,182.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,163.0,LOSS,1.0,-1.0
+HIGH,DeMario Douglas,rec_yards,OVER,29.5,122.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,51.0,WIN,0.42,1.22
+LOTTERY,Kirk Cousins,pass_yards,OVER,274.5,198.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,266.0,LOSS,1.0,-1.0
+LOTTERY,Tommy DeVito,pass_yards,OVER,224.5,320.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,163.0,LOSS,1.0,-1.0
+LOTTERY,Hunter Henry,rec_yards,OVER,29.5,152.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,43.0,WIN,0.76,1.52
+LOTTERY,Mack Hollins,rec_yards,OVER,39.5,158.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,14.0,LOSS,0.9,-1.0
+LOTTERY,DeMario Douglas,rec_yards,OVER,29.5,122.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,51.0,WIN,0.42,1.22
+LOTTERY,T.J. Hockenson,rec_yards,OVER,24.5,-320.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,48.0,WIN,0.81,0.3125
+LOTTERY,Rhamondre Stevenson,rec_yards,OVER,19.5,-104.0,14,wk14 TNF,ChatGPT,PROPOSED,data/research/cards/wk14_2026_tnf_gpt_conditional_shadow_v2.csv,,,,1.0,LOSS,0.77,-1.0
+SAFE,Cade Otton,rec_yards,OVER,24.5,-113.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,65.0,WIN,0.9,0.8849557522123894
+SAFE,Drake London,rec_yards,OVER,49.5,-158.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,126.0,WIN,0.94,0.6329113924050633
+SAFE,Ashton Jeanty,receptions,OVER,2.5,-240.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,4.0,WIN,0.61,0.4166666666666667
+MODERATE,Bo Nix,pass_yards,OVER,199.5,-128.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,314.0,WIN,1.0,0.78125
+MODERATE,Harold Fannin Jr.,rec_yards,OVER,39.5,-122.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,45.0,WIN,0.84,0.819672131147541
+MODERATE,Khalil Shakir,rec_yards,OVER,29.5,-245.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,68.0,WIN,0.8,0.40816326530612246
+MEDIUM,Pat Bryant,rec_yards,OVER,29.5,-158.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,79.0,WIN,0.78,0.6329113924050633
+MEDIUM,Anthony Richardson,pass_yards,OVER,171.5,-113.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,210.0,WIN,1.0,0.8849557522123894
+MEDIUM,Derrick Henry,rush_yards,OVER,49.5,-215.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,26.0,LOSS,0.58,-1.0
+MEDIUM,Isaiah Likely,rec_yards,OVER,29.5,-320.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,66.0,WIN,0.82,0.3125
+HIGH,Tony Pollard,rush_yards,OVER,69.5,100.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,62.0,LOSS,0.91,-1.0
+HIGH,Trevor Lawrence,pass_yards,OVER,224.5,-132.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,175.0,LOSS,1.0,-1.0
+HIGH,Khalil Shakir,rec_yards,OVER,39.5,-130.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,68.0,WIN,0.8,0.7692307692307693
+HIGH,Mason Taylor,rec_yards,OVER,17.5,-113.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,54.0,WIN,0.65,0.8849557522123894
+LOTTERY,Cade Otton,rec_yards,OVER,29.5,128.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,65.0,WIN,0.9,1.28
+LOTTERY,Drake London,rec_yards,OVER,59.5,100.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,126.0,WIN,0.94,1.0
+LOTTERY,Harold Fannin Jr.,rec_yards,OVER,49.5,140.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,45.0,LOSS,0.84,-1.0
+LOTTERY,Jakobi Meyers,rec_yards,OVER,59.5,114.0,14,wk14 SUN,ChatGPT,PROPOSED,data/research/cards/wk14_2026_sun_gpt_interim_card_for_validator_v1.csv,,,,88.0,WIN,0.78,1.14
+single,Cade Otton,rec_yards,OVER,24.5,-113.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,1.0,WIN,,65.0,WIN,0.9,0.8849557522123894
+single,Anthony Richardson,pass_yards,OVER,171.5,-113.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,2.0,WIN,,210.0,WIN,1.0,0.8849557522123894
+single,Mason Taylor,rec_yards,OVER,17.5,-113.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,3.0,WIN,,54.0,WIN,0.65,0.8849557522123894
+single,Drake London,rec_yards,OVER,49.5,-158.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,4.0,WIN,,126.0,WIN,0.94,0.6329113924050633
+single,Bo Nix,pass_yards,OVER,202.5,-113.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,5.0,WIN,,314.0,WIN,1.0,0.8849557522123894
+single,Khalil Shakir,rec_yards,OVER,29.5,-245.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,6.0,WIN,,68.0,WIN,0.8,0.40816326530612246
+single,Harold Fannin Jr.,rec_yards,OVER,40.5,-113.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,7.0,WIN,,45.0,WIN,0.84,0.8849557522123894
+single,Trevor Lawrence,pass_yards,OVER,224.5,-132.0,14,wk14 MNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,8.0,LOSS,,175.0,LOSS,1.0,-1.0
+single,Khalil Shakir,rec_yards,OVER,39.5,-130.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,9.0,WIN,,68.0,WIN,0.8,0.7692307692307693
+single,Tony Pollard,rush_yards,OVER,69.5,100.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,10.0,LOSS,,62.0,LOSS,0.91,-1.0
+single,Cade Otton,rec_yards,OVER,29.5,128.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,11.0,WIN,,65.0,WIN,0.9,1.28
+single,Drake London,rec_yards,OVER,59.5,100.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,12.0,WIN,,126.0,WIN,0.94,1.0
+single,Jakobi Meyers,rec_yards,OVER,59.5,114.0,14,wk14 MNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,13.0,WIN,,88.0,WIN,0.78,1.14
+single,Ashton Jeanty,receptions,OVER,2.5,-240.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,14.0,WIN,,4.0,WIN,0.61,0.4166666666666667
+single,Pat Bryant,rec_yards,OVER,29.5,-158.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,15.0,WIN,,79.0,WIN,0.78,0.6329113924050633
+single,Isaiah Likely,rec_yards,OVER,29.5,-320.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,16.0,WIN,,66.0,WIN,0.82,0.3125
+single,Harold Fannin Jr.,rec_yards,OVER,49.5,140.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,17.0,LOSS,,45.0,LOSS,0.84,-1.0
+single,Derrick Henry,rush_yards,OVER,49.5,-215.0,14,wk14 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk14_recovered_ranked_board_backtest.csv,18.0,LOSS,,26.0,LOSS,0.58,-1.0
+single,Rome Odunze,rec_yards,OVER,39.5,-340.0,15,wk15 SAT,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,1.0,WIN,,102.0,WIN,0.96,0.29411764705882354
+single,James Cook,rush_yards,OVER,69.5,-290.0,15,wk15 SAT,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,2.0,WIN,,115.0,WIN,0.64,0.3448275862068966
+single,Caleb Williams,pass_yards,OVER,199.5,-400.0,15,wk15 SAT,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,3.0,WIN,,391.0,WIN,1.0,0.25
+single,Luther Burden III,rec_yards,OVER,29.5,-550.0,15,wk15 SAT,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,4.0,WIN,,92.0,WIN,0.63,0.18181818181818182
+single,Khalil Shakir,rec_yards,OVER,29.5,-470.0,15,wk15 SAT,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,5.0,WIN,,130.0,WIN,0.57,0.2127659574468085
+single,Zach Charbonnet,rush_yards,OVER,49.5,-360.0,15,wk15 SAT,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,6.0,WIN,,60.0,WIN,0.48,0.2777777777777778
+single,DeVonta Smith,rec_yards,OVER,39.5,-300.0,15,wk15 SAT,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,7.0,WIN,,99.0,WIN,0.95,0.3333333333333333
+single,Stefon Diggs,rec_yards,OVER,29.5,-340.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,1.0,WIN,,74.0,WIN,0.52,0.29411764705882354
+single,Devaughn Vele,rec_yards,OVER,19.5,-230.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,2.0,LOSS,,0.0,LOSS,0.91,-1.0
+single,Anthony Richardson,pass_yards,OVER,174.5,-210.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,3.0,LOSS,,145.0,LOSS,1.0,-1.0
+single,Pat Bryant,rec_yards,OVER,29.5,-270.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,4.0,WIN,,84.0,WIN,0.7,0.37037037037037035
+single,Drake London,rec_yards,OVER,49.5,-390.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,5.0,LOSS,,0.0,LOSS,0.28,-1.0
+single,Isaiah Likely,rec_yards,OVER,29.5,-350.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,6.0,LOSS,,20.0,LOSS,0.85,-1.0
+single,Bryce Young,pass_yards,OVER,199.5,-500.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,7.0,WIN,,340.0,WIN,0.89,0.2
+single,Tre Tucker,rec_yards,OVER,19.5,-220.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,8.0,LOSS,,10.0,LOSS,0.57,-1.0
+single,Mark Andrews,rec_yards,OVER,9.5,-330.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,9.0,WIN,,23.0,WIN,0.66,0.30303030303030304
+single,Kirk Cousins,pass_yards,OVER,199.5,-420.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,10.0,WIN,,262.0,WIN,1.0,0.23809523809523808
+single,Jonathan Taylor,receptions,OVER,1.5,-470.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,11.0,WIN,,5.0,WIN,0.82,0.2127659574468085
+single,Germie Bernard,rec_yards,OVER,20.5,-113.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,12.0,WIN,,46.0,WIN,0.84,0.8849557522123894
+single,Jameson Williams,rec_yards,OVER,24.5,-450.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,13.0,WIN,,78.0,WIN,0.79,0.2222222222222222
+single,Tetairoa McMillan,rec_yards,OVER,39.5,-420.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,14.0,WIN,,171.0,WIN,0.85,0.23809523809523808
+single,Cade Otton,rec_yards,OVER,30.5,-113.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,15.0,WIN,,32.0,WIN,0.97,0.8849557522123894
+single,George Pickens,rec_yards,OVER,39.5,-330.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,16.0,WIN,,90.0,WIN,0.74,0.30303030303030304
+single,Trey McBride,rec_yards,OVER,39.5,-360.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,17.0,WIN,,71.0,WIN,0.93,0.2777777777777778
+single,Pat Freiermuth,rec_yards,OVER,14.5,-380.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,18.0,WIN,,42.0,WIN,0.69,0.2631578947368421
+single,Jordyn Tyson,rec_yards,OVER,24.5,-240.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,19.0,WIN,,38.0,WIN,0.69,0.4166666666666667
+single,Shedeur Sanders,pass_yards,OVER,199.5,-205.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,20.0,WIN,,208.0,WIN,1.0,0.4878048780487805
+single,Andy Dalton,pass_yards,OVER,174.5,-275.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,21.0,WIN,,309.0,WIN,1.0,0.36363636363636365
+single,Nico Collins,rec_yards,OVER,49.5,-250.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,22.0,LOSS,,37.0,LOSS,0.82,-1.0
+single,Jaylen Warren,rush_rec_yards,UNDER,80.5,-113.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,23.0,WIN,,29.0,WIN,0.57,0.8849557522123894
+single,Austin Ekeler,receptions,UNDER,2.5,-182.0,15,wk15 SUN,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,24.0,WIN,,0.0,WIN,0.31,0.5494505494505495
+single,Hunter Henry,rec_yards,OVER,19.5,-188.0,15,wk15 MNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,1.0,WIN,,40.0,WIN,0.68,0.5319148936170213
+single,Kenneth Walker III,receptions,OVER,1.5,-360.0,15,wk15 MNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,2.0,LOSS,,1.0,LOSS,0.79,-1.0
+single,Patrick Mahomes,pass_yards,OVER,224.5,-130.0,15,wk15 MNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,3.0,LOSS,,109.0,LOSS,1.0,-1.0
+single,Travis Kelce,rec_yards,OVER,29.5,-245.0,15,wk15 MNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,4.0,WIN,,62.0,WIN,0.82,0.40816326530612246
+single,Noah Gray,rec_yards,OVER,10.5,-113.0,15,wk15 MNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,5.0,LOSS,,10.0,LOSS,0.61,-1.0
+single,Christian McCaffrey,rush_yards,OVER,39.5,-420.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,1.0,LOSS,,39.0,LOSS,0.65,-1.0
+single,Keenan Allen,rec_yards,OVER,24.5,-245.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,2.0,LOSS,,13.0,LOSS,0.6,-1.0
+single,Brock Purdy,pass_yards,OVER,199.5,-600.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,3.0,WIN,,327.0,WIN,0.92,0.16666666666666666
+single,Charlie Kolar,rec_yards,OVER,4.5,-210.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,4.0,WIN,,52.0,WIN,0.55,0.47619047619047616
+single,Kaelon Black,rush_yards,UNDER,29.5,-113.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,5.0,LOSS,,31.0,LOSS,0.25,-1.0
+single,Omarion Hampton,receptions,UNDER,1.5,-130.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,6.0,LOSS,,4.0,LOSS,0.8,-1.0
+single,Mike Evans,rec_yards,OVER,29.5,-440.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,7.0,WIN,,106.0,WIN,0.5,0.22727272727272727
+single,Ladd McConkey,rec_yards,OVER,39.5,-440.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,8.0,LOSS,,33.0,LOSS,0.86,-1.0
+single,George Kittle,rec_yards,OVER,29.5,-490.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,9.0,WIN,,38.0,WIN,0.83,0.20408163265306123
+single,Quentin Johnston,rec_yards,UNDER,43.5,-113.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,10.0,LOSS,,62.0,LOSS,0.76,-1.0
+single,Justin Herbert,pass_yards,OVER,224.5,-118.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,11.0,WIN,,291.0,WIN,1.0,0.847457627118644
+single,Deebo Samuel Sr.,rec_yards,OVER,19.5,-450.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,12.0,WIN,,51.0,WIN,0.43,0.2222222222222222
+single,David Njoku,rec_yards,OVER,21.5,-113.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,13.0,WIN,,48.0,WIN,0.54,0.8849557522123894
+single,Oronde Gadsden II,rec_yards,OVER,8.5,-113.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,14.0,LOSS,,7.0,LOSS,0.24,-1.0
+single,Keaton Mitchell,rush_yards,OVER,6.5,-113.0,15,wk15 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk15_recovered_ranked_board_backtest.csv,15.0,LOSS,,6.0,LOSS,0.18,-1.0
+single,C.J. Stroud,pass_yards,OVER,174.5,-320.0,16,wk16 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk16_tnf_alt_grade_v23.csv,1.0,LOSS,,114.0,LOSS,1.0,-1.0
+single,Nico Collins,rec_yards,OVER,29.5,-340.0,16,wk16 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk16_tnf_alt_grade_v23.csv,2.0,LOSS,,8.0,LOSS,0.94,-1.0
+single,DeVonta Smith,rec_yards,OVER,39.5,-270.0,16,wk16 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk16_tnf_alt_grade_v23.csv,3.0,WIN,,44.0,WIN,0.97,0.37037037037037035
+single,Dalton Schultz,rec_yards,OVER,24.5,-104.0,16,wk16 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk16_tnf_alt_grade_v23.csv,4.0,LOSS,,0.0,LOSS,0.62,-1.0
+single,Woody Marks,rec_yards,OVER,9.5,-146.0,16,wk16 TNF,ChatGPT,RANKED,origin/main data/research/ranking_audit/2026_wk16_tnf_alt_grade_v23.csv,5.0,WIN,,11.0,WIN,0.51,0.684931506849315
+single,Bryce Young,pass_yards,OVER,199.5,-245.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,1.0,,Corroborated,172.0,LOSS,1.0,-1.0
+single,Ashton Jeanty,rec_yards,OVER,24.5,-220.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,2.0,,Corroborated,56.0,WIN,0.76,0.45454545454545453
+single,Tetairoa McMillan,rec_yards,OVER,39.5,-470.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,3.0,,Corroborated,117.0,WIN,0.87,0.2127659574468085
+single,Cam Ward,pass_yards,OVER,224.5,-130.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,4.0,,Mixed,225.0,WIN,1.0,0.7692307692307693
+single,Trey McBride,rec_yards,OVER,39.5,-400.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,5.0,,Mixed,22.0,LOSS,0.81,-1.0
+single,Javonte Williams,rush_yards,OVER,39.5,-250.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,6.0,,Mixed,42.0,WIN,0.8,0.4
+single,Geno Smith,pass_yards,OVER,211.5,-113.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,7.0,,Mixed,35.0,LOSS,0.12,-1.0
+single,Chris Olave,rec_yards,OVER,39.5,-500.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,8.0,,Mixed,79.0,WIN,0.9,0.2
+single,Brock Purdy,pass_yards,OVER,199.5,-490.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,9.0,,Mixed,206.0,WIN,1.0,0.20408163265306123
+single,Mason Taylor,rec_yards,OVER,19.5,-146.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,10.0,,Mixed,15.0,LOSS,0.8,-1.0
+single,Mark Andrews,rec_yards,OVER,9.5,-450.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,11.0,,Mixed,39.0,WIN,0.65,0.2222222222222222
+single,Hunter Henry,rec_yards,OVER,19.5,-320.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,12.0,,Conditional,17.0,LOSS,0.62,-1.0
+single,Trevor Lawrence,pass_yards,OVER,249.5,-125.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,13.0,,Conditional,141.0,LOSS,1.0,-1.0
+single,DK Metcalf,rec_yards,OVER,39.5,-140.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,14.0,,Conditional,47.0,WIN,0.93,0.7142857142857143
+single,Germie Bernard,rec_yards,OVER,24.5,-132.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,15.0,,Conditional,53.0,WIN,0.9,0.7575757575757576
+single,Mack Hollins,rec_yards,OVER,24.5,-210.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,16.0,,Conditional,0.0,LOSS,0.85,-1.0
+single,Fernando Mendoza,pass_yards,OVER,224.5,-130.0,16,wk16 SUN,ChatGPT,RANKED,data/research/cards/print/build_sun_wk16_research_board_v1.py,17.0,,Thin,241.0,WIN,1.0,0.7692307692307693
