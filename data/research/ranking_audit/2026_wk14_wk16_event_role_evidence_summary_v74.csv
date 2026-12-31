@@ -1,0 +1,20 @@
+event,week,game,team,vacant_names,vacant_share,prior_pool,actual_pool,source_claim_rows,confirmed_claim_rows,named_players,uncertain_only,receiving_directional,primary_n,primary_named_directional,primary_named_other,primary_unmentioned,directional_share_up,directional_count_up,unmentioned_share_up,unmentioned_count_up,other_share_up,other_count_up,directional_mean_share_delta,unmentioned_mean_share_delta,note
+14-TB,14,TB-BAL,TB,Chris Godwin Jr.,0.15841584158415842,33.666666666666664,43,3,1,0,2,0,6,0,0,6,0,0,5,5,0,0,,1.5196868524061715,No directional named comparison in fixed primary cohort.
+14-WAS,14,HOU-WAS,WAS,Antonio Williams,0.16853932584269662,29.666666666666668,17,2,2,0,0,0,6,0,0,6,0,0,3,0,0,0,,2.1590658735404276,No directional named comparison in fixed primary cohort.
+14-CHI,14,CHI-MIA,CHI,Colston Loveland;D'Andre Swift,0.1595744680851064,31.333333333333332,23,5,5,4,0,0,7,0,1,6,0,0,3,1,1,1,,1.9041011409189024,No directional named comparison in fixed primary cohort.
+14-MIA,14,CHI-MIA,MIA,Ollie Gordon II,0.125,32,39,5,5,3,0,0,8,0,1,7,0,0,4,4,1,1,,0.7898351648351645,No directional named comparison in fixed primary cohort.
+14-DET,14,TEN-DET,DET,Jahmyr Gibbs,0.16483516483516483,30.333333333333332,33,4,4,3,0,0,7,0,1,6,0,0,2,2,1,1,,1.320901320901321,No directional named comparison in fixed primary cohort.
+14-LAC,14,LAC-LV,LAC,Tre Harris;Kimani Vidal,0.24358974358974358,26,25,6,6,5,0,1,7,0,2,5,0,0,3,2,1,1,,0.24615384615384617,No directional named comparison in fixed primary cohort.
+14-JAX,14,PIT-JAX,JAX,Parker Washington;Chris Rodriguez Jr.;CJ Williams,0.19469026548672566,37.666666666666664,26,5,5,4,0,2,8,2,0,6,2,1,3,1,0,0,11.606535057862493,-0.3800771499886541,
+15-LAC,15,SF-LAC,LAC,Tre Harris;Kimani Vidal,0.18292682926829268,27.333333333333332,42,6,6,5,0,0,7,0,3,4,0,0,4,4,1,2,,5.5023228803716595,No directional named comparison in fixed primary cohort.
+15-PHI,15,SEA-PHI,PHI,Darius Cooper;Dallas Goedert,0.14634146341463414,27.333333333333332,26,9,9,7,0,3,6,2,0,4,1,1,3,2,0,0,4.127579737335836,1.6651031894934338,
+15-LV,15,DEN-LV,LV,Jack Bech,0.1276595744680851,31.333333333333332,22,4,4,3,0,3,6,0,0,6,0,0,2,0,0,0,,-3.320438426821406,No directional named comparison in fixed primary cohort.
+16-HOU,16,HOU-PHI,HOU,Tank Dell;Marlin Klein,0.15748031496062992,42.333333333333336,25,10,6,5,0,0,5,0,3,2,0,0,0,0,3,1,,-5.811023622047244,No directional named comparison in fixed primary cohort.
+16-PHI,16,HOU-PHI,PHI,Darius Cooper;Will Shipley;Grant Calcaterra,0.15384615384615385,26,24,7,7,6,0,0,3,0,0,3,0,0,2,2,0,0,,2.029914529914531,No directional named comparison in fixed primary cohort.
+16-SEA,16,LAR-SEA,SEA,Zach Charbonnet,0.1,20,23,4,4,3,0,0,5,0,1,4,0,0,3,3,0,0,,3.5688405797101463,No directional named comparison in fixed primary cohort.
+16-WAS,16,WAS-MIN,WAS,Treylon Burks,0.11764705882352941,22.666666666666668,18,5,5,4,0,0,6,0,2,4,0,0,3,3,0,0,,2.655228758169934,No directional named comparison in fixed primary cohort.
+16-ATL,16,TB-ATL,ATL,Drake London;Austin Hooper,0.25217391304347825,38.333333333333336,30,7,7,6,0,4,6,4,0,2,3,2,2,1,0,0,4.9275362318840585,2.753623188405798,
+16-TEN,16,TEN-LV,TEN,Carnell Tate,0.23469387755102042,32.666666666666664,34,7,7,5,0,4,6,4,0,2,3,3,1,1,0,0,6.557623049219687,-0.8703481392557015,
+16-LV,16,TEN-LV,LV,Michael Mayer,0.20253164556962025,26.333333333333332,32,7,7,3,0,0,4,0,1,3,0,0,1,1,1,1,,-3.7051687763713086,No directional named comparison in fixed primary cohort.
+16-SF,16,SF-KC,SF,Mike Evans;Deebo Samuel Sr.,0.3118279569892473,31,31,14,9,5,2,4,7,4,1,2,2,2,0,0,1,1,8.60215053763441,-1.6129032258064515,
+16-PIT,16,CAR-PIT,PIT,Pat Freiermuth,0.16483516483516483,30.333333333333332,33,3,3,3,0,1,8,1,1,6,1,1,5,5,1,1,2.4975024975024978,2.281052281052281,

@@ -15,7 +15,6 @@ ARI,Trey McBride,TE,treymcbride,ourlads_depth,,,
 ARI,Tyler Allgeier,RB,tylerallgeier,ourlads_depth,,,
 ATL,Andy Dalton,QB,andydalton,ourlads_depth,,,
 ATL,Antwane Wells,RWR,antwanewells,ourlads_depth,,,
-ATL,Austin Hooper,TE,austinhooper,ourlads_depth,,,
 ATL,Bijan Robinson,RB,bijanrobinson,ourlads_depth,OUT,OUT,Did Not Participate In Practice
 ATL,Brian Robinson,RB,brianrobinson,ourlads_depth,,,
 ATL,Charlie Woerner,TE,charliewoerner,ourlads_depth,,,
@@ -26,6 +25,7 @@ ATL,Jack Strand,QB,jackstrand,ourlads_depth,,,
 ATL,Jahan Dotson,RWR,jahandotson,ourlads_depth,,,
 ATL,Khalil Herbert,RB,khalilherbert,ourlads_depth,,,
 ATL,Kyle Pitts,TE,kylepitts,ourlads_depth,,,Limited Participation in Practice
+ATL,Nick Muse,TE,nickmuse,ourlads_depth,,,
 ATL,Olamide Zaccheaus,SWR,olamidezaccheaus,ourlads_depth,,,Full Participation in Practice
 ATL,Zachariah Branch,SWR,zachariahbranch,ourlads_depth,,,
 BAL,Derrick Henry,RB,derrickhenry,ourlads_depth,,,
@@ -52,13 +52,13 @@ BUF,Keon Coleman,LWR,keoncoleman,ourlads_depth,,,
 BUF,Khalil Shakir,SWR,khalilshakir,ourlads_depth,,,
 BUF,Kyle Allen,QB,kyleallen,ourlads_depth,,,
 BUF,Ray Davis,RB,raydavis,ourlads_depth,,,
-BUF,Skyler Bell,RWR,skylerbell,ourlads_depth,OUT,OUT,
+BUF,Skyler Bell,RWR,skylerbell,ourlads_depth,,,
 BUF,Ty Johnson,RB,tyjohnson,ourlads_depth,,,
 BUF,Tyrell Shavers,LWR,tyrellshavers,ourlads_depth,,,
 CAR,Brycen Tremayne,SWR,brycentremayne,ourlads_depth,,,
 CAR,Bryce Young,QB,bryceyoung,ourlads_depth,,,Full Participation in Practice
 CAR,Chuba Hubbard,RB,chubahubbard,ourlads_depth,,,Full Participation in Practice
-CAR,Darren Waller,TE,darrenwaller,ourlads_depth,Doubtful,Doubtful,Did Not Participate In Practice
+CAR,Darren Waller,TE,darrenwaller,ourlads_depth,OUT,OUT,Did Not Participate In Practice
 CAR,David Moore,RWR,davidmoore,ourlads_depth,,,
 CAR,Haynes King,QB,haynesking,ourlads_depth,,,
 CAR,Jalen Coker,SWR,jalencoker,ourlads_depth,Questionable,Questionable,Did Not Participate In Practice
@@ -70,7 +70,7 @@ CAR,Tetairoa McMillan,LWR,tetairoamcmillan,ourlads_depth,,,
 CAR,Tommy Tremble,TE,tommytremble,ourlads_depth,,,
 CAR,Trevor Etienne,RB,trevoretienne,ourlads_depth,,,
 CHI,Caleb Williams,QB,calebwilliams,ourlads_depth,,,
-CHI,Case Keenum,QB,casekeenum,ourlads_depth,OUT,OUT,
+CHI,Case Keenum,QB,casekeenum,ourlads_depth,,,
 CHI,Colston Loveland,TE,colstonloveland,ourlads_depth,,,Limited Participation in Practice
 CHI,D'Andre Swift,RB,dandreswift,ourlads_depth,,,
 CHI,Jahdae Walker,LWR,jahdaewalker,ourlads_depth,,,
@@ -100,7 +100,7 @@ CIN,Tee Higgins,RWR,teehiggins,ourlads_depth,,,
 CLE,Blake Whiteheart,TE,blakewhiteheart,ourlads_depth,,,
 CLE,Carsen Ryan,TE,carsenryan,ourlads_depth,,,
 CLE,Denzel Boston,LWR,denzelboston,ourlads_depth,,,
-CLE,Dillon Bell,LWR,dillonbell,ourlads_depth,,,
+CLE,Dillon Bell,SWR,dillonbell,ourlads_depth,,,
 CLE,Dillon Gabriel,QB,dillongabriel,ourlads_depth,,,
 CLE,Dylan Sampson,RB,dylansampson,ourlads_depth,,,
 CLE,Harold Fannin,TE,haroldfannin,ourlads_depth,,,
@@ -138,7 +138,7 @@ DEN,Marvin Mims,SWR,marvinmims,ourlads_depth,,,
 DEN,Nate Adkins,TE,nateadkins,ourlads_depth,,,
 DEN,Pat Bryant,SWR,patbryant,ourlads_depth,,,
 DEN,RJ Harvey,RB,rjharvey,ourlads_depth,,,
-DEN,Sam Ehlinger,QB,samehlinger,ourlads_depth,OUT,OUT,
+DEN,Sam Ehlinger,QB,samehlinger,ourlads_depth,,,
 DEN,Troy Franklin,RWR,troyfranklin,ourlads_depth,,,
 DEN,Tyler Badie,RB,tylerbadie,ourlads_depth,,,
 DET,Amon-Ra Brown,SWR,amonrabrown,ourlads_depth,,,
@@ -192,7 +192,7 @@ IND,Pharaoh Brown,TE,pharaohbrown,ourlads_depth,,,
 IND,Quez Watkins,SWR,quezwatkins,ourlads_depth,,,
 IND,Riley Leonard,QB,rileyleonard,ourlads_depth,,,
 IND,Seth McGowan,RB,sethmcgowan,ourlads_depth,,,
-IND,Shane Buechele,QB,shanebuechele,ourlads_depth,OUT,OUT,
+IND,Shane Buechele,QB,shanebuechele,ourlads_depth,,,
 IND,Tyler Warren,TE,tylerwarren,ourlads_depth,,,
 JAX,Bhayshul Tuten,RB,bhayshultuten,ourlads_depth,,,Full Participation in Practice
 JAX,Brenton Strange,TE,brentonstrange,ourlads_depth,,,
@@ -206,7 +206,7 @@ JAX,Nate Boerkircher,TE,nateboerkircher,ourlads_depth,,,
 JAX,Parker Washington,LWR,parkerwashington,ourlads_depth,,,Full Participation in Practice
 JAX,Quinn Ewers,QB,quinnewers,ourlads_depth,,,Full Participation in Practice
 JAX,Quintin Morris,TE,quintinmorris,ourlads_depth,,,
-JAX,Travis Hunter,SWR,travishunter,ourlads_depth,Questionable,Questionable,Limited Participation in Practice
+JAX,Travis Hunter,SWR,travishunter,ourlads_depth,OUT,OUT,Limited Participation in Practice
 JAX,Trevor Lawrence,QB,trevorlawrence,ourlads_depth,,,Full Participation in Practice
 KC,Andrew Armstrong,RWR,andrewarmstrong,ourlads_depth,,,
 KC,Cyrus Allen,SWR,cyrusallen,ourlads_depth,,,
@@ -239,7 +239,7 @@ LAC,Quentin Johnston,LWR,quentinjohnston,ourlads_depth,,,
 LAC,Scott Matlock,FB,scottmatlock,ourlads_depth,,,
 LAC,Tre Harris,RWR,treharris,ourlads_depth,OUT,OUT,Did Not Participate In Practice
 LAR,Blake Corum,RB,blakecorum,ourlads_depth,,,
-LAR,Brennan Presley,RWR,brennanpresley,ourlads_depth,OUT,OUT,
+LAR,Brennan Presley,RWR,brennanpresley,ourlads_depth,,,
 LAR,CJ Daniels,LWR,cjdaniels,ourlads_depth,,,
 LAR,Colby Parkinson,TE,colbyparkinson,ourlads_depth,,,
 LAR,Konata Mumpfield,RWR,konatamumpfield,ourlads_depth,,,
@@ -250,7 +250,7 @@ LAR,Ronnie Rivers,RB,ronnierivers,ourlads_depth,,,
 LAR,Stetson Bennett,QB,stetsonbennett,ourlads_depth,,,
 LAR,Tutu Atwell,SWR,tutuatwell,ourlads_depth,,,
 LAR,Tyler Higbee,TE,tylerhigbee,ourlads_depth,,,Full Participation in Practice
-LAR,Ty Simpson,QB,tysimpson,ourlads_depth,OUT,OUT,
+LAR,Ty Simpson,QB,tysimpson,ourlads_depth,,,
 LAR,Xavier Smith,SWR,xaviersmith,ourlads_depth,,,
 LV,Aidan O'Connell,QB,aidanoconnell,ourlads_depth,,,
 LV,Ashton Jeanty,RB,ashtonjeanty,ourlads_depth,,,
@@ -285,11 +285,11 @@ MIA,Ollie Gordon,RB,olliegordon,ourlads_depth,,,Full Participation in Practice
 MIA,Will Kacmarek,TE,willkacmarek,ourlads_depth,,,
 MIN,Aaron Jones,RB,aaronjones,ourlads_depth,,,Full Participation in Practice
 MIN,Ben Yurosek,TE,benyurosek,ourlads_depth,,,
-MIN,Carson Wentz,QB,carsonwentz,ourlads_depth,OUT,OUT,Full Participation in Practice
+MIN,Carson Wentz,QB,carsonwentz,ourlads_depth,,,Full Participation in Practice
 MIN,Cody White,LWR,codywhite,ourlads_depth,,,Full Participation in Practice
 MIN,Deejay Dallas,RB,deejaydallas,ourlads_depth,,,
 MIN,Devin Culp,TE,devinculp,ourlads_depth,,,
-MIN,Jeshaun Jones,RWR,jeshaunjones,ourlads_depth,OUT,OUT,
+MIN,Jeshaun Jones,RWR,jeshaunjones,ourlads_depth,,,
 MIN,Jordan Addison,SWR,jordanaddison,ourlads_depth,,,
 MIN,Jordan Mason,RB,jordanmason,ourlads_depth,,,
 MIN,Justin Jefferson,LWR,justinjefferson,ourlads_depth,,,
@@ -397,7 +397,7 @@ SEA,Irvin Charles,LWR,irvincharles,ourlads_depth,Questionable,Questionable,Limit
 SEA,Jalen Milroe,QB,jalenmilroe,ourlads_depth,,,
 SEA,Jaxon Smith-Njigba,LWR,jaxonsmithnjigba,ourlads_depth,,,
 SEA,Nick Kallerup,TE,nickkallerup,ourlads_depth,,,
-SEA,Nick Mullens,QB,nickmullens,ourlads_depth,OUT,OUT,
+SEA,Nick Mullens,QB,nickmullens,ourlads_depth,,,
 SEA,Rashid Shaheed,RWR,rashidshaheed,ourlads_depth,,,
 SEA,Sam Darnold,QB,samdarnold,ourlads_depth,,,
 SEA,Tory Horton,RWR,toryhorton,ourlads_depth,,,
@@ -449,7 +449,7 @@ TEN,Tony Pollard,RB,tonypollard,ourlads_depth,,,Full Participation in Practice
 TEN,Tyren Montgomery,LWR,tyrenmontgomery,ourlads_depth,,,
 TEN,Xavier Restrepo,SWR,xavierrestrepo,ourlads_depth,,,
 WAS,Antonio Williams,LWR,antoniowilliams,ourlads_depth,,,Full Participation in Practice
-WAS,Athan Kaliakmanis,QB,athankaliakmanis,ourlads_depth,OUT,OUT,
+WAS,Athan Kaliakmanis,QB,athankaliakmanis,ourlads_depth,,,
 WAS,Austin Ekeler,RB,austinekeler,ourlads_depth,,,
 WAS,Ben Sinnott,TE,bensinnott,ourlads_depth,,,
 WAS,Chig Okonkwo,TE,chigokonkwo,ourlads_depth,,,

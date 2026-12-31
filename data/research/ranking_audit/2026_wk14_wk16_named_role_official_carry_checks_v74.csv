@@ -1,0 +1,13 @@
+week,team,player,rush_attempts,rush_yards,team_rush_attempts,source,state
+14,CHI,Kyle Monangai,21,82,31,https://static.www.nfl.com/image/upload/v1797196726/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+14,CHI,Salvon Ahmed,4,15,31,https://static.www.nfl.com/image/upload/v1797196726/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+14,CHI,Roschon Johnson,0,0,31,https://static.www.nfl.com/image/upload/v1797196726/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf,ZERO_CARRY_COMPLETE_RUSH_TABLE
+14,MIA,Jaylen Wright,9,21,30,https://static.www.nfl.com/image/upload/v1797196726/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+14,MIA,Kaytron Allen,15,55,30,https://static.www.nfl.com/image/upload/v1797196726/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+14,MIA,Carlos Washington,0,0,30,https://static.www.nfl.com/image/upload/v1797196726/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf,ZERO_CARRY_COMPLETE_RUSH_TABLE
+14,DET,Sione Vaki,7,36,30,https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+14,DET,Isiah Pacheco,15,57,30,https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+14,DET,Jacob Saylors,1,1,30,https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+16,SEA,Emanuel Wilson,24,113,37,https://static.www.nfl.com/image/upload/v1798258942/gamecenter/ac7f77ed-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+16,SEA,Joe Mixon,7,13,37,https://static.www.nfl.com/image/upload/v1798258942/gamecenter/ac7f77ed-4feb-11f1-abca-2c54536568a9.pdf,NAMED_RUSH_TABLE
+16,SEA,Velus Jones Jr.,0,0,37,https://static.www.nfl.com/image/upload/v1798258942/gamecenter/ac7f77ed-4feb-11f1-abca-2c54536568a9.pdf,ZERO_CARRY_COMPLETE_RUSH_TABLE
