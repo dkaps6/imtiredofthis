@@ -11,7 +11,7 @@
       "archived_as": "injuries_source_status.json.gz",
       "bytes_gz": 221,
       "bytes_raw": 257,
-      "sha256_raw": "c0c68e79cc2678b8f7e55b806c7fe8b1f793e2b8798a25c88f06d459eacfbac4"
+      "sha256_raw": "fd96ed8b572b751e88de060458cb242037f23e4442598bd5d7a56b326ebd4729"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -27,21 +27,21 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 37095,
-      "bytes_raw": 159447,
-      "sha256_raw": "0ffe91ad9bd13d6e488eed635abd5507240a66654e40f6004a9bbe5baf4eee9d"
+      "bytes_gz": 36948,
+      "bytes_raw": 158864,
+      "sha256_raw": "dc639c443c2efe0929564e8b7f2beae32de8971340a3add5eebcfd8c435a2bdc"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 14954,
-      "bytes_raw": 234306,
-      "sha256_raw": "e793b4be1c14ca5c49d155bfcaa6ecb4e623b16a79f0f1ddb8c0883952d9637b"
+      "bytes_gz": 14915,
+      "bytes_raw": 233438,
+      "sha256_raw": "b9faaf6e480e71fdb607106f9152def50573adc3fdb27ba461bf6e3eca956974"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 78919,
-      "bytes_raw": 331887,
-      "sha256_raw": "a4eab62aae7b974c121d685ddc8b7fb8c08c50f90e6aa42b151ff7f314d3ba8a"
+      "bytes_gz": 78519,
+      "bytes_raw": 330464,
+      "sha256_raw": "e4d7baa9e2f79c697f9c73250150806fb05fd557570afcd51c6d718457a5154d"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
@@ -63,9 +63,9 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1353,
-      "bytes_raw": 4428,
-      "sha256_raw": "1040fb948591f7a52cedac74a223857e7f5ba86ec3c3fd5d8b1c94bc49c06e30"
+      "bytes_gz": 1330,
+      "bytes_raw": 4372,
+      "sha256_raw": "bdf193226b9c0707d46305c92b562f5e6c77c380ad53b48b8a06f8edfb889c20"
     }
   },
   "required_column_stripped": {},
@@ -73,8 +73,8 @@
     "data/metrics_ready.csv",
     "data/model_rule_simulation_inputs.csv"
   ],
-  "source_git_sha": "c169737d057910c67e5a9bdd482a97f4ab6846c0",
-  "source_run_id": "53179189838",
+  "source_git_sha": "0c619bbd652bd125574d72212ebb020a67545884",
+  "source_run_id": "53191774829",
   "stem": "2026_wk17",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
