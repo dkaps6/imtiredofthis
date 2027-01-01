@@ -3,15 +3,15 @@
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
-      "bytes_gz": 3821,
-      "bytes_raw": 30040,
-      "sha256_raw": "40e7807debd90dc67aa45e7a3fac9da375120b60c8b9b5aa38580b78c2a99199"
+      "bytes_gz": 4380,
+      "bytes_raw": 34005,
+      "sha256_raw": "c058fbf5a8660bc66ab42f81fe99aa488fbe8e57af75aa41ff5d1382235eaae5"
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
-      "bytes_gz": 221,
-      "bytes_raw": 256,
-      "sha256_raw": "b985c42a5ac6c80a3b004d15ce79d688d9be400c399e8857b960603e9601ad54"
+      "bytes_gz": 223,
+      "bytes_raw": 257,
+      "sha256_raw": "61b994d94833c2aa76a2941c29e58eba99405aa337e95f5152c72f74242e225c"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -27,27 +27,27 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 39620,
-      "bytes_raw": 170340,
-      "sha256_raw": "9857f9250d46007d61f6751354c2b88493105671a79fec5fc3b665d84c2d6b4c"
+      "bytes_gz": 37213,
+      "bytes_raw": 160033,
+      "sha256_raw": "894b42d78cbb96bd2c8f6efd503e1cddc69f5e85c32cf41956e7f8c41ba83b4f"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 15878,
-      "bytes_raw": 250826,
-      "sha256_raw": "5c0469d5baf26b6d9dca6171474f61228216e00de8894c885dd3d3704a6f952a"
+      "bytes_gz": 14950,
+      "bytes_raw": 235086,
+      "sha256_raw": "f572511b382185f4276d4348f91a9ddcdd7147aba52bb3862370482a5ffa4f92"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 84351,
-      "bytes_raw": 355132,
-      "sha256_raw": "70d4f5de783486e94e549b69c1947b5618c4506095d111ae605feebbe61b3a22"
+      "bytes_gz": 79119,
+      "bytes_raw": 332990,
+      "sha256_raw": "4cee9a6dc09baf8c25b1ec068c56eb41a3e16ee6835a4bda133ae7b334e06d40"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
-      "bytes_gz": 4681,
-      "bytes_raw": 12273,
-      "sha256_raw": "fc0a0a603f8f6b37966966529908cbc5b23798ac12ed369306c28993c5624a65"
+      "bytes_gz": 4677,
+      "bytes_raw": 12266,
+      "sha256_raw": "158ae279784c2820859a5a4b2c8085cb5779e1450dc72ff18b69cd347973f829"
     },
     "data/rb_receptions_opponent_context.csv": {
       "archived_as": "rb_receptions_opponent_context.csv.gz",
@@ -63,9 +63,9 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1344,
-      "bytes_raw": 4395,
-      "sha256_raw": "6ba3240fcf105b067e946b292cd34acb3a50deecc71a9eb67a9d6d4ea130b589"
+      "bytes_gz": 1355,
+      "bytes_raw": 4427,
+      "sha256_raw": "2478f018696ebd6c1c58bf33c9234f90b813c9fb3bd60be3ea1dd47864e03368"
     }
   },
   "required_column_stripped": {},
@@ -73,8 +73,8 @@
     "data/metrics_ready.csv",
     "data/model_rule_simulation_inputs.csv"
   ],
-  "source_git_sha": "4ee6605a5a18f19128d47faa0c993a62d5063488",
-  "source_run_id": "53047583923",
+  "source_git_sha": "6ced67b4f15315995b92afc0a43826a4d197a7fe",
+  "source_run_id": "53168915379",
   "stem": "2026_wk17",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
