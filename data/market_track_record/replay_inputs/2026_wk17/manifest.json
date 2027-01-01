@@ -9,9 +9,9 @@
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
-      "bytes_gz": 221,
+      "bytes_gz": 222,
       "bytes_raw": 257,
-      "sha256_raw": "fd96ed8b572b751e88de060458cb242037f23e4442598bd5d7a56b326ebd4729"
+      "sha256_raw": "6f524ed689bf760a32b548f1a06d8762d121da521a6693ce301b1aabdafc5089"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -27,21 +27,21 @@
     },
     "data/model_ml_diagnostics.csv": {
       "archived_as": "model_ml_diagnostics.csv.gz",
-      "bytes_gz": 36948,
-      "bytes_raw": 158864,
-      "sha256_raw": "dc639c443c2efe0929564e8b7f2beae32de8971340a3add5eebcfd8c435a2bdc"
+      "bytes_gz": 36980,
+      "bytes_raw": 158565,
+      "sha256_raw": "8fd98d26cf6367ea3bdbffd6103424685f542a860a23082a5d67a2b893e1c6da"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
-      "bytes_gz": 14915,
-      "bytes_raw": 233438,
-      "sha256_raw": "b9faaf6e480e71fdb607106f9152def50573adc3fdb27ba461bf6e3eca956974"
+      "bytes_gz": 14934,
+      "bytes_raw": 233742,
+      "sha256_raw": "c9107f6d498462fc72978dc712626af3144b1031dda1b000341893e34e7c918c"
     },
     "data/player_form_consensus.csv": {
       "archived_as": "player_form_consensus.csv.gz",
-      "bytes_gz": 78519,
-      "bytes_raw": 330464,
-      "sha256_raw": "e4d7baa9e2f79c697f9c73250150806fb05fd557570afcd51c6d718457a5154d"
+      "bytes_gz": 78427,
+      "bytes_raw": 329988,
+      "sha256_raw": "01da15e83d584be744b19802301da2bb328937d418d8e4a5ec4393f9987c0e7e"
     },
     "data/qb_promoted_team_context.csv": {
       "archived_as": "qb_promoted_team_context.csv.gz",
@@ -73,8 +73,8 @@
     "data/metrics_ready.csv",
     "data/model_rule_simulation_inputs.csv"
   ],
-  "source_git_sha": "0c619bbd652bd125574d72212ebb020a67545884",
-  "source_run_id": "53191774829",
+  "source_git_sha": "bb71afd047ca7f80366f528d8a688e06ead20d3d",
+  "source_run_id": "53195083543",
   "stem": "2026_wk17",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
