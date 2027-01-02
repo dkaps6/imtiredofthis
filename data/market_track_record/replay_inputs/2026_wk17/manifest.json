@@ -1,17 +1,23 @@
 {
-  "complete": false,
+  "complete": true,
   "files": {
     "data/injuries.csv": {
       "archived_as": "injuries.csv.gz",
-      "bytes_gz": 4379,
-      "bytes_raw": 33998,
-      "sha256_raw": "8648458411de3b249f0d5bc06267fdc07789cf93e83e25cd096d0f6451c2d261"
+      "bytes_gz": 4536,
+      "bytes_raw": 31900,
+      "sha256_raw": "ded71b7e18eac9822c6ba1d1d074c4f02d10d1e836a9c4925734e27d501fd1f0"
     },
     "data/injuries_source_status.json": {
       "archived_as": "injuries_source_status.json.gz",
-      "bytes_gz": 223,
-      "bytes_raw": 257,
-      "sha256_raw": "8ff6c3369f77c64ed9061648740c82d50f955e2cee0e4757815f62dd5de1a264"
+      "bytes_gz": 339,
+      "bytes_raw": 584,
+      "sha256_raw": "b4816855b1aebcce93e23c3806f6cb2aa4e0f63134be45c7105f89dc4bcf78ee"
+    },
+    "data/metrics_ready.csv": {
+      "archived_as": "metrics_ready.csv.gz",
+      "bytes_gz": 83827,
+      "bytes_raw": 2604315,
+      "sha256_raw": "58cf49853a4cc7b30fe72cd900d12602d604a0a6d322b401285d42507baa6446"
     },
     "data/model_ensemble_diagnostics.csv": {
       "archived_as": "model_ensemble_diagnostics.csv.gz",
@@ -30,6 +36,12 @@
       "bytes_gz": 36648,
       "bytes_raw": 157078,
       "sha256_raw": "6fbef5debc01eb6d428a75add9be193566e1d7bed3ef95e5d226b6fb6d5c4a8c"
+    },
+    "data/model_rule_simulation_inputs.csv": {
+      "archived_as": "model_rule_simulation_inputs.csv.gz",
+      "bytes_gz": 138734,
+      "bytes_raw": 3269180,
+      "sha256_raw": "33152e4868f63b126bc2f46b628bd30ba9695a915a9d3c355418a09bb19451ec"
     },
     "data/model_state_diagnostics.csv": {
       "archived_as": "model_state_diagnostics.csv.gz",
@@ -55,6 +67,12 @@
       "bytes_raw": 2817,
       "sha256_raw": "ceae2e7db0306d3541dfee2616d41a2f3273546a5fa90d697672d28774383483"
     },
+    "data/rb_rush_synthesis_context.csv": {
+      "archived_as": "rb_rush_synthesis_context.csv.gz",
+      "bytes_gz": 143,
+      "bytes_raw": 157,
+      "sha256_raw": "4a07c70be06434c6cb44e7e77416e7881519c95ce64a448f19e0def102b3785d"
+    },
     "data/team_week_map.csv": {
       "archived_as": "team_week_map.csv.gz",
       "bytes_gz": 5917,
@@ -63,18 +81,15 @@
     },
     "data/weather_week.csv": {
       "archived_as": "weather_week.csv.gz",
-      "bytes_gz": 1330,
+      "bytes_gz": 1334,
       "bytes_raw": 4372,
-      "sha256_raw": "bc49bbbc77462d4dd410b38f02bc04de813469d078426e1fcbca699cbf5c9984"
+      "sha256_raw": "680d5ce0328a5f80b31c6bfbcd3a922c16714a9a0fbfc7275b059793b4cc292f"
     }
   },
   "required_column_stripped": {},
-  "required_missing": [
-    "data/metrics_ready.csv",
-    "data/model_rule_simulation_inputs.csv"
-  ],
-  "source_git_sha": "08a65fe2624c8b85e11b7953cd0bf629c554ec79",
-  "source_run_id": "53213001186",
+  "required_missing": [],
+  "source_git_sha": "f53fde6bcb3a30b947240e428e3f79ba212398b3",
+  "source_run_id": "53224054239",
   "stem": "2026_wk17",
   "version": "REPLAY_INPUT_SET_V1",
   "warning": "NOT denylist-stripped; reproduction fixture only, never a projection input",
