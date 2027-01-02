@@ -1,0 +1,271 @@
+event_id,commence_time,home_team,away_team,book,book_title,market,name,price_american,point
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,draftkings,DraftKings,h2h,Jacksonville Jaguars,-316,
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,draftkings,DraftKings,h2h,Washington Commanders,256,
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,draftkings,DraftKings,spreads,Jacksonville Jaguars,-110,-6.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,draftkings,DraftKings,spreads,Washington Commanders,-109,6.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,draftkings,DraftKings,totals,Over,-107,43.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,draftkings,DraftKings,totals,Under,-112,43.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,fanduel,FanDuel,h2h,Jacksonville Jaguars,-300,
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,fanduel,FanDuel,h2h,Washington Commanders,245,
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,fanduel,FanDuel,spreads,Jacksonville Jaguars,-110,-6.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,fanduel,FanDuel,spreads,Washington Commanders,-110,6.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,fanduel,FanDuel,totals,Over,-110,43.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,fanduel,FanDuel,totals,Under,-110,43.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,betmgm,BetMGM,h2h,Jacksonville Jaguars,-300,
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,betmgm,BetMGM,h2h,Washington Commanders,250,
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,betmgm,BetMGM,spreads,Jacksonville Jaguars,-110,-6.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,betmgm,BetMGM,spreads,Washington Commanders,-108,6.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,betmgm,BetMGM,totals,Over,-108,43.5
+c96a3e9e40569b4ed5a546dff131c61d,2027-01-02T21:31:00Z,JAX,WAS,betmgm,BetMGM,totals,Under,-110,43.5
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,draftkings,DraftKings,h2h,Kansas City Chiefs,-390,
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,draftkings,DraftKings,h2h,Los Angeles Chargers,310,
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,draftkings,DraftKings,spreads,Kansas City Chiefs,-115,-7.0
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,draftkings,DraftKings,spreads,Los Angeles Chargers,-105,7.0
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,draftkings,DraftKings,totals,Over,-122,43.5
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,draftkings,DraftKings,totals,Under,102,43.5
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,fanduel,FanDuel,h2h,Kansas City Chiefs,-405,
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,fanduel,FanDuel,h2h,Los Angeles Chargers,320,
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,fanduel,FanDuel,spreads,Kansas City Chiefs,-105,-7.5
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,fanduel,FanDuel,spreads,Los Angeles Chargers,-115,7.5
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,fanduel,FanDuel,totals,Over,-104,44.5
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,fanduel,FanDuel,totals,Under,-116,44.5
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,betmgm,BetMGM,h2h,Kansas City Chiefs,-375,
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,betmgm,BetMGM,h2h,Los Angeles Chargers,300,
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,betmgm,BetMGM,spreads,Kansas City Chiefs,-118,-7.0
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,betmgm,BetMGM,spreads,Los Angeles Chargers,-102,7.0
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,betmgm,BetMGM,totals,Over,-108,44.0
+67d842cb73300ef923959105698b63bb,2027-01-03T01:01:00Z,LAC,KC,betmgm,BetMGM,totals,Under,-110,44.0
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,draftkings,DraftKings,h2h,Atlanta Falcons,111,
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,draftkings,DraftKings,h2h,New Orleans Saints,-131,
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,draftkings,DraftKings,spreads,Atlanta Falcons,-115,2.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,draftkings,DraftKings,spreads,New Orleans Saints,-104,-2.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,draftkings,DraftKings,totals,Over,-106,45.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,draftkings,DraftKings,totals,Under,-113,45.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,fanduel,FanDuel,h2h,Atlanta Falcons,114,
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,fanduel,FanDuel,h2h,New Orleans Saints,-134,
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,fanduel,FanDuel,spreads,Atlanta Falcons,-110,2.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,fanduel,FanDuel,spreads,New Orleans Saints,-110,-2.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,fanduel,FanDuel,totals,Over,-115,44.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,fanduel,FanDuel,totals,Under,-105,44.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,betmgm,BetMGM,h2h,Atlanta Falcons,110,
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,betmgm,BetMGM,h2h,New Orleans Saints,-130,
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,betmgm,BetMGM,spreads,Atlanta Falcons,-110,2.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,betmgm,BetMGM,spreads,New Orleans Saints,-108,-2.5
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,betmgm,BetMGM,totals,Over,-110,45.0
+e5dd9cc3fd5452d55c250949e946743d,2027-01-03T18:01:00Z,ATL,NO,betmgm,BetMGM,totals,Under,-108,45.0
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,draftkings,DraftKings,h2h,Buffalo Bills,-1760,
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,draftkings,DraftKings,h2h,Miami Dolphins,960,
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,draftkings,DraftKings,spreads,Buffalo Bills,-105,-16.5
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,draftkings,DraftKings,spreads,Miami Dolphins,-114,16.5
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,draftkings,DraftKings,totals,Over,-105,44.5
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,draftkings,DraftKings,totals,Under,-114,44.5
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,fanduel,FanDuel,h2h,Buffalo Bills,-2000,
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,fanduel,FanDuel,h2h,Miami Dolphins,1040,
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,fanduel,FanDuel,spreads,Buffalo Bills,-115,-16.5
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,fanduel,FanDuel,spreads,Miami Dolphins,-105,16.5
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,fanduel,FanDuel,totals,Over,-120,43.5
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,fanduel,FanDuel,totals,Under,100,43.5
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,betmgm,BetMGM,h2h,Buffalo Bills,-1600,
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,betmgm,BetMGM,h2h,Miami Dolphins,1000,
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,betmgm,BetMGM,spreads,Buffalo Bills,-112,-16.0
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,betmgm,BetMGM,spreads,Miami Dolphins,-105,16.0
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,betmgm,BetMGM,totals,Over,-115,44.0
+d9a186d988a3ede2a33e504f4890fe52,2027-01-03T18:01:00Z,MIA,BUF,betmgm,BetMGM,totals,Under,-105,44.0
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,draftkings,DraftKings,h2h,Carolina Panthers,166,
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,draftkings,DraftKings,h2h,Seattle Seahawks,-198,
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,draftkings,DraftKings,spreads,Carolina Panthers,-108,3.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,draftkings,DraftKings,spreads,Seattle Seahawks,-111,-3.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,draftkings,DraftKings,totals,Over,-109,45.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,draftkings,DraftKings,totals,Under,-110,45.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,fanduel,FanDuel,h2h,Carolina Panthers,176,
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,fanduel,FanDuel,h2h,Seattle Seahawks,-210,
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,fanduel,FanDuel,spreads,Carolina Panthers,-105,3.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,fanduel,FanDuel,spreads,Seattle Seahawks,-115,-3.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,fanduel,FanDuel,totals,Over,-108,45.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,fanduel,FanDuel,totals,Under,-112,45.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,betmgm,BetMGM,h2h,Carolina Panthers,170,
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,betmgm,BetMGM,h2h,Seattle Seahawks,-210,
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,betmgm,BetMGM,spreads,Carolina Panthers,-112,4.0
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,betmgm,BetMGM,spreads,Seattle Seahawks,-108,-4.0
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,betmgm,BetMGM,totals,Over,-108,45.5
+b009f04b4f61b264a5163157c3439dc1,2027-01-03T18:01:00Z,CAR,SEA,betmgm,BetMGM,totals,Under,-110,45.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,draftkings,DraftKings,h2h,Cleveland Browns,-291,
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,draftkings,DraftKings,h2h,Indianapolis Colts,238,
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,draftkings,DraftKings,spreads,Cleveland Browns,-109,-6.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,draftkings,DraftKings,spreads,Indianapolis Colts,-110,6.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,draftkings,DraftKings,totals,Over,-110,41.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,draftkings,DraftKings,totals,Under,-109,41.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,fanduel,FanDuel,h2h,Cleveland Browns,-310,
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,fanduel,FanDuel,h2h,Indianapolis Colts,250,
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,fanduel,FanDuel,spreads,Cleveland Browns,-110,-6.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,fanduel,FanDuel,spreads,Indianapolis Colts,-110,6.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,fanduel,FanDuel,totals,Over,-110,41.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,fanduel,FanDuel,totals,Under,-110,41.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,betmgm,BetMGM,h2h,Cleveland Browns,-295,
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,betmgm,BetMGM,h2h,Indianapolis Colts,240,
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,betmgm,BetMGM,spreads,Cleveland Browns,-110,-6.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,betmgm,BetMGM,spreads,Indianapolis Colts,-108,6.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,betmgm,BetMGM,totals,Over,-110,41.5
+f2e03f9b857485bb13211ee0f5eb5935,2027-01-03T18:01:00Z,CLE,IND,betmgm,BetMGM,totals,Under,-108,41.5
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,draftkings,DraftKings,h2h,Dallas Cowboys,-156,
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,draftkings,DraftKings,h2h,New York Giants,131,
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,draftkings,DraftKings,spreads,Dallas Cowboys,-103,-3.0
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,draftkings,DraftKings,spreads,New York Giants,-116,3.0
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,draftkings,DraftKings,totals,Over,100,53.5
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,draftkings,DraftKings,totals,Under,-120,53.5
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,fanduel,FanDuel,h2h,Dallas Cowboys,-154,
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,fanduel,FanDuel,h2h,New York Giants,130,
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,fanduel,FanDuel,spreads,Dallas Cowboys,-120,-2.5
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,fanduel,FanDuel,spreads,New York Giants,100,2.5
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,fanduel,FanDuel,totals,Over,100,53.5
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,fanduel,FanDuel,totals,Under,-120,53.5
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,betmgm,BetMGM,h2h,Dallas Cowboys,-150,
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,betmgm,BetMGM,h2h,New York Giants,125,
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,betmgm,BetMGM,spreads,Dallas Cowboys,-102,-3.0
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,betmgm,BetMGM,spreads,New York Giants,-118,3.0
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,betmgm,BetMGM,totals,Over,-110,53.0
+c8945d476449633912cf51a346ac98ca,2027-01-03T18:01:00Z,DAL,NYG,betmgm,BetMGM,totals,Under,-108,53.0
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,draftkings,DraftKings,h2h,Los Angeles Rams,-191,
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,draftkings,DraftKings,h2h,Tampa Bay Buccaneers,160,
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,draftkings,DraftKings,spreads,Los Angeles Rams,-117,-3.5
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,draftkings,DraftKings,spreads,Tampa Bay Buccaneers,-103,3.5
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,draftkings,DraftKings,totals,Over,-105,40.5
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,draftkings,DraftKings,totals,Under,-115,40.5
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,fanduel,FanDuel,h2h,Los Angeles Rams,-196,
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,fanduel,FanDuel,h2h,Tampa Bay Buccaneers,164,
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,fanduel,FanDuel,spreads,Los Angeles Rams,-112,-3.5
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,fanduel,FanDuel,spreads,Tampa Bay Buccaneers,-108,3.5
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,fanduel,FanDuel,totals,Over,-110,40.5
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,fanduel,FanDuel,totals,Under,-110,40.5
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,betmgm,BetMGM,h2h,Los Angeles Rams,-200,
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,betmgm,BetMGM,h2h,Tampa Bay Buccaneers,165,
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,betmgm,BetMGM,spreads,Los Angeles Rams,-108,-4.0
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,betmgm,BetMGM,spreads,Tampa Bay Buccaneers,-110,4.0
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,betmgm,BetMGM,totals,Over,-112,40.0
+419106b9bcc9f7ef39cfc2d1ee9a3f87,2027-01-03T18:01:00Z,TB,LAR,betmgm,BetMGM,totals,Under,-108,40.0
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,draftkings,DraftKings,h2h,Minnesota Vikings,-187,
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,draftkings,DraftKings,h2h,New York Jets,157,
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,draftkings,DraftKings,spreads,Minnesota Vikings,-112,-3.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,draftkings,DraftKings,spreads,New York Jets,-107,3.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,draftkings,DraftKings,totals,Over,-106,38.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,draftkings,DraftKings,totals,Under,-113,38.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,fanduel,FanDuel,h2h,Minnesota Vikings,-198,
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,fanduel,FanDuel,h2h,New York Jets,166,
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,fanduel,FanDuel,spreads,Minnesota Vikings,100,-4.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,fanduel,FanDuel,spreads,New York Jets,-120,4.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,fanduel,FanDuel,totals,Over,-105,38.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,fanduel,FanDuel,totals,Under,-115,38.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,betmgm,BetMGM,h2h,Minnesota Vikings,-190,
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,betmgm,BetMGM,h2h,New York Jets,160,
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,betmgm,BetMGM,spreads,Minnesota Vikings,-110,-3.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,betmgm,BetMGM,spreads,New York Jets,-108,3.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,betmgm,BetMGM,totals,Over,-108,38.5
+bfe51fa0034c9d22a69ffd80e2d717f5,2027-01-03T18:01:00Z,NYJ,MIN,betmgm,BetMGM,totals,Under,-110,38.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,draftkings,DraftKings,h2h,Pittsburgh Steelers,-145,
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,draftkings,DraftKings,h2h,Tennessee Titans,123,
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,draftkings,DraftKings,spreads,Pittsburgh Steelers,-118,-2.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,draftkings,DraftKings,spreads,Tennessee Titans,-102,2.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,draftkings,DraftKings,totals,Over,-106,38.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,draftkings,DraftKings,totals,Under,-113,38.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,fanduel,FanDuel,h2h,Pittsburgh Steelers,-154,
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,fanduel,FanDuel,h2h,Tennessee Titans,130,
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,fanduel,FanDuel,spreads,Pittsburgh Steelers,-115,-2.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,fanduel,FanDuel,spreads,Tennessee Titans,-105,2.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,fanduel,FanDuel,totals,Over,-108,38.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,fanduel,FanDuel,totals,Under,-112,38.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,betmgm,BetMGM,h2h,Pittsburgh Steelers,-145,
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,betmgm,BetMGM,h2h,Tennessee Titans,125,
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,betmgm,BetMGM,spreads,Pittsburgh Steelers,-115,-2.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,betmgm,BetMGM,spreads,Tennessee Titans,-105,2.5
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,betmgm,BetMGM,totals,Over,-110,38.0
+d0ffa5ed13cbd7610f9176041464404a,2027-01-03T18:01:00Z,TEN,PIT,betmgm,BetMGM,totals,Under,-108,38.0
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,draftkings,DraftKings,h2h,Arizona Cardinals,194,
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,draftkings,DraftKings,h2h,Las Vegas Raiders,-233,
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,draftkings,DraftKings,spreads,Arizona Cardinals,-105,4.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,draftkings,DraftKings,spreads,Las Vegas Raiders,-114,-4.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,draftkings,DraftKings,totals,Over,-110,46.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,draftkings,DraftKings,totals,Under,-109,46.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,fanduel,FanDuel,h2h,Arizona Cardinals,198,
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,fanduel,FanDuel,h2h,Las Vegas Raiders,-240,
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,fanduel,FanDuel,spreads,Arizona Cardinals,-120,5.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,fanduel,FanDuel,spreads,Las Vegas Raiders,100,-5.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,fanduel,FanDuel,totals,Over,-112,46.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,fanduel,FanDuel,totals,Under,-108,46.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,betmgm,BetMGM,h2h,Arizona Cardinals,200,
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,betmgm,BetMGM,h2h,Las Vegas Raiders,-235,
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,betmgm,BetMGM,spreads,Arizona Cardinals,-108,4.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,betmgm,BetMGM,spreads,Las Vegas Raiders,-110,-4.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,betmgm,BetMGM,totals,Over,-108,46.5
+08abdb683fcb6d77f66baed136f47283,2027-01-03T21:06:00Z,ARI,LV,betmgm,BetMGM,totals,Under,-110,46.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,draftkings,DraftKings,h2h,Chicago Bears,-226,
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,draftkings,DraftKings,h2h,Detroit Lions,188,
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,draftkings,DraftKings,spreads,Chicago Bears,-114,-5.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,draftkings,DraftKings,spreads,Detroit Lions,-105,5.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,draftkings,DraftKings,totals,Over,-105,49.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,draftkings,DraftKings,totals,Under,-115,49.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,fanduel,FanDuel,h2h,Chicago Bears,-260,
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,fanduel,FanDuel,h2h,Detroit Lions,215,
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,fanduel,FanDuel,spreads,Chicago Bears,-116,-5.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,fanduel,FanDuel,spreads,Detroit Lions,-104,5.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,fanduel,FanDuel,totals,Over,-105,49.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,fanduel,FanDuel,totals,Under,-115,49.5
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,betmgm,BetMGM,h2h,Chicago Bears,-235,
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,betmgm,BetMGM,h2h,Detroit Lions,200,
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,betmgm,BetMGM,spreads,Chicago Bears,-105,-6.0
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,betmgm,BetMGM,spreads,Detroit Lions,-112,6.0
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,betmgm,BetMGM,totals,Over,-108,49.0
+12089441cea51add4694cdde98b4a5b7,2027-01-03T21:26:00Z,CHI,DET,betmgm,BetMGM,totals,Under,-110,49.0
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,draftkings,DraftKings,h2h,Philadelphia Eagles,810,
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,draftkings,DraftKings,h2h,San Francisco 49ers,-1340,
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,draftkings,DraftKings,spreads,Philadelphia Eagles,-107,15.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,draftkings,DraftKings,spreads,San Francisco 49ers,-112,-15.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,draftkings,DraftKings,totals,Over,-109,38.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,draftkings,DraftKings,totals,Under,-110,38.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,fanduel,FanDuel,h2h,Philadelphia Eagles,1100,
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,fanduel,FanDuel,h2h,San Francisco 49ers,-2200,
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,fanduel,FanDuel,spreads,Philadelphia Eagles,-115,16.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,fanduel,FanDuel,spreads,San Francisco 49ers,-105,-16.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,fanduel,FanDuel,totals,Over,-110,38.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,fanduel,FanDuel,totals,Under,-110,38.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,betmgm,BetMGM,h2h,Philadelphia Eagles,1050,
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,betmgm,BetMGM,h2h,San Francisco 49ers,-1600,
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,betmgm,BetMGM,spreads,Philadelphia Eagles,-110,16.0
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,betmgm,BetMGM,spreads,San Francisco 49ers,-108,-16.0
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,betmgm,BetMGM,totals,Over,-110,38.5
+e7820b1226edbb1ef1fddce6b20f963d,2027-01-03T21:26:00Z,SF,PHI,betmgm,BetMGM,totals,Under,-108,38.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,draftkings,DraftKings,h2h,Denver Broncos,-148,
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,draftkings,DraftKings,h2h,New England Patriots,125,
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,draftkings,DraftKings,spreads,Denver Broncos,-117,-2.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,draftkings,DraftKings,spreads,New England Patriots,-102,2.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,draftkings,DraftKings,totals,Over,-115,38.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,draftkings,DraftKings,totals,Under,-104,38.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,fanduel,FanDuel,h2h,Denver Broncos,-146,
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,fanduel,FanDuel,h2h,New England Patriots,124,
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,fanduel,FanDuel,spreads,Denver Broncos,-115,-2.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,fanduel,FanDuel,spreads,New England Patriots,-105,2.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,fanduel,FanDuel,totals,Over,-115,38.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,fanduel,FanDuel,totals,Under,-105,38.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,betmgm,BetMGM,h2h,Denver Broncos,-145,
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,betmgm,BetMGM,h2h,New England Patriots,120,
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,betmgm,BetMGM,spreads,Denver Broncos,-115,-2.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,betmgm,BetMGM,spreads,New England Patriots,-105,2.5
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,betmgm,BetMGM,totals,Over,-108,39.0
+f62dba1e231083f489c391271a1f171c,2027-01-04T01:21:00Z,NE,DEN,betmgm,BetMGM,totals,Under,-110,39.0
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,draftkings,DraftKings,h2h,Green Bay Packers,-175,
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,draftkings,DraftKings,h2h,Houston Texans,147,
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,draftkings,DraftKings,spreads,Green Bay Packers,-107,-3.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,draftkings,DraftKings,spreads,Houston Texans,-112,3.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,draftkings,DraftKings,totals,Over,-105,41.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,draftkings,DraftKings,totals,Under,-115,41.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,fanduel,FanDuel,h2h,Green Bay Packers,-190,
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,fanduel,FanDuel,h2h,Houston Texans,160,
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,fanduel,FanDuel,spreads,Green Bay Packers,-110,-3.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,fanduel,FanDuel,spreads,Houston Texans,-110,3.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,fanduel,FanDuel,totals,Over,-110,41.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,fanduel,FanDuel,totals,Under,-110,41.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,betmgm,BetMGM,h2h,Green Bay Packers,-190,
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,betmgm,BetMGM,h2h,Houston Texans,155,
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,betmgm,BetMGM,spreads,Green Bay Packers,-108,-3.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,betmgm,BetMGM,spreads,Houston Texans,-110,3.5
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,betmgm,BetMGM,totals,Over,-110,41.0
+37bc346543da471e067b695b862ccfe9,2027-01-05T01:16:00Z,GB,HOU,betmgm,BetMGM,totals,Under,-108,41.0

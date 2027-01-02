@@ -1,0 +1,1699 @@
+week,game,team,line,quarter,clock_sec,down,distance,field_side,field_yard,score_diff,down_group,score_state,two_minute,kind,actor,target,subtype,actor_name,actor_position,target_name,target_position
+13,BUF-NE,BUF,385,1,894,1,10,BUF,35,0,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,386,1,854,2,8,BUF,37,0,early,within8,0,pass,J.Allen,K.Shakir,attempt,Josh Allen,QB,Khalil Shakir,WR
+13,BUF-NE,BUF,387,1,846,3,8,BUF,37,0,late,within8,0,pass,J.Allen,T.Shavers,attempt,Josh Allen,QB,Tyrell Shavers,WR
+13,BUF-NE,NE,390,1,828,1,10,NE,35,0,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,391,1,788,2,6,NE,39,0,early,within8,0,pass,T.DeVito,E.Raridon,attempt,Tommy DeVito,QB,Eli Raridon,TE
+13,BUF-NE,NE,395,1,764,1,1,BUF,1,0,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,396,1,726,2,1,BUF,1,0,early,within8,0,pass,T.DeVito,E.Raridon,attempt,Tommy DeVito,QB,Eli Raridon,TE
+13,BUF-NE,BUF,403,1,713,1,15,BUF,27,-7,early,within8,0,pass,J.Allen,D.Moore,attempt,Josh Allen,QB,DJ Moore,WR
+13,BUF-NE,BUF,404,1,683,2,7,BUF,35,-7,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,405,1,639,3,3,BUF,39,-7,late,within8,0,pass,J.Allen,K.Shakir,attempt,Josh Allen,QB,Khalil Shakir,WR
+13,BUF-NE,NE,411,1,625,1,10,NE,20,0,early,within8,0,pass,T.DeVito,D.Douglas,attempt,Tommy DeVito,QB,DeMario Douglas,WR
+13,BUF-NE,NE,412,1,594,1,10,NE,33,0,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,413,1,557,2,1,NE,42,0,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,414,1,520,3,1,NE,42,0,late,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,415,1,476,1,10,NE,44,0,early,within8,0,sack,T.DeVito,,sack,Tommy DeVito,QB,,
+13,BUF-NE,NE,416,1,435,2,19,NE,35,0,early,within8,0,pass,T.DeVito,R.Stevenson,attempt,Tommy DeVito,QB,Rhamondre Stevenson,RB
+13,BUF-NE,NE,418,1,381,3,5,NE,49,0,late,within8,0,rush,T.DeVito,,scramble,Tommy DeVito,QB,,
+13,BUF-NE,NE,419,1,348,1,10,BUF,43,0,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,420,1,308,2,7,BUF,40,0,early,within8,0,rush,C.Kiner,,other_rush,Corey Kiner,RB,,
+13,BUF-NE,NE,421,1,265,3,6,BUF,39,0,late,within8,0,pass,T.DeVito,R.Stevenson,attempt,Tommy DeVito,QB,Rhamondre Stevenson,RB
+13,BUF-NE,BUF,425,1,219,1,10,BUF,4,0,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,426,1,177,2,8,BUF,6,0,early,within8,0,pass,J.Allen,T.Shavers,attempt,Josh Allen,QB,Tyrell Shavers,WR
+13,BUF-NE,BUF,427,1,171,3,8,BUF,6,0,late,within8,0,pass,J.Allen,D.Kincaid,attempt,Josh Allen,QB,Dalton Kincaid,TE
+13,BUF-NE,NE,432,1,119,1,10,NE,31,0,early,within8,0,pass,T.DeVito,R.Doubs,attempt,Tommy DeVito,QB,Romeo Doubs,WR
+13,BUF-NE,NE,433,1,77,1,10,BUF,40,0,early,within8,0,rush,C.Kiner,,other_rush,Corey Kiner,RB,,
+13,BUF-NE,NE,436,1,30,2,19,BUF,49,0,early,within8,0,rush,T.DeVito,,scramble,Tommy DeVito,QB,,
+13,BUF-NE,NE,451,2,894,1,10,BUF,24,0,early,within8,0,sack,T.DeVito,,sack,Tommy DeVito,QB,,
+13,BUF-NE,NE,454,2,849,1,10,BUF,29,0,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,455,2,808,2,6,BUF,25,0,early,within8,0,pass,T.DeVito,H.Henry,attempt,Tommy DeVito,QB,Hunter Henry,TE
+13,BUF-NE,BUF,461,2,791,1,10,BUF,35,-7,early,within8,0,pass,J.Allen,D.Kincaid,attempt,Josh Allen,QB,Dalton Kincaid,TE
+13,BUF-NE,BUF,462,2,750,1,10,NE,46,-7,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,465,2,692,2,14,MID,50,-7,early,within8,0,rush,J.Allen,,scramble,Josh Allen,QB,,
+13,BUF-NE,BUF,466,2,653,1,10,NE,30,-7,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,467,2,613,2,8,NE,28,-7,early,within8,0,pass,J.Allen,K.Shakir,attempt,Josh Allen,QB,Khalil Shakir,WR
+13,BUF-NE,BUF,468,2,583,3,2,NE,22,-7,late,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,470,2,545,4,2,NE,22,-7,late,within8,0,pass,J.Allen,J.Hawes,attempt,Josh Allen,QB,Jackson Hawes,TE
+13,BUF-NE,NE,473,2,541,1,10,NE,22,7,early,within8,0,pass,T.DeVito,M.Hollins,attempt,Tommy DeVito,QB,Mack Hollins,WR
+13,BUF-NE,NE,474,2,502,2,1,NE,31,7,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,475,2,455,1,10,NE,33,7,early,within8,0,pass,T.DeVito,D.Douglas,attempt,Tommy DeVito,QB,DeMario Douglas,WR
+13,BUF-NE,NE,476,2,411,1,10,BUF,27,7,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,477,2,361,1,10,BUF,14,7,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,479,2,314,2,16,BUF,20,7,early,within8,0,pass,T.DeVito,M.Hollins,attempt,Tommy DeVito,QB,Mack Hollins,WR
+13,BUF-NE,NE,480,2,274,3,7,BUF,11,7,late,within8,0,pass,T.DeVito,R.Doubs,attempt,Tommy DeVito,QB,Romeo Doubs,WR
+13,BUF-NE,BUF,486,2,267,1,10,BUF,35,-10,early,trail8plus,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,487,2,229,2,7,BUF,38,-10,early,trail8plus,0,pass,J.Allen,D.Kincaid,attempt,Josh Allen,QB,Dalton Kincaid,TE
+13,BUF-NE,BUF,488,2,223,3,7,BUF,38,-10,late,trail8plus,0,pass,J.Allen,D.Kincaid,attempt,Josh Allen,QB,Dalton Kincaid,TE
+13,BUF-NE,NE,492,2,214,1,10,BUF,17,10,early,lead8plus,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,493,2,177,2,7,BUF,14,10,early,lead8plus,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,494,2,135,3,10,BUF,17,10,late,lead8plus,0,pass,T.DeVito,R.Stevenson,attempt,Tommy DeVito,QB,Rhamondre Stevenson,RB
+13,BUF-NE,BUF,499,2,126,1,10,BUF,35,-13,early,trail8plus,0,pass,J.Allen,K.Shakir,attempt,Josh Allen,QB,Khalil Shakir,WR
+13,BUF-NE,BUF,501,2,120,2,3,BUF,42,-13,early,trail8plus,1,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,503,2,87,1,10,BUF,49,-13,early,trail8plus,1,rush,T.Johnson,,other_rush,Ty Johnson,RB,,
+13,BUF-NE,BUF,504,2,67,2,6,NE,47,-13,early,trail8plus,1,pass,J.Allen,T.Shavers,attempt,Josh Allen,QB,Tyrell Shavers,WR
+13,BUF-NE,BUF,505,2,52,1,10,NE,37,-13,early,trail8plus,1,pass,J.Allen,K.Shakir,attempt,Josh Allen,QB,Khalil Shakir,WR
+13,BUF-NE,BUF,507,2,46,2,4,NE,31,-13,early,trail8plus,1,pass,J.Allen,S.Bell,attempt,Josh Allen,QB,Skyler Bell,WR
+13,BUF-NE,BUF,509,2,43,3,4,NE,31,-13,late,trail8plus,1,pass,J.Allen,D.Knox,attempt,Josh Allen,QB,Dawson Knox,TE
+13,BUF-NE,NE,515,2,30,1,10,NE,20,10,early,lead8plus,1,rush,T.DeVito,,kneel,Tommy DeVito,QB,,
+13,BUF-NE,NE,530,3,891,1,10,NE,35,10,early,lead8plus,0,pass,T.DeVito,M.Hollins,attempt,Tommy DeVito,QB,Mack Hollins,WR
+13,BUF-NE,NE,531,3,860,2,3,NE,42,10,early,lead8plus,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,532,3,818,3,3,NE,42,10,late,lead8plus,0,pass,T.DeVito,D.Douglas,attempt,Tommy DeVito,QB,DeMario Douglas,WR
+13,BUF-NE,NE,533,3,778,1,10,NE,47,10,early,lead8plus,0,pass,T.DeVito,K.Williams,attempt,Tommy DeVito,QB,Kyle Williams,WR
+13,BUF-NE,NE,534,3,770,2,10,NE,47,10,early,lead8plus,0,pass,T.DeVito,D.Douglas,attempt,Tommy DeVito,QB,DeMario Douglas,WR
+13,BUF-NE,NE,535,3,765,3,10,NE,47,10,late,lead8plus,0,pass,T.DeVito,R.Stevenson,attempt,Tommy DeVito,QB,Rhamondre Stevenson,RB
+13,BUF-NE,NE,536,3,742,4,3,BUF,46,10,late,lead8plus,0,pass,T.DeVito,H.Henry,attempt,Tommy DeVito,QB,Hunter Henry,TE
+13,BUF-NE,NE,537,3,703,1,10,BUF,38,10,early,lead8plus,0,rush,C.Kiner,,other_rush,Corey Kiner,RB,,
+13,BUF-NE,NE,538,3,657,2,9,BUF,37,10,early,lead8plus,0,pass,T.DeVito,M.Hollins,attempt,Tommy DeVito,QB,Mack Hollins,WR
+13,BUF-NE,NE,539,3,620,3,5,BUF,33,10,late,lead8plus,0,sack,T.DeVito,,sack,Tommy DeVito,QB,,
+13,BUF-NE,BUF,545,3,565,1,10,BUF,32,-13,early,trail8plus,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,546,3,530,2,7,BUF,35,-13,early,trail8plus,0,rush,J.Allen,,scramble,Josh Allen,QB,,
+13,BUF-NE,BUF,552,3,480,1,10,NE,40,-13,early,trail8plus,0,pass,J.Allen,D.Knox,attempt,Josh Allen,QB,Dawson Knox,TE
+13,BUF-NE,BUF,553,3,438,1,10,NE,20,-13,early,trail8plus,0,pass,J.Allen,D.Knox,attempt,Josh Allen,QB,Dawson Knox,TE
+13,BUF-NE,BUF,554,3,431,2,10,NE,20,-13,early,trail8plus,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,555,3,390,3,5,NE,15,-13,late,trail8plus,0,rush,J.Allen,,scramble,Josh Allen,QB,,
+13,BUF-NE,BUF,556,3,359,1,9,NE,9,-13,early,trail8plus,0,rush,T.Johnson,,other_rush,Ty Johnson,RB,,
+13,BUF-NE,BUF,557,3,322,2,7,NE,7,-13,early,trail8plus,0,pass,J.Allen,D.Kincaid,attempt,Josh Allen,QB,Dalton Kincaid,TE
+13,BUF-NE,NE,563,3,310,1,10,NE,28,6,early,within8,0,rush,C.Kiner,,other_rush,Corey Kiner,RB,,
+13,BUF-NE,NE,564,3,274,2,5,NE,33,6,early,within8,0,rush,C.Kiner,,other_rush,Corey Kiner,RB,,
+13,BUF-NE,NE,565,3,250,3,1,NE,37,6,late,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,566,3,207,1,10,NE,42,6,early,within8,0,sack,T.DeVito,,sack,Tommy DeVito,QB,,
+13,BUF-NE,NE,569,3,162,1,10,NE,44,6,early,within8,0,rush,C.Kiner,,other_rush,Corey Kiner,RB,,
+13,BUF-NE,NE,570,3,121,2,11,NE,43,6,early,within8,0,sack,T.DeVito,,sack,Tommy DeVito,QB,,
+13,BUF-NE,NE,571,3,101,3,19,NE,35,6,late,within8,0,pass,T.DeVito,R.Stevenson,attempt,Tommy DeVito,QB,Rhamondre Stevenson,RB
+13,BUF-NE,BUF,575,3,58,1,10,BUF,18,-6,early,within8,0,pass,J.Allen,J.Cook,attempt,Josh Allen,QB,James Cook,RB
+13,BUF-NE,BUF,576,3,19,2,1,BUF,27,-6,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,590,4,900,1,10,BUF,33,-6,early,within8,0,pass,J.Allen,D.Moore,attempt,Josh Allen,QB,DJ Moore,WR
+13,BUF-NE,BUF,592,4,878,1,10,MID,50,-6,early,within8,0,rush,J.Allen,,scramble,Josh Allen,QB,,
+13,BUF-NE,BUF,593,4,841,2,4,NE,44,-6,early,within8,0,pass,J.Allen,K.Shakir,attempt,Josh Allen,QB,Khalil Shakir,WR
+13,BUF-NE,BUF,594,4,802,1,10,NE,34,-6,early,within8,0,pass,J.Allen,K.Shakir,attempt,Josh Allen,QB,Khalil Shakir,WR
+13,BUF-NE,BUF,595,4,797,2,10,NE,34,-6,early,within8,0,rush,J.Allen,,other_rush,Josh Allen,QB,,
+13,BUF-NE,BUF,596,4,757,1,10,NE,18,-6,early,within8,0,rush,G.Dortch,,other_rush,Greg Dortch,WR,,
+13,BUF-NE,BUF,597,4,715,2,3,NE,11,-6,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,599,4,693,1,5,NE,5,-6,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,NE,605,4,679,1,10,NE,48,-1,early,within8,0,pass,T.DeVito,D.Douglas,attempt,Tommy DeVito,QB,DeMario Douglas,WR
+13,BUF-NE,NE,607,4,659,1,10,BUF,40,-1,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,608,4,618,2,9,BUF,39,-1,early,within8,0,pass,T.DeVito,E.Raridon,attempt,Tommy DeVito,QB,Eli Raridon,TE
+13,BUF-NE,NE,609,4,610,3,9,BUF,39,-1,late,within8,0,pass,T.DeVito,D.Douglas,attempt,Tommy DeVito,QB,DeMario Douglas,WR
+13,BUF-NE,NE,610,4,569,4,3,BUF,33,-1,late,within8,0,rush,T.DeVito,,scramble,Tommy DeVito,QB,,
+13,BUF-NE,NE,611,4,522,1,10,BUF,17,-1,early,within8,0,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,614,4,486,2,7,BUF,14,-1,early,within8,0,sack,T.DeVito,,sack,Tommy DeVito,QB,,
+13,BUF-NE,NE,615,4,443,3,15,BUF,22,-1,late,within8,0,pass,T.DeVito,D.Douglas,attempt,Tommy DeVito,QB,DeMario Douglas,WR
+13,BUF-NE,BUF,622,4,433,1,10,BUF,30,-2,early,within8,0,pass,J.Allen,D.Moore,attempt,Josh Allen,QB,DJ Moore,WR
+13,BUF-NE,BUF,624,4,409,1,10,BUF,48,-2,early,within8,0,pass,J.Allen,D.Kincaid,attempt,Josh Allen,QB,Dalton Kincaid,TE
+13,BUF-NE,BUF,625,4,404,2,10,BUF,48,-2,early,within8,0,pass,J.Allen,D.Moore,attempt,Josh Allen,QB,DJ Moore,WR
+13,BUF-NE,BUF,626,4,361,3,3,NE,45,-2,late,within8,0,rush,J.Allen,,scramble,Josh Allen,QB,,
+13,BUF-NE,BUF,628,4,315,1,10,NE,33,-2,early,within8,0,pass,J.Allen,D.Kincaid,attempt,Josh Allen,QB,Dalton Kincaid,TE
+13,BUF-NE,BUF,629,4,279,2,2,NE,25,-2,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,630,4,239,1,10,NE,21,-2,early,within8,0,pass,J.Allen,T.Johnson,attempt,Josh Allen,QB,Ty Johnson,RB
+13,BUF-NE,BUF,631,4,232,2,10,NE,21,-2,early,within8,0,pass,J.Allen,D.Moore,attempt,Josh Allen,QB,DJ Moore,WR
+13,BUF-NE,BUF,632,4,228,3,10,NE,21,-2,late,within8,0,pass,J.Allen,T.Johnson,attempt,Josh Allen,QB,Ty Johnson,RB
+13,BUF-NE,BUF,633,4,220,1,10,NE,10,-2,early,within8,0,rush,J.Cook,,other_rush,James Cook,RB,,
+13,BUF-NE,BUF,634,4,176,2,7,NE,7,-2,early,within8,0,pass,J.Allen,J.Cook,attempt,Josh Allen,QB,James Cook,RB
+13,BUF-NE,BUF,637,4,136,3,1,NE,1,-2,late,within8,0,rush,J.Allen,,other_rush,Josh Allen,QB,,
+13,BUF-NE,BUF,639,4,120,4,1,NE,1,-2,late,within8,1,rush,J.Allen,,other_rush,Josh Allen,QB,,
+13,BUF-NE,BUF,642,4,120,4,1,NE,1,-2,late,within8,1,rush,J.Allen,,other_rush,Josh Allen,QB,,
+13,BUF-NE,NE,647,4,116,1,10,NE,1,2,early,within8,1,pass,T.DeVito,M.Hollins,attempt,Tommy DeVito,QB,Mack Hollins,WR
+13,BUF-NE,NE,649,4,112,1,10,NE,14,2,early,within8,1,rush,R.Stevenson,,other_rush,Rhamondre Stevenson,RB,,
+13,BUF-NE,NE,651,4,64,1,10,BUF,34,2,early,within8,1,rush,T.DeVito,,kneel,Tommy DeVito,QB,,
+13,BUF-NE,NE,652,4,34,2,11,BUF,35,2,early,within8,1,rush,T.DeVito,,kneel,Tommy DeVito,QB,,
+13,CAR-MIN,MIN,373,1,895,1,10,MIN,16,0,early,within8,0,rush,T.Felton,,other_rush,Tai Felton,WR,,
+13,CAR-MIN,MIN,374,1,872,1,10,MIN,38,0,early,within8,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,375,1,832,1,10,MIN,49,0,early,within8,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,376,1,789,2,3,CAR,44,0,early,within8,0,pass,K.Cousins,T.Hockenson,attempt,Kirk Cousins,QB,T.J. Hockenson,TE
+13,CAR-MIN,MIN,377,1,740,1,10,CAR,32,0,early,within8,0,pass,K.Cousins,T.Felton,attempt,Kirk Cousins,QB,Tai Felton,WR
+13,CAR-MIN,MIN,378,1,701,1,10,CAR,21,0,early,within8,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,379,1,661,2,8,CAR,19,0,early,within8,0,pass,K.Cousins,J.Addison,attempt,Kirk Cousins,QB,Jordan Addison,WR
+13,CAR-MIN,MIN,380,1,616,3,4,CAR,15,0,late,within8,0,sack,K.Cousins,,sack,Kirk Cousins,QB,,
+13,CAR-MIN,CAR,386,1,566,1,10,CAR,32,-3,early,within8,0,pass,B.Young,T.Tremble,attempt,Bryce Young,QB,Tommy Tremble,TE
+13,CAR-MIN,CAR,387,1,525,1,10,CAR,42,-3,early,within8,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,388,1,491,2,4,CAR,48,-3,early,within8,0,pass,B.Young,C.Hubbard,attempt,Bryce Young,QB,Chuba Hubbard,RB
+13,CAR-MIN,CAR,391,1,460,3,9,CAR,43,-3,late,within8,0,pass,B.Young,J.Brooks,attempt,Bryce Young,QB,Jonathon Brooks,RB
+13,CAR-MIN,MIN,397,1,403,1,10,MIN,9,3,early,within8,0,pass,K.Cousins,J.Addison,attempt,Kirk Cousins,QB,Jordan Addison,WR
+13,CAR-MIN,MIN,398,1,362,2,7,MIN,12,3,early,within8,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,399,1,322,1,10,MIN,20,3,early,within8,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,400,1,303,2,2,MIN,28,3,early,within8,0,rush,K.Cousins,,scramble,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,401,1,253,1,10,MIN,32,3,early,within8,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,402,1,210,2,2,MIN,40,3,early,within8,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,403,1,168,3,6,MIN,36,3,late,within8,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,CAR,410,1,153,1,10,CAR,34,-10,early,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,411,1,121,2,3,CAR,41,-10,early,trail8plus,0,pass,B.Young,B.Tremayne,attempt,Bryce Young,QB,Brycen Tremayne,WR
+13,CAR-MIN,CAR,412,1,116,3,3,CAR,41,-10,late,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,MIN,416,1,66,1,10,MIN,8,10,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,418,1,41,1,10,MIN,16,10,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,431,2,900,1,10,MIN,35,10,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,432,2,861,2,7,MIN,38,10,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,433,2,809,1,10,CAR,37,10,early,lead8plus,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,434,2,766,2,8,CAR,35,10,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,435,2,762,3,8,CAR,35,10,late,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,436,2,733,1,1,CAR,1,10,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,438,2,732,2,1,CAR,1,10,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,CAR,444,2,725,1,10,CAR,30,-17,early,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,CAR,447,2,686,1,15,CAR,42,-17,early,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,448,2,648,2,11,CAR,46,-17,early,trail8plus,0,pass,B.Young,J.Coker,attempt,Bryce Young,QB,Jalen Coker,WR
+13,CAR-MIN,CAR,449,2,643,3,11,CAR,46,-17,late,trail8plus,0,sack,B.Young,,sack,Bryce Young,QB,,
+13,CAR-MIN,MIN,453,2,585,1,10,MIN,6,17,early,lead8plus,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,454,2,546,2,7,MIN,9,17,early,lead8plus,0,pass,K.Cousins,,attempt,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,455,2,539,3,7,MIN,9,17,late,lead8plus,0,pass,K.Cousins,J.Addison,attempt,Kirk Cousins,QB,Jordan Addison,WR
+13,CAR-MIN,MIN,456,2,497,1,10,MIN,19,17,early,lead8plus,0,pass,K.Cousins,T.Felton,attempt,Kirk Cousins,QB,Tai Felton,WR
+13,CAR-MIN,MIN,457,2,457,1,10,MIN,37,17,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,458,2,451,2,10,MIN,37,17,early,lead8plus,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,459,2,430,3,8,MIN,39,17,late,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,CAR,464,2,424,1,10,CAR,44,-17,early,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,465,2,387,2,5,CAR,49,-17,early,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,CAR,466,2,384,3,5,CAR,49,-17,late,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,467,2,354,1,10,MIN,45,-17,early,trail8plus,0,pass,B.Young,C.Hubbard,attempt,Bryce Young,QB,Chuba Hubbard,RB
+13,CAR-MIN,CAR,468,2,313,2,10,MIN,45,-17,early,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,469,2,273,3,7,MIN,42,-17,late,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,MIN,476,2,263,1,10,MIN,9,17,early,lead8plus,0,pass,K.Cousins,T.Hockenson,attempt,Kirk Cousins,QB,T.J. Hockenson,TE
+13,CAR-MIN,MIN,477,2,224,1,10,MIN,33,17,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,478,2,186,2,6,MIN,37,17,early,lead8plus,0,pass,K.Cousins,G.Bartholomew,attempt,Kirk Cousins,QB,Gavin Bartholomew,TE
+13,CAR-MIN,MIN,479,2,159,3,6,MIN,37,17,late,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,481,2,120,1,10,MIN,46,17,early,lead8plus,1,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,482,2,116,2,10,MIN,46,17,early,lead8plus,1,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,483,2,73,3,10,MIN,46,17,late,lead8plus,1,pass,K.Cousins,D.Dallas,attempt,Kirk Cousins,QB,DeeJay Dallas,RB
+13,CAR-MIN,MIN,485,2,65,4,1,CAR,45,17,late,lead8plus,1,rush,K.Cousins,,other_rush,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,487,2,62,1,10,CAR,43,17,early,lead8plus,1,pass,K.Cousins,J.Addison,attempt,Kirk Cousins,QB,Jordan Addison,WR
+13,CAR-MIN,MIN,488,2,39,2,6,CAR,39,17,early,lead8plus,1,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,489,2,23,1,10,CAR,33,17,early,lead8plus,1,pass,K.Cousins,,spike,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,491,2,22,2,15,CAR,38,17,early,lead8plus,1,pass,K.Cousins,T.Hockenson,attempt,Kirk Cousins,QB,T.J. Hockenson,TE
+13,CAR-MIN,CAR,509,3,895,1,10,CAR,35,-20,early,trail8plus,0,pass,B.Young,M.Evans,attempt,Bryce Young,QB,Mitchell Evans,TE
+13,CAR-MIN,CAR,510,3,860,1,10,MIN,42,-20,early,trail8plus,0,pass,B.Young,C.Hubbard,attempt,Bryce Young,QB,Chuba Hubbard,RB
+13,CAR-MIN,CAR,511,3,829,2,1,MIN,33,-20,early,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,512,3,796,1,10,MIN,28,-20,early,trail8plus,0,pass,B.Young,D.Waller,attempt,Bryce Young,QB,Darren Waller,TE
+13,CAR-MIN,CAR,513,3,758,1,10,MIN,11,-20,early,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,514,3,716,2,9,MIN,10,-20,early,trail8plus,0,pass,B.Young,,attempt,Bryce Young,QB,,
+13,CAR-MIN,CAR,515,3,711,3,9,MIN,10,-20,late,trail8plus,0,pass,B.Young,J.Coker,attempt,Bryce Young,QB,Jalen Coker,WR
+13,CAR-MIN,MIN,523,3,697,1,10,MIN,41,17,early,lead8plus,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,524,3,667,2,7,MIN,44,17,early,lead8plus,0,pass,K.Cousins,,attempt,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,525,3,659,3,7,MIN,44,17,late,lead8plus,0,pass,K.Cousins,J.Addison,attempt,Kirk Cousins,QB,Jordan Addison,WR
+13,CAR-MIN,CAR,532,3,646,1,10,CAR,10,-17,early,trail8plus,0,pass,B.Young,J.Coker,attempt,Bryce Young,QB,Jalen Coker,WR
+13,CAR-MIN,CAR,533,3,612,1,10,CAR,20,-17,early,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,534,3,575,2,3,CAR,27,-17,early,trail8plus,0,pass,B.Young,M.Evans,attempt,Bryce Young,QB,Mitchell Evans,TE
+13,CAR-MIN,CAR,535,3,531,1,10,CAR,31,-17,early,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,CAR,536,3,525,2,10,CAR,31,-17,early,trail8plus,0,pass,B.Young,T.Tremble,attempt,Bryce Young,QB,Tommy Tremble,TE
+13,CAR-MIN,CAR,537,3,522,3,10,CAR,31,-17,late,trail8plus,0,pass,B.Young,J.Metchie,attempt,Bryce Young,QB,John Metchie,WR
+13,CAR-MIN,MIN,541,3,471,1,10,MIN,18,17,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,542,3,433,2,1,MIN,27,17,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,543,3,396,3,1,MIN,27,17,late,lead8plus,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,544,3,349,1,10,MIN,42,17,early,lead8plus,0,pass,K.Cousins,T.Hockenson,attempt,Kirk Cousins,QB,T.J. Hockenson,TE
+13,CAR-MIN,MIN,545,3,306,1,10,CAR,37,17,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,546,3,263,2,9,CAR,36,17,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,547,3,218,1,10,CAR,24,17,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,548,3,174,2,9,CAR,23,17,early,lead8plus,0,pass,K.Cousins,J.Mason,attempt,Kirk Cousins,QB,Jordan Mason,RB
+13,CAR-MIN,MIN,549,3,169,3,9,CAR,23,17,late,lead8plus,0,pass,K.Cousins,A.Jones,attempt,Kirk Cousins,QB,Aaron Jones,RB
+13,CAR-MIN,CAR,556,3,152,1,10,CAR,21,-24,early,trail8plus,0,pass,B.Young,J.Brooks,attempt,Bryce Young,QB,Jonathon Brooks,RB
+13,CAR-MIN,CAR,557,3,116,2,2,CAR,29,-24,early,trail8plus,0,rush,J.Brooks,,other_rush,Jonathon Brooks,RB,,
+13,CAR-MIN,CAR,558,3,80,1,10,CAR,32,-24,early,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,CAR,560,3,29,1,15,CAR,42,-24,early,trail8plus,0,pass,B.Young,T.Tremble,attempt,Bryce Young,QB,Tommy Tremble,TE
+13,CAR-MIN,CAR,561,3,5,1,10,MIN,43,-24,early,trail8plus,0,rush,J.Brooks,,other_rush,Jonathon Brooks,RB,,
+13,CAR-MIN,CAR,574,4,900,2,9,MIN,42,-24,early,trail8plus,0,pass,B.Young,T.Tremble,attempt,Bryce Young,QB,Tommy Tremble,TE
+13,CAR-MIN,CAR,575,4,874,1,10,MIN,31,-24,early,trail8plus,0,pass,B.Young,J.Metchie,attempt,Bryce Young,QB,John Metchie,WR
+13,CAR-MIN,CAR,576,4,847,2,2,MIN,23,-24,early,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,CAR,577,4,842,3,2,MIN,23,-24,late,trail8plus,0,pass,B.Young,,attempt,Bryce Young,QB,,
+13,CAR-MIN,CAR,578,4,837,4,2,MIN,23,-24,late,trail8plus,0,rush,C.Hubbard,,other_rush,Chuba Hubbard,RB,,
+13,CAR-MIN,CAR,579,4,814,1,10,MIN,15,-24,early,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,MIN,585,4,805,1,10,MIN,28,16,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,586,4,772,1,10,MIN,42,16,early,lead8plus,0,pass,K.Cousins,J.Mason,attempt,Kirk Cousins,QB,Jordan Mason,RB
+13,CAR-MIN,MIN,587,4,766,2,10,MIN,42,16,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,588,4,719,1,10,CAR,38,16,early,lead8plus,0,pass,K.Cousins,G.Bartholomew,attempt,Kirk Cousins,QB,Gavin Bartholomew,TE
+13,CAR-MIN,MIN,589,4,712,2,10,CAR,38,16,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,590,4,689,3,1,CAR,29,16,late,lead8plus,0,rush,K.Cousins,,other_rush,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,591,4,650,1,10,CAR,28,16,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,592,4,605,1,10,CAR,17,16,early,lead8plus,0,pass,K.Cousins,A.Jones,attempt,Kirk Cousins,QB,Aaron Jones,RB
+13,CAR-MIN,MIN,593,4,602,2,10,CAR,17,16,early,lead8plus,0,pass,K.Cousins,T.Felton,attempt,Kirk Cousins,QB,Tai Felton,WR
+13,CAR-MIN,MIN,594,4,562,3,6,CAR,13,16,late,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,CAR,600,4,549,1,10,CAR,24,-19,early,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,CAR,601,4,518,1,10,MIN,33,-19,early,trail8plus,0,pass,B.Young,J.Coker,attempt,Bryce Young,QB,Jalen Coker,WR
+13,CAR-MIN,CAR,602,4,515,2,10,MIN,33,-19,early,trail8plus,0,pass,B.Young,C.Hubbard,attempt,Bryce Young,QB,Chuba Hubbard,RB
+13,CAR-MIN,CAR,603,4,511,3,10,MIN,33,-19,late,trail8plus,0,pass,B.Young,C.Hubbard,attempt,Bryce Young,QB,Chuba Hubbard,RB
+13,CAR-MIN,CAR,604,4,476,1,10,MIN,22,-19,early,trail8plus,0,pass,B.Young,D.Waller,attempt,Bryce Young,QB,Darren Waller,TE
+13,CAR-MIN,CAR,605,4,454,2,2,MIN,14,-19,early,trail8plus,0,pass,B.Young,T.Tremble,attempt,Bryce Young,QB,Tommy Tremble,TE
+13,CAR-MIN,CAR,606,4,428,1,10,MIN,10,-19,early,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,CAR,607,4,398,2,6,MIN,6,-19,early,trail8plus,0,pass,B.Young,D.Waller,attempt,Bryce Young,QB,Darren Waller,TE
+13,CAR-MIN,MIN,613,4,393,1,10,CAR,45,13,early,lead8plus,0,rush,A.Jones,,other_rush,Aaron Jones,RB,,
+13,CAR-MIN,MIN,615,4,346,2,7,CAR,42,13,early,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,MIN,616,4,304,1,10,CAR,24,13,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,618,4,298,2,11,CAR,25,13,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,620,4,294,3,8,CAR,22,13,late,lead8plus,0,pass,K.Cousins,A.Jones,attempt,Kirk Cousins,QB,Aaron Jones,RB
+13,CAR-MIN,MIN,621,4,254,1,10,CAR,13,13,early,lead8plus,0,rush,J.Mason,,other_rush,Jordan Mason,RB,,
+13,CAR-MIN,MIN,623,4,248,2,8,CAR,11,13,early,lead8plus,0,sack,K.Cousins,,sack,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,625,4,200,3,20,CAR,23,13,late,lead8plus,0,pass,K.Cousins,J.Jefferson,attempt,Kirk Cousins,QB,Justin Jefferson,WR
+13,CAR-MIN,CAR,628,4,180,1,10,CAR,36,-13,early,trail8plus,0,pass,B.Young,C.Hubbard,attempt,Bryce Young,QB,Chuba Hubbard,RB
+13,CAR-MIN,CAR,629,4,158,1,10,MIN,43,-13,early,trail8plus,0,pass,B.Young,J.Coker,attempt,Bryce Young,QB,Jalen Coker,WR
+13,CAR-MIN,CAR,630,4,153,2,10,MIN,43,-13,early,trail8plus,0,sack,B.Young,,sack,Bryce Young,QB,,
+13,CAR-MIN,CAR,631,4,129,3,17,MID,50,-13,late,trail8plus,0,pass,B.Young,T.McMillan,attempt,Bryce Young,QB,Tetairoa McMillan,WR
+13,CAR-MIN,CAR,632,4,125,4,17,MID,50,-13,late,trail8plus,0,sack,B.Young,,sack,Bryce Young,QB,,
+13,CAR-MIN,MIN,635,4,120,1,10,CAR,40,13,early,lead8plus,1,rush,K.Cousins,,kneel,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,636,4,78,2,11,CAR,41,13,early,lead8plus,1,rush,K.Cousins,,kneel,Kirk Cousins,QB,,
+13,CAR-MIN,MIN,637,4,37,3,12,CAR,42,13,late,lead8plus,1,rush,K.Cousins,,kneel,Kirk Cousins,QB,,
+13,CIN-CLE,CIN,386,1,893,1,10,CIN,27,0,early,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,387,1,847,2,4,CIN,33,0,early,within8,0,rush,C.Brown,,other_rush,Chase Brown,RB,,
+13,CIN-CLE,CIN,388,1,804,3,1,CIN,36,0,late,within8,0,rush,S.Perine,,other_rush,Samaje Perine,RB,,
+13,CIN-CLE,CLE,392,1,795,1,10,CIN,17,0,early,within8,0,rush,D.Sampson,,other_rush,Dylan Sampson,RB,,
+13,CIN-CLE,CIN,398,1,785,1,10,CIN,32,-7,early,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,399,1,751,1,10,CLV,40,-7,early,within8,0,rush,S.Perine,,other_rush,Samaje Perine,RB,,
+13,CIN-CLE,CIN,400,1,710,2,3,CLV,33,-7,early,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,401,1,666,1,10,CLV,19,-7,early,within8,0,pass,J.Burrow,J.Endries,attempt,Joe Burrow,QB,Jack Endries,TE
+13,CIN-CLE,CIN,402,1,627,2,6,CLV,15,-7,early,within8,0,rush,C.Brown,,other_rush,Chase Brown,RB,,
+13,CIN-CLE,CIN,403,1,582,1,4,CLV,4,-7,early,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,404,1,578,2,4,CLV,4,-7,early,within8,0,rush,S.Perine,,other_rush,Samaje Perine,RB,,
+13,CIN-CLE,CLE,410,1,567,1,10,CLV,34,0,early,within8,0,sack,S.Sanders,,sack,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,411,1,526,2,16,CLV,28,0,early,within8,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CLE,412,1,486,3,10,CLV,34,0,late,within8,0,pass,S.Sanders,K.Concepcion,attempt,Shedeur Sanders,QB,KC Concepcion,WR
+13,CIN-CLE,CIN,418,1,471,1,10,CIN,22,-7,early,within8,0,rush,C.Brown,,other_rush,Chase Brown,RB,,
+13,CIN-CLE,CIN,419,1,432,2,11,CIN,21,-7,early,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,420,1,426,3,11,CIN,21,-7,late,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CLE,424,1,412,1,10,CLV,30,7,early,within8,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,425,1,374,2,10,CLV,30,7,early,within8,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CLE,426,1,370,3,10,CLV,30,7,late,within8,0,pass,S.Sanders,D.Boston,attempt,Shedeur Sanders,QB,Denzel Boston,WR
+13,CIN-CLE,CLE,427,1,323,1,10,CLV,49,7,early,within8,0,pass,S.Sanders,D.Sampson,attempt,Shedeur Sanders,QB,Dylan Sampson,RB
+13,CIN-CLE,CLE,430,1,262,2,14,CLV,45,7,early,within8,0,rush,S.Sanders,,scramble,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,431,1,216,3,9,MID,50,7,late,within8,0,sack,S.Sanders,,sack,Shedeur Sanders,QB,,
+13,CIN-CLE,CIN,435,1,169,1,10,CIN,11,-7,early,within8,0,sack,J.Burrow,,sack,Joe Burrow,QB,,
+13,CIN-CLE,CIN,436,1,123,2,11,CIN,10,-7,early,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,437,1,80,1,10,CIN,48,-7,early,within8,0,pass,J.Burrow,,attempt,Joe Burrow,QB,,
+13,CIN-CLE,CIN,439,1,73,2,20,CIN,38,-7,early,within8,0,pass,J.Burrow,D.Sample,attempt,Joe Burrow,QB,Drew Sample,TE
+13,CIN-CLE,CIN,440,1,27,3,4,CLV,46,-7,late,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,453,2,900,1,10,CLV,34,-7,early,within8,0,sack,J.Burrow,,sack,Joe Burrow,QB,,
+13,CIN-CLE,CIN,454,2,856,2,17,CLV,41,-7,early,within8,0,pass,J.Burrow,A.Iosivas,attempt,Joe Burrow,QB,Andrei Iosivas,WR
+13,CIN-CLE,CIN,455,2,852,3,17,CLV,41,-7,late,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CLE,460,2,836,1,11,CLV,1,7,early,within8,0,rush,S.Sanders,,other_rush,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,461,2,791,2,7,CLV,5,7,early,within8,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CLE,462,2,787,3,7,CLV,5,7,late,within8,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CIN,471,2,738,1,28,CIN,9,-7,early,within8,0,pass,J.Burrow,A.Iosivas,attempt,Joe Burrow,QB,Andrei Iosivas,WR
+13,CIN-CLE,CIN,472,2,693,2,10,CIN,27,-7,early,within8,0,pass,J.Burrow,C.Brown,attempt,Joe Burrow,QB,Chase Brown,RB
+13,CIN-CLE,CIN,473,2,651,1,10,CIN,46,-7,early,within8,0,rush,S.Perine,,other_rush,Samaje Perine,RB,,
+13,CIN-CLE,CIN,474,2,606,2,12,CIN,44,-7,early,within8,0,pass,J.Burrow,A.Iosivas,attempt,Joe Burrow,QB,Andrei Iosivas,WR
+13,CIN-CLE,CIN,475,2,601,3,12,CIN,44,-7,late,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CLE,479,2,590,1,10,CLV,12,7,early,within8,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CLE,482,2,533,1,10,CLV,26,7,early,within8,0,rush,S.Sanders,,scramble,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,483,2,495,1,10,CIN,47,7,early,within8,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,484,2,455,2,3,CIN,40,7,early,within8,0,rush,R.Sanders,,other_rush,Raheim Sanders,RB,,
+13,CIN-CLE,CLE,485,2,410,1,10,CIN,28,7,early,within8,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CLE,486,2,365,2,8,CIN,26,7,early,within8,0,rush,S.Sanders,,scramble,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,487,2,329,1,10,CIN,10,7,early,within8,0,rush,S.Sanders,,aborted,Shedeur Sanders,QB,,
+13,CIN-CLE,CIN,489,2,324,1,10,CIN,19,-7,early,within8,0,pass,J.Burrow,C.Young,attempt,Joe Burrow,QB,Colbie Young,WR
+13,CIN-CLE,CIN,490,2,319,2,10,CIN,19,-7,early,within8,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,494,2,314,3,10,CIN,19,-7,late,within8,0,pass,J.Burrow,M.Tinsley,attempt,Joe Burrow,QB,Mitchell Tinsley,WR
+13,CIN-CLE,CLE,497,2,294,1,10,CLV,35,7,early,within8,0,pass,S.Sanders,Q.Judkins,attempt,Shedeur Sanders,QB,Quinshon Judkins,RB
+13,CIN-CLE,CLE,498,2,254,2,3,CLV,42,7,early,within8,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,499,2,212,3,3,CLV,42,7,late,within8,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CIN,502,2,197,1,10,CIN,28,-7,early,within8,0,pass,J.Burrow,C.Brown,attempt,Joe Burrow,QB,Chase Brown,RB
+13,CIN-CLE,CIN,503,2,192,2,10,CIN,28,-7,early,within8,0,rush,S.Perine,,other_rush,Samaje Perine,RB,,
+13,CIN-CLE,CIN,504,2,149,3,4,CIN,34,-7,late,within8,0,pass,J.Burrow,C.Brown,attempt,Joe Burrow,QB,Chase Brown,RB
+13,CIN-CLE,CIN,506,2,120,1,10,CIN,43,-7,early,within8,1,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,507,2,84,2,5,CIN,48,-7,early,within8,1,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,510,2,52,1,20,CIN,44,-7,early,within8,1,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,512,2,44,1,10,CLV,31,-7,early,within8,1,pass,J.Burrow,A.Iosivas,attempt,Joe Burrow,QB,Andrei Iosivas,WR
+13,CIN-CLE,CIN,514,2,37,1,10,CLV,18,-7,early,within8,1,pass,J.Burrow,A.Iosivas,attempt,Joe Burrow,QB,Andrei Iosivas,WR
+13,CIN-CLE,CIN,518,2,21,1,1,CLV,1,-7,early,within8,1,rush,S.Perine,,other_rush,Samaje Perine,RB,,
+13,CIN-CLE,CIN,520,2,15,2,1,CLV,1,-7,early,within8,1,rush,J.Burrow,,other_rush,Joe Burrow,QB,,
+13,CIN-CLE,CIN,523,2,11,3,1,CLV,1,-7,late,within8,1,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CLE,528,2,5,1,10,CLV,35,4,early,within8,1,rush,S.Sanders,,kneel,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,543,3,900,1,10,CLV,35,4,early,within8,0,rush,D.Sampson,,other_rush,Dylan Sampson,RB,,
+13,CIN-CLE,CLE,544,3,861,2,3,CLV,42,4,early,within8,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,545,3,815,1,10,CIN,35,4,early,within8,0,rush,D.Sampson,,other_rush,Dylan Sampson,RB,,
+13,CIN-CLE,CLE,546,3,769,2,8,CIN,33,4,early,within8,0,rush,S.Sanders,,scramble,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,547,3,735,3,2,CIN,27,4,late,within8,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,548,3,695,1,10,CIN,23,4,early,within8,0,pass,S.Sanders,Q.Judkins,attempt,Shedeur Sanders,QB,Quinshon Judkins,RB
+13,CIN-CLE,CLE,549,3,654,1,3,CIN,3,4,early,within8,0,pass,S.Sanders,J.Jeudy,attempt,Shedeur Sanders,QB,Jerry Jeudy,WR
+13,CIN-CLE,CIN,555,3,642,1,10,CIN,27,-11,early,trail8plus,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,556,3,637,2,10,CIN,27,-11,early,trail8plus,0,pass,J.Burrow,C.Brown,attempt,Joe Burrow,QB,Chase Brown,RB
+13,CIN-CLE,CIN,557,3,594,3,4,CIN,33,-11,late,trail8plus,0,pass,J.Burrow,M.Gesicki,attempt,Joe Burrow,QB,Mike Gesicki,TE
+13,CIN-CLE,CIN,558,3,554,1,10,CIN,45,-11,early,trail8plus,0,pass,J.Burrow,D.Sample,attempt,Joe Burrow,QB,Drew Sample,TE
+13,CIN-CLE,CIN,559,3,551,2,10,CIN,45,-11,early,trail8plus,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,560,3,509,1,10,CLV,41,-11,early,trail8plus,0,rush,S.Perine,,other_rush,Samaje Perine,RB,,
+13,CIN-CLE,CIN,561,3,469,2,7,CLV,38,-11,early,trail8plus,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,562,3,463,3,7,CLV,38,-11,late,trail8plus,0,pass,J.Burrow,M.Tinsley,attempt,Joe Burrow,QB,Mitchell Tinsley,WR
+13,CIN-CLE,CLE,567,3,452,1,10,CLV,9,11,early,lead8plus,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,568,3,416,2,9,CLV,10,11,early,lead8plus,0,rush,S.Sanders,,other_rush,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,569,3,375,1,10,CLV,20,11,early,lead8plus,0,pass,S.Sanders,K.Concepcion,attempt,Shedeur Sanders,QB,KC Concepcion,WR
+13,CIN-CLE,CLE,571,3,346,1,10,CLV,39,11,early,lead8plus,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,572,3,304,2,3,CLV,46,11,early,lead8plus,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CLE,573,3,259,1,10,CIN,31,11,early,lead8plus,0,pass,S.Sanders,,attempt,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,574,3,254,2,10,CIN,31,11,early,lead8plus,0,rush,S.Sanders,,scramble,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,575,3,217,3,6,CIN,27,11,late,lead8plus,0,pass,S.Sanders,H.Fannin,attempt,Shedeur Sanders,QB,Harold Fannin,TE
+13,CIN-CLE,CLE,576,3,181,1,6,CIN,6,11,early,lead8plus,0,rush,S.Sanders,,scramble,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,579,3,131,2,19,CIN,19,11,early,lead8plus,0,pass,S.Sanders,Q.Judkins,attempt,Shedeur Sanders,QB,Quinshon Judkins,RB
+13,CIN-CLE,CLE,580,3,125,3,19,CIN,19,11,late,lead8plus,0,pass,S.Sanders,J.Jeudy,attempt,Shedeur Sanders,QB,Jerry Jeudy,WR
+13,CIN-CLE,CIN,586,3,75,1,10,CIN,27,-14,early,trail8plus,0,pass,J.Burrow,D.Sample,attempt,Joe Burrow,QB,Drew Sample,TE
+13,CIN-CLE,CIN,587,3,41,2,4,CIN,33,-14,early,trail8plus,0,rush,C.Brown,,other_rush,Chase Brown,RB,,
+13,CIN-CLE,CIN,589,3,14,1,10,CIN,46,-14,early,trail8plus,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,603,4,900,2,6,MID,50,-14,early,trail8plus,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,604,4,858,1,10,CLV,37,-14,early,trail8plus,0,pass,J.Burrow,A.Iosivas,attempt,Joe Burrow,QB,Andrei Iosivas,WR
+13,CIN-CLE,CIN,605,4,854,2,10,CLV,37,-14,early,trail8plus,0,sack,J.Burrow,,sack,Joe Burrow,QB,,
+13,CIN-CLE,CIN,606,4,811,3,18,CLV,45,-14,late,trail8plus,0,sack,J.Burrow,,sack,Joe Burrow,QB,,
+13,CIN-CLE,CLE,612,4,758,1,11,CLV,1,14,early,lead8plus,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,613,4,724,2,11,CLV,1,14,early,lead8plus,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,614,4,688,3,5,CLV,7,14,late,lead8plus,0,pass,S.Sanders,D.Sampson,attempt,Shedeur Sanders,QB,Dylan Sampson,RB
+13,CIN-CLE,CIN,618,4,676,1,10,CLV,42,-14,early,trail8plus,0,pass,J.Burrow,C.Young,attempt,Joe Burrow,QB,Colbie Young,WR
+13,CIN-CLE,CIN,619,4,671,2,10,CLV,42,-14,early,trail8plus,0,pass,J.Burrow,D.Meyers,attempt,Joe Burrow,QB,Dohnte Meyers,WR
+13,CIN-CLE,CIN,620,4,665,3,10,CLV,42,-14,late,trail8plus,0,sack,J.Burrow,,sack,Joe Burrow,QB,,
+13,CIN-CLE,CLE,623,4,617,1,10,CLV,14,14,early,lead8plus,0,rush,R.Sanders,,other_rush,Raheim Sanders,RB,,
+13,CIN-CLE,CLE,624,4,575,2,10,CLV,14,14,early,lead8plus,0,rush,D.Sampson,,other_rush,Dylan Sampson,RB,,
+13,CIN-CLE,CLE,625,4,534,3,11,CLV,13,14,late,lead8plus,0,pass,S.Sanders,K.Concepcion,attempt,Shedeur Sanders,QB,KC Concepcion,WR
+13,CIN-CLE,CIN,628,4,482,1,10,CIN,36,-14,early,trail8plus,0,pass,J.Burrow,C.Brown,attempt,Joe Burrow,QB,Chase Brown,RB
+13,CIN-CLE,CIN,634,4,427,1,10,CIN,34,-14,early,trail8plus,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,635,4,421,2,10,CIN,34,-14,early,trail8plus,0,pass,J.Burrow,D.Meyers,attempt,Joe Burrow,QB,Dohnte Meyers,WR
+13,CIN-CLE,CIN,636,4,389,1,10,CIN,48,-14,early,trail8plus,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CIN,637,4,359,2,3,CLV,45,-14,early,trail8plus,0,pass,J.Burrow,J.Chase,attempt,Joe Burrow,QB,Ja'Marr Chase,WR
+13,CIN-CLE,CLE,642,4,347,1,10,CIN,25,14,early,lead8plus,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,644,4,342,2,7,CIN,22,14,early,lead8plus,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,646,4,336,3,1,CIN,16,14,late,lead8plus,0,rush,S.Sanders,,other_rush,Shedeur Sanders,QB,,
+13,CIN-CLE,CLE,648,4,329,1,10,CIN,14,14,early,lead8plus,0,rush,R.Sanders,,other_rush,Raheim Sanders,RB,,
+13,CIN-CLE,CLE,649,4,299,2,8,CIN,12,14,early,lead8plus,0,rush,Q.Judkins,,other_rush,Quinshon Judkins,RB,,
+13,CIN-CLE,CLE,651,4,295,3,8,CIN,12,14,late,lead8plus,0,rush,R.Sanders,,other_rush,Raheim Sanders,RB,,
+13,CIN-CLE,CIN,657,4,245,1,10,CIN,35,-17,early,trail8plus,0,rush,T.Brooks,,other_rush,Tahj Brooks,RB,,
+13,CIN-CLE,CIN,658,4,200,2,4,CIN,41,-17,early,trail8plus,0,rush,T.Brooks,,other_rush,Tahj Brooks,RB,,
+13,CIN-CLE,CIN,659,4,158,1,10,CIN,47,-17,early,trail8plus,0,rush,T.Brooks,,other_rush,Tahj Brooks,RB,,
+13,CIN-CLE,CIN,661,4,120,2,7,MID,50,-17,early,trail8plus,1,rush,T.Brooks,,other_rush,Tahj Brooks,RB,,
+13,CIN-CLE,CIN,662,4,83,3,5,CLV,48,-17,late,trail8plus,1,rush,T.Brooks,,other_rush,Tahj Brooks,RB,,
+13,CIN-CLE,CIN,663,4,43,4,4,CLV,47,-17,late,trail8plus,1,pass,J.Flacco,C.Young,attempt,Joe Flacco,QB,Colbie Young,WR
+13,DAL-SEA,DAL,384,1,894,1,10,DAL,26,0,early,within8,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,385,1,863,2,8,DAL,28,0,early,within8,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,386,1,822,3,3,DAL,33,0,late,within8,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,SEA,392,1,803,1,10,DAL,30,-7,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,393,1,766,2,6,DAL,26,-7,early,within8,0,pass,S.Darnold,J.Smith-Njigba,attempt,Sam Darnold,QB,Jaxon Smith-Njigba,WR
+13,DAL-SEA,SEA,394,1,728,1,10,DAL,18,-7,early,within8,0,pass,S.Darnold,V.Jones,attempt,Sam Darnold,QB,Velus Jones,RB
+13,DAL-SEA,SEA,396,1,705,2,2,DAL,10,-7,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,401,1,632,1,2,DAL,2,-7,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,DAL,408,1,620,1,10,DAL,34,0,early,within8,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,409,1,578,2,6,DAL,38,0,early,within8,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,DAL,410,1,549,1,10,DAL,45,0,early,within8,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,411,1,514,2,6,DAL,49,0,early,within8,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,DAL,412,1,474,1,10,SEA,30,0,early,within8,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,413,1,439,2,8,SEA,28,0,early,within8,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,414,1,405,3,1,SEA,21,0,late,within8,0,rush,B.Spann-Ford,,other_rush,Brevyn Spann-Ford,TE,,
+13,DAL-SEA,DAL,417,1,367,1,10,SEA,20,0,early,within8,0,pass,D.Prescott,G.Pickens,attempt,Dak Prescott,QB,George Pickens,WR
+13,DAL-SEA,DAL,418,1,339,2,4,SEA,14,0,early,within8,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,419,1,304,3,1,SEA,11,0,late,within8,0,pass,D.Prescott,B.Spann-Ford,attempt,Dak Prescott,QB,Brevyn Spann-Ford,TE
+13,DAL-SEA,SEA,425,1,289,1,10,SEA,21,-3,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,426,1,253,2,6,SEA,25,-3,early,within8,0,pass,S.Darnold,R.Shaheed,attempt,Sam Darnold,QB,Rashid Shaheed,WR
+13,DAL-SEA,SEA,427,1,217,1,10,SEA,44,-3,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,428,1,183,2,6,SEA,48,-3,early,within8,0,pass,S.Darnold,A.Barner,attempt,Sam Darnold,QB,AJ Barner,TE
+13,DAL-SEA,SEA,431,1,151,1,10,DAL,47,-3,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,432,1,113,1,10,DAL,36,-3,early,within8,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,433,1,76,2,7,DAL,33,-3,early,within8,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,435,1,52,1,2,DAL,2,-3,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,436,1,9,2,1,DAL,1,-3,early,within8,0,rush,A.Barner,,other_rush,AJ Barner,TE,,
+13,DAL-SEA,DAL,453,2,900,1,10,DAL,22,-4,early,within8,0,rush,K.Miller,,other_rush,Kendre Miller,RB,,
+13,DAL-SEA,DAL,454,2,865,2,7,DAL,25,-4,early,within8,0,pass,D.Prescott,G.Pickens,attempt,Dak Prescott,QB,George Pickens,WR
+13,DAL-SEA,DAL,455,2,861,3,7,DAL,25,-4,late,within8,0,pass,D.Prescott,R.Flournoy,attempt,Dak Prescott,QB,Ryan Flournoy,WR
+13,DAL-SEA,SEA,459,2,809,1,10,SEA,35,4,early,within8,0,pass,S.Darnold,A.Barner,attempt,Sam Darnold,QB,AJ Barner,TE
+13,DAL-SEA,SEA,460,2,767,1,10,DAL,31,4,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,461,2,735,2,6,DAL,27,4,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,462,2,690,3,3,DAL,24,4,late,within8,0,pass,S.Darnold,Z.Charbonnet,attempt,Sam Darnold,QB,Zach Charbonnet,RB
+13,DAL-SEA,SEA,465,2,656,1,4,DAL,4,4,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,466,2,616,2,2,DAL,2,4,early,within8,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,DAL,472,2,605,1,10,DAL,36,-11,early,trail8plus,0,rush,D.Prescott,,scramble,Dak Prescott,QB,,
+13,DAL-SEA,DAL,473,2,569,2,5,DAL,41,-11,early,trail8plus,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,DAL,474,2,530,3,6,DAL,40,-11,late,trail8plus,0,sack,D.Prescott,,sack,Dak Prescott,QB,,
+13,DAL-SEA,SEA,476,2,523,1,10,DAL,32,11,early,lead8plus,0,pass,S.Darnold,R.Shaheed,attempt,Sam Darnold,QB,Rashid Shaheed,WR
+13,DAL-SEA,SEA,477,2,519,2,10,DAL,32,11,early,lead8plus,0,pass,S.Darnold,J.Smith-Njigba,attempt,Sam Darnold,QB,Jaxon Smith-Njigba,WR
+13,DAL-SEA,SEA,478,2,515,3,10,DAL,32,11,late,lead8plus,0,pass,S.Darnold,C.Kupp,attempt,Sam Darnold,QB,Cooper Kupp,WR
+13,DAL-SEA,SEA,479,2,476,1,10,DAL,20,11,early,lead8plus,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,482,2,433,2,4,DAL,14,11,early,lead8plus,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,483,2,390,1,9,DAL,9,11,early,lead8plus,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,484,2,353,2,7,DAL,7,11,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,486,2,309,3,1,DAL,1,11,late,lead8plus,0,rush,A.Barner,,other_rush,AJ Barner,TE,,
+13,DAL-SEA,SEA,491,2,252,4,1,DAL,1,11,late,lead8plus,0,rush,A.Barner,,other_rush,AJ Barner,TE,,
+13,DAL-SEA,DAL,498,2,243,1,10,DAL,28,-17,early,trail8plus,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,499,2,209,2,9,DAL,29,-17,early,trail8plus,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,DAL,500,2,205,3,9,DAL,29,-17,late,trail8plus,0,pass,D.Prescott,G.Pickens,attempt,Dak Prescott,QB,George Pickens,WR
+13,DAL-SEA,SEA,506,2,174,1,5,SEA,33,17,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,507,2,144,1,10,SEA,40,17,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,509,2,120,2,4,SEA,46,17,early,lead8plus,1,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,510,2,75,1,10,DAL,20,17,early,lead8plus,1,pass,S.Darnold,,attempt,Sam Darnold,QB,,
+13,DAL-SEA,SEA,511,2,70,2,10,DAL,20,17,early,lead8plus,1,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,513,2,62,3,1,DAL,11,17,late,lead8plus,1,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,515,2,57,1,8,DAL,8,17,early,lead8plus,1,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,520,2,42,1,3,DAL,3,17,early,lead8plus,1,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,522,2,18,2,4,DAL,4,17,early,lead8plus,1,pass,S.Darnold,R.Shaheed,attempt,Sam Darnold,QB,Rashid Shaheed,WR
+13,DAL-SEA,SEA,523,2,13,3,1,DAL,1,17,late,lead8plus,1,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,541,3,895,1,10,SEA,19,20,early,lead8plus,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,542,3,856,2,7,SEA,22,20,early,lead8plus,0,pass,S.Darnold,Z.Charbonnet,attempt,Sam Darnold,QB,Zach Charbonnet,RB
+13,DAL-SEA,SEA,543,3,812,3,13,SEA,16,20,late,lead8plus,0,pass,S.Darnold,J.Smith-Njigba,attempt,Sam Darnold,QB,Jaxon Smith-Njigba,WR
+13,DAL-SEA,SEA,547,3,757,1,15,SEA,35,20,early,lead8plus,0,pass,S.Darnold,E.Wilson,attempt,Sam Darnold,QB,Emanuel Wilson,RB
+13,DAL-SEA,SEA,548,3,713,1,10,MID,50,20,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,549,3,670,2,5,DAL,45,20,early,lead8plus,0,sack,S.Darnold,,sack,Sam Darnold,QB,,
+13,DAL-SEA,SEA,550,3,628,3,14,SEA,46,20,late,lead8plus,0,rush,S.Darnold,,scramble,Sam Darnold,QB,,
+13,DAL-SEA,DAL,554,3,581,1,10,DAL,7,-20,early,trail8plus,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,556,3,536,2,5,DAL,12,-20,early,trail8plus,0,rush,D.Prescott,,scramble,Dak Prescott,QB,,
+13,DAL-SEA,DAL,557,3,493,3,1,DAL,16,-20,late,trail8plus,0,rush,H.Luepke,,other_rush,Hunter Luepke,FB,,
+13,DAL-SEA,DAL,558,3,459,1,10,DAL,20,-20,early,trail8plus,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,559,3,418,2,14,DAL,16,-20,early,trail8plus,0,rush,D.Prescott,,scramble,Dak Prescott,QB,,
+13,DAL-SEA,DAL,560,3,378,3,4,DAL,26,-20,late,trail8plus,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,DAL,561,3,341,1,10,DAL,31,-20,early,trail8plus,0,pass,D.Prescott,B.Spann-Ford,attempt,Dak Prescott,QB,Brevyn Spann-Ford,TE
+13,DAL-SEA,DAL,562,3,302,1,10,DAL,45,-20,early,trail8plus,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,563,3,264,2,9,DAL,46,-20,early,trail8plus,0,pass,D.Prescott,J.Williams,attempt,Dak Prescott,QB,Javonte Williams,RB
+13,DAL-SEA,DAL,564,3,231,3,6,DAL,49,-20,late,trail8plus,0,pass,D.Prescott,L.Schoonmaker,attempt,Dak Prescott,QB,Luke Schoonmaker,TE
+13,DAL-SEA,DAL,565,3,194,1,10,SEA,32,-20,early,trail8plus,0,rush,K.Miller,,other_rush,Kendre Miller,RB,,
+13,DAL-SEA,DAL,566,3,161,2,9,SEA,31,-20,early,trail8plus,0,pass,D.Prescott,G.Pickens,attempt,Dak Prescott,QB,George Pickens,WR
+13,DAL-SEA,DAL,567,3,124,3,1,SEA,23,-20,late,trail8plus,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,568,3,87,4,3,SEA,25,-20,late,trail8plus,0,pass,D.Prescott,G.Pickens,attempt,Dak Prescott,QB,George Pickens,WR
+13,DAL-SEA,DAL,569,3,52,1,10,SEA,16,-20,early,trail8plus,0,rush,D.Prescott,,scramble,Dak Prescott,QB,,
+13,DAL-SEA,DAL,570,3,11,2,8,SEA,14,-20,early,trail8plus,0,pass,D.Prescott,R.Flournoy,attempt,Dak Prescott,QB,Ryan Flournoy,WR
+13,DAL-SEA,DAL,583,4,900,1,5,SEA,5,-20,early,trail8plus,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,584,4,860,2,5,SEA,5,-20,early,trail8plus,0,sack,D.Prescott,,sack,Dak Prescott,QB,,
+13,DAL-SEA,DAL,585,4,819,3,10,SEA,10,-20,late,trail8plus,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,SEA,590,4,805,1,10,SEA,49,20,early,lead8plus,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,591,4,766,2,3,DAL,44,20,early,lead8plus,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,592,4,727,1,10,DAL,40,20,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,593,4,686,2,5,DAL,35,20,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,594,4,642,1,10,DAL,27,20,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,595,4,599,2,7,DAL,24,20,early,lead8plus,0,rush,Z.Charbonnet,,other_rush,Zach Charbonnet,RB,,
+13,DAL-SEA,SEA,596,4,555,3,5,DAL,22,20,late,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,DAL,604,4,497,1,10,DAL,31,-23,early,trail8plus,0,pass,D.Prescott,J.Williams,attempt,Dak Prescott,QB,Javonte Williams,RB
+13,DAL-SEA,DAL,605,4,469,2,4,DAL,37,-23,early,trail8plus,0,pass,D.Prescott,J.Williams,attempt,Dak Prescott,QB,Javonte Williams,RB
+13,DAL-SEA,DAL,606,4,445,1,10,DAL,42,-23,early,trail8plus,0,rush,J.Williams,,other_rush,Javonte Williams,RB,,
+13,DAL-SEA,DAL,607,4,418,2,2,MID,50,-23,early,trail8plus,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,DAL,608,4,415,3,2,MID,50,-23,late,trail8plus,0,pass,D.Prescott,C.Brown,attempt,Dak Prescott,QB,Camden Brown,WR
+13,DAL-SEA,DAL,610,4,411,4,2,MID,50,-23,late,trail8plus,0,pass,D.Prescott,R.Flournoy,attempt,Dak Prescott,QB,Ryan Flournoy,WR
+13,DAL-SEA,DAL,611,4,387,1,10,SEA,39,-23,early,trail8plus,0,pass,D.Prescott,C.Lamb,attempt,Dak Prescott,QB,CeeDee Lamb,WR
+13,DAL-SEA,SEA,616,4,382,1,10,DAL,30,23,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,617,4,345,2,8,DAL,28,23,early,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,SEA,618,4,301,3,5,DAL,25,23,late,lead8plus,0,rush,E.Wilson,,other_rush,Emanuel Wilson,RB,,
+13,DAL-SEA,DAL,625,4,250,1,10,DAL,29,-26,early,trail8plus,0,rush,K.Miller,,other_rush,Kendre Miller,RB,,
+13,DAL-SEA,DAL,626,4,215,2,2,DAL,37,-26,early,trail8plus,0,rush,K.Miller,,other_rush,Kendre Miller,RB,,
+13,DAL-SEA,DAL,627,4,175,1,10,DAL,39,-26,early,trail8plus,0,pass,S.Howell,B.Spann-Ford,attempt,Sam Howell,QB,Brevyn Spann-Ford,TE
+13,DAL-SEA,DAL,628,4,140,1,10,MID,50,-26,early,trail8plus,0,rush,K.Miller,,other_rush,Kendre Miller,RB,,
+13,DAL-SEA,DAL,630,4,120,2,8,SEA,48,-26,early,trail8plus,1,pass,S.Howell,R.Flournoy,attempt,Sam Howell,QB,Ryan Flournoy,WR
+13,DAL-SEA,DAL,631,4,115,3,8,SEA,48,-26,late,trail8plus,1,pass,S.Howell,R.Flournoy,attempt,Sam Howell,QB,Ryan Flournoy,WR
+13,DAL-SEA,DAL,632,4,80,1,10,SEA,39,-26,early,trail8plus,1,rush,K.Miller,,other_rush,Kendre Miller,RB,,
+13,DAL-SEA,DAL,633,4,42,2,10,SEA,39,-26,early,trail8plus,1,rush,K.Miller,,other_rush,Kendre Miller,RB,,
+13,DET-ATL,DET,389,1,895,1,10,DET,27,0,early,within8,0,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,DET,391,1,881,2,11,DET,26,0,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,392,1,841,3,5,DET,32,0,late,within8,0,pass,J.Goff,S.LaPorta,attempt,Jared Goff,QB,Sam LaPorta,TE
+13,DET-ATL,ATL,395,1,829,1,10,ATL,18,0,early,within8,0,sack,M.Penix,,sack,Michael Penix,QB,,
+13,DET-ATL,ATL,396,1,802,2,10,ATL,18,0,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,397,1,758,3,3,ATL,25,0,late,within8,0,pass,M.Penix,B.Robinson,attempt,Michael Penix,QB,B.Robinson,UNKNOWN
+13,DET-ATL,DET,401,1,745,1,10,DET,39,0,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,402,1,710,2,9,DET,40,0,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,403,1,668,3,14,DET,35,0,late,within8,0,pass,J.Goff,J.Gibbs,attempt,Jared Goff,QB,Jahmyr Gibbs,RB
+13,DET-ATL,DET,404,1,633,1,10,MID,50,0,early,within8,0,pass,J.Goff,S.LaPorta,attempt,Jared Goff,QB,Sam LaPorta,TE
+13,DET-ATL,DET,405,1,600,2,2,ATL,42,0,early,within8,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,DET,406,1,560,1,10,ATL,38,0,early,within8,0,pass,J.Goff,I.TeSlaa,attempt,Jared Goff,QB,Isaac TeSlaa,WR
+13,DET-ATL,ATL,412,1,548,1,10,ATL,29,-7,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,413,1,514,2,8,ATL,31,-7,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,414,1,472,3,5,ATL,34,-7,late,within8,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,DET,419,1,459,1,10,DET,10,7,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,421,1,430,2,13,DET,7,7,early,within8,0,sack,J.Goff,,sack,Jared Goff,QB,,
+13,DET-ATL,ATL,426,1,418,1,10,ATL,24,-5,early,within8,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,ATL,428,1,396,1,10,ATL,41,-5,early,within8,0,rush,Z.Branch,,other_rush,Zachariah Branch,WR,,
+13,DET-ATL,ATL,429,1,366,1,10,DET,48,-5,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,430,1,320,2,10,DET,48,-5,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,431,1,284,3,13,ATL,49,-5,late,within8,0,pass,A.Dalton,K.Pitts,attempt,Andy Dalton,QB,Kyle Pitts,TE
+13,DET-ATL,DET,434,1,240,1,10,DET,20,5,early,within8,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,DET,436,1,192,1,15,DET,27,5,early,within8,0,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,DET,437,1,154,2,4,DET,38,5,early,within8,0,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,DET,439,1,100,1,6,DET,48,5,early,within8,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,DET,440,1,62,1,10,ATL,42,5,early,within8,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,DET,441,1,26,2,10,ATL,42,5,early,within8,0,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,DET,442,1,20,3,10,ATL,42,5,late,within8,0,sack,J.Goff,,sack,Jared Goff,QB,,
+13,DET-ATL,ATL,457,2,893,1,10,ATL,20,-5,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,458,2,845,2,4,ATL,26,-5,early,within8,0,rush,Z.Branch,,other_rush,Zachariah Branch,WR,,
+13,DET-ATL,ATL,463,2,794,3,12,ATL,18,-5,late,within8,0,pass,A.Dalton,Z.Branch,attempt,Andy Dalton,QB,Zachariah Branch,WR
+13,DET-ATL,DET,467,2,782,1,10,DET,29,5,early,within8,0,pass,J.Goff,J.Gibbs,attempt,Jared Goff,QB,Jahmyr Gibbs,RB
+13,DET-ATL,DET,468,2,750,2,4,DET,35,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,469,2,705,1,10,DET,40,5,early,within8,0,pass,J.Goff,S.LaPorta,attempt,Jared Goff,QB,Sam LaPorta,TE
+13,DET-ATL,DET,470,2,668,2,4,DET,46,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,471,2,631,3,1,DET,49,5,late,within8,0,rush,J.Goff,,other_rush,Jared Goff,QB,,
+13,DET-ATL,ATL,478,2,574,1,10,ATL,17,-5,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,480,2,534,2,8,ATL,19,-5,early,within8,0,pass,A.Dalton,B.Collins,attempt,Andy Dalton,QB,Beaux Collins,WR
+13,DET-ATL,ATL,481,2,526,3,8,ATL,19,-5,late,within8,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,DET,486,2,512,1,10,DET,42,5,early,within8,0,pass,J.Goff,J.Williams,attempt,Jared Goff,QB,Jameson Williams,WR
+13,DET-ATL,DET,487,2,507,2,10,DET,42,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,489,2,465,3,5,DET,47,5,late,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,ATL,493,2,394,1,10,ATL,16,-5,early,within8,0,pass,A.Dalton,K.Pitts,attempt,Andy Dalton,QB,Kyle Pitts,TE
+13,DET-ATL,ATL,498,2,370,1,20,ATL,43,-5,early,within8,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,499,2,365,2,20,ATL,43,-5,early,within8,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,500,2,317,3,18,ATL,45,-5,late,within8,0,pass,A.Dalton,A.Hooper,attempt,Andy Dalton,QB,Austin Hooper,TE
+13,DET-ATL,DET,503,2,264,1,10,DET,20,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,504,2,223,2,6,DET,24,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,505,2,185,1,10,DET,43,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,506,2,144,2,4,DET,49,5,early,within8,0,pass,J.Goff,S.LaPorta,attempt,Jared Goff,QB,Sam LaPorta,TE
+13,DET-ATL,DET,509,2,120,1,10,ATL,42,5,early,within8,1,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,511,2,111,2,26,DET,42,5,early,within8,1,rush,J.Goff,,scramble,Jared Goff,QB,,
+13,DET-ATL,DET,512,2,103,3,18,MID,50,5,late,within8,1,pass,J.Goff,S.LaPorta,attempt,Jared Goff,QB,Sam LaPorta,TE
+13,DET-ATL,ATL,515,2,91,1,10,ATL,13,-5,early,within8,1,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,516,2,47,2,11,ATL,12,-5,early,within8,1,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,518,2,41,3,9,ATL,14,-5,late,within8,1,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,DET,523,2,23,1,10,DET,44,5,early,within8,1,pass,J.Goff,S.LaPorta,attempt,Jared Goff,QB,Sam LaPorta,TE
+13,DET-ATL,DET,524,2,18,2,10,DET,44,5,early,within8,1,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,DET,525,2,5,1,10,ATL,45,5,early,within8,1,pass,J.Goff,,spike,Jared Goff,QB,,
+13,DET-ATL,ATL,542,3,895,1,10,ATL,25,-5,early,within8,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,543,3,865,1,10,ATL,36,-5,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,544,3,833,2,8,ATL,38,-5,early,within8,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,ATL,545,3,790,1,10,ATL,48,-5,early,within8,0,pass,A.Dalton,Z.Branch,attempt,Andy Dalton,QB,Zachariah Branch,WR
+13,DET-ATL,DET,550,3,776,1,10,DET,31,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,551,3,745,2,9,DET,32,5,early,within8,0,pass,J.Goff,,attempt,Jared Goff,QB,,
+13,DET-ATL,DET,552,3,738,3,9,DET,32,5,late,within8,0,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,ATL,556,3,727,1,10,ATL,29,-5,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,557,3,692,2,10,ATL,29,-5,early,within8,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,ATL,558,3,663,1,10,ATL,48,-5,early,within8,0,pass,A.Dalton,C.Blair,attempt,Andy Dalton,QB,Chris Blair,WR
+13,DET-ATL,ATL,559,3,618,2,1,DET,43,-5,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,560,3,580,1,10,DET,39,-5,early,within8,0,pass,A.Dalton,J.Miller,attempt,Andy Dalton,QB,Jam Miller,RB
+13,DET-ATL,ATL,561,3,542,2,2,DET,31,-5,early,within8,0,rush,A.Dalton,,other_rush,Andy Dalton,QB,,
+13,DET-ATL,ATL,562,3,511,3,1,DET,30,-5,late,within8,0,rush,A.Dalton,,other_rush,Andy Dalton,QB,,
+13,DET-ATL,ATL,563,3,470,1,10,DET,29,-5,early,within8,0,pass,A.Dalton,Z.Branch,attempt,Andy Dalton,QB,Zachariah Branch,WR
+13,DET-ATL,ATL,567,3,437,1,10,DET,19,-5,early,within8,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,568,3,400,2,12,DET,21,-5,early,within8,0,pass,A.Dalton,,attempt,Andy Dalton,QB,,
+13,DET-ATL,ATL,569,3,394,3,12,DET,21,-5,late,within8,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,570,3,354,4,3,DET,12,-5,late,within8,0,pass,A.Dalton,K.Pitts,attempt,Andy Dalton,QB,Kyle Pitts,TE
+13,DET-ATL,DET,573,3,349,1,10,DET,12,5,early,within8,0,pass,J.Goff,J.Gibbs,attempt,Jared Goff,QB,Jahmyr Gibbs,RB
+13,DET-ATL,DET,574,3,317,2,2,DET,20,5,early,within8,0,pass,J.Goff,J.Gibbs,attempt,Jared Goff,QB,Jahmyr Gibbs,RB
+13,DET-ATL,DET,575,3,263,1,10,ATL,38,5,early,within8,0,rush,J.Goff,,scramble,Jared Goff,QB,,
+13,DET-ATL,DET,576,3,220,2,8,ATL,36,5,early,within8,0,pass,J.Goff,J.Gibbs,attempt,Jared Goff,QB,Jahmyr Gibbs,RB
+13,DET-ATL,DET,577,3,175,1,10,ATL,16,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,578,3,132,2,8,ATL,14,5,early,within8,0,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,DET,579,3,95,1,3,ATL,3,5,early,within8,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,ATL,584,3,85,1,10,ATL,32,-12,early,trail8plus,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,585,3,58,2,8,ATL,34,-12,early,trail8plus,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,586,3,52,3,8,ATL,34,-12,late,trail8plus,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,DET,589,3,40,1,10,DET,22,12,early,lead8plus,0,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,DET,602,4,900,1,10,DET,45,12,early,lead8plus,0,pass,J.Goff,J.Williams,attempt,Jared Goff,QB,Jameson Williams,WR
+13,DET-ATL,DET,603,4,861,1,10,ATL,27,12,early,lead8plus,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,DET,604,4,814,1,10,ATL,14,12,early,lead8plus,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,DET,605,4,773,2,12,ATL,16,12,early,lead8plus,0,pass,J.Goff,B.Wright,attempt,Jared Goff,QB,Brock Wright,TE
+13,DET-ATL,DET,606,4,725,3,10,ATL,14,12,late,lead8plus,0,rush,J.Gibbs,,other_rush,Jahmyr Gibbs,RB,,
+13,DET-ATL,ATL,612,4,671,1,10,ATL,25,-15,early,trail8plus,0,pass,A.Dalton,Z.Branch,attempt,Andy Dalton,QB,Zachariah Branch,WR
+13,DET-ATL,ATL,613,4,651,1,10,ATL,38,-15,early,trail8plus,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,614,4,621,2,1,ATL,47,-15,early,trail8plus,0,rush,B.Robinson,,other_rush,B.Robinson,UNKNOWN,,
+13,DET-ATL,ATL,615,4,575,3,5,ATL,43,-15,late,trail8plus,0,pass,A.Dalton,K.Pitts,attempt,Andy Dalton,QB,Kyle Pitts,TE
+13,DET-ATL,ATL,616,4,533,4,2,ATL,46,-15,late,trail8plus,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,617,4,512,1,10,DET,28,-15,early,trail8plus,0,pass,A.Dalton,C.Blair,attempt,Andy Dalton,QB,Chris Blair,WR
+13,DET-ATL,ATL,618,4,485,1,10,DET,18,-15,early,trail8plus,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,ATL,620,4,449,2,7,DET,15,-15,early,trail8plus,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,ATL,621,4,421,1,4,DET,4,-15,early,trail8plus,0,pass,A.Dalton,Z.Branch,attempt,Andy Dalton,QB,Zachariah Branch,WR
+13,DET-ATL,ATL,622,4,416,2,4,DET,4,-15,early,trail8plus,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,DET,628,4,405,1,10,DET,27,8,early,within8,0,pass,J.Goff,S.LaPorta,attempt,Jared Goff,QB,Sam LaPorta,TE
+13,DET-ATL,DET,629,4,400,2,10,DET,27,8,early,within8,0,pass,J.Goff,T.Conklin,attempt,Jared Goff,QB,Tyler Conklin,TE
+13,DET-ATL,DET,630,4,354,1,10,DET,38,8,early,within8,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,DET,631,4,314,2,13,DET,35,8,early,within8,0,pass,J.Goff,S.Vaki,attempt,Jared Goff,QB,Sione Vaki,RB
+13,DET-ATL,DET,632,4,268,3,9,DET,39,8,late,within8,0,pass,J.Goff,A.St.Brown,attempt,Jared Goff,QB,Amon-Ra St. Brown,WR
+13,DET-ATL,ATL,635,4,254,1,10,ATL,17,-8,early,within8,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,636,4,250,2,10,ATL,17,-8,early,within8,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,DET,640,4,241,1,10,ATL,15,8,early,within8,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,DET,642,4,236,2,8,ATL,13,8,early,within8,0,rush,J.Williams,,other_rush,Jameson Williams,WR,,
+13,DET-ATL,DET,644,4,230,3,12,ATL,17,8,late,within8,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,ATL,650,4,220,1,10,ATL,35,-11,early,trail8plus,0,pass,A.Dalton,D.London,attempt,Andy Dalton,QB,Drake London,WR
+13,DET-ATL,ATL,651,4,196,1,10,DET,47,-11,early,trail8plus,0,pass,A.Dalton,B.Robinson,attempt,Andy Dalton,QB,B.Robinson,UNKNOWN
+13,DET-ATL,ATL,652,4,191,1,10,DET,30,-11,early,trail8plus,0,pass,A.Dalton,K.Pitts,attempt,Andy Dalton,QB,Kyle Pitts,TE
+13,DET-ATL,ATL,653,4,186,2,10,DET,30,-11,early,trail8plus,0,pass,A.Dalton,C.Blair,attempt,Andy Dalton,QB,Chris Blair,WR
+13,DET-ATL,ATL,656,4,175,1,10,DET,25,-11,early,trail8plus,0,rush,A.Dalton,,scramble,Andy Dalton,QB,,
+13,DET-ATL,ATL,658,4,162,2,9,DET,24,-11,early,trail8plus,0,pass,A.Dalton,K.Pitts,attempt,Andy Dalton,QB,Kyle Pitts,TE
+13,DET-ATL,ATL,659,4,155,3,9,DET,24,-11,late,trail8plus,0,pass,A.Dalton,C.Blair,attempt,Andy Dalton,QB,Chris Blair,WR
+13,DET-ATL,DET,664,4,145,1,10,ATL,48,8,early,within8,0,rush,S.Vaki,,other_rush,Sione Vaki,RB,,
+13,DET-ATL,DET,669,4,120,2,1,ATL,39,8,early,within8,1,rush,J.Goff,,other_rush,Jared Goff,QB,,
+13,DET-ATL,DET,670,4,79,1,10,ATL,37,8,early,within8,1,rush,J.Goff,,kneel,Jared Goff,QB,,
+13,DET-ATL,DET,671,4,39,2,11,ATL,38,8,early,within8,1,rush,J.Goff,,kneel,Jared Goff,QB,,
+13,GB-NO,NO,393,1,895,1,10,NO,34,0,early,within8,0,pass,S.Rattler,C.Olave,attempt,Spencer Rattler,QB,Chris Olave,WR
+13,GB-NO,NO,394,1,890,2,10,NO,34,0,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,396,1,839,3,17,NO,27,0,late,within8,0,sack,S.Rattler,,sack,Spencer Rattler,QB,,
+13,GB-NO,GB,401,1,786,1,10,GB,40,0,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,403,1,737,2,9,GB,41,0,early,within8,0,pass,J.Love,J.Jacobs,attempt,Jordan Love,QB,Josh Jacobs,RB
+13,GB-NO,GB,404,1,691,3,8,GB,42,0,late,within8,0,pass,J.Love,C.Watson,attempt,Jordan Love,QB,Christian Watson,WR
+13,GB-NO,NO,409,1,658,1,10,NO,12,0,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,410,1,620,2,7,NO,15,0,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,GB,414,1,575,1,9,NO,9,0,early,within8,0,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,NO,422,1,544,1,20,NO,15,-7,early,within8,0,pass,S.Rattler,N.Fant,attempt,Spencer Rattler,QB,Noah Fant,TE
+13,GB-NO,NO,423,1,510,2,18,NO,17,-7,early,within8,0,pass,S.Rattler,J.Tyson,attempt,Spencer Rattler,QB,Jordyn Tyson,WR
+13,GB-NO,NO,424,1,471,1,10,NO,37,-7,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,425,1,440,1,10,NO,49,-7,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,426,1,401,2,4,GB,45,-7,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,427,1,365,3,1,GB,42,-7,late,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,428,1,324,1,10,GB,40,-7,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,429,1,298,1,10,GB,14,-7,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,430,1,260,2,7,GB,11,-7,early,within8,0,rush,S.Rattler,,other_rush,Spencer Rattler,QB,,
+13,GB-NO,NO,431,1,219,3,4,GB,8,-7,late,within8,0,pass,S.Rattler,N.Fant,attempt,Spencer Rattler,QB,Noah Fant,TE
+13,GB-NO,GB,438,1,208,1,10,GB,34,0,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,439,1,185,2,5,GB,39,0,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,440,1,142,3,6,GB,38,0,late,within8,0,pass,J.Love,C.Brooks,attempt,Jordan Love,QB,Chris Brooks,RB
+13,GB-NO,NO,445,1,128,1,10,NO,17,0,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,446,1,88,2,1,NO,26,0,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,447,1,51,3,1,NO,26,0,late,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,448,1,13,1,10,NO,28,0,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,461,2,900,2,6,NO,32,0,early,within8,0,pass,S.Rattler,C.Olave,attempt,Spencer Rattler,QB,Chris Olave,WR
+13,GB-NO,NO,462,2,859,1,10,NO,41,0,early,within8,0,sack,S.Rattler,,sack,Spencer Rattler,QB,,
+13,GB-NO,NO,463,2,814,2,16,NO,35,0,early,within8,0,sack,S.Rattler,,sack,Spencer Rattler,QB,,
+13,GB-NO,NO,465,2,766,3,29,NO,22,0,late,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,GB,469,2,717,1,10,GB,33,0,early,within8,0,pass,J.Love,J.Jacobs,attempt,Jordan Love,QB,Josh Jacobs,RB
+13,GB-NO,GB,470,2,682,2,3,GB,40,0,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,471,2,642,1,10,GB,49,0,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,472,2,619,2,6,NO,47,0,early,within8,0,pass,J.Love,T.Kraft,attempt,Jordan Love,QB,Tucker Kraft,TE
+13,GB-NO,GB,473,2,575,1,10,NO,33,0,early,within8,0,pass,J.Love,C.Watson,attempt,Jordan Love,QB,Christian Watson,WR
+13,GB-NO,GB,474,2,539,1,10,NO,17,0,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,475,2,497,2,3,NO,10,0,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,477,2,453,3,3,NO,10,0,late,within8,0,pass,J.Love,J.Jacobs,attempt,Jordan Love,QB,Josh Jacobs,RB
+13,GB-NO,NO,483,2,442,1,10,NO,26,-3,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,484,2,401,2,11,NO,25,-3,early,within8,0,pass,S.Rattler,J.Johnson,attempt,Spencer Rattler,QB,Juwan Johnson,TE
+13,GB-NO,NO,485,2,395,3,11,NO,25,-3,late,within8,0,pass,S.Rattler,J.Tyson,attempt,Spencer Rattler,QB,Jordyn Tyson,WR
+13,GB-NO,NO,486,2,353,1,10,NO,43,-3,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,487,2,307,2,1,GB,48,-3,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,488,2,265,1,10,GB,43,-3,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,489,2,238,1,10,GB,32,-3,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,490,2,199,2,11,GB,33,-3,early,within8,0,pass,S.Rattler,C.Olave,attempt,Spencer Rattler,QB,Chris Olave,WR
+13,GB-NO,NO,491,2,195,3,11,GB,33,-3,late,within8,0,pass,S.Rattler,D.Vele,attempt,Spencer Rattler,QB,Devaughn Vele,WR
+13,GB-NO,NO,495,2,174,1,10,GB,20,-3,early,within8,0,pass,S.Rattler,D.Vele,attempt,Spencer Rattler,QB,Devaughn Vele,WR
+13,GB-NO,NO,496,2,138,2,1,GB,11,-3,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,498,2,120,3,1,GB,11,-3,late,within8,1,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,500,2,78,1,8,GB,8,-3,early,within8,1,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,502,2,75,2,10,GB,10,-3,early,within8,1,pass,S.Rattler,J.Johnson,attempt,Spencer Rattler,QB,Juwan Johnson,TE
+13,GB-NO,NO,504,2,69,3,7,GB,7,-3,late,within8,1,pass,S.Rattler,,attempt,Spencer Rattler,QB,,
+13,GB-NO,GB,509,2,61,1,10,GB,35,0,early,within8,1,pass,J.Love,,attempt,Jordan Love,QB,,
+13,GB-NO,GB,510,2,56,2,10,GB,35,0,early,within8,1,pass,J.Love,S.Williams,attempt,Jordan Love,QB,Savion Williams,WR
+13,GB-NO,GB,511,2,37,1,10,NO,46,0,early,within8,1,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,GB,512,2,32,2,3,NO,39,0,early,within8,1,pass,J.Love,C.Watson,attempt,Jordan Love,QB,Christian Watson,WR
+13,GB-NO,NO,516,2,24,1,10,NO,17,0,early,within8,1,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,518,2,18,2,2,NO,25,0,early,within8,1,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,GB,535,3,895,1,10,GB,32,0,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,536,3,873,1,10,GB,43,0,early,within8,0,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,GB,537,3,824,1,4,NO,4,0,early,within8,0,pass,J.Love,B.Melton,attempt,Jordan Love,QB,Bo Melton,WR
+13,GB-NO,GB,538,3,821,2,4,NO,4,0,early,within8,0,pass,J.Love,,attempt,Jordan Love,QB,,
+13,GB-NO,GB,539,3,816,3,4,NO,4,0,late,within8,0,sack,J.Love,,sack,Jordan Love,QB,,
+13,GB-NO,NO,545,3,761,1,10,NO,30,-3,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,546,3,719,1,10,GB,47,-3,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,547,3,677,2,5,GB,42,-3,early,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,548,3,636,3,2,GB,39,-3,late,within8,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,549,3,593,1,10,GB,32,-3,early,within8,0,rush,S.Rattler,,scramble,Spencer Rattler,QB,,
+13,GB-NO,NO,550,3,551,2,3,GB,25,-3,early,within8,0,pass,S.Rattler,N.Fant,attempt,Spencer Rattler,QB,Noah Fant,TE
+13,GB-NO,NO,551,3,516,1,10,GB,15,-3,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,552,3,475,2,9,GB,14,-3,early,within8,0,pass,S.Rattler,A.Kamara,attempt,Spencer Rattler,QB,Alvin Kamara,RB
+13,GB-NO,NO,553,3,435,3,1,GB,6,-3,late,within8,0,rush,A.Kamara,,other_rush,Alvin Kamara,RB,,
+13,GB-NO,GB,560,3,383,1,10,GB,43,0,early,within8,0,pass,J.Love,C.Watson,attempt,Jordan Love,QB,Christian Watson,WR
+13,GB-NO,NO,566,3,367,1,10,NO,31,-7,early,within8,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,567,3,329,2,11,NO,30,-7,early,within8,0,pass,S.Rattler,T.Etienne,attempt,Spencer Rattler,QB,Travis Etienne,RB
+13,GB-NO,NO,568,3,301,3,5,NO,36,-7,late,within8,0,pass,S.Rattler,D.Vele,attempt,Spencer Rattler,QB,Devaughn Vele,WR
+13,GB-NO,GB,572,3,290,1,10,GB,5,7,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,573,3,251,2,7,GB,8,7,early,within8,0,pass,J.Love,C.Watson,attempt,Jordan Love,QB,Christian Watson,WR
+13,GB-NO,GB,576,3,241,1,10,GB,23,7,early,within8,0,rush,C.Brooks,,other_rush,Chris Brooks,RB,,
+13,GB-NO,GB,577,3,202,2,5,GB,28,7,early,within8,0,pass,J.Love,C.Brooks,attempt,Jordan Love,QB,Chris Brooks,RB
+13,GB-NO,GB,578,3,163,1,10,NO,43,7,early,within8,0,pass,J.Love,C.Watson,attempt,Jordan Love,QB,Christian Watson,WR
+13,GB-NO,GB,580,3,158,2,10,NO,43,7,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,581,3,113,3,4,NO,37,7,late,within8,0,rush,C.Brooks,,other_rush,Chris Brooks,RB,,
+13,GB-NO,GB,582,3,68,4,2,NO,35,7,late,within8,0,pass,J.Love,T.Kraft,attempt,Jordan Love,QB,Tucker Kraft,TE
+13,GB-NO,GB,583,3,46,1,10,NO,32,7,early,within8,0,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,GB,584,3,41,2,10,NO,32,7,early,within8,0,pass,J.Love,S.Moore,attempt,Jordan Love,QB,Skyy Moore,WR
+13,GB-NO,GB,585,3,4,1,10,NO,15,7,early,within8,0,pass,J.Love,B.Melton,attempt,Jordan Love,QB,Bo Melton,WR
+13,GB-NO,NO,603,4,894,1,10,NO,29,-14,early,trail8plus,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,604,4,851,1,10,GB,47,-14,early,trail8plus,0,pass,S.Rattler,C.Olave,attempt,Spencer Rattler,QB,Chris Olave,WR
+13,GB-NO,NO,605,4,843,2,10,GB,47,-14,early,trail8plus,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,606,4,815,1,10,GB,25,-14,early,trail8plus,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,607,4,785,1,8,GB,8,-14,early,trail8plus,0,pass,S.Rattler,D.Vele,attempt,Spencer Rattler,QB,Devaughn Vele,WR
+13,GB-NO,GB,614,4,774,1,10,GB,30,7,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,615,4,734,2,6,GB,34,7,early,within8,0,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,GB,616,4,706,1,10,NO,33,7,early,within8,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,617,4,664,2,9,NO,32,7,early,within8,0,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,GB,618,4,655,3,9,NO,32,7,late,within8,0,pass,J.Love,J.Jacobs,attempt,Jordan Love,QB,Josh Jacobs,RB
+13,GB-NO,NO,624,4,612,1,10,NO,35,-10,early,trail8plus,0,pass,S.Rattler,C.Olave,attempt,Spencer Rattler,QB,Chris Olave,WR
+13,GB-NO,NO,625,4,607,2,10,NO,35,-10,early,trail8plus,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,626,4,570,3,6,NO,39,-10,late,trail8plus,0,pass,S.Rattler,C.Olave,attempt,Spencer Rattler,QB,Chris Olave,WR
+13,GB-NO,GB,629,4,559,1,10,GB,29,10,early,lead8plus,0,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,GB,630,4,552,2,10,GB,29,10,early,lead8plus,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,631,4,510,3,5,GB,34,10,late,lead8plus,0,pass,J.Love,B.Melton,attempt,Jordan Love,QB,Bo Melton,WR
+13,GB-NO,NO,640,4,478,1,10,NO,35,-10,early,trail8plus,0,rush,T.Etienne,,other_rush,Travis Etienne,RB,,
+13,GB-NO,NO,644,4,445,1,10,GB,38,-10,early,trail8plus,0,rush,A.Estime,,other_rush,Audric Estime,RB,,
+13,GB-NO,NO,645,4,423,2,1,GB,29,-10,early,trail8plus,0,pass,S.Rattler,C.Olave,attempt,Spencer Rattler,QB,Chris Olave,WR
+13,GB-NO,GB,649,4,415,1,10,GB,4,10,early,lead8plus,0,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,GB,652,4,383,2,2,GB,12,10,early,lead8plus,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,653,4,341,3,1,GB,13,10,late,lead8plus,0,pass,J.Love,M.Golden,attempt,Jordan Love,QB,Matthew Golden,WR
+13,GB-NO,GB,654,4,296,1,10,GB,39,10,early,lead8plus,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,656,4,255,2,12,GB,37,10,early,lead8plus,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,658,4,250,3,7,GB,42,10,late,lead8plus,0,pass,J.Love,C.Watson,attempt,Jordan Love,QB,Christian Watson,WR
+13,GB-NO,GB,660,4,244,1,10,NO,34,10,early,lead8plus,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,662,4,239,2,8,NO,32,10,early,lead8plus,0,rush,J.Jacobs,,other_rush,Josh Jacobs,RB,,
+13,GB-NO,GB,663,4,196,3,5,NO,29,10,late,lead8plus,0,rush,S.Williams,,other_rush,Savion Williams,WR,,
+13,GB-NO,GB,669,4,178,1,10,NO,19,13,early,lead8plus,0,rush,K.Johnson,,other_rush,Kaleb Johnson,RB,,
+13,GB-NO,GB,670,4,136,2,6,NO,15,13,early,lead8plus,0,rush,K.Johnson,,other_rush,Kaleb Johnson,RB,,
+13,GB-NO,GB,671,4,129,1,9,NO,9,13,early,lead8plus,0,rush,K.Johnson,,other_rush,Kaleb Johnson,RB,,
+13,GB-NO,GB,673,4,120,2,8,NO,8,13,early,lead8plus,1,rush,K.Johnson,,other_rush,Kaleb Johnson,RB,,
+13,GB-NO,GB,674,4,80,3,6,NO,6,13,late,lead8plus,1,rush,K.Johnson,,other_rush,Kaleb Johnson,RB,,
+13,GB-NO,GB,676,4,36,4,7,NO,7,13,late,lead8plus,1,sack,J.Love,,sack,Jordan Love,QB,,
+13,GB-NO,NO,678,4,31,1,10,NO,20,-13,early,trail8plus,1,pass,S.Rattler,,attempt,Spencer Rattler,QB,,
+13,GB-NO,NO,679,4,27,2,10,NO,20,-13,early,trail8plus,1,pass,S.Rattler,N.Fant,attempt,Spencer Rattler,QB,Noah Fant,TE
+13,GB-NO,NO,680,4,21,3,10,NO,20,-13,late,trail8plus,1,pass,S.Rattler,D.Vele,attempt,Spencer Rattler,QB,Devaughn Vele,WR
+13,GB-NO,NO,681,4,16,4,10,NO,20,-13,late,trail8plus,1,rush,S.Rattler,,scramble,Spencer Rattler,QB,,
+13,GB-NO,NO,682,4,7,1,10,NO,35,-13,early,trail8plus,1,sack,S.Rattler,,sack,Spencer Rattler,QB,,
+13,HOU-PIT,PIT,360,1,895,1,10,PIT,28,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,361,1,867,2,7,PIT,31,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,362,1,832,3,7,PIT,31,0,late,within8,0,pass,M.Rudolph,,attempt,Mason Rudolph,QB,,
+13,HOU-PIT,HOU,365,1,818,1,10,HST,19,0,early,within8,0,rush,D.Montgomery,,other_rush,David Montgomery,RB,,
+13,HOU-PIT,HOU,366,1,778,2,8,HST,21,0,early,within8,0,pass,C.Stroud,X.Hutchinson,attempt,C.J. Stroud,QB,Xavier Hutchinson,WR
+13,HOU-PIT,HOU,367,1,774,3,8,HST,21,0,late,within8,0,pass,C.Stroud,M.Harrison,attempt,C.J. Stroud,QB,Marvin Harrison,WR
+13,HOU-PIT,HOU,368,1,744,1,10,HST,32,0,early,within8,0,rush,D.Montgomery,,other_rush,David Montgomery,RB,,
+13,HOU-PIT,HOU,369,1,707,2,9,HST,33,0,early,within8,0,rush,D.Montgomery,,other_rush,David Montgomery,RB,,
+13,HOU-PIT,HOU,370,1,665,3,13,HST,29,0,late,within8,0,pass,C.Stroud,N.Collins,attempt,C.J. Stroud,QB,Nico Collins,WR
+13,HOU-PIT,PIT,374,1,654,1,10,PIT,29,0,early,within8,0,pass,M.Rudolph,D.Metcalf,attempt,Mason Rudolph,QB,DK Metcalf,WR
+13,HOU-PIT,PIT,375,1,615,1,10,PIT,46,0,early,within8,0,rush,R.Dowdle,,other_rush,Rico Dowdle,RB,,
+13,HOU-PIT,PIT,377,1,574,2,13,PIT,43,0,early,within8,0,pass,M.Rudolph,D.Metcalf,attempt,Mason Rudolph,QB,DK Metcalf,WR
+13,HOU-PIT,PIT,378,1,571,3,13,PIT,43,0,late,within8,0,rush,R.Dowdle,,other_rush,Rico Dowdle,RB,,
+13,HOU-PIT,HOU,383,1,530,1,10,HST,14,0,early,within8,0,pass,C.Stroud,M.Harrison,attempt,C.J. Stroud,QB,Marvin Harrison,WR
+13,HOU-PIT,HOU,384,1,486,1,10,HST,36,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,385,1,445,2,9,HST,37,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,386,1,405,3,6,HST,40,0,late,within8,0,pass,C.Stroud,X.Hutchinson,attempt,C.J. Stroud,QB,Xavier Hutchinson,WR
+13,HOU-PIT,PIT,391,1,389,1,10,PIT,6,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,392,1,349,2,13,PIT,3,0,early,within8,0,pass,M.Rudolph,R.Tonyan,attempt,Mason Rudolph,QB,Robert Tonyan,TE
+13,HOU-PIT,PIT,393,1,308,3,8,PIT,8,0,late,within8,0,pass,M.Rudolph,J.Warren,attempt,Mason Rudolph,QB,Jaylen Warren,RB
+13,HOU-PIT,PIT,397,1,259,1,18,PIT,8,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,398,1,222,2,14,PIT,12,0,early,within8,0,pass,M.Rudolph,P.Freiermuth,attempt,Mason Rudolph,QB,Pat Freiermuth,TE
+13,HOU-PIT,PIT,399,1,188,3,8,PIT,18,0,late,within8,0,pass,M.Rudolph,M.Pittman,attempt,Mason Rudolph,QB,Michael Pittman,WR
+13,HOU-PIT,PIT,401,1,166,1,10,PIT,37,0,early,within8,0,rush,G.Bernard,,other_rush,Germie Bernard,WR,,
+13,HOU-PIT,PIT,402,1,128,2,14,PIT,33,0,early,within8,0,pass,M.Rudolph,R.Dowdle,attempt,Mason Rudolph,QB,Rico Dowdle,RB
+13,HOU-PIT,PIT,403,1,93,3,21,PIT,26,0,late,within8,0,pass,M.Rudolph,J.Warren,attempt,Mason Rudolph,QB,Jaylen Warren,RB
+13,HOU-PIT,HOU,407,1,58,1,10,HST,17,0,early,within8,0,pass,C.Stroud,D.Montgomery,attempt,C.J. Stroud,QB,David Montgomery,RB
+13,HOU-PIT,HOU,410,1,19,2,6,HST,21,0,early,within8,0,pass,C.Stroud,D.Montgomery,attempt,C.J. Stroud,QB,David Montgomery,RB
+13,HOU-PIT,HOU,425,2,900,3,17,HST,10,0,late,within8,0,pass,C.Stroud,X.Hutchinson,attempt,C.J. Stroud,QB,Xavier Hutchinson,WR
+13,HOU-PIT,HOU,426,2,864,1,10,PIT,45,0,early,within8,0,pass,C.Stroud,D.Montgomery,attempt,C.J. Stroud,QB,David Montgomery,RB
+13,HOU-PIT,HOU,427,2,828,2,1,PIT,36,0,early,within8,0,rush,D.Montgomery,,other_rush,David Montgomery,RB,,
+13,HOU-PIT,HOU,429,2,786,1,10,PIT,34,0,early,within8,0,pass,C.Stroud,T.Dell,attempt,C.J. Stroud,QB,Tank Dell,WR
+13,HOU-PIT,HOU,430,2,780,2,10,PIT,34,0,early,within8,0,pass,C.Stroud,N.Collins,attempt,C.J. Stroud,QB,Nico Collins,WR
+13,HOU-PIT,HOU,432,2,740,1,10,PIT,24,0,early,within8,0,pass,C.Stroud,M.Harrison,attempt,C.J. Stroud,QB,Marvin Harrison,WR
+13,HOU-PIT,HOU,433,2,735,2,10,PIT,24,0,early,within8,0,pass,C.Stroud,M.Harrison,attempt,C.J. Stroud,QB,Marvin Harrison,WR
+13,HOU-PIT,HOU,436,2,688,1,10,PIT,13,0,early,within8,0,pass,C.Stroud,N.Collins,attempt,C.J. Stroud,QB,Nico Collins,WR
+13,HOU-PIT,PIT,441,2,681,1,10,PIT,17,0,early,within8,0,pass,M.Rudolph,D.Metcalf,attempt,Mason Rudolph,QB,DK Metcalf,WR
+13,HOU-PIT,PIT,442,2,642,1,10,PIT,38,0,early,within8,0,pass,M.Rudolph,D.Washington,attempt,Mason Rudolph,QB,Darnell Washington,TE
+13,HOU-PIT,PIT,443,2,597,1,8,HST,8,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,444,2,562,2,4,HST,4,0,early,within8,0,pass,M.Rudolph,P.Freiermuth,attempt,Mason Rudolph,QB,Pat Freiermuth,TE
+13,HOU-PIT,PIT,445,2,556,3,4,HST,4,0,late,within8,0,rush,M.Rudolph,,other_rush,Mason Rudolph,QB,,
+13,HOU-PIT,PIT,447,2,523,4,1,HST,1,0,late,within8,0,pass,M.Rudolph,D.Washington,attempt,Mason Rudolph,QB,Darnell Washington,TE
+13,HOU-PIT,HOU,450,2,520,1,10,HST,2,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,451,2,474,1,10,HST,16,0,early,within8,0,pass,C.Stroud,W.Marks,attempt,C.J. Stroud,QB,Woody Marks,RB
+13,HOU-PIT,HOU,452,2,469,2,10,HST,16,0,early,within8,0,pass,C.Stroud,T.Dell,attempt,C.J. Stroud,QB,Tank Dell,WR
+13,HOU-PIT,HOU,453,2,439,1,10,HST,26,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,454,2,397,2,5,HST,31,0,early,within8,0,pass,C.Stroud,N.Collins,attempt,C.J. Stroud,QB,Nico Collins,WR
+13,HOU-PIT,HOU,455,2,353,3,3,HST,33,0,late,within8,0,pass,C.Stroud,T.Dell,attempt,C.J. Stroud,QB,Tank Dell,WR
+13,HOU-PIT,HOU,456,2,317,1,10,HST,38,0,early,within8,0,pass,C.Stroud,W.Marks,attempt,C.J. Stroud,QB,Woody Marks,RB
+13,HOU-PIT,HOU,457,2,275,2,2,HST,46,0,early,within8,0,pass,C.Stroud,X.Hutchinson,attempt,C.J. Stroud,QB,Xavier Hutchinson,WR
+13,HOU-PIT,HOU,459,2,237,1,10,PIT,45,0,early,within8,0,pass,C.Stroud,M.Harrison,attempt,C.J. Stroud,QB,Marvin Harrison,WR
+13,HOU-PIT,HOU,460,2,204,2,1,PIT,36,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,461,2,162,1,10,PIT,31,0,early,within8,0,rush,C.Stroud,,scramble,C.J. Stroud,QB,,
+13,HOU-PIT,HOU,463,2,120,2,6,PIT,27,0,early,within8,1,pass,C.Stroud,N.Collins,attempt,C.J. Stroud,QB,Nico Collins,WR
+13,HOU-PIT,HOU,466,2,72,1,10,PIT,19,0,early,within8,1,pass,C.Stroud,N.Collins,attempt,C.J. Stroud,QB,Nico Collins,WR
+13,HOU-PIT,HOU,467,2,66,2,10,PIT,19,0,early,within8,1,pass,C.Stroud,M.Harrison,attempt,C.J. Stroud,QB,Marvin Harrison,WR
+13,HOU-PIT,HOU,468,2,61,3,10,PIT,19,0,late,within8,1,pass,C.Stroud,X.Hutchinson,attempt,C.J. Stroud,QB,Xavier Hutchinson,WR
+13,HOU-PIT,PIT,474,2,54,1,10,PIT,20,-3,early,within8,1,pass,M.Rudolph,D.Metcalf,attempt,Mason Rudolph,QB,DK Metcalf,WR
+13,HOU-PIT,PIT,475,2,50,2,10,PIT,20,-3,early,within8,1,pass,M.Rudolph,D.Metcalf,attempt,Mason Rudolph,QB,DK Metcalf,WR
+13,HOU-PIT,PIT,476,2,30,1,10,PIT,39,-3,early,within8,1,pass,M.Rudolph,M.Hurleman,attempt,Mason Rudolph,QB,Max Hurleman,WR
+13,HOU-PIT,PIT,477,2,27,2,10,PIT,39,-3,early,within8,1,pass,M.Rudolph,P.Freiermuth,attempt,Mason Rudolph,QB,Pat Freiermuth,TE
+13,HOU-PIT,PIT,478,2,23,3,10,PIT,39,-3,late,within8,1,pass,M.Rudolph,M.Hurleman,attempt,Mason Rudolph,QB,Max Hurleman,WR
+13,HOU-PIT,PIT,480,2,16,1,10,HST,30,-3,early,within8,1,pass,M.Rudolph,M.Hurleman,attempt,Mason Rudolph,QB,Max Hurleman,WR
+13,HOU-PIT,PIT,482,2,8,1,5,HST,5,-3,early,within8,1,pass,M.Rudolph,P.Freiermuth,attempt,Mason Rudolph,QB,Pat Freiermuth,TE
+13,HOU-PIT,HOU,487,2,5,1,10,HST,35,-4,early,within8,1,rush,C.Stroud,,kneel,C.J. Stroud,QB,,
+13,HOU-PIT,HOU,502,3,900,1,10,HST,20,-4,early,within8,0,rush,D.Montgomery,,other_rush,David Montgomery,RB,,
+13,HOU-PIT,HOU,506,3,821,1,15,HST,33,-4,early,within8,0,pass,C.Stroud,D.Montgomery,attempt,C.J. Stroud,QB,David Montgomery,RB
+13,HOU-PIT,HOU,507,3,817,2,15,HST,33,-4,early,within8,0,pass,C.Stroud,X.Hutchinson,attempt,C.J. Stroud,QB,Xavier Hutchinson,WR
+13,HOU-PIT,HOU,508,3,779,1,10,PIT,44,-4,early,within8,0,pass,C.Stroud,T.Dell,attempt,C.J. Stroud,QB,Tank Dell,WR
+13,HOU-PIT,HOU,509,3,740,2,6,PIT,40,-4,early,within8,0,pass,C.Stroud,M.Klein,attempt,C.J. Stroud,QB,Marlin Klein,TE
+13,HOU-PIT,HOU,510,3,698,1,10,PIT,30,-4,early,within8,0,pass,C.Stroud,J.Kelly,attempt,C.J. Stroud,QB,Josh Kelly,WR
+13,HOU-PIT,HOU,511,3,653,2,3,PIT,23,-4,early,within8,0,pass,C.Stroud,X.Hutchinson,attempt,C.J. Stroud,QB,Xavier Hutchinson,WR
+13,HOU-PIT,HOU,512,3,616,1,10,PIT,17,-4,early,within8,0,rush,D.Montgomery,,other_rush,David Montgomery,RB,,
+13,HOU-PIT,HOU,513,3,573,2,8,PIT,15,-4,early,within8,0,pass,C.Stroud,D.Montgomery,attempt,C.J. Stroud,QB,David Montgomery,RB
+13,HOU-PIT,HOU,514,3,530,1,2,PIT,2,-4,early,within8,0,pass,C.Stroud,M.Klein,attempt,C.J. Stroud,QB,Marlin Klein,TE
+13,HOU-PIT,PIT,520,3,520,1,10,PIT,27,-3,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,521,3,479,2,5,PIT,32,-3,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,522,3,436,1,10,PIT,45,-3,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,523,3,397,2,3,HST,48,-3,early,within8,0,rush,L.Nichols,,other_rush,Lew Nichols,RB,,
+13,HOU-PIT,PIT,526,3,336,1,15,HST,47,-3,early,within8,0,pass,M.Rudolph,J.Warren,attempt,Mason Rudolph,QB,Jaylen Warren,RB
+13,HOU-PIT,PIT,527,3,290,2,9,HST,41,-3,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,528,3,248,3,5,HST,37,-3,late,within8,0,pass,M.Rudolph,R.Wilson,attempt,Mason Rudolph,QB,Roman Wilson,WR
+13,HOU-PIT,PIT,529,3,218,1,6,HST,6,-3,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,530,3,181,2,8,HST,8,-3,early,within8,0,rush,L.Nichols,,other_rush,Lew Nichols,RB,,
+13,HOU-PIT,PIT,531,3,137,3,11,HST,11,-3,late,within8,0,pass,M.Rudolph,G.Bernard,attempt,Mason Rudolph,QB,Germie Bernard,WR
+13,HOU-PIT,HOU,539,3,131,1,10,HST,40,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,540,3,94,2,2,HST,48,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,541,3,53,3,2,HST,48,0,late,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,542,3,9,1,10,MID,50,0,early,within8,0,pass,C.Stroud,W.Marks,attempt,C.J. Stroud,QB,Woody Marks,RB
+13,HOU-PIT,HOU,555,4,900,2,4,PIT,44,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,556,4,861,1,10,PIT,38,0,early,within8,0,rush,D.Montgomery,,other_rush,David Montgomery,RB,,
+13,HOU-PIT,HOU,560,4,811,2,6,PIT,34,0,early,within8,0,pass,C.Stroud,T.Dell,attempt,C.J. Stroud,QB,Tank Dell,WR
+13,HOU-PIT,HOU,563,4,742,1,20,PIT,38,0,early,within8,0,pass,C.Stroud,N.Collins,attempt,C.J. Stroud,QB,Nico Collins,WR
+13,HOU-PIT,HOU,564,4,736,2,20,PIT,38,0,early,within8,0,sack,C.Stroud,,sack,C.J. Stroud,QB,,
+13,HOU-PIT,HOU,565,4,691,3,29,PIT,47,0,late,within8,0,pass,C.Stroud,D.Schultz,attempt,C.J. Stroud,QB,Dalton Schultz,TE
+13,HOU-PIT,PIT,569,4,643,1,10,PIT,46,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,570,4,603,2,6,MID,50,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,571,4,561,3,3,HST,47,0,late,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,572,4,520,1,10,HST,41,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,573,4,484,2,7,HST,38,0,early,within8,0,pass,M.Rudolph,P.Freiermuth,attempt,Mason Rudolph,QB,Pat Freiermuth,TE
+13,HOU-PIT,PIT,574,4,438,3,3,HST,34,0,late,within8,0,pass,M.Rudolph,P.Freiermuth,attempt,Mason Rudolph,QB,Pat Freiermuth,TE
+13,HOU-PIT,PIT,575,4,392,1,10,HST,21,0,early,within8,0,pass,M.Rudolph,D.Metcalf,attempt,Mason Rudolph,QB,DK Metcalf,WR
+13,HOU-PIT,PIT,579,4,337,2,18,HST,29,0,early,within8,0,pass,M.Rudolph,G.Bernard,attempt,Mason Rudolph,QB,Germie Bernard,WR
+13,HOU-PIT,PIT,585,4,291,3,21,HST,32,0,late,within8,0,pass,M.Rudolph,D.Metcalf,attempt,Mason Rudolph,QB,DK Metcalf,WR
+13,HOU-PIT,HOU,590,4,278,1,10,HST,1,0,early,within8,0,rush,W.Marks,,other_rush,Woody Marks,RB,,
+13,HOU-PIT,HOU,591,4,239,2,9,HST,2,0,early,within8,0,pass,C.Stroud,D.Schultz,attempt,C.J. Stroud,QB,Dalton Schultz,TE
+13,HOU-PIT,HOU,592,4,235,3,9,HST,2,0,late,within8,0,pass,C.Stroud,,attempt,C.J. Stroud,QB,,
+13,HOU-PIT,PIT,596,4,221,1,10,HST,35,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,597,4,178,2,4,HST,29,0,early,within8,0,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,598,4,134,3,1,HST,26,0,late,within8,0,rush,M.Rudolph,,other_rush,Mason Rudolph,QB,,
+13,HOU-PIT,PIT,600,4,120,1,10,HST,24,0,early,within8,1,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,602,4,116,2,7,HST,21,0,early,within8,1,rush,J.Warren,,other_rush,Jaylen Warren,RB,,
+13,HOU-PIT,PIT,604,4,112,3,7,HST,21,0,late,within8,1,pass,M.Rudolph,M.Pittman,attempt,Mason Rudolph,QB,Michael Pittman,WR
+13,HOU-PIT,PIT,606,4,104,1,10,HST,11,0,early,within8,1,rush,M.Rudolph,,kneel,Mason Rudolph,QB,,
+13,HOU-PIT,PIT,607,4,64,2,11,HST,12,0,early,within8,1,rush,M.Rudolph,,kneel,Mason Rudolph,QB,,
+13,HOU-PIT,PIT,608,4,23,3,12,HST,13,0,late,within8,1,rush,M.Rudolph,,kneel,Mason Rudolph,QB,,
+13,JAX-CHI,JAX,388,1,894,1,10,JAX,28,0,early,within8,0,rush,C.Rodriguez,,other_rush,Chris Rodriguez,RB,,
+13,JAX-CHI,JAX,389,1,854,2,7,JAX,31,0,early,within8,0,rush,C.Rodriguez,,other_rush,Chris Rodriguez,RB,,
+13,JAX-CHI,JAX,390,1,821,3,5,JAX,33,0,late,within8,0,pass,T.Lawrence,J.Cameron,attempt,Trevor Lawrence,QB,Josh Cameron,WR
+13,JAX-CHI,CHI,393,1,806,1,10,CHI,26,0,early,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,394,1,776,2,5,CHI,31,0,early,within8,0,pass,C.Williams,L.Burden,attempt,Caleb Williams,QB,Luther Burden,WR
+13,JAX-CHI,CHI,395,1,736,3,1,CHI,35,0,late,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,JAX,399,1,690,1,10,JAX,25,0,early,within8,0,pass,T.Lawrence,N.Boerkircher,attempt,Trevor Lawrence,QB,Nate Boerkircher,TE
+13,JAX-CHI,JAX,401,1,684,2,15,JAX,20,0,early,within8,0,rush,C.Rodriguez,,other_rush,Chris Rodriguez,RB,,
+13,JAX-CHI,JAX,404,1,628,3,17,JAX,18,0,late,within8,0,pass,T.Lawrence,Bri.Thomas,attempt,Trevor Lawrence,QB,Brian Thomas,WR
+13,JAX-CHI,CHI,408,1,615,1,10,CHI,30,0,early,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,409,1,580,2,11,CHI,29,0,early,within8,0,pass,C.Williams,,attempt,Caleb Williams,QB,,
+13,JAX-CHI,CHI,410,1,578,3,11,CHI,29,0,late,within8,0,pass,C.Williams,K.Raymond,attempt,Caleb Williams,QB,Kalif Raymond,WR
+13,JAX-CHI,JAX,414,1,530,1,10,JAX,38,0,early,within8,0,pass,T.Lawrence,T.Koziol,attempt,Trevor Lawrence,QB,Tanner Koziol,TE
+13,JAX-CHI,JAX,415,1,492,2,5,JAX,43,0,early,within8,0,rush,C.Rodriguez,,other_rush,Chris Rodriguez,RB,,
+13,JAX-CHI,JAX,416,1,459,1,10,CHI,49,0,early,within8,0,rush,C.Rodriguez,,other_rush,Chris Rodriguez,RB,,
+13,JAX-CHI,JAX,417,1,417,2,9,CHI,48,0,early,within8,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,418,1,371,3,1,CHI,40,0,late,within8,0,rush,T.Lawrence,,scramble,Trevor Lawrence,QB,,
+13,JAX-CHI,JAX,419,1,321,1,10,CHI,14,0,early,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,420,1,273,2,10,CHI,14,0,early,within8,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,421,1,227,3,5,CHI,9,0,late,within8,0,rush,T.Lawrence,,other_rush,Trevor Lawrence,QB,,
+13,JAX-CHI,CHI,428,1,214,1,10,CHI,20,-6,early,within8,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,431,1,177,1,10,CHI,33,-6,early,within8,0,pass,C.Williams,Q.Ismail,attempt,Caleb Williams,QB,Qadir Ismail,TE
+13,JAX-CHI,CHI,432,1,169,2,10,CHI,33,-6,early,within8,0,pass,C.Williams,K.Monangai,attempt,Caleb Williams,QB,Kyle Monangai,RB
+13,JAX-CHI,CHI,433,1,123,1,10,CHI,46,-6,early,within8,0,pass,C.Williams,,attempt,Caleb Williams,QB,,
+13,JAX-CHI,CHI,434,1,114,2,10,CHI,46,-6,early,within8,0,pass,C.Williams,K.Raymond,attempt,Caleb Williams,QB,Kalif Raymond,WR
+13,JAX-CHI,CHI,435,1,110,3,10,CHI,46,-6,late,within8,0,pass,C.Williams,,attempt,Caleb Williams,QB,,
+13,JAX-CHI,JAX,439,1,93,1,10,JAX,11,6,early,within8,0,rush,C.Rodriguez,,other_rush,Chris Rodriguez,RB,,
+13,JAX-CHI,JAX,440,1,59,2,9,JAX,12,6,early,within8,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,441,1,35,3,3,JAX,18,6,late,within8,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,CHI,448,1,22,1,10,CHI,26,-6,early,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,461,2,900,2,9,CHI,27,-6,early,within8,0,pass,C.Williams,R.Odunze,attempt,Caleb Williams,QB,Rome Odunze,WR
+13,JAX-CHI,CHI,462,2,859,3,4,CHI,32,-6,late,within8,0,pass,C.Williams,K.Raymond,attempt,Caleb Williams,QB,Kalif Raymond,WR
+13,JAX-CHI,JAX,465,2,847,1,10,JAX,19,6,early,within8,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,466,2,808,1,10,JAX,33,6,early,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,467,2,779,1,10,CHI,48,6,early,within8,0,pass,T.Lawrence,,attempt,Trevor Lawrence,QB,,
+13,JAX-CHI,JAX,468,2,770,2,10,CHI,48,6,early,within8,0,pass,T.Lawrence,T.Hunter,attempt,Trevor Lawrence,QB,Travis Hunter,WR
+13,JAX-CHI,JAX,469,2,764,3,10,CHI,48,6,late,within8,0,rush,T.Lawrence,,scramble,Trevor Lawrence,QB,,
+13,JAX-CHI,JAX,470,2,715,4,1,CHI,39,6,late,within8,0,rush,T.Lawrence,,other_rush,Trevor Lawrence,QB,,
+13,JAX-CHI,JAX,471,2,676,1,10,CHI,37,6,early,within8,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,472,2,673,2,10,CHI,37,6,early,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,473,2,626,3,4,CHI,31,6,late,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,475,2,582,4,1,CHI,28,6,late,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,476,2,541,1,10,CHI,16,6,early,within8,0,rush,T.Lawrence,,aborted,Trevor Lawrence,QB,,
+13,JAX-CHI,JAX,477,2,501,2,14,CHI,20,6,early,within8,0,pass,T.Lawrence,C.Rodriguez,attempt,Trevor Lawrence,QB,Chris Rodriguez,RB
+13,JAX-CHI,JAX,478,2,461,3,9,CHI,15,6,late,within8,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,CHI,484,2,449,1,10,CHI,32,-9,early,trail8plus,0,pass,C.Williams,Z.Thomas,attempt,Caleb Williams,QB,Zavion Thomas,WR
+13,JAX-CHI,CHI,485,2,441,2,10,CHI,32,-9,early,trail8plus,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,486,2,402,3,4,CHI,38,-9,late,trail8plus,0,pass,C.Williams,S.Roush,attempt,Caleb Williams,QB,Sam Roush,TE
+13,JAX-CHI,JAX,490,2,390,1,10,JAX,13,9,early,lead8plus,0,pass,T.Lawrence,A.Abdullah,attempt,Trevor Lawrence,QB,Ameer Abdullah,RB
+13,JAX-CHI,JAX,491,2,344,2,8,JAX,15,9,early,lead8plus,0,pass,T.Lawrence,T.Koziol,attempt,Trevor Lawrence,QB,Tanner Koziol,TE
+13,JAX-CHI,JAX,492,2,339,3,8,JAX,15,9,late,lead8plus,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,CHI,497,2,283,1,10,CHI,14,-9,early,trail8plus,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,498,2,254,2,6,CHI,18,-9,early,trail8plus,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,499,2,221,3,3,CHI,21,-9,late,trail8plus,0,pass,C.Williams,R.Odunze,attempt,Caleb Williams,QB,Rome Odunze,WR
+13,JAX-CHI,JAX,502,2,210,1,10,JAX,29,9,early,lead8plus,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,503,2,175,2,10,JAX,29,9,early,lead8plus,0,pass,T.Lawrence,N.Boerkircher,attempt,Trevor Lawrence,QB,Nate Boerkircher,TE
+13,JAX-CHI,JAX,504,2,131,3,3,JAX,36,9,late,lead8plus,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,CHI,508,2,116,1,10,CHI,32,-9,early,trail8plus,1,pass,C.Williams,S.Carlson,attempt,Caleb Williams,QB,Stephen Carlson,TE
+13,JAX-CHI,CHI,509,2,78,2,5,CHI,37,-9,early,trail8plus,1,pass,C.Williams,L.Burden,attempt,Caleb Williams,QB,Luther Burden,WR
+13,JAX-CHI,CHI,510,2,46,1,10,JAX,49,-9,early,trail8plus,1,pass,C.Williams,R.Odunze,attempt,Caleb Williams,QB,Rome Odunze,WR
+13,JAX-CHI,CHI,515,2,28,1,10,JAX,26,-2,early,within8,1,pass,C.Williams,S.Carlson,attempt,Caleb Williams,QB,Stephen Carlson,TE
+13,JAX-CHI,CHI,520,2,24,2,15,JAX,31,-2,early,within8,1,pass,C.Williams,R.Odunze,attempt,Caleb Williams,QB,Rome Odunze,WR
+13,JAX-CHI,CHI,524,2,10,3,13,JAX,29,-2,late,within8,1,pass,C.Williams,D.Swift,attempt,Caleb Williams,QB,D'Andre Swift,RB
+13,JAX-CHI,CHI,543,3,893,1,10,CHI,35,1,early,within8,0,pass,C.Williams,,attempt,Caleb Williams,QB,,
+13,JAX-CHI,CHI,544,3,885,2,10,CHI,35,1,early,within8,0,pass,C.Williams,S.Roush,attempt,Caleb Williams,QB,Sam Roush,TE
+13,JAX-CHI,CHI,545,3,877,3,10,CHI,35,1,late,within8,0,pass,C.Williams,L.Burden,attempt,Caleb Williams,QB,Luther Burden,WR
+13,JAX-CHI,JAX,551,3,839,1,10,JAX,37,-1,early,within8,0,pass,T.Lawrence,J.Cameron,attempt,Trevor Lawrence,QB,Josh Cameron,WR
+13,JAX-CHI,CHI,555,3,829,1,10,JAX,32,1,early,within8,0,pass,C.Williams,Z.Thomas,attempt,Caleb Williams,QB,Zavion Thomas,WR
+13,JAX-CHI,JAX,561,3,823,1,10,JAX,20,-8,early,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,562,3,789,2,6,JAX,24,-8,early,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,563,3,743,3,2,JAX,28,-8,late,within8,0,rush,C.Rodriguez,,other_rush,Chris Rodriguez,RB,,
+13,JAX-CHI,CHI,567,3,687,1,10,CHI,40,8,early,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,568,3,654,2,7,CHI,43,8,early,within8,0,pass,C.Williams,Z.Thomas,attempt,Caleb Williams,QB,Zavion Thomas,WR
+13,JAX-CHI,CHI,570,3,611,1,10,MID,50,8,early,within8,0,pass,C.Williams,S.Carlson,attempt,Caleb Williams,QB,Stephen Carlson,TE
+13,JAX-CHI,CHI,572,3,604,2,15,CHI,45,8,early,within8,0,pass,C.Williams,R.Odunze,attempt,Caleb Williams,QB,Rome Odunze,WR
+13,JAX-CHI,CHI,573,3,599,3,15,CHI,45,8,late,within8,0,pass,C.Williams,L.Burden,attempt,Caleb Williams,QB,Luther Burden,WR
+13,JAX-CHI,JAX,577,3,553,1,10,JAX,11,-8,early,within8,0,pass,T.Lawrence,J.Cameron,attempt,Trevor Lawrence,QB,Josh Cameron,WR
+13,JAX-CHI,JAX,578,3,520,2,3,JAX,18,-8,early,within8,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,579,3,478,1,10,JAX,33,-8,early,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,580,3,439,2,11,JAX,32,-8,early,within8,0,pass,T.Lawrence,T.Koziol,attempt,Trevor Lawrence,QB,Tanner Koziol,TE
+13,JAX-CHI,JAX,581,3,398,1,10,JAX,45,-8,early,within8,0,pass,T.Lawrence,C.Williams,attempt,Trevor Lawrence,QB,CJ Williams,WR
+13,JAX-CHI,JAX,582,3,395,2,10,JAX,45,-8,early,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,583,3,350,3,7,JAX,48,-8,late,within8,0,pass,T.Lawrence,J.Cameron,attempt,Trevor Lawrence,QB,Josh Cameron,WR
+13,JAX-CHI,JAX,584,3,311,1,10,CHI,44,-8,early,within8,0,pass,T.Lawrence,N.Boerkircher,attempt,Trevor Lawrence,QB,Nate Boerkircher,TE
+13,JAX-CHI,JAX,585,3,269,2,7,CHI,41,-8,early,within8,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,586,3,226,3,10,CHI,44,-8,late,within8,0,pass,T.Lawrence,J.Cameron,attempt,Trevor Lawrence,QB,Josh Cameron,WR
+13,JAX-CHI,CHI,591,3,222,1,10,CHI,36,8,early,within8,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,592,3,183,2,7,CHI,39,8,early,within8,0,pass,C.Williams,,attempt,Caleb Williams,QB,,
+13,JAX-CHI,CHI,595,3,174,3,7,CHI,39,8,late,within8,0,pass,C.Williams,R.Odunze,attempt,Caleb Williams,QB,Rome Odunze,WR
+13,JAX-CHI,CHI,596,3,129,1,10,JAX,42,8,early,within8,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,597,3,90,2,4,JAX,36,8,early,within8,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,598,3,49,3,2,JAX,34,8,late,within8,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,612,4,900,1,15,JAX,29,8,early,within8,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,613,4,868,2,13,JAX,27,8,early,within8,0,pass,C.Williams,L.Burden,attempt,Caleb Williams,QB,Luther Burden,WR
+13,JAX-CHI,CHI,614,4,835,3,10,JAX,24,8,late,within8,0,sack,C.Williams,,sack,Caleb Williams,QB,,
+13,JAX-CHI,JAX,618,4,788,1,10,JAX,38,-8,early,within8,0,sack,T.Lawrence,,sack,Trevor Lawrence,QB,,
+13,JAX-CHI,JAX,619,4,754,2,22,JAX,26,-8,early,within8,0,pass,T.Lawrence,Bri.Thomas,attempt,Trevor Lawrence,QB,Brian Thomas,WR
+13,JAX-CHI,JAX,620,4,749,3,22,JAX,26,-8,late,within8,0,pass,T.Lawrence,T.Hunter,attempt,Trevor Lawrence,QB,Travis Hunter,WR
+13,JAX-CHI,CHI,624,4,742,1,10,JAX,47,8,early,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,625,4,703,2,6,JAX,43,8,early,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,626,4,661,1,10,JAX,34,8,early,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,627,4,618,2,6,JAX,30,8,early,within8,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,628,4,582,3,3,JAX,27,8,late,within8,0,pass,C.Williams,L.Burden,attempt,Caleb Williams,QB,Luther Burden,WR
+13,JAX-CHI,CHI,629,4,553,1,10,JAX,21,8,early,within8,0,pass,C.Williams,K.Raymond,attempt,Caleb Williams,QB,Kalif Raymond,WR
+13,JAX-CHI,CHI,631,4,516,2,12,JAX,23,8,early,within8,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,632,4,472,3,9,JAX,20,8,late,within8,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,JAX,639,4,435,1,10,JAX,26,-11,early,trail8plus,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,640,4,400,2,4,JAX,32,-11,early,trail8plus,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,641,4,357,1,10,JAX,44,-11,early,trail8plus,0,pass,T.Lawrence,A.Abdullah,attempt,Trevor Lawrence,QB,Ameer Abdullah,RB
+13,JAX-CHI,JAX,642,4,310,1,10,CHI,40,-11,early,trail8plus,0,pass,T.Lawrence,Bri.Thomas,attempt,Trevor Lawrence,QB,Brian Thomas,WR
+13,JAX-CHI,JAX,643,4,305,2,10,CHI,40,-11,early,trail8plus,0,pass,T.Lawrence,T.Hunter,attempt,Trevor Lawrence,QB,Travis Hunter,WR
+13,JAX-CHI,JAX,645,4,300,3,15,CHI,45,-11,late,trail8plus,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,646,4,254,4,5,CHI,35,-11,late,trail8plus,0,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,CHI,648,4,250,1,10,CHI,36,11,early,lead8plus,0,rush,D.Swift,,other_rush,D'Andre Swift,RB,,
+13,JAX-CHI,CHI,649,4,209,2,7,CHI,39,11,early,lead8plus,0,pass,C.Williams,S.Carlson,attempt,Caleb Williams,QB,Stephen Carlson,TE
+13,JAX-CHI,CHI,651,4,202,3,2,CHI,44,11,late,lead8plus,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,652,4,194,1,10,MID,50,11,early,lead8plus,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,653,4,152,2,9,JAX,49,11,early,lead8plus,0,rush,K.Monangai,,other_rush,Kyle Monangai,RB,,
+13,JAX-CHI,CHI,655,4,147,3,4,JAX,44,11,late,lead8plus,0,pass,C.Williams,R.Odunze,attempt,Caleb Williams,QB,Rome Odunze,WR
+13,JAX-CHI,JAX,661,4,136,1,10,JAX,40,-18,early,trail8plus,0,rush,A.Abdullah,,other_rush,Ameer Abdullah,RB,,
+13,JAX-CHI,JAX,663,4,120,2,6,JAX,44,-18,early,trail8plus,1,pass,T.Lawrence,J.Meyers,attempt,Trevor Lawrence,QB,Jakobi Meyers,WR
+13,JAX-CHI,JAX,664,4,114,3,6,JAX,44,-18,late,trail8plus,1,pass,T.Lawrence,J.Cameron,attempt,Trevor Lawrence,QB,Josh Cameron,WR
+13,JAX-CHI,JAX,665,4,112,4,6,JAX,44,-18,late,trail8plus,1,sack,T.Lawrence,,sack,Trevor Lawrence,QB,,
+13,JAX-CHI,CHI,667,4,105,1,10,JAX,38,18,early,lead8plus,1,rush,C.Williams,,kneel,Caleb Williams,QB,,
+13,JAX-CHI,CHI,668,4,65,2,10,JAX,38,18,early,lead8plus,1,rush,C.Williams,,kneel,Caleb Williams,QB,,
+13,JAX-CHI,CHI,669,4,38,3,11,JAX,39,18,late,lead8plus,1,rush,C.Williams,,kneel,Caleb Williams,QB,,
+13,KC-LAR,KC,371,1,893,1,10,KC,29,0,early,within8,0,pass,P.Mahomes,K.Walker,attempt,Patrick Mahomes,QB,Kenneth Walker,RB
+13,KC-LAR,KC,372,1,867,1,10,KC,47,0,early,within8,0,pass,P.Mahomes,C.Allen,attempt,Patrick Mahomes,QB,Cyrus Allen,WR
+13,KC-LAR,KC,375,1,834,2,20,KC,37,0,early,within8,0,pass,P.Mahomes,X.Worthy,attempt,Patrick Mahomes,QB,Xavier Worthy,WR
+13,KC-LAR,KC,376,1,799,3,15,KC,42,0,late,within8,0,pass,P.Mahomes,T.Kelce,attempt,Patrick Mahomes,QB,Travis Kelce,TE
+13,KC-LAR,LAR,380,1,785,1,10,LA,20,0,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,381,1,750,2,1,LA,29,0,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,382,1,711,1,10,LA,33,0,early,within8,0,pass,M.Stafford,C.Parkinson,attempt,Matthew Stafford,QB,Colby Parkinson,TE
+13,KC-LAR,LAR,384,1,663,1,10,LA,48,0,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,385,1,624,2,11,LA,47,0,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,386,1,579,3,6,KC,48,0,late,within8,0,pass,M.Stafford,T.Atwell,attempt,Matthew Stafford,QB,Tutu Atwell,WR
+13,KC-LAR,LAR,387,1,542,1,10,KC,37,0,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,388,1,503,2,7,KC,34,0,early,within8,0,pass,M.Stafford,M.Klare,attempt,Matthew Stafford,QB,Max Klare,TE
+13,KC-LAR,LAR,389,1,496,3,7,KC,34,0,late,within8,0,sack,M.Stafford,,sack,Matthew Stafford,QB,,
+13,KC-LAR,KC,393,1,443,1,10,KC,8,0,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,394,1,408,2,7,KC,11,0,early,within8,0,pass,P.Mahomes,K.Walker,attempt,Patrick Mahomes,QB,Kenneth Walker,RB
+13,KC-LAR,KC,395,1,369,1,10,KC,26,0,early,within8,0,pass,P.Mahomes,X.Worthy,attempt,Patrick Mahomes,QB,Xavier Worthy,WR
+13,KC-LAR,KC,399,1,355,2,10,KC,26,0,early,within8,0,pass,P.Mahomes,T.Kelce,attempt,Patrick Mahomes,QB,Travis Kelce,TE
+13,KC-LAR,KC,400,1,312,3,7,KC,29,0,late,within8,0,pass,P.Mahomes,R.Rice,attempt,Patrick Mahomes,QB,Rashee Rice,WR
+13,KC-LAR,KC,401,1,273,1,10,KC,42,0,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,402,1,238,2,12,KC,40,0,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,403,1,201,3,7,KC,45,0,late,within8,0,pass,P.Mahomes,T.Kelce,attempt,Patrick Mahomes,QB,Travis Kelce,TE
+13,KC-LAR,LAR,408,1,191,1,10,LA,29,0,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,409,1,172,2,8,LA,31,0,early,within8,0,pass,M.Stafford,C.Parkinson,attempt,Matthew Stafford,QB,Colby Parkinson,TE
+13,KC-LAR,LAR,410,1,145,3,4,LA,35,0,late,within8,0,rush,M.Stafford,,scramble,Matthew Stafford,QB,,
+13,KC-LAR,LAR,413,1,111,1,10,KC,25,0,early,within8,0,pass,M.Stafford,C.Daniels,attempt,Matthew Stafford,QB,C.J. Daniels,WR
+13,KC-LAR,LAR,414,1,105,2,10,KC,25,0,early,within8,0,pass,M.Stafford,K.Williams,attempt,Matthew Stafford,QB,Kyren Williams,RB
+13,KC-LAR,LAR,415,1,61,3,9,KC,24,0,late,within8,0,pass,M.Stafford,X.Smith,attempt,Matthew Stafford,QB,Xavier Smith,WR
+13,KC-LAR,KC,419,1,54,1,10,KC,33,0,early,within8,0,pass,P.Mahomes,E.Johnson,attempt,Patrick Mahomes,QB,Emmett Johnson,RB
+13,KC-LAR,KC,420,1,17,1,10,KC,45,0,early,within8,0,pass,P.Mahomes,R.Rice,attempt,Patrick Mahomes,QB,Rashee Rice,WR
+13,KC-LAR,KC,433,2,900,1,10,LA,39,0,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,436,2,847,2,16,LA,45,0,early,within8,0,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,438,2,805,3,8,LA,37,0,late,within8,0,pass,P.Mahomes,C.Allen,attempt,Patrick Mahomes,QB,Cyrus Allen,WR
+13,KC-LAR,LAR,447,2,756,1,10,LA,35,-3,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,448,2,727,2,6,LA,39,-3,early,within8,0,pass,M.Stafford,K.Mumpfield,attempt,Matthew Stafford,QB,Konata Mumpfield,WR
+13,KC-LAR,LAR,449,2,686,1,10,KC,42,-3,early,within8,0,rush,K.Williams,,other_rush,Kyren Williams,RB,,
+13,KC-LAR,LAR,450,2,643,2,7,KC,39,-3,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,451,2,618,3,5,KC,37,-3,late,within8,0,rush,M.Stafford,,scramble,Matthew Stafford,QB,,
+13,KC-LAR,LAR,455,2,594,1,10,KC,31,-3,early,within8,0,rush,K.Williams,,other_rush,Kyren Williams,RB,,
+13,KC-LAR,LAR,456,2,566,2,4,KC,25,-3,early,within8,0,pass,M.Stafford,K.Mumpfield,attempt,Matthew Stafford,QB,Konata Mumpfield,WR
+13,KC-LAR,LAR,457,2,525,1,10,KC,16,-3,early,within8,0,pass,M.Stafford,M.Klare,attempt,Matthew Stafford,QB,Max Klare,TE
+13,KC-LAR,KC,464,2,510,1,10,KC,15,-4,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,465,2,470,2,9,KC,16,-4,early,within8,0,pass,P.Mahomes,T.Kelce,attempt,Patrick Mahomes,QB,Travis Kelce,TE
+13,KC-LAR,KC,466,2,430,3,6,KC,19,-4,late,within8,0,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,467,2,392,1,10,KC,33,-4,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,468,2,350,2,10,KC,33,-4,early,within8,0,pass,P.Mahomes,R.Rice,attempt,Patrick Mahomes,QB,Rashee Rice,WR
+13,KC-LAR,KC,469,2,322,1,10,KC,49,-4,early,within8,0,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,470,2,280,1,10,LA,24,-4,early,within8,0,pass,P.Mahomes,N.Gray,attempt,Patrick Mahomes,QB,Noah Gray,TE
+13,KC-LAR,KC,471,2,276,2,10,LA,24,-4,early,within8,0,pass,P.Mahomes,R.Rice,attempt,Patrick Mahomes,QB,Rashee Rice,WR
+13,KC-LAR,KC,472,2,273,3,10,LA,24,-4,late,within8,0,rush,P.Mahomes,,scramble,Patrick Mahomes,QB,,
+13,KC-LAR,LAR,478,2,218,1,10,LA,29,1,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,479,2,177,2,6,LA,33,1,early,within8,0,pass,M.Stafford,,attempt,Matthew Stafford,QB,,
+13,KC-LAR,LAR,481,2,171,3,6,LA,33,1,late,within8,0,pass,M.Stafford,K.Williams,attempt,Matthew Stafford,QB,Kyren Williams,RB
+13,KC-LAR,KC,486,2,152,1,10,KC,20,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,491,2,120,2,21,KC,9,-1,early,within8,1,pass,P.Mahomes,E.Johnson,attempt,Patrick Mahomes,QB,Emmett Johnson,RB
+13,KC-LAR,KC,492,2,87,3,2,KC,28,-1,late,within8,1,pass,P.Mahomes,X.Worthy,attempt,Patrick Mahomes,QB,Xavier Worthy,WR
+13,KC-LAR,KC,495,2,75,1,10,MID,50,-1,early,within8,1,pass,P.Mahomes,T.Kelce,attempt,Patrick Mahomes,QB,Travis Kelce,TE
+13,KC-LAR,KC,496,2,70,2,10,MID,50,-1,early,within8,1,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,497,2,51,1,10,LA,39,-1,early,within8,1,pass,P.Mahomes,E.Johnson,attempt,Patrick Mahomes,QB,Emmett Johnson,RB
+13,KC-LAR,KC,501,2,35,2,4,LA,33,-1,early,within8,1,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,506,2,31,1,10,LA,29,-1,early,within8,1,pass,P.Mahomes,N.Gray,attempt,Patrick Mahomes,QB,Noah Gray,TE
+13,KC-LAR,KC,507,2,18,1,10,LA,14,-1,early,within8,1,pass,P.Mahomes,,spike,Patrick Mahomes,QB,,
+13,KC-LAR,KC,508,2,17,2,10,LA,14,-1,early,within8,1,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,510,2,12,3,10,LA,14,-1,late,within8,1,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,LAR,515,2,4,1,10,LA,35,-2,early,within8,1,rush,M.Stafford,,kneel,Matthew Stafford,QB,,
+13,KC-LAR,LAR,532,3,893,1,10,LA,15,-2,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,533,3,855,1,10,KC,40,-2,early,within8,0,pass,M.Stafford,C.Parkinson,attempt,Matthew Stafford,QB,Colby Parkinson,TE
+13,KC-LAR,LAR,534,3,815,2,3,KC,33,-2,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,535,3,772,1,10,KC,28,-2,early,within8,0,rush,K.Williams,,other_rush,Kyren Williams,RB,,
+13,KC-LAR,LAR,536,3,731,2,8,KC,26,-2,early,within8,0,pass,M.Stafford,T.Higbee,attempt,Matthew Stafford,QB,Tyler Higbee,TE
+13,KC-LAR,LAR,537,3,694,1,10,KC,10,-2,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,538,3,654,2,7,KC,7,-2,early,within8,0,rush,X.Smith,,other_rush,Xavier Smith,WR,,
+13,KC-LAR,LAR,539,3,610,3,4,KC,4,-2,late,within8,0,pass,M.Stafford,C.Daniels,attempt,Matthew Stafford,QB,C.J. Daniels,WR
+13,KC-LAR,KC,545,3,593,1,10,KC,36,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,546,3,559,2,8,KC,38,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,547,3,526,3,2,KC,44,-1,late,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,548,3,486,1,10,KC,49,-1,early,within8,0,pass,P.Mahomes,N.Gray,attempt,Patrick Mahomes,QB,Noah Gray,TE
+13,KC-LAR,KC,549,3,453,2,4,LA,45,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,550,3,419,3,6,LA,47,-1,late,within8,0,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,551,3,385,1,10,LA,38,-1,early,within8,0,pass,P.Mahomes,R.Rice,attempt,Patrick Mahomes,QB,Rashee Rice,WR
+13,KC-LAR,LAR,554,3,377,1,10,LA,22,1,early,within8,0,pass,M.Stafford,C.Parkinson,attempt,Matthew Stafford,QB,Colby Parkinson,TE
+13,KC-LAR,LAR,555,3,337,2,7,LA,25,1,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,556,3,292,3,11,LA,21,1,late,within8,0,sack,M.Stafford,,sack,Matthew Stafford,QB,,
+13,KC-LAR,KC,559,3,250,1,10,LA,41,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,560,3,217,2,6,LA,37,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,561,3,176,3,4,LA,35,-1,late,within8,0,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,562,3,140,1,10,LA,29,-1,early,within8,0,rush,E.Johnson,,other_rush,Emmett Johnson,RB,,
+13,KC-LAR,KC,563,3,101,2,12,LA,31,-1,early,within8,0,pass,P.Mahomes,R.Rice,attempt,Patrick Mahomes,QB,Rashee Rice,WR
+13,KC-LAR,KC,564,3,98,3,12,LA,31,-1,late,within8,0,pass,P.Mahomes,T.Kelce,attempt,Patrick Mahomes,QB,Travis Kelce,TE
+13,KC-LAR,LAR,568,3,85,1,10,LA,39,1,early,within8,0,pass,M.Stafford,B.Corum,attempt,Matthew Stafford,QB,Blake Corum,RB
+13,KC-LAR,LAR,569,3,62,2,11,LA,38,1,early,within8,0,pass,M.Stafford,B.Corum,attempt,Matthew Stafford,QB,Blake Corum,RB
+13,KC-LAR,LAR,570,3,35,3,7,LA,42,1,late,within8,0,pass,M.Stafford,T.Higbee,attempt,Matthew Stafford,QB,Tyler Higbee,TE
+13,KC-LAR,KC,574,3,19,1,10,KC,20,-1,early,within8,0,pass,P.Mahomes,X.Worthy,attempt,Patrick Mahomes,QB,Xavier Worthy,WR
+13,KC-LAR,KC,587,4,900,1,10,LA,42,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,588,4,863,2,6,LA,38,-1,early,within8,0,pass,P.Mahomes,C.Allen,attempt,Patrick Mahomes,QB,Cyrus Allen,WR
+13,KC-LAR,KC,589,4,858,3,6,LA,38,-1,late,within8,0,pass,P.Mahomes,J.Downs,attempt,Patrick Mahomes,QB,Josh Downs,WR
+13,KC-LAR,KC,590,4,821,1,10,LA,31,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,591,4,780,2,8,LA,29,-1,early,within8,0,pass,P.Mahomes,K.Walker,attempt,Patrick Mahomes,QB,Kenneth Walker,RB
+13,KC-LAR,KC,592,4,738,3,1,LA,22,-1,late,within8,0,pass,P.Mahomes,,attempt,Patrick Mahomes,QB,,
+13,KC-LAR,KC,593,4,734,4,1,LA,22,-1,late,within8,0,pass,P.Mahomes,T.Kelce,attempt,Patrick Mahomes,QB,Travis Kelce,TE
+13,KC-LAR,KC,594,4,700,1,10,LA,14,-1,early,within8,0,pass,P.Mahomes,C.Allen,attempt,Patrick Mahomes,QB,Cyrus Allen,WR
+13,KC-LAR,KC,595,4,660,2,1,LA,5,-1,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,LAR,601,4,655,1,10,LA,20,-7,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,602,4,620,2,4,LA,26,-7,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,603,4,580,3,1,LA,29,-7,late,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,604,4,539,1,10,LA,35,-7,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,605,4,498,2,7,LA,38,-7,early,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,606,4,453,3,4,LA,41,-7,late,within8,0,pass,M.Stafford,K.Mumpfield,attempt,Matthew Stafford,QB,Konata Mumpfield,WR
+13,KC-LAR,LAR,607,4,410,1,10,LA,46,-7,early,within8,0,pass,M.Stafford,T.Higbee,attempt,Matthew Stafford,QB,Tyler Higbee,TE
+13,KC-LAR,LAR,608,4,366,1,10,KC,37,-7,early,within8,0,rush,K.Williams,,other_rush,Kyren Williams,RB,,
+13,KC-LAR,LAR,609,4,322,2,7,KC,34,-7,early,within8,0,pass,M.Stafford,K.Mumpfield,attempt,Matthew Stafford,QB,Konata Mumpfield,WR
+13,KC-LAR,LAR,610,4,317,3,7,KC,34,-7,late,within8,0,rush,B.Corum,,other_rush,Blake Corum,RB,,
+13,KC-LAR,LAR,611,4,272,4,2,KC,29,-7,late,within8,0,sack,M.Stafford,,sack,Matthew Stafford,QB,,
+13,KC-LAR,KC,614,4,266,1,10,KC,38,7,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,615,4,220,1,10,KC,49,7,early,within8,0,rush,P.Mahomes,,other_rush,Patrick Mahomes,QB,,
+13,KC-LAR,KC,617,4,214,2,1,LA,42,7,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,620,4,205,3,1,LA,42,7,late,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,622,4,163,1,10,LA,37,7,early,within8,0,rush,K.Walker,,other_rush,Kenneth Walker,RB,,
+13,KC-LAR,KC,624,4,159,2,9,LA,36,7,early,within8,0,pass,P.Mahomes,R.Rice,attempt,Patrick Mahomes,QB,Rashee Rice,WR
+13,KC-LAR,KC,626,4,120,3,2,LA,29,7,late,within8,1,rush,P.Mahomes,,scramble,Patrick Mahomes,QB,,
+13,KC-LAR,KC,627,4,76,1,10,LA,18,7,early,within8,1,rush,P.Mahomes,,kneel,Patrick Mahomes,QB,,
+13,KC-LAR,KC,628,4,38,2,11,LA,19,7,early,within8,1,rush,P.Mahomes,,kneel,Patrick Mahomes,QB,,
+13,LAC-TB,TB,375,1,894,1,10,TB,28,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,376,1,857,2,9,TB,29,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,377,1,817,3,5,TB,33,0,late,within8,0,pass,B.Mayfield,C.Otton,attempt,Baker Mayfield,QB,Cade Otton,TE
+13,LAC-TB,TB,378,1,783,1,10,TB,43,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,379,1,743,2,11,TB,42,0,early,within8,0,pass,B.Mayfield,C.Godwin,attempt,Baker Mayfield,QB,Chris Godwin,WR
+13,LAC-TB,TB,380,1,707,1,10,LAC,43,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,381,1,672,2,9,LAC,42,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,382,1,628,3,5,LAC,38,0,late,within8,0,rush,B.Mayfield,,scramble,Baker Mayfield,QB,,
+13,LAC-TB,TB,383,1,586,1,10,LAC,31,0,early,within8,0,rush,T.Johnson,,other_rush,Tez Johnson,WR,,
+13,LAC-TB,TB,384,1,542,2,20,LAC,41,0,early,within8,0,pass,B.Mayfield,E.Egbuka,attempt,Baker Mayfield,QB,Emeka Egbuka,WR
+13,LAC-TB,TB,385,1,538,3,20,LAC,41,0,late,within8,0,pass,B.Mayfield,C.Godwin,attempt,Baker Mayfield,QB,Chris Godwin,WR
+13,LAC-TB,LAC,391,1,490,1,10,LAC,19,-3,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,392,1,460,1,10,LAC,30,-3,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,393,1,416,2,7,LAC,33,-3,early,within8,0,rush,J.Herbert,,scramble,Justin Herbert,QB,,
+13,LAC-TB,LAC,394,1,374,1,10,LAC,43,-3,early,within8,0,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,LAC,395,1,328,1,10,TB,23,-3,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,396,1,287,2,10,TB,23,-3,early,within8,0,pass,J.Herbert,D.Njoku,attempt,Justin Herbert,QB,David Njoku,TE
+13,LAC-TB,LAC,397,1,248,3,10,TB,23,-3,late,within8,0,pass,J.Herbert,,attempt,Justin Herbert,QB,,
+13,LAC-TB,TB,403,1,228,1,10,TB,38,0,early,within8,0,pass,B.Mayfield,C.Otton,attempt,Baker Mayfield,QB,Cade Otton,TE
+13,LAC-TB,TB,404,1,187,1,10,LAC,45,0,early,within8,0,pass,B.Mayfield,B.Sharp,attempt,Baker Mayfield,QB,Bauer Sharp,TE
+13,LAC-TB,TB,405,1,147,1,10,LAC,30,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,407,1,85,2,12,LAC,32,0,early,within8,0,pass,B.Mayfield,C.Otton,attempt,Baker Mayfield,QB,Cade Otton,TE
+13,LAC-TB,TB,408,1,37,1,10,LAC,11,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,421,2,900,2,9,LAC,10,0,early,within8,0,pass,B.Mayfield,E.Egbuka,attempt,Baker Mayfield,QB,Emeka Egbuka,WR
+13,LAC-TB,TB,422,2,897,3,9,LAC,10,0,late,within8,0,pass,B.Mayfield,C.Godwin,attempt,Baker Mayfield,QB,Chris Godwin,WR
+13,LAC-TB,LAC,428,2,890,1,10,LAC,2,0,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,429,2,856,1,10,LAC,15,0,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,430,2,811,2,11,LAC,14,0,early,within8,0,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,LAC,434,2,763,1,10,LAC,36,0,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,435,2,722,2,11,LAC,35,0,early,within8,0,pass,J.Herbert,K.Mitchell,attempt,Justin Herbert,QB,Keaton Mitchell,RB
+13,LAC-TB,LAC,436,2,714,3,11,LAC,35,0,late,within8,0,pass,J.Herbert,O.Gadsden,attempt,Justin Herbert,QB,Oronde Gadsden,TE
+13,LAC-TB,TB,441,2,709,1,10,TB,37,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,442,2,673,2,6,TB,41,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,443,2,630,3,5,TB,42,0,late,within8,0,pass,B.Mayfield,E.Egbuka,attempt,Baker Mayfield,QB,Emeka Egbuka,WR
+13,LAC-TB,TB,448,2,608,1,10,LAC,33,0,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,449,2,569,2,8,LAC,31,0,early,within8,0,rush,T.Johnson,,other_rush,Tez Johnson,WR,,
+13,LAC-TB,TB,450,2,521,3,7,LAC,30,0,late,within8,0,pass,B.Mayfield,,attempt,Baker Mayfield,QB,,
+13,LAC-TB,LAC,457,2,514,1,10,LAC,35,-3,early,within8,0,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,LAC,458,2,481,1,10,LAC,49,-3,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,459,2,444,2,6,TB,47,-3,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,460,2,393,1,10,TB,41,-3,early,within8,0,rush,K.Mitchell,,other_rush,Keaton Mitchell,RB,,
+13,LAC-TB,LAC,461,2,356,2,12,TB,43,-3,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,462,2,313,3,9,TB,40,-3,late,within8,0,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,TB,467,2,305,1,10,TB,35,3,early,within8,0,pass,B.Mayfield,B.Irving,attempt,Baker Mayfield,QB,Bucky Irving,RB
+13,LAC-TB,TB,469,2,273,2,4,TB,41,3,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,470,2,230,3,2,TB,43,3,late,within8,0,pass,B.Mayfield,C.Godwin,attempt,Baker Mayfield,QB,Chris Godwin,WR
+13,LAC-TB,TB,472,2,188,4,1,TB,44,3,late,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,477,2,178,1,10,TB,45,3,early,within8,0,pass,B.Mayfield,B.Irving,attempt,Baker Mayfield,QB,Bucky Irving,RB
+13,LAC-TB,TB,478,2,134,1,10,LAC,44,3,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,480,2,120,2,10,LAC,44,3,early,within8,1,pass,B.Mayfield,C.Otton,attempt,Baker Mayfield,QB,Cade Otton,TE
+13,LAC-TB,TB,483,2,76,1,10,LAC,29,3,early,within8,1,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,486,2,47,2,17,LAC,36,3,early,within8,1,pass,B.Mayfield,T.Hurst,attempt,Baker Mayfield,QB,Ted Hurst,WR
+13,LAC-TB,TB,487,2,42,1,10,LAC,16,3,early,within8,1,pass,B.Mayfield,B.Irving,attempt,Baker Mayfield,QB,Bucky Irving,RB
+13,LAC-TB,LAC,493,2,28,1,10,LAC,28,-10,early,trail8plus,1,pass,J.Herbert,Q.Johnston,attempt,Justin Herbert,QB,Quentin Johnston,WR
+13,LAC-TB,LAC,495,2,24,2,5,LAC,33,-10,early,trail8plus,1,pass,J.Herbert,K.Mitchell,attempt,Justin Herbert,QB,Keaton Mitchell,RB
+13,LAC-TB,LAC,496,2,21,3,5,LAC,33,-10,late,trail8plus,1,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,TB,500,2,3,1,10,TB,2,10,early,lead8plus,1,rush,B.Mayfield,,kneel,Baker Mayfield,QB,,
+13,LAC-TB,LAC,518,3,891,1,10,LAC,38,-10,early,trail8plus,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,519,3,847,2,5,LAC,43,-10,early,trail8plus,0,rush,K.Mitchell,,other_rush,Keaton Mitchell,RB,,
+13,LAC-TB,LAC,520,3,804,3,4,LAC,44,-10,late,trail8plus,0,pass,J.Herbert,D.Njoku,attempt,Justin Herbert,QB,David Njoku,TE
+13,LAC-TB,LAC,521,3,767,1,10,TB,38,-10,early,trail8plus,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,522,3,724,2,7,TB,35,-10,early,trail8plus,0,pass,J.Herbert,Q.Johnston,attempt,Justin Herbert,QB,Quentin Johnston,WR
+13,LAC-TB,LAC,523,3,717,3,7,TB,35,-10,late,trail8plus,0,pass,J.Herbert,D.Njoku,attempt,Justin Herbert,QB,David Njoku,TE
+13,LAC-TB,LAC,524,3,682,1,10,TB,23,-10,early,trail8plus,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,525,3,643,2,8,TB,21,-10,early,trail8plus,0,rush,K.Mitchell,,other_rush,Keaton Mitchell,RB,,
+13,LAC-TB,LAC,526,3,602,3,4,TB,17,-10,late,trail8plus,0,pass,J.Herbert,D.Njoku,attempt,Justin Herbert,QB,David Njoku,TE
+13,LAC-TB,LAC,527,3,563,1,10,TB,12,-10,early,trail8plus,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,528,3,529,2,9,TB,11,-10,early,trail8plus,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,529,3,485,3,8,TB,10,-10,late,trail8plus,0,pass,J.Herbert,D.Njoku,attempt,Justin Herbert,QB,David Njoku,TE
+13,LAC-TB,TB,535,3,431,1,10,TB,31,7,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,536,3,392,2,13,TB,28,7,early,within8,0,pass,B.Mayfield,,attempt,Baker Mayfield,QB,,
+13,LAC-TB,TB,537,3,382,3,13,TB,28,7,late,within8,0,pass,B.Mayfield,T.Hurst,attempt,Baker Mayfield,QB,Ted Hurst,WR
+13,LAC-TB,TB,538,3,335,1,10,TB,45,7,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,539,3,296,2,8,TB,47,7,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,540,3,249,1,10,LAC,44,7,early,within8,0,pass,B.Mayfield,T.Hurst,attempt,Baker Mayfield,QB,Ted Hurst,WR
+13,LAC-TB,TB,541,3,244,2,10,LAC,44,7,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,542,3,201,3,6,LAC,40,7,late,within8,0,pass,B.Mayfield,J.McMillan,attempt,Baker Mayfield,QB,Jalen McMillan,WR
+13,LAC-TB,LAC,547,3,192,1,10,TB,47,-7,early,within8,0,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,LAC,548,3,152,1,10,TB,28,-7,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,549,3,110,2,12,TB,30,-7,early,within8,0,sack,J.Herbert,,sack,Justin Herbert,QB,,
+13,LAC-TB,LAC,550,3,67,3,18,TB,36,-7,late,within8,0,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,LAC,551,3,25,1,10,TB,17,-7,early,within8,0,rush,O.Hampton,,other_rush,Omarion Hampton,RB,,
+13,LAC-TB,LAC,564,4,900,2,9,TB,16,-7,early,within8,0,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,LAC,565,4,897,3,9,TB,16,-7,late,within8,0,pass,J.Herbert,K.Mitchell,attempt,Justin Herbert,QB,Keaton Mitchell,RB
+13,LAC-TB,TB,571,4,884,1,10,TB,37,4,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,572,4,846,2,3,TB,44,4,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,573,4,801,3,2,TB,45,4,late,within8,0,pass,B.Mayfield,E.Egbuka,attempt,Baker Mayfield,QB,Emeka Egbuka,WR
+13,LAC-TB,TB,574,4,760,1,10,LAC,49,4,early,within8,0,pass,B.Mayfield,,attempt,Baker Mayfield,QB,,
+13,LAC-TB,TB,575,4,751,2,10,LAC,49,4,early,within8,0,pass,B.Mayfield,J.McMillan,attempt,Baker Mayfield,QB,Jalen McMillan,WR
+13,LAC-TB,TB,576,4,747,3,10,LAC,49,4,late,within8,0,rush,B.Mayfield,,scramble,Baker Mayfield,QB,,
+13,LAC-TB,TB,577,4,702,1,10,LAC,33,4,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,578,4,662,2,8,LAC,31,4,early,within8,0,pass,E.Egbuka,C.Godwin,attempt,Emeka Egbuka,WR,Chris Godwin,WR
+13,LAC-TB,TB,579,4,657,3,8,LAC,31,4,late,within8,0,pass,B.Mayfield,E.Egbuka,attempt,Baker Mayfield,QB,Emeka Egbuka,WR
+13,LAC-TB,TB,580,4,623,1,10,LAC,15,4,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,581,4,581,2,8,LAC,13,4,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,582,4,539,3,5,LAC,10,4,late,within8,0,pass,B.Mayfield,E.Egbuka,attempt,Baker Mayfield,QB,Emeka Egbuka,WR
+13,LAC-TB,TB,583,4,499,1,4,LAC,4,4,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,584,4,459,2,1,LAC,1,4,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,585,4,418,3,1,LAC,1,4,late,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,590,4,413,4,1,LAC,1,4,late,within8,0,rush,B.Mayfield,,other_rush,Baker Mayfield,QB,,
+13,LAC-TB,LAC,596,4,410,1,10,LAC,20,-11,early,trail8plus,0,pass,J.Herbert,T.Harris,attempt,Justin Herbert,QB,Tre' Harris,WR
+13,LAC-TB,LAC,597,4,390,2,7,LAC,23,-11,early,trail8plus,0,pass,J.Herbert,L.McConkey,attempt,Justin Herbert,QB,Ladd McConkey,WR
+13,LAC-TB,LAC,598,4,351,1,10,LAC,32,-11,early,trail8plus,0,rush,J.Herbert,,scramble,Justin Herbert,QB,,
+13,LAC-TB,LAC,599,4,327,2,7,LAC,35,-11,early,trail8plus,0,pass,J.Herbert,T.Harris,attempt,Justin Herbert,QB,Tre' Harris,WR
+13,LAC-TB,LAC,600,4,307,3,1,LAC,41,-11,late,trail8plus,0,pass,J.Herbert,Q.Johnston,attempt,Justin Herbert,QB,Quentin Johnston,WR
+13,LAC-TB,LAC,601,4,285,1,10,TB,45,-11,early,trail8plus,0,pass,J.Herbert,C.Kolar,attempt,Justin Herbert,QB,Charlie Kolar,TE
+13,LAC-TB,LAC,602,4,262,2,4,TB,39,-11,early,trail8plus,0,rush,J.Herbert,,scramble,Justin Herbert,QB,,
+13,LAC-TB,LAC,603,4,239,3,3,TB,38,-11,late,trail8plus,0,pass,J.Herbert,K.Mitchell,attempt,Justin Herbert,QB,Keaton Mitchell,RB
+13,LAC-TB,LAC,604,4,232,1,10,TB,33,-11,early,trail8plus,0,pass,J.Herbert,T.Harris,attempt,Justin Herbert,QB,Tre' Harris,WR
+13,LAC-TB,LAC,605,4,226,2,10,TB,33,-11,early,trail8plus,0,pass,J.Herbert,Q.Johnston,attempt,Justin Herbert,QB,Quentin Johnston,WR
+13,LAC-TB,LAC,606,4,222,3,10,TB,33,-11,late,trail8plus,0,sack,J.Herbert,,sack,Justin Herbert,QB,,
+13,LAC-TB,TB,613,4,205,1,10,TB,33,8,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,615,4,201,2,10,TB,33,8,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,617,4,195,3,3,TB,40,8,late,within8,0,pass,B.Mayfield,E.Egbuka,attempt,Baker Mayfield,QB,Emeka Egbuka,WR
+13,LAC-TB,TB,619,4,190,1,10,TB,44,8,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,620,4,146,2,5,TB,49,8,early,within8,0,rush,B.Irving,,other_rush,Bucky Irving,RB,,
+13,LAC-TB,TB,622,4,120,1,10,LAC,34,8,early,within8,1,rush,B.Mayfield,,kneel,Baker Mayfield,QB,,
+13,LAC-TB,TB,623,4,76,2,11,LAC,35,8,early,within8,1,rush,B.Mayfield,,kneel,Baker Mayfield,QB,,
+13,LAC-TB,TB,624,4,39,3,12,LAC,36,8,late,within8,1,rush,B.Mayfield,,kneel,Baker Mayfield,QB,,
+13,MIA-DEN,DEN,387,1,897,1,10,DEN,22,0,early,within8,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,388,1,865,2,2,DEN,30,0,early,within8,0,rush,J.Waddle,,other_rush,Jaylen Waddle,WR,,
+13,MIA-DEN,DEN,389,1,835,1,10,DEN,40,0,early,within8,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,390,1,796,2,6,DEN,44,0,early,within8,0,pass,B.Nix,R.Harvey,attempt,Bo Nix,QB,RJ Harvey,RB
+13,MIA-DEN,DEN,391,1,765,3,2,DEN,48,0,late,within8,0,pass,B.Nix,J.Coleman,attempt,Bo Nix,QB,Jonah Coleman,RB
+13,MIA-DEN,DEN,392,1,733,1,10,MIA,49,0,early,within8,0,pass,B.Nix,T.Franklin,attempt,Bo Nix,QB,Troy Franklin,WR
+13,MIA-DEN,DEN,393,1,729,2,10,MIA,49,0,early,within8,0,pass,B.Nix,P.Bryant,attempt,Bo Nix,QB,Pat Bryant,WR
+13,MIA-DEN,DEN,394,1,696,1,10,MIA,31,0,early,within8,0,rush,R.Harvey,,other_rush,RJ Harvey,RB,,
+13,MIA-DEN,DEN,395,1,657,2,8,MIA,29,0,early,within8,0,pass,B.Nix,P.Bryant,attempt,Bo Nix,QB,Pat Bryant,WR
+13,MIA-DEN,DEN,396,1,625,3,3,MIA,24,0,late,within8,0,rush,M.Mims,,other_rush,Marvin Mims,WR,,
+13,MIA-DEN,MIA,402,1,580,1,10,MIA,25,-3,early,within8,0,pass,K.McCord,C.Douglas,attempt,Kyle McCord,QB,Caleb Douglas,WR
+13,MIA-DEN,MIA,403,1,533,1,10,DEN,48,-3,early,within8,0,rush,O.Gordon,,other_rush,Ollie Gordon,RB,,
+13,MIA-DEN,MIA,404,1,494,2,9,DEN,47,-3,early,within8,0,pass,K.McCord,C.Douglas,attempt,Kyle McCord,QB,Caleb Douglas,WR
+13,MIA-DEN,MIA,405,1,490,3,9,DEN,47,-3,late,within8,0,pass,K.McCord,C.Douglas,attempt,Kyle McCord,QB,Caleb Douglas,WR
+13,MIA-DEN,MIA,406,1,448,1,10,DEN,35,-3,early,within8,0,rush,O.Gordon,,other_rush,Ollie Gordon,RB,,
+13,MIA-DEN,MIA,407,1,413,2,5,DEN,30,-3,early,within8,0,pass,K.McCord,G.Dulcich,attempt,Kyle McCord,QB,Greg Dulcich,TE
+13,MIA-DEN,MIA,408,1,383,1,10,DEN,25,-3,early,within8,0,rush,O.Gordon,,other_rush,Ollie Gordon,RB,,
+13,MIA-DEN,MIA,409,1,343,2,8,DEN,23,-3,early,within8,0,rush,J.Wright,,other_rush,Jaylen Wright,RB,,
+13,MIA-DEN,MIA,411,1,300,3,9,DEN,24,-3,late,within8,0,pass,K.McCord,O.Gordon,attempt,Kyle McCord,QB,Ollie Gordon,RB
+13,MIA-DEN,DEN,417,1,252,1,10,DEN,35,0,early,within8,0,pass,B.Nix,J.Waddle,attempt,Bo Nix,QB,Jaylen Waddle,WR
+13,MIA-DEN,DEN,418,1,213,1,10,MID,50,0,early,within8,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,419,1,178,2,9,MIA,49,0,early,within8,0,pass,B.Nix,R.Harvey,attempt,Bo Nix,QB,RJ Harvey,RB
+13,MIA-DEN,DEN,420,1,136,3,1,MIA,41,0,late,within8,0,pass,B.Nix,N.Adkins,attempt,Bo Nix,QB,Nate Adkins,TE
+13,MIA-DEN,DEN,422,1,110,1,10,MIA,35,0,early,within8,0,pass,B.Nix,J.Waddle,attempt,Bo Nix,QB,Jaylen Waddle,WR
+13,MIA-DEN,DEN,423,1,78,2,5,MIA,30,0,early,within8,0,rush,M.Mims,,other_rush,Marvin Mims,WR,,
+13,MIA-DEN,DEN,424,1,35,3,13,MIA,38,0,late,within8,0,pass,B.Nix,R.Harvey,attempt,Bo Nix,QB,RJ Harvey,RB
+13,MIA-DEN,MIA,431,1,10,1,10,MIA,21,-3,early,within8,0,rush,O.Gordon,,other_rush,Ollie Gordon,RB,,
+13,MIA-DEN,MIA,444,2,900,2,4,MIA,27,-3,early,within8,0,rush,J.Wright,,other_rush,Jaylen Wright,RB,,
+13,MIA-DEN,MIA,446,2,861,3,3,MIA,28,-3,late,within8,0,rush,C.Bell,,other_rush,Chris Bell,WR,,
+13,MIA-DEN,DEN,453,2,811,1,10,DEN,45,3,early,within8,0,pass,B.Nix,A.Trautman,attempt,Bo Nix,QB,Adam Trautman,TE
+13,MIA-DEN,DEN,455,2,805,2,15,DEN,40,3,early,within8,0,pass,B.Nix,J.Waddle,attempt,Bo Nix,QB,Jaylen Waddle,WR
+13,MIA-DEN,DEN,456,2,771,3,3,MIA,48,3,late,within8,0,pass,B.Nix,J.Waddle,attempt,Bo Nix,QB,Jaylen Waddle,WR
+13,MIA-DEN,DEN,457,2,730,1,10,MIA,44,3,early,within8,0,rush,R.Harvey,,other_rush,RJ Harvey,RB,,
+13,MIA-DEN,DEN,458,2,687,1,10,MIA,26,3,early,within8,0,pass,B.Nix,P.Bryant,attempt,Bo Nix,QB,Pat Bryant,WR
+13,MIA-DEN,DEN,462,2,678,1,1,MIA,1,3,early,within8,0,rush,E.Engram,,other_rush,Evan Engram,TE,,
+13,MIA-DEN,MIA,467,2,667,1,10,MIA,27,-10,early,trail8plus,0,pass,K.McCord,O.Gordon,attempt,Kyle McCord,QB,Ollie Gordon,RB
+13,MIA-DEN,MIA,471,2,602,2,12,MIA,25,-10,early,trail8plus,0,rush,O.Gordon,,other_rush,Ollie Gordon,RB,,
+13,MIA-DEN,MIA,472,2,575,1,10,MIA,42,-10,early,trail8plus,0,pass,K.McCord,C.Douglas,attempt,Kyle McCord,QB,Caleb Douglas,WR
+13,MIA-DEN,MIA,473,2,536,1,10,DEN,43,-10,early,trail8plus,0,rush,O.Gordon,,other_rush,Ollie Gordon,RB,,
+13,MIA-DEN,MIA,474,2,495,2,15,DEN,48,-10,early,trail8plus,0,pass,K.McCord,C.Bell,attempt,Kyle McCord,QB,Chris Bell,WR
+13,MIA-DEN,MIA,475,2,492,3,15,DEN,48,-10,late,trail8plus,0,rush,O.Gordon,,other_rush,Ollie Gordon,RB,,
+13,MIA-DEN,DEN,481,2,439,1,10,DEN,9,10,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,482,2,402,2,4,DEN,15,10,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,483,2,365,1,10,DEN,29,10,early,lead8plus,0,pass,B.Nix,,attempt,Bo Nix,QB,,
+13,MIA-DEN,DEN,484,2,359,2,10,DEN,29,10,early,lead8plus,0,rush,R.Harvey,,other_rush,RJ Harvey,RB,,
+13,MIA-DEN,DEN,485,2,319,3,14,DEN,25,10,late,lead8plus,0,pass,B.Nix,P.Bryant,attempt,Bo Nix,QB,Pat Bryant,WR
+13,MIA-DEN,DEN,486,2,291,1,10,DEN,45,10,early,lead8plus,0,pass,B.Nix,T.Franklin,attempt,Bo Nix,QB,Troy Franklin,WR
+13,MIA-DEN,DEN,487,2,283,2,10,DEN,45,10,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,490,2,237,1,10,MIA,45,10,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,491,2,194,2,8,MIA,43,10,early,lead8plus,0,pass,B.Nix,P.Bryant,attempt,Bo Nix,QB,Pat Bryant,WR
+13,MIA-DEN,DEN,492,2,154,1,10,MIA,14,10,early,lead8plus,0,pass,B.Nix,M.Mims,attempt,Bo Nix,QB,Marvin Mims,WR
+13,MIA-DEN,DEN,494,2,120,2,9,MIA,13,10,early,lead8plus,1,pass,B.Nix,J.Waddle,attempt,Bo Nix,QB,Jaylen Waddle,WR
+13,MIA-DEN,DEN,495,2,93,3,1,MIA,5,10,late,lead8plus,1,rush,B.Nix,,other_rush,Bo Nix,QB,,
+13,MIA-DEN,DEN,496,2,51,1,3,MIA,3,10,early,lead8plus,1,pass,B.Nix,P.Bryant,attempt,Bo Nix,QB,Pat Bryant,WR
+13,MIA-DEN,MIA,504,2,38,1,10,MIA,40,-17,early,trail8plus,1,pass,K.McCord,,attempt,Kyle McCord,QB,,
+13,MIA-DEN,MIA,505,2,31,2,10,MIA,40,-17,early,trail8plus,1,pass,K.McCord,J.Wright,attempt,Kyle McCord,QB,Jaylen Wright,RB
+13,MIA-DEN,MIA,506,2,25,3,9,MIA,41,-17,late,trail8plus,1,sack,K.McCord,,sack,Kyle McCord,QB,,
+13,MIA-DEN,DEN,510,2,9,1,10,DEN,20,17,early,lead8plus,1,rush,B.Nix,,kneel,Bo Nix,QB,,
+13,MIA-DEN,MIA,525,3,896,1,10,MIA,27,-17,early,trail8plus,0,rush,J.Wright,,other_rush,Jaylen Wright,RB,,
+13,MIA-DEN,MIA,526,3,853,2,10,MIA,27,-17,early,trail8plus,0,rush,J.Wright,,other_rush,Jaylen Wright,RB,,
+13,MIA-DEN,MIA,527,3,809,3,9,MIA,28,-17,late,trail8plus,0,pass,K.McCord,C.Bell,attempt,Kyle McCord,QB,Chris Bell,WR
+13,MIA-DEN,DEN,533,3,794,1,10,MID,50,17,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,538,3,741,1,1,MIA,1,17,early,lead8plus,0,pass,B.Nix,P.Bryant,attempt,Bo Nix,QB,Pat Bryant,WR
+13,MIA-DEN,MIA,546,3,710,1,10,MIA,41,-24,early,trail8plus,0,pass,K.McCord,K.Coleman,attempt,Kyle McCord,QB,Kevin Coleman,WR
+13,MIA-DEN,MIA,547,3,703,2,10,MIA,41,-24,early,trail8plus,0,rush,C.Bell,,other_rush,Chris Bell,WR,,
+13,MIA-DEN,MIA,548,3,678,3,3,MIA,48,-24,late,trail8plus,0,sack,K.McCord,,sack,Kyle McCord,QB,,
+13,MIA-DEN,DEN,551,3,627,1,10,DEN,20,24,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,552,3,589,2,4,DEN,26,24,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,553,3,547,3,3,DEN,27,24,late,lead8plus,0,pass,B.Nix,M.Mims,attempt,Bo Nix,QB,Marvin Mims,WR
+13,MIA-DEN,DEN,554,3,507,1,10,MIA,42,24,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,555,3,469,2,6,MIA,38,24,early,lead8plus,0,pass,B.Nix,P.Bryant,attempt,Bo Nix,QB,Pat Bryant,WR
+13,MIA-DEN,DEN,556,3,429,1,10,MIA,24,24,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,557,3,385,2,5,MIA,19,24,early,lead8plus,0,sack,B.Nix,,sack,Bo Nix,QB,,
+13,MIA-DEN,DEN,558,3,341,3,13,MIA,27,24,late,lead8plus,0,pass,B.Nix,R.Harvey,attempt,Bo Nix,QB,RJ Harvey,RB
+13,MIA-DEN,MIA,564,3,327,1,10,MIA,24,-31,early,trail8plus,0,rush,K.Allen,,other_rush,Kaytron Allen,RB,,
+13,MIA-DEN,MIA,565,3,288,2,10,MIA,24,-31,early,trail8plus,0,pass,K.McCord,J.Tolbert,attempt,Kyle McCord,QB,Jalen Tolbert,WR
+13,MIA-DEN,MIA,566,3,283,3,10,MIA,24,-31,late,trail8plus,0,sack,K.McCord,,sack,Kyle McCord,QB,,
+13,MIA-DEN,DEN,570,3,238,1,10,DEN,46,31,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,571,3,204,2,8,DEN,48,31,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,572,3,162,3,7,DEN,49,31,late,lead8plus,0,rush,T.Badie,,other_rush,Tyler Badie,RB,,
+13,MIA-DEN,DEN,573,3,120,1,10,MIA,43,31,early,lead8plus,0,pass,B.Nix,M.Mims,attempt,Bo Nix,QB,Marvin Mims,WR
+13,MIA-DEN,DEN,574,3,79,2,1,MIA,34,31,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,575,3,55,1,10,MIA,30,31,early,lead8plus,0,rush,R.Harvey,,other_rush,RJ Harvey,RB,,
+13,MIA-DEN,DEN,576,3,17,2,9,MIA,29,31,early,lead8plus,0,rush,J.Waddle,,other_rush,Jaylen Waddle,WR,,
+13,MIA-DEN,DEN,589,4,900,3,7,MIA,27,31,late,lead8plus,0,pass,B.Nix,R.Harvey,attempt,Bo Nix,QB,RJ Harvey,RB
+13,MIA-DEN,DEN,590,4,859,4,1,MIA,21,31,late,lead8plus,0,rush,A.Prentice,,other_rush,Adam Prentice,FB,,
+13,MIA-DEN,DEN,591,4,819,1,10,MIA,18,31,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,594,4,768,1,10,MIA,10,31,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,DEN,596,4,727,2,3,MIA,3,31,early,lead8plus,0,rush,J.Coleman,,other_rush,Jonah Coleman,RB,,
+13,MIA-DEN,MIA,602,4,716,1,10,MIA,29,-38,early,trail8plus,0,pass,K.McCord,J.Tolbert,attempt,Kyle McCord,QB,Jalen Tolbert,WR
+13,MIA-DEN,MIA,603,4,674,1,10,MIA,41,-38,early,trail8plus,0,rush,K.Allen,,other_rush,Kaytron Allen,RB,,
+13,MIA-DEN,MIA,604,4,648,2,3,MIA,48,-38,early,trail8plus,0,rush,K.Allen,,other_rush,Kaytron Allen,RB,,
+13,MIA-DEN,MIA,605,4,609,3,2,MIA,49,-38,late,trail8plus,0,pass,K.McCord,W.Kacmarek,attempt,Kyle McCord,QB,Will Kacmarek,TE
+13,MIA-DEN,MIA,606,4,603,4,2,MIA,49,-38,late,trail8plus,0,rush,K.McCord,,other_rush,Kyle McCord,QB,,
+13,MIA-DEN,MIA,607,4,567,1,10,DEN,48,-38,early,trail8plus,0,pass,K.McCord,C.Douglas,attempt,Kyle McCord,QB,Caleb Douglas,WR
+13,MIA-DEN,MIA,608,4,558,2,10,DEN,48,-38,early,trail8plus,0,rush,K.Allen,,other_rush,Kaytron Allen,RB,,
+13,MIA-DEN,MIA,610,4,523,1,10,DEN,36,-38,early,trail8plus,0,pass,K.McCord,J.Wright,attempt,Kyle McCord,QB,Jaylen Wright,RB
+13,MIA-DEN,MIA,612,4,514,1,23,DEN,49,-38,early,trail8plus,0,pass,K.McCord,C.Douglas,attempt,Kyle McCord,QB,Caleb Douglas,WR
+13,MIA-DEN,MIA,613,4,476,2,7,DEN,33,-38,early,trail8plus,0,pass,K.McCord,C.Bell,attempt,Kyle McCord,QB,Chris Bell,WR
+13,MIA-DEN,DEN,621,4,448,1,15,DEN,30,31,early,lead8plus,0,rush,T.Badie,,other_rush,Tyler Badie,RB,,
+13,MIA-DEN,DEN,622,4,404,2,14,DEN,31,31,early,lead8plus,0,pass,J.Stidham,T.Franklin,attempt,Jarrett Stidham,QB,Troy Franklin,WR
+13,MIA-DEN,DEN,623,4,364,1,10,DEN,45,31,early,lead8plus,0,rush,T.Badie,,other_rush,Tyler Badie,RB,,
+13,MIA-DEN,DEN,624,4,322,2,9,DEN,46,31,early,lead8plus,0,rush,T.Badie,,other_rush,Tyler Badie,RB,,
+13,MIA-DEN,DEN,625,4,282,3,7,DEN,48,31,late,lead8plus,0,rush,T.Badie,,other_rush,Tyler Badie,RB,,
+13,MIA-DEN,DEN,626,4,241,1,10,MIA,44,31,early,lead8plus,0,rush,T.Badie,,other_rush,Tyler Badie,RB,,
+13,MIA-DEN,DEN,627,4,202,2,5,MIA,39,31,early,lead8plus,0,rush,T.Badie,,other_rush,Tyler Badie,RB,,
+13,MIA-DEN,DEN,628,4,160,3,3,MIA,37,31,late,lead8plus,0,pass,J.Stidham,,attempt,Jarrett Stidham,QB,,
+13,MIA-DEN,DEN,629,4,155,4,3,MIA,37,31,late,lead8plus,0,rush,T.Badie,,other_rush,Tyler Badie,RB,,
+13,MIA-DEN,MIA,633,4,148,1,5,MIA,45,-31,early,trail8plus,0,pass,K.McCord,K.Allen,attempt,Kyle McCord,QB,Kaytron Allen,RB
+13,MIA-DEN,MIA,634,4,122,2,4,MIA,46,-31,early,trail8plus,0,pass,K.McCord,G.Dulcich,attempt,Kyle McCord,QB,Greg Dulcich,TE
+13,MIA-DEN,MIA,636,4,117,1,10,DEN,39,-31,early,trail8plus,1,pass,K.McCord,K.Coleman,attempt,Kyle McCord,QB,Kevin Coleman,WR
+13,MIA-DEN,MIA,637,4,112,1,10,DEN,24,-31,early,trail8plus,1,pass,K.McCord,,attempt,Kyle McCord,QB,,
+13,MIA-DEN,MIA,638,4,104,2,10,DEN,24,-31,early,trail8plus,1,pass,K.McCord,J.Wright,attempt,Kyle McCord,QB,Jaylen Wright,RB
+13,MIA-DEN,MIA,639,4,100,3,10,DEN,24,-31,late,trail8plus,1,pass,K.McCord,K.Coleman,attempt,Kyle McCord,QB,Kevin Coleman,WR
+13,MIA-DEN,MIA,640,4,70,4,6,DEN,20,-31,late,trail8plus,1,sack,K.McCord,,sack,Kyle McCord,QB,,
+13,MIA-DEN,DEN,642,4,66,1,10,DEN,29,31,early,lead8plus,1,rush,J.Stidham,,kneel,Jarrett Stidham,QB,,
+13,MIA-DEN,DEN,643,4,36,2,11,DEN,28,31,early,lead8plus,1,rush,J.Stidham,,kneel,Jarrett Stidham,QB,,
+13,PHI-ARI,ARI,405,1,895,1,10,ARZ,28,0,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,406,1,862,2,1,ARZ,37,0,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,407,1,819,1,10,ARZ,43,0,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,408,1,781,2,10,ARZ,43,0,early,within8,0,pass,K.Slovis,T.McBride,attempt,Kedon Slovis,QB,Trey McBride,TE
+13,PHI-ARI,ARI,409,1,775,3,10,ARZ,43,0,late,within8,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,410,1,740,4,1,PHI,48,0,late,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,411,1,704,1,10,PHI,46,0,early,within8,0,pass,K.Slovis,H.Long,attempt,Kedon Slovis,QB,Hunter Long,TE
+13,PHI-ARI,ARI,412,1,663,1,10,PHI,36,0,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,413,1,620,2,10,PHI,36,0,early,within8,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,414,1,581,1,10,PHI,24,0,early,within8,0,rush,E.Hull,,other_rush,Evan Hull,RB,,
+13,PHI-ARI,ARI,415,1,548,2,6,PHI,20,0,early,within8,0,rush,E.Hull,,other_rush,Evan Hull,RB,,
+13,PHI-ARI,ARI,416,1,526,3,1,PHI,15,0,late,within8,0,rush,K.Slovis,,other_rush,Kedon Slovis,QB,,
+13,PHI-ARI,ARI,417,1,493,1,9,PHI,9,0,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,PHI,423,1,478,1,10,PHI,31,-7,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,424,1,441,2,4,PHI,37,-7,early,within8,0,pass,J.Milton,M.Lemon,attempt,Joe Milton,QB,Makai Lemon,WR
+13,PHI-ARI,PHI,425,1,403,3,1,PHI,40,-7,late,within8,0,pass,J.Milton,W.Shipley,attempt,Joe Milton,QB,Will Shipley,RB
+13,PHI-ARI,ARI,429,1,390,1,10,ARZ,9,7,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,430,1,353,2,4,ARZ,15,7,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,431,1,307,3,3,ARZ,16,7,late,within8,0,sack,K.Slovis,,sack,Kedon Slovis,QB,,
+13,PHI-ARI,PHI,433,1,298,1,10,ARZ,14,-7,early,within8,0,pass,J.Milton,D.Smith,attempt,Joe Milton,QB,DeVonta Smith,WR
+13,PHI-ARI,ARI,440,1,292,1,10,ARZ,40,0,early,within8,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,441,1,266,2,1,ARZ,49,0,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,445,1,218,1,10,PHI,42,0,early,within8,0,rush,J.Ford,,other_rush,J.Ford,UNKNOWN,,
+13,PHI-ARI,ARI,446,1,176,2,8,PHI,40,0,early,within8,0,rush,J.Ford,,other_rush,J.Ford,UNKNOWN,,
+13,PHI-ARI,ARI,447,1,132,3,4,PHI,36,0,late,within8,0,pass,J.Johnson,S.Fehoko,attempt,Josh Johnson,QB,Simi Fehoko,WR
+13,PHI-ARI,ARI,448,1,96,1,10,PHI,30,0,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,450,1,65,2,9,PHI,29,0,early,within8,0,pass,K.Slovis,T.McBride,attempt,Kedon Slovis,QB,Trey McBride,TE
+13,PHI-ARI,PHI,458,1,59,1,10,PHI,35,-7,early,within8,0,pass,J.Milton,D.Cooper,attempt,Joe Milton,QB,Darius Cooper,WR
+13,PHI-ARI,PHI,459,1,52,2,10,PHI,35,-7,early,within8,0,pass,J.Milton,D.Smith,attempt,Joe Milton,QB,DeVonta Smith,WR
+13,PHI-ARI,PHI,460,1,33,1,10,MID,50,-7,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,474,2,900,2,6,ARZ,46,-7,early,within8,0,pass,J.Milton,E.Stowers,attempt,Joe Milton,QB,Eli Stowers,TE
+13,PHI-ARI,PHI,475,2,866,1,10,ARZ,40,-7,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,476,2,828,2,1,ARZ,31,-7,early,within8,0,pass,J.Milton,D.Cooper,attempt,Joe Milton,QB,Darius Cooper,WR
+13,PHI-ARI,PHI,477,2,821,3,1,ARZ,31,-7,late,within8,0,rush,J.Milton,,other_rush,Joe Milton,QB,,
+13,PHI-ARI,PHI,478,2,789,1,10,ARZ,29,-7,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,479,2,746,2,10,ARZ,29,-7,early,within8,0,pass,J.Milton,B.Covey,attempt,Joe Milton,QB,Britain Covey,WR
+13,PHI-ARI,PHI,480,2,714,3,7,ARZ,26,-7,late,within8,0,pass,J.Milton,S.Barkley,attempt,Joe Milton,QB,Saquon Barkley,RB
+13,PHI-ARI,PHI,481,2,676,1,10,ARZ,18,-7,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,482,2,650,1,1,ARZ,1,-7,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,ARI,488,2,637,1,10,ARZ,15,0,early,within8,0,sack,K.Slovis,,sack,Kedon Slovis,QB,,
+13,PHI-ARI,ARI,489,2,594,2,22,ARZ,3,0,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,490,2,551,3,15,ARZ,10,0,late,within8,0,pass,K.Slovis,R.Virgil,attempt,Kedon Slovis,QB,Reggie Virgil,WR
+13,PHI-ARI,PHI,494,2,530,1,10,ARZ,49,0,early,within8,0,pass,J.Milton,D.Cooper,attempt,Joe Milton,QB,Darius Cooper,WR
+13,PHI-ARI,PHI,495,2,489,2,1,ARZ,40,0,early,within8,0,rush,J.Milton,,other_rush,Joe Milton,QB,,
+13,PHI-ARI,PHI,496,2,448,3,1,ARZ,40,0,late,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,ARI,502,2,433,1,10,ARZ,20,-7,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,505,2,369,1,20,ARZ,22,-7,early,within8,0,pass,K.Slovis,R.Virgil,attempt,Kedon Slovis,QB,Reggie Virgil,WR
+13,PHI-ARI,ARI,506,2,364,2,20,ARZ,22,-7,early,within8,0,pass,K.Slovis,E.Hull,attempt,Kedon Slovis,QB,Evan Hull,RB
+13,PHI-ARI,ARI,515,2,349,1,10,ARZ,33,-14,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,516,2,303,2,6,ARZ,37,-14,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,517,2,267,1,10,ARZ,44,-14,early,trail8plus,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,518,2,242,2,3,PHI,49,-14,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,519,2,206,1,10,PHI,45,-14,early,trail8plus,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,520,2,166,2,1,PHI,36,-14,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,522,2,120,1,10,PHI,34,-14,early,trail8plus,1,rush,E.Hull,,other_rush,Evan Hull,RB,,
+13,PHI-ARI,ARI,523,2,76,2,8,PHI,32,-14,early,trail8plus,1,pass,K.Slovis,T.McBride,attempt,Kedon Slovis,QB,Trey McBride,TE
+13,PHI-ARI,ARI,525,2,69,1,10,PHI,18,-14,early,trail8plus,1,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,526,2,44,2,4,PHI,12,-14,early,trail8plus,1,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,528,2,25,3,4,PHI,12,-14,late,trail8plus,1,pass,K.Slovis,T.Allgeier,attempt,Kedon Slovis,QB,Tyler Allgeier,RB
+13,PHI-ARI,PHI,534,2,9,1,10,PHI,35,11,early,lead8plus,1,pass,J.Milton,,attempt,Joe Milton,QB,,
+13,PHI-ARI,PHI,535,2,2,2,10,PHI,35,11,early,lead8plus,1,rush,J.Milton,,kneel,Joe Milton,QB,,
+13,PHI-ARI,PHI,550,3,892,1,10,PHI,27,11,early,lead8plus,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,551,3,863,1,10,PHI,39,11,early,lead8plus,0,rush,J.Milton,,other_rush,Joe Milton,QB,,
+13,PHI-ARI,PHI,552,3,826,2,12,PHI,37,11,early,lead8plus,0,pass,J.Milton,D.Smith,attempt,Joe Milton,QB,DeVonta Smith,WR
+13,PHI-ARI,PHI,553,3,822,3,12,PHI,37,11,late,lead8plus,0,pass,J.Milton,M.Lemon,attempt,Joe Milton,QB,Makai Lemon,WR
+13,PHI-ARI,ARI,557,3,764,1,10,ARZ,30,-11,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,558,3,728,2,8,ARZ,32,-11,early,trail8plus,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,559,3,689,3,3,ARZ,37,-11,late,trail8plus,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,562,3,671,1,10,PHI,31,-11,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,563,3,637,2,1,PHI,22,-11,early,trail8plus,0,sack,K.Slovis,,sack,Kedon Slovis,QB,,
+13,PHI-ARI,ARI,565,3,574,3,18,PHI,39,-11,late,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,PHI,571,3,524,1,10,PHI,27,8,early,within8,0,pass,J.Milton,A.Dillon,attempt,Joe Milton,QB,AJ Dillon,RB
+13,PHI-ARI,PHI,572,3,517,2,10,PHI,27,8,early,within8,0,pass,J.Milton,D.Smith,attempt,Joe Milton,QB,DeVonta Smith,WR
+13,PHI-ARI,PHI,573,3,480,1,10,PHI,38,8,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,574,3,442,2,11,PHI,37,8,early,within8,0,pass,J.Milton,M.Lemon,attempt,Joe Milton,QB,Makai Lemon,WR
+13,PHI-ARI,PHI,576,3,406,1,5,ARZ,46,8,early,within8,0,pass,J.Milton,E.Stowers,attempt,Joe Milton,QB,Eli Stowers,TE
+13,PHI-ARI,PHI,577,3,379,1,10,ARZ,38,8,early,within8,0,rush,W.Shipley,,other_rush,Will Shipley,RB,,
+13,PHI-ARI,PHI,578,3,354,1,10,ARZ,24,8,early,within8,0,rush,W.Shipley,,other_rush,Will Shipley,RB,,
+13,PHI-ARI,PHI,579,3,310,2,7,ARZ,21,8,early,within8,0,pass,J.Milton,D.Smith,attempt,Joe Milton,QB,DeVonta Smith,WR
+13,PHI-ARI,PHI,580,3,306,3,7,ARZ,21,8,late,within8,0,pass,J.Milton,D.Cooper,attempt,Joe Milton,QB,Darius Cooper,WR
+13,PHI-ARI,ARI,586,3,290,1,10,ARZ,37,-15,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,587,3,252,2,4,ARZ,43,-15,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,588,3,211,1,10,ARZ,47,-15,early,trail8plus,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,590,3,179,1,10,PHI,39,-15,early,trail8plus,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,591,3,143,1,10,PHI,26,-15,early,trail8plus,0,rush,E.Hull,,other_rush,Evan Hull,RB,,
+13,PHI-ARI,ARI,592,3,106,2,7,PHI,23,-15,early,trail8plus,0,pass,K.Slovis,R.Virgil,attempt,Kedon Slovis,QB,Reggie Virgil,WR
+13,PHI-ARI,PHI,597,3,95,1,10,PHI,31,8,early,within8,0,pass,J.Milton,A.Dillon,attempt,Joe Milton,QB,AJ Dillon,RB
+13,PHI-ARI,PHI,598,3,53,1,10,PHI,47,8,early,within8,0,pass,J.Milton,D.Cooper,attempt,Joe Milton,QB,Darius Cooper,WR
+13,PHI-ARI,PHI,599,3,48,2,10,PHI,47,8,early,within8,0,pass,J.Milton,D.Smith,attempt,Joe Milton,QB,DeVonta Smith,WR
+13,PHI-ARI,PHI,612,4,900,1,10,ARZ,33,8,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,613,4,877,2,5,ARZ,28,8,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,614,4,839,3,1,ARZ,24,8,late,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,615,4,797,1,10,ARZ,21,8,early,within8,0,rush,W.Shipley,,other_rush,Will Shipley,RB,,
+13,PHI-ARI,PHI,616,4,761,2,4,ARZ,15,8,early,within8,0,rush,W.Shipley,,other_rush,Will Shipley,RB,,
+13,PHI-ARI,PHI,618,4,744,1,10,ARZ,11,8,early,within8,0,rush,W.Shipley,,other_rush,Will Shipley,RB,,
+13,PHI-ARI,PHI,619,4,711,2,6,ARZ,7,8,early,within8,0,rush,W.Shipley,,other_rush,Will Shipley,RB,,
+13,PHI-ARI,PHI,620,4,669,3,6,ARZ,7,8,late,within8,0,pass,J.Milton,D.Smith,attempt,Joe Milton,QB,DeVonta Smith,WR
+13,PHI-ARI,ARI,626,4,650,1,10,ARZ,26,-11,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,627,4,608,2,6,ARZ,30,-11,early,trail8plus,0,rush,K.Slovis,,scramble,Kedon Slovis,QB,,
+13,PHI-ARI,ARI,628,4,568,3,1,ARZ,35,-11,late,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,629,4,527,1,10,ARZ,46,-11,early,trail8plus,0,pass,K.Slovis,T.Allgeier,attempt,Kedon Slovis,QB,Tyler Allgeier,RB
+13,PHI-ARI,ARI,630,4,482,2,3,PHI,47,-11,early,trail8plus,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,631,4,439,3,2,PHI,46,-11,late,trail8plus,0,pass,K.Slovis,T.McBride,attempt,Kedon Slovis,QB,Trey McBride,TE
+13,PHI-ARI,ARI,636,4,410,1,10,PHI,24,-11,early,trail8plus,0,pass,K.Slovis,H.Wallace,attempt,Kedon Slovis,QB,Harrison Wallace,WR
+13,PHI-ARI,ARI,637,4,378,2,6,PHI,20,-11,early,trail8plus,0,rush,J.Ford,,other_rush,J.Ford,UNKNOWN,,
+13,PHI-ARI,ARI,638,4,336,3,3,PHI,17,-11,late,trail8plus,0,pass,K.Slovis,R.Virgil,attempt,Kedon Slovis,QB,Reggie Virgil,WR
+13,PHI-ARI,PHI,644,4,321,1,10,PHI,33,8,early,within8,0,rush,J.Milton,,other_rush,Joe Milton,QB,,
+13,PHI-ARI,PHI,645,4,282,2,13,PHI,30,8,early,within8,0,pass,J.Milton,,attempt,Joe Milton,QB,,
+13,PHI-ARI,PHI,646,4,276,3,13,PHI,30,8,late,within8,0,sack,J.Milton,,sack,Joe Milton,QB,,
+13,PHI-ARI,ARI,650,4,223,1,10,ARZ,9,-8,early,within8,0,pass,K.Slovis,R.Virgil,attempt,Kedon Slovis,QB,Reggie Virgil,WR
+13,PHI-ARI,PHI,655,4,203,1,10,PHI,21,2,early,within8,0,rush,S.Barkley,,other_rush,Saquon Barkley,RB,,
+13,PHI-ARI,PHI,656,4,164,2,10,PHI,21,2,early,within8,0,pass,J.Milton,D.Smith,attempt,Joe Milton,QB,DeVonta Smith,WR
+13,PHI-ARI,ARI,660,4,160,1,10,PHI,21,-2,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,662,4,152,1,10,PHI,11,-2,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,664,4,147,2,8,PHI,9,-2,early,within8,0,rush,T.Allgeier,,other_rush,Tyler Allgeier,RB,,
+13,PHI-ARI,ARI,666,4,120,3,4,PHI,5,-2,late,within8,1,sack,K.Slovis,,sack,Kedon Slovis,QB,,
+13,PHI-ARI,PHI,672,4,72,1,10,PHI,35,-1,early,within8,1,pass,J.Milton,E.Stowers,attempt,Joe Milton,QB,Eli Stowers,TE
+13,PHI-ARI,PHI,673,4,52,2,7,PHI,38,-1,early,within8,1,pass,J.Milton,E.Stowers,attempt,Joe Milton,QB,Eli Stowers,TE
+13,PHI-ARI,PHI,674,4,47,3,7,PHI,38,-1,late,within8,1,pass,J.Milton,M.Lemon,attempt,Joe Milton,QB,Makai Lemon,WR
+13,PHI-ARI,ARI,678,4,41,1,10,PHI,45,1,early,within8,1,rush,K.Slovis,,kneel,Kedon Slovis,QB,,
+13,SF-NYG,NYG,391,1,894,1,10,NYG,27,0,early,within8,0,pass,J.McCarthy,D.Mooney,attempt,J.J. McCarthy,QB,Darnell Mooney,WR
+13,SF-NYG,NYG,392,1,844,1,10,SF,27,0,early,within8,0,rush,G.Desrosiers,,other_rush,G.Desrosiers,UNKNOWN,,
+13,SF-NYG,NYG,393,1,805,2,9,SF,26,0,early,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,394,1,762,1,10,SF,14,0,early,within8,0,pass,J.McCarthy,M.Fields,attempt,J.J. McCarthy,QB,Malachi Fields,WR
+13,SF-NYG,NYG,395,1,758,2,10,SF,14,0,early,within8,0,pass,J.McCarthy,D.Mooney,attempt,J.J. McCarthy,QB,Darnell Mooney,WR
+13,SF-NYG,NYG,397,1,755,3,15,SF,19,0,late,within8,0,pass,J.McCarthy,D.Singletary,attempt,J.J. McCarthy,QB,Devin Singletary,RB
+13,SF-NYG,SF,404,1,714,1,10,SF,27,-3,early,within8,0,pass,B.Purdy,K.Allen,attempt,Brock Purdy,QB,Keenan Allen,WR
+13,SF-NYG,SF,405,1,682,1,10,SF,42,-3,early,within8,0,pass,B.Purdy,M.Evans,attempt,Brock Purdy,QB,Mike Evans,WR
+13,SF-NYG,SF,406,1,654,1,10,NYG,48,-3,early,within8,0,pass,B.Purdy,K.Allen,attempt,Brock Purdy,QB,Keenan Allen,WR
+13,SF-NYG,SF,409,1,610,1,10,NYG,34,-3,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,413,1,564,1,1,NYG,1,-3,early,within8,0,pass,B.Purdy,L.Farrell,attempt,Brock Purdy,QB,Luke Farrell,TE
+13,SF-NYG,NYG,419,1,555,1,10,NYG,39,-3,early,within8,0,pass,J.McCarthy,M.Fields,attempt,J.J. McCarthy,QB,Malachi Fields,WR
+13,SF-NYG,NYG,420,1,549,2,10,NYG,39,-3,early,within8,0,rush,D.Singletary,,other_rush,Devin Singletary,RB,,
+13,SF-NYG,NYG,422,1,509,1,10,MID,50,-3,early,within8,0,rush,D.Singletary,,other_rush,Devin Singletary,RB,,
+13,SF-NYG,NYG,423,1,470,2,9,SF,49,-3,early,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,427,1,459,1,10,SF,32,-3,early,within8,0,rush,D.Singletary,,other_rush,Devin Singletary,RB,,
+13,SF-NYG,NYG,428,1,422,2,10,SF,32,-3,early,within8,0,pass,J.McCarthy,M.Fields,attempt,J.J. McCarthy,QB,Malachi Fields,WR
+13,SF-NYG,NYG,429,1,383,3,4,SF,26,-3,late,within8,0,pass,J.McCarthy,M.Nabers,attempt,J.J. McCarthy,QB,Malik Nabers,WR
+13,SF-NYG,NYG,432,1,336,1,6,SF,6,-3,early,within8,0,pass,J.McCarthy,P.Ricard,attempt,J.J. McCarthy,QB,Patrick Ricard,FB
+13,SF-NYG,NYG,434,1,284,2,1,SF,1,-3,early,within8,0,rush,J.Winston,,other_rush,Jameis Winston,QB,,
+13,SF-NYG,SF,440,1,274,1,10,SF,34,-4,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,441,1,231,2,11,SF,33,-4,early,within8,0,pass,B.Purdy,C.McCaffrey,attempt,Brock Purdy,QB,Christian McCaffrey,RB
+13,SF-NYG,SF,442,1,195,3,9,SF,35,-4,late,within8,0,rush,B.Purdy,,other_rush,Brock Purdy,QB,,
+13,SF-NYG,NYG,448,1,175,1,10,NYG,23,4,early,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,449,1,134,2,5,NYG,28,4,early,within8,0,rush,D.Singletary,,other_rush,Devin Singletary,RB,,
+13,SF-NYG,NYG,450,1,97,1,10,NYG,35,4,early,within8,0,pass,J.McCarthy,M.Nabers,attempt,J.J. McCarthy,QB,Malik Nabers,WR
+13,SF-NYG,NYG,451,1,90,2,10,NYG,35,4,early,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,452,1,49,3,3,NYG,42,4,late,within8,0,sack,J.McCarthy,,sack,J.J. McCarthy,QB,,
+13,SF-NYG,SF,455,1,9,1,10,SF,18,-4,early,within8,0,pass,B.Purdy,K.Juszczyk,attempt,Brock Purdy,QB,Kyle Juszczyk,FB
+13,SF-NYG,SF,456,1,3,2,10,SF,18,-4,early,within8,0,pass,B.Purdy,J.Watkins,attempt,Brock Purdy,QB,Jordan Watkins,WR
+13,SF-NYG,SF,469,2,900,1,10,SF,30,-4,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,470,2,861,2,8,SF,32,-4,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,471,2,816,3,1,SF,39,-4,late,within8,0,rush,B.Purdy,,other_rush,Brock Purdy,QB,,
+13,SF-NYG,SF,473,2,782,1,10,SF,49,-4,early,within8,0,pass,B.Purdy,C.McCaffrey,attempt,Brock Purdy,QB,Christian McCaffrey,RB
+13,SF-NYG,SF,474,2,778,2,10,SF,49,-4,early,within8,0,pass,B.Purdy,K.Allen,attempt,Brock Purdy,QB,Keenan Allen,WR
+13,SF-NYG,SF,475,2,735,1,10,NYG,25,-4,early,within8,0,pass,B.Purdy,K.Allen,attempt,Brock Purdy,QB,Keenan Allen,WR
+13,SF-NYG,SF,476,2,693,1,10,NYG,13,-4,early,within8,0,rush,J.Watkins,,other_rush,Jordan Watkins,WR,,
+13,SF-NYG,SF,477,2,658,2,1,NYG,4,-4,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,478,2,617,3,1,NYG,4,-4,late,within8,0,pass,B.Purdy,C.McCaffrey,attempt,Brock Purdy,QB,Christian McCaffrey,RB
+13,SF-NYG,NYG,484,2,608,1,10,NYG,26,-3,early,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,485,2,583,2,11,NYG,25,-3,early,within8,0,rush,D.Singletary,,other_rush,Devin Singletary,RB,,
+13,SF-NYG,NYG,486,2,543,3,11,NYG,25,-3,late,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,488,2,514,1,10,NYG,44,-3,early,within8,0,pass,J.McCarthy,M.Nabers,attempt,J.J. McCarthy,QB,Malik Nabers,WR
+13,SF-NYG,NYG,491,2,437,1,15,SF,42,-3,early,within8,0,pass,J.McCarthy,M.Nabers,attempt,J.J. McCarthy,QB,Malik Nabers,WR
+13,SF-NYG,NYG,494,2,427,1,10,SF,37,-3,early,within8,0,pass,J.McCarthy,X.Gipson,attempt,J.J. McCarthy,QB,Xavier Gipson,WR
+13,SF-NYG,NYG,495,2,384,2,5,SF,32,-3,early,within8,0,pass,J.McCarthy,G.Desrosiers,attempt,J.J. McCarthy,QB,G.Desrosiers,UNKNOWN
+13,SF-NYG,NYG,496,2,345,3,2,SF,29,-3,late,within8,0,rush,D.Singletary,,other_rush,Devin Singletary,RB,,
+13,SF-NYG,NYG,497,2,306,1,10,SF,26,-3,early,within8,0,pass,J.McCarthy,D.Mooney,attempt,J.J. McCarthy,QB,Darnell Mooney,WR
+13,SF-NYG,NYG,499,2,261,2,2,SF,18,-3,early,within8,0,rush,P.Mafah,,other_rush,Phil Mafah,RB,,
+13,SF-NYG,NYG,500,2,217,1,10,SF,13,-3,early,within8,0,rush,P.Mafah,,other_rush,Phil Mafah,RB,,
+13,SF-NYG,NYG,501,2,176,2,4,SF,7,-3,early,within8,0,rush,P.Mafah,,other_rush,Phil Mafah,RB,,
+13,SF-NYG,NYG,502,2,131,3,2,SF,5,-3,late,within8,0,pass,J.McCarthy,D.Singletary,attempt,J.J. McCarthy,QB,Devin Singletary,RB
+13,SF-NYG,SF,509,2,118,1,10,SF,35,-3,early,within8,1,pass,B.Purdy,M.Evans,attempt,Brock Purdy,QB,Mike Evans,WR
+13,SF-NYG,SF,510,2,78,1,10,NYG,47,-3,early,within8,1,pass,B.Purdy,K.Allen,attempt,Brock Purdy,QB,Keenan Allen,WR
+13,SF-NYG,SF,511,2,57,1,10,NYG,33,-3,early,within8,1,rush,B.Purdy,,scramble,Brock Purdy,QB,,
+13,SF-NYG,SF,513,2,47,2,8,NYG,31,-3,early,within8,1,pass,B.Purdy,C.McCaffrey,attempt,Brock Purdy,QB,Christian McCaffrey,RB
+13,SF-NYG,SF,514,2,39,1,10,NYG,11,-3,early,within8,1,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,523,2,15,1,4,NYG,4,-3,early,within8,1,pass,B.Purdy,M.Evans,attempt,Brock Purdy,QB,Mike Evans,WR
+13,SF-NYG,SF,524,2,12,2,4,NYG,4,-3,early,within8,1,pass,B.Purdy,G.Kittle,attempt,Brock Purdy,QB,George Kittle,TE
+13,SF-NYG,NYG,529,2,3,1,10,NYG,27,-4,early,within8,1,rush,J.McCarthy,,kneel,J.J. McCarthy,QB,,
+13,SF-NYG,SF,544,3,892,1,10,SF,13,4,early,within8,0,rush,K.Black,,other_rush,Kaelon Black,RB,,
+13,SF-NYG,SF,545,3,857,2,5,SF,18,4,early,within8,0,pass,B.Purdy,G.Kittle,attempt,Brock Purdy,QB,George Kittle,TE
+13,SF-NYG,SF,546,3,851,3,5,SF,18,4,late,within8,0,pass,B.Purdy,K.Allen,attempt,Brock Purdy,QB,Keenan Allen,WR
+13,SF-NYG,SF,547,3,809,1,10,SF,31,4,early,within8,0,sack,B.Purdy,,sack,Brock Purdy,QB,,
+13,SF-NYG,SF,548,3,766,2,10,SF,31,4,early,within8,0,pass,B.Purdy,,attempt,Brock Purdy,QB,,
+13,SF-NYG,SF,549,3,757,3,10,SF,31,4,late,within8,0,sack,B.Purdy,,sack,Brock Purdy,QB,,
+13,SF-NYG,NYG,553,3,711,1,10,NYG,30,-4,early,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,554,3,708,2,10,NYG,30,-4,early,within8,0,rush,G.Desrosiers,,other_rush,G.Desrosiers,UNKNOWN,,
+13,SF-NYG,NYG,555,3,662,3,7,NYG,33,-4,late,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,556,3,622,1,10,NYG,41,-4,early,within8,0,pass,J.McCarthy,D.Mooney,attempt,J.J. McCarthy,QB,Darnell Mooney,WR
+13,SF-NYG,NYG,557,3,615,2,10,NYG,41,-4,early,within8,0,pass,J.McCarthy,M.Fields,attempt,J.J. McCarthy,QB,Malachi Fields,WR
+13,SF-NYG,NYG,558,3,610,3,10,NYG,41,-4,late,within8,0,pass,J.McCarthy,M.Fields,attempt,J.J. McCarthy,QB,Malachi Fields,WR
+13,SF-NYG,NYG,559,3,565,1,10,SF,41,-4,early,within8,0,rush,P.Mafah,,other_rush,Phil Mafah,RB,,
+13,SF-NYG,NYG,560,3,526,2,7,SF,38,-4,early,within8,0,rush,P.Mafah,,other_rush,Phil Mafah,RB,,
+13,SF-NYG,NYG,561,3,483,3,4,SF,35,-4,late,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,562,3,478,4,4,SF,35,-4,late,within8,0,pass,J.McCarthy,M.Fields,attempt,J.J. McCarthy,QB,Malachi Fields,WR
+13,SF-NYG,SF,565,3,473,1,10,SF,35,4,early,within8,0,rush,K.Black,,other_rush,Kaelon Black,RB,,
+13,SF-NYG,SF,566,3,435,2,4,SF,41,4,early,within8,0,rush,K.Black,,other_rush,Kaelon Black,RB,,
+13,SF-NYG,SF,567,3,400,1,10,SF,47,4,early,within8,0,pass,B.Purdy,K.Black,attempt,Brock Purdy,QB,Kaelon Black,RB
+13,SF-NYG,SF,568,3,363,2,4,NYG,47,4,early,within8,0,rush,K.Black,,other_rush,Kaelon Black,RB,,
+13,SF-NYG,SF,569,3,326,3,3,NYG,46,4,late,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,571,3,302,1,7,NYG,7,4,early,within8,0,pass,B.Purdy,M.Evans,attempt,Brock Purdy,QB,Mike Evans,WR
+13,SF-NYG,SF,572,3,295,2,7,NYG,7,4,early,within8,0,pass,B.Purdy,J.Watkins,attempt,Brock Purdy,QB,Jordan Watkins,WR
+13,SF-NYG,SF,574,3,250,3,3,NYG,3,4,late,within8,0,pass,B.Purdy,G.Kittle,attempt,Brock Purdy,QB,George Kittle,TE
+13,SF-NYG,NYG,581,3,237,1,10,NYG,29,-7,early,within8,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,NYG,582,3,231,2,10,NYG,29,-7,early,within8,0,rush,D.Singletary,,other_rush,Devin Singletary,RB,,
+13,SF-NYG,NYG,585,3,160,3,17,NYG,22,-7,late,within8,0,pass,J.McCarthy,M.Nabers,attempt,J.J. McCarthy,QB,Malik Nabers,WR
+13,SF-NYG,SF,592,3,143,1,10,SF,34,7,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,593,3,105,1,10,SF,48,7,early,within8,0,pass,B.Purdy,J.Watkins,attempt,Brock Purdy,QB,Jordan Watkins,WR
+13,SF-NYG,SF,594,3,62,1,10,NYG,38,7,early,within8,0,sack,B.Purdy,,sack,Brock Purdy,QB,,
+13,SF-NYG,SF,609,4,900,2,23,SF,49,7,early,within8,0,pass,B.Purdy,C.McCaffrey,attempt,Brock Purdy,QB,Christian McCaffrey,RB
+13,SF-NYG,SF,610,4,855,3,10,NYG,38,7,late,within8,0,pass,B.Purdy,M.Evans,attempt,Brock Purdy,QB,Mike Evans,WR
+13,SF-NYG,SF,611,4,816,1,10,NYG,24,7,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,613,4,775,2,8,NYG,22,7,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,614,4,736,3,1,NYG,15,7,late,within8,0,rush,B.Purdy,,other_rush,Brock Purdy,QB,,
+13,SF-NYG,NYG,620,4,687,1,10,NYG,29,-10,early,trail8plus,0,rush,X.Gipson,,other_rush,Xavier Gipson,WR,,
+13,SF-NYG,NYG,622,4,653,2,3,NYG,36,-10,early,trail8plus,0,rush,P.Mafah,,other_rush,Phil Mafah,RB,,
+13,SF-NYG,NYG,623,4,621,3,1,NYG,38,-10,late,trail8plus,0,rush,J.Winston,,other_rush,Jameis Winston,QB,,
+13,SF-NYG,NYG,624,4,580,1,10,NYG,40,-10,early,trail8plus,0,pass,J.McCarthy,D.Mooney,attempt,J.J. McCarthy,QB,Darnell Mooney,WR
+13,SF-NYG,NYG,625,4,534,1,3,SF,3,-10,early,trail8plus,0,rush,D.Singletary,,other_rush,Devin Singletary,RB,,
+13,SF-NYG,NYG,626,4,492,2,7,SF,7,-10,early,trail8plus,0,pass,J.McCarthy,I.Likely,attempt,J.J. McCarthy,QB,Isaiah Likely,TE
+13,SF-NYG,SF,632,4,484,1,10,SF,21,3,early,within8,0,pass,B.Purdy,G.Kittle,attempt,Brock Purdy,QB,George Kittle,TE
+13,SF-NYG,SF,633,4,442,2,4,SF,27,3,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,634,4,402,1,10,SF,31,3,early,within8,0,pass,B.Purdy,C.McCaffrey,attempt,Brock Purdy,QB,Christian McCaffrey,RB
+13,SF-NYG,SF,635,4,359,2,6,SF,35,3,early,within8,0,pass,B.Purdy,G.Kittle,attempt,Brock Purdy,QB,George Kittle,TE
+13,SF-NYG,SF,636,4,312,1,10,NYG,17,3,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,637,4,274,2,10,NYG,17,3,early,within8,0,pass,B.Purdy,C.McCaffrey,attempt,Brock Purdy,QB,Christian McCaffrey,RB
+13,SF-NYG,SF,639,4,269,3,10,NYG,17,3,late,within8,0,pass,B.Purdy,M.Evans,attempt,Brock Purdy,QB,Mike Evans,WR
+13,SF-NYG,SF,641,4,264,1,5,NYG,5,3,early,within8,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,642,4,226,2,5,NYG,5,3,early,within8,0,pass,B.Purdy,K.Allen,attempt,Brock Purdy,QB,Keenan Allen,WR
+13,SF-NYG,NYG,647,4,213,1,10,NYG,34,-10,early,trail8plus,0,pass,J.McCarthy,M.Fields,attempt,J.J. McCarthy,QB,Malachi Fields,WR
+13,SF-NYG,NYG,648,4,208,2,10,NYG,34,-10,early,trail8plus,0,rush,J.McCarthy,,scramble,J.J. McCarthy,QB,,
+13,SF-NYG,NYG,651,4,176,1,10,NYG,45,-10,early,trail8plus,0,pass,J.McCarthy,M.Nabers,attempt,J.J. McCarthy,QB,Malik Nabers,WR
+13,SF-NYG,SF,655,4,163,1,10,SF,32,10,early,lead8plus,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,657,4,160,2,9,SF,33,10,early,lead8plus,0,rush,C.McCaffrey,,other_rush,Christian McCaffrey,RB,,
+13,SF-NYG,SF,659,4,149,1,10,NYG,49,10,early,lead8plus,0,rush,K.Black,,other_rush,Kaelon Black,RB,,
+13,SF-NYG,SF,661,4,144,2,12,SF,49,10,early,lead8plus,0,rush,K.Black,,other_rush,Kaelon Black,RB,,
+13,SF-NYG,SF,663,4,120,3,3,NYG,42,10,late,lead8plus,1,pass,B.Purdy,L.Farrell,attempt,Brock Purdy,QB,Luke Farrell,TE
+13,SF-NYG,SF,664,4,74,1,10,NYG,25,10,early,lead8plus,1,rush,B.Purdy,,kneel,Brock Purdy,QB,,
+13,SF-NYG,SF,665,4,37,2,11,NYG,26,10,early,lead8plus,1,rush,B.Purdy,,kneel,Brock Purdy,QB,,
+13,WAS-TEN,TEN,386,1,894,1,10,TEN,17,0,early,within8,0,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,WAS,392,1,878,1,15,WAS,22,-7,early,within8,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,393,1,843,2,10,WAS,27,-7,early,within8,0,pass,J.Daniels,S.Diggs,attempt,Jayden Daniels,QB,Stefon Diggs,WR
+13,WAS-TEN,WAS,394,1,840,3,10,WAS,27,-7,late,within8,0,pass,J.Daniels,C.Okonkwo,attempt,Jayden Daniels,QB,Chig Okonkwo,TE
+13,WAS-TEN,TEN,398,1,827,1,10,TEN,31,7,early,within8,0,pass,C.Ward,G.Helm,attempt,Cam Ward,QB,Gunnar Helm,TE
+13,WAS-TEN,TEN,399,1,823,2,10,TEN,31,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,400,1,783,3,7,TEN,34,7,late,within8,0,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,WAS,405,1,773,1,10,WAS,21,-7,early,within8,0,rush,M.Mariota,,scramble,Marcus Mariota,QB,,
+13,WAS-TEN,WAS,406,1,741,2,4,WAS,27,-7,early,within8,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,407,1,700,3,3,WAS,28,-7,late,within8,0,pass,M.Mariota,C.Okonkwo,attempt,Marcus Mariota,QB,Chig Okonkwo,TE
+13,WAS-TEN,TEN,411,1,688,1,10,TEN,20,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,412,1,657,2,7,TEN,23,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,413,1,634,3,1,TEN,29,7,late,within8,0,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,TEN,414,1,598,1,10,TEN,35,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,416,1,556,2,12,TEN,33,7,early,within8,0,pass,C.Ward,D.Bellinger,attempt,Cam Ward,QB,Daniel Bellinger,TE
+13,WAS-TEN,TEN,417,1,519,3,5,TEN,40,7,late,within8,0,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,TEN,419,1,493,1,10,WAS,30,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,421,1,472,1,10,WAS,13,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,422,1,437,2,10,WAS,13,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,423,1,413,3,7,WAS,10,7,late,within8,0,pass,C.Ward,D.Bellinger,attempt,Cam Ward,QB,Daniel Bellinger,TE
+13,WAS-TEN,WAS,429,1,400,1,10,WAS,20,-10,early,trail8plus,0,pass,M.Mariota,S.Diggs,attempt,Marcus Mariota,QB,Stefon Diggs,WR
+13,WAS-TEN,WAS,430,1,381,2,5,WAS,25,-10,early,trail8plus,0,pass,M.Mariota,D.Brown,attempt,Marcus Mariota,QB,Dyami Brown,WR
+13,WAS-TEN,WAS,433,1,360,1,10,TEN,40,-10,early,trail8plus,0,pass,J.Daniels,A.Ekeler,attempt,Jayden Daniels,QB,Austin Ekeler,RB
+13,WAS-TEN,WAS,434,1,355,2,10,TEN,40,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,435,1,318,3,9,TEN,39,-10,late,trail8plus,0,sack,J.Daniels,,sack,Jayden Daniels,QB,,
+13,WAS-TEN,TEN,438,1,270,1,10,TEN,15,10,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,440,1,219,2,14,TEN,11,10,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,441,1,176,3,16,TEN,9,10,late,lead8plus,0,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,WAS,444,1,131,1,10,WAS,25,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,445,1,90,2,8,WAS,27,-10,early,trail8plus,0,rush,J.Daniels,,scramble,Jayden Daniels,QB,,
+13,WAS-TEN,WAS,446,1,45,3,4,WAS,31,-10,late,trail8plus,0,pass,J.Daniels,S.Diggs,attempt,Jayden Daniels,QB,Stefon Diggs,WR
+13,WAS-TEN,TEN,449,1,33,1,10,TEN,15,10,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,462,2,900,2,4,TEN,21,10,early,lead8plus,0,pass,C.Ward,D.Bellinger,attempt,Cam Ward,QB,Daniel Bellinger,TE
+13,WAS-TEN,TEN,463,2,856,1,10,TEN,33,10,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,464,2,823,2,6,TEN,37,10,early,lead8plus,0,pass,C.Ward,D.Bellinger,attempt,Cam Ward,QB,Daniel Bellinger,TE
+13,WAS-TEN,TEN,465,2,780,3,2,TEN,41,10,late,lead8plus,0,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,WAS,469,2,769,1,10,WAS,18,-10,early,trail8plus,0,rush,A.Ekeler,,other_rush,Austin Ekeler,RB,,
+13,WAS-TEN,WAS,470,2,731,2,9,WAS,19,-10,early,trail8plus,0,sack,M.Mariota,,sack,Marcus Mariota,QB,,
+13,WAS-TEN,WAS,472,2,688,3,17,WAS,11,-10,late,trail8plus,0,rush,M.Mariota,,scramble,Marcus Mariota,QB,,
+13,WAS-TEN,TEN,477,2,650,1,10,TEN,37,10,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,478,2,619,2,9,TEN,38,10,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,479,2,580,3,8,TEN,39,10,late,lead8plus,0,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,TEN,480,2,543,1,10,WAS,17,10,early,lead8plus,0,rush,C.Ward,,other_rush,Cam Ward,QB,,
+13,WAS-TEN,TEN,481,2,510,2,6,WAS,13,10,early,lead8plus,0,pass,C.Ward,X.Restrepo,attempt,Cam Ward,QB,Xavier Restrepo,WR
+13,WAS-TEN,TEN,482,2,473,3,5,WAS,12,10,late,lead8plus,0,rush,C.Ward,,other_rush,Cam Ward,QB,,
+13,WAS-TEN,WAS,488,2,427,1,10,WAS,35,-13,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,489,2,395,2,6,WAS,39,-13,early,trail8plus,0,pass,M.Mariota,B.Sinnott,attempt,Marcus Mariota,QB,Ben Sinnott,TE
+13,WAS-TEN,WAS,490,2,364,1,10,MID,50,-13,early,trail8plus,0,pass,M.Mariota,J.Croskey-Merritt,attempt,Marcus Mariota,QB,Jacory Croskey-Merritt,RB
+13,WAS-TEN,WAS,491,2,317,2,6,TEN,46,-13,early,trail8plus,0,pass,M.Mariota,D.Brown,attempt,Marcus Mariota,QB,Dyami Brown,WR
+13,WAS-TEN,WAS,492,2,311,3,6,TEN,46,-13,late,trail8plus,0,pass,M.Mariota,V.Jefferson,attempt,Marcus Mariota,QB,Van Jefferson,WR
+13,WAS-TEN,TEN,495,2,298,1,10,TEN,3,13,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,496,2,270,2,7,TEN,6,13,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,497,2,226,3,4,TEN,9,13,late,lead8plus,0,pass,C.Ward,X.Restrepo,attempt,Cam Ward,QB,Xavier Restrepo,WR
+13,WAS-TEN,TEN,498,2,196,1,10,TEN,19,13,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,499,2,158,2,8,TEN,21,13,early,lead8plus,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,501,2,120,3,2,TEN,27,13,late,lead8plus,1,sack,C.Ward,,sack,Cam Ward,QB,,
+13,WAS-TEN,WAS,504,2,68,1,10,WAS,28,-13,early,trail8plus,1,pass,M.Mariota,A.Ekeler,attempt,Marcus Mariota,QB,Austin Ekeler,RB
+13,WAS-TEN,WAS,505,2,45,2,3,WAS,35,-13,early,trail8plus,1,pass,M.Mariota,S.Diggs,attempt,Marcus Mariota,QB,Stefon Diggs,WR
+13,WAS-TEN,WAS,507,2,39,1,10,WAS,39,-13,early,trail8plus,1,rush,M.Mariota,,scramble,Marcus Mariota,QB,,
+13,WAS-TEN,WAS,508,2,31,1,10,WAS,49,-13,early,trail8plus,1,pass,M.Mariota,V.Jefferson,attempt,Marcus Mariota,QB,Van Jefferson,WR
+13,WAS-TEN,WAS,509,2,27,2,10,WAS,49,-13,early,trail8plus,1,pass,M.Mariota,C.Okonkwo,attempt,Marcus Mariota,QB,Chig Okonkwo,TE
+13,WAS-TEN,WAS,510,2,25,3,10,WAS,49,-13,late,trail8plus,1,pass,M.Mariota,V.Jefferson,attempt,Marcus Mariota,QB,Van Jefferson,WR
+13,WAS-TEN,WAS,512,2,14,1,10,TEN,24,-13,early,trail8plus,1,pass,M.Mariota,V.Jefferson,attempt,Marcus Mariota,QB,Van Jefferson,WR
+13,WAS-TEN,WAS,513,2,9,2,10,TEN,24,-13,early,trail8plus,1,pass,M.Mariota,C.Okonkwo,attempt,Marcus Mariota,QB,Chig Okonkwo,TE
+13,WAS-TEN,WAS,531,3,892,1,10,WAS,35,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,532,3,855,2,8,WAS,37,-10,early,trail8plus,0,pass,M.Mariota,C.Okonkwo,attempt,Marcus Mariota,QB,Chig Okonkwo,TE
+13,WAS-TEN,WAS,533,3,821,3,1,WAS,44,-10,late,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,534,3,785,1,10,WAS,47,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,535,3,752,2,6,TEN,49,-10,early,trail8plus,0,pass,M.Mariota,S.Diggs,attempt,Marcus Mariota,QB,Stefon Diggs,WR
+13,WAS-TEN,WAS,536,3,715,1,10,TEN,28,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,537,3,674,2,9,TEN,27,-10,early,trail8plus,0,rush,M.Mariota,,scramble,Marcus Mariota,QB,,
+13,WAS-TEN,WAS,538,3,638,3,1,TEN,19,-10,late,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,539,3,597,1,10,TEN,17,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,540,3,558,2,4,TEN,11,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,541,3,520,1,3,TEN,3,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,TEN,547,3,511,1,10,TEN,30,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,548,3,476,1,10,TEN,45,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,549,3,441,2,7,TEN,48,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,550,3,395,3,4,WAS,49,3,late,within8,0,pass,C.Ward,X.Restrepo,attempt,Cam Ward,QB,Xavier Restrepo,WR
+13,WAS-TEN,TEN,551,3,351,4,1,WAS,46,3,late,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,555,3,332,1,10,WAS,45,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,556,3,305,2,4,WAS,39,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,557,3,273,1,10,WAS,32,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,558,3,236,2,7,WAS,29,3,early,within8,0,pass,C.Ward,X.Restrepo,attempt,Cam Ward,QB,Xavier Restrepo,WR
+13,WAS-TEN,TEN,559,3,196,1,10,WAS,15,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,560,3,153,2,10,WAS,15,3,early,within8,0,pass,C.Ward,X.Restrepo,attempt,Cam Ward,QB,Xavier Restrepo,WR
+13,WAS-TEN,TEN,561,3,120,3,1,WAS,6,3,late,within8,0,rush,N.Singleton,,other_rush,Nicholas Singleton,RB,,
+13,WAS-TEN,TEN,562,3,75,1,2,WAS,2,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,563,3,34,2,3,WAS,3,3,early,within8,0,pass,C.Ward,T.Pollard,attempt,Cam Ward,QB,Tony Pollard,RB
+13,WAS-TEN,TEN,564,3,28,3,3,WAS,3,3,late,within8,0,rush,C.Ward,,scramble,Cam Ward,QB,,
+13,WAS-TEN,WAS,570,3,23,1,10,WAS,35,-10,early,trail8plus,0,rush,J.Croskey-Merritt,,other_rush,Jacory Croskey-Merritt,RB,,
+13,WAS-TEN,WAS,583,4,900,2,7,WAS,38,-10,early,trail8plus,0,pass,M.Mariota,A.Ekeler,attempt,Marcus Mariota,QB,Austin Ekeler,RB
+13,WAS-TEN,WAS,584,4,863,1,10,TEN,42,-10,early,trail8plus,0,rush,A.Ekeler,,other_rush,Austin Ekeler,RB,,
+13,WAS-TEN,WAS,585,4,843,2,6,TEN,38,-10,early,trail8plus,0,pass,M.Mariota,B.Sinnott,attempt,Marcus Mariota,QB,Ben Sinnott,TE
+13,WAS-TEN,WAS,586,4,812,1,10,TEN,20,-10,early,trail8plus,0,rush,M.Mariota,,scramble,Marcus Mariota,QB,,
+13,WAS-TEN,TEN,592,4,800,1,10,TEN,30,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,593,4,767,2,8,TEN,32,3,early,within8,0,pass,C.Ward,X.Restrepo,attempt,Cam Ward,QB,Xavier Restrepo,WR
+13,WAS-TEN,TEN,594,4,740,3,1,TEN,39,3,late,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,595,4,706,4,1,TEN,39,3,late,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,598,4,671,1,10,TEN,40,3,early,within8,0,pass,C.Ward,T.Pollard,attempt,Cam Ward,QB,Tony Pollard,RB
+13,WAS-TEN,TEN,599,4,630,2,8,TEN,42,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,600,4,589,3,5,TEN,45,3,late,within8,0,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,WAS,604,4,574,1,10,WAS,21,-3,early,within8,0,pass,M.Mariota,T.Burks,attempt,Marcus Mariota,QB,Treylon Burks,WR
+13,WAS-TEN,WAS,605,4,535,1,10,TEN,46,-3,early,within8,0,pass,M.Mariota,T.Burks,attempt,Marcus Mariota,QB,Treylon Burks,WR
+13,WAS-TEN,WAS,606,4,530,2,10,TEN,46,-3,early,within8,0,sack,M.Mariota,,sack,Marcus Mariota,QB,,
+13,WAS-TEN,TEN,609,4,519,1,10,WAS,45,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,612,4,479,2,5,WAS,40,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,613,4,436,1,10,WAS,34,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,614,4,391,2,10,WAS,34,3,early,within8,0,pass,C.Ward,X.Restrepo,attempt,Cam Ward,QB,Xavier Restrepo,WR
+13,WAS-TEN,TEN,615,4,351,3,5,WAS,29,3,late,within8,0,pass,C.Ward,E.Ayomanor,attempt,Cam Ward,QB,Elic Ayomanor,WR
+13,WAS-TEN,TEN,616,4,304,1,10,WAS,20,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,617,4,261,2,5,WAS,15,3,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,618,4,218,3,5,WAS,15,3,late,within8,0,pass,C.Ward,E.Ayomanor,attempt,Cam Ward,QB,Elic Ayomanor,WR
+13,WAS-TEN,WAS,625,4,207,1,10,WAS,21,-10,early,trail8plus,0,pass,M.Mariota,C.Okonkwo,attempt,Marcus Mariota,QB,Chig Okonkwo,TE
+13,WAS-TEN,WAS,626,4,186,2,5,WAS,26,-10,early,trail8plus,0,pass,M.Mariota,T.Burks,attempt,Marcus Mariota,QB,Treylon Burks,WR
+13,WAS-TEN,WAS,627,4,155,1,10,TEN,31,-10,early,trail8plus,0,pass,M.Mariota,D.Brown,attempt,Marcus Mariota,QB,Dyami Brown,WR
+13,WAS-TEN,WAS,628,4,151,2,10,TEN,31,-10,early,trail8plus,0,pass,M.Mariota,,attempt,Marcus Mariota,QB,,
+13,WAS-TEN,TEN,633,4,136,1,10,TEN,34,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,635,4,131,2,9,TEN,35,7,early,within8,0,rush,T.Pollard,,other_rush,Tony Pollard,RB,,
+13,WAS-TEN,TEN,638,4,120,3,5,TEN,39,7,late,within8,1,pass,C.Ward,C.Tate,attempt,Cam Ward,QB,Carnell Tate,WR
+13,WAS-TEN,TEN,640,4,113,1,10,WAS,48,7,early,within8,1,rush,C.Ward,,kneel,Cam Ward,QB,,
+13,WAS-TEN,TEN,641,4,72,2,11,WAS,49,7,early,within8,1,rush,C.Ward,,kneel,Cam Ward,QB,,
+13,WAS-TEN,TEN,642,4,38,3,12,MID,50,7,late,within8,1,rush,C.Ward,,kneel,Cam Ward,QB,,
